@@ -1,29 +1,41 @@
 {
-  "ETag": "\"ea5a315d8f46559d1b37432c27eb0072ff63f645c84249d420a41d47e0e09f8b\"",
-  "Last-Modified": "Tue, 24 Nov 2026 07:04:24 GMT",
+  "ETag": "\"c633b0b39daa49a855bdf83af828e6752f5865d2b5402a399fed5d589342e9d9\"",
+  "Last-Modified": "Sat, 28 Nov 2026 23:10:45 GMT",
   "base": {
     "repo": {
       "name": "nvidia-dali-python-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-28T23:10:45Z",
   "closed_by": null,
   "created_at": "2026-11-24T07:02:51Z",
   "draft": false,
   "e_tag": "\"6ca10252a8451e19c275ae0acb7de1e68ab835226930dcdadbb900e2fe51a350\"",
   "head": {
-    "ref": "rebuild-aws_c_nov26-0-1_h0fce9f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nvidia-dali-python-feedstock/pull/91",
   "id": 5467660551,
-  "labels": [],
-  "last_fetched": "2026-11-24T11:42:01.868652",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7543513594,
+      "name": "automerge",
+      "node_id": "LA_kwDOM58tv88AAAABwaDh-g",
+      "url": "https://api.github.com/repos/conda-forge/nvidia-dali-python-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T23:11:18.380978",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-28T23:10:45Z",
   "number": 91,
-  "state": "open",
-  "updated_at": "2026-11-24T07:04:24Z"
+  "state": "closed",
+  "updated_at": "2026-11-28T23:10:49Z"
 }

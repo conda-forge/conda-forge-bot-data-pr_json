@@ -1,6 +1,6 @@
 {
-  "ETag": "\"442995b63139b2a8ae001bf401db296cd6d14114d441b5795d442d9a46bb065b\"",
-  "Last-Modified": "Sat, 28 Nov 2026 09:58:12 GMT",
+  "ETag": "\"fcf6bf91607ec7a2ef481cbb826911ce74cf2b709ba788988d00bf1d40239669\"",
+  "Last-Modified": "Sat, 28 Nov 2026 21:13:55 GMT",
   "base": {
     "repo": {
       "name": "yac-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/yac-feedstock/pull/9",
   "id": 5538961059,
-  "labels": [],
-  "last_fetched": "2026-11-28T10:16:39.179788",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12657180706,
+      "name": "automerge",
+      "node_id": "LA_kwDOVGn0Us8AAAAC8m1AIg",
+      "url": "https://api.github.com/repos/conda-forge/yac-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T21:15:07.792607",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 9,
   "state": "open",
-  "updated_at": "2026-11-28T09:58:12Z"
+  "updated_at": "2026-11-28T21:13:55Z"
 }

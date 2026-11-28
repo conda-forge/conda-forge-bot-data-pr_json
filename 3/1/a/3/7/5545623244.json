@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b96435d0d42ff5b1acafb727cbd1fe726644d6907dc30b9fb4e7741c9d87ce8a\"",
+  "Last-Modified": "Sat, 28 Nov 2026 23:57:12 GMT",
   "base": {
     "repo": {
       "name": "aube-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-28T23:57:07Z",
   "closed_by": null,
   "created_at": "2026-11-28T23:28:08Z",
   "draft": false,
   "e_tag": "\"9009c3738bd43bc62f917c74f87cbdb4613018e0a688e0a1febe0b2b7b7dc832\"",
   "head": {
-    "ref": "2.11.1_h76c5d5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aube-feedstock/pull/58",
   "id": 5545623244,
   "labels": [],
-  "last_fetched": "2026-11-28T23:28:09.545080",
+  "last_fetched": "2026-11-28T23:58:33.112342",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-28T23:57:07Z",
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-11-28T23:28:08Z"
+  "state": "closed",
+  "updated_at": "2026-11-28T23:57:12Z"
 }

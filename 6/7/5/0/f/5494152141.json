@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3d647a312ad482b49ac4cbb1324d11c21e6c301c4c20d0ae318eefec25b05aaa\"",
-  "Last-Modified": "Wed, 25 Nov 2026 15:21:46 GMT",
+  "ETag": "\"97fe53095209ef9aa6191274e44533df3da8d900e8279838efc59f9d4ccacb9a\"",
+  "Last-Modified": "Sat, 28 Nov 2026 18:40:13 GMT",
   "base": {
     "repo": {
       "name": "openexr-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/openexr-feedstock/pull/100",
   "id": 5494152141,
-  "labels": [],
-  "last_fetched": "2026-11-25T22:28:55.628296",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891028514,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI4NTE0",
+      "url": "https://api.github.com/repos/conda-forge/openexr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T18:41:45.265193",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 100,
   "state": "open",
-  "updated_at": "2026-11-25T15:21:46Z"
+  "updated_at": "2026-11-28T18:40:13Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"f2f2f8703ca03028dc2d069fe1fe78242b5cdef61b23494eb9137200744bc0a5\"",
+  "Last-Modified": "Sat, 28 Nov 2026 19:03:46 GMT",
   "base": {
     "repo": {
       "name": "openslide-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/openslide-feedstock/pull/39",
   "id": 5542788088,
-  "labels": [],
-  "last_fetched": "2026-11-28T17:26:19.297327",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891029178,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI5MTc4",
+      "url": "https://api.github.com/repos/conda-forge/openslide-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T19:05:08.430459",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 39,
   "state": "open",
-  "updated_at": "2026-11-28T17:26:18Z"
+  "updated_at": "2026-11-28T19:03:46Z"
 }

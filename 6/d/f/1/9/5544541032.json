@@ -1,27 +1,41 @@
 {
+  "ETag": "\"3c6bcf32d9a7e32665988d300d8e738064b0fb36532ccc9971c64e1ba05ae7c6\"",
+  "Last-Modified": "Sat, 28 Nov 2026 21:45:59 GMT",
   "base": {
     "repo": {
       "name": "arxiv-latex-cleaner-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-28T21:45:55Z",
   "closed_by": null,
   "created_at": "2026-11-28T21:02:16Z",
   "draft": false,
   "e_tag": "\"9396aac6dac52ef9651562351e9a95a09e9e418b54f0ce58fd95df290476bd53\"",
   "head": {
-    "ref": "1.4.2_h1a1779"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arxiv-latex-cleaner-feedstock/pull/7",
   "id": 5544541032,
-  "labels": [],
-  "last_fetched": "2026-11-28T21:02:17.148238",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10193545350,
+      "name": "automerge",
+      "node_id": "LA_kwDOROtXDc8AAAACX5Uohg",
+      "url": "https://api.github.com/repos/conda-forge/arxiv-latex-cleaner-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T21:46:34.248944",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-28T21:45:55Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-11-28T21:02:16Z"
+  "state": "closed",
+  "updated_at": "2026-11-28T21:45:59Z"
 }

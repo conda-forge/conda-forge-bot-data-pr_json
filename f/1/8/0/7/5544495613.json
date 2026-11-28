@@ -1,27 +1,41 @@
 {
+  "ETag": "\"044d190dcf043acfbc0e73eca48d79a0b476f0b7fde35704be3a4008023c90f6\"",
+  "Last-Modified": "Sat, 28 Nov 2026 22:09:52 GMT",
   "base": {
     "repo": {
       "name": "fsspec-data-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-28T22:09:47Z",
   "closed_by": null,
   "created_at": "2026-11-28T20:56:14Z",
   "draft": false,
   "e_tag": "\"d829bfb8ccc7eb04572095bab68accc46a7d56ae77f4c3492e1c3ec1a8fe2087\"",
   "head": {
-    "ref": "0.10.0_hdfca95"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fsspec-data-feedstock/pull/9",
   "id": 5544495613,
-  "labels": [],
-  "last_fetched": "2026-11-28T20:56:15.225285",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11831735512,
+      "name": "automerge",
+      "node_id": "LA_kwDOT4TBac8AAAACwTn02A",
+      "url": "https://api.github.com/repos/conda-forge/fsspec-data-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-28T22:10:39.817614",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-28T22:09:47Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-11-28T20:56:14Z"
+  "state": "closed",
+  "updated_at": "2026-11-28T22:09:52Z"
 }

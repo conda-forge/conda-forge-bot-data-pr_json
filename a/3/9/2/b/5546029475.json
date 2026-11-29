@@ -1,29 +1,41 @@
 {
-  "ETag": "\"19f8f500cd8b43bbead9dc1504f9611251a7fe3506c203f766446b53d2f60089\"",
-  "Last-Modified": "Sun, 29 Nov 2026 00:29:28 GMT",
+  "ETag": "\"b1be4ebad3cd986d02062715abb47bfd558bfca522537e94e673c6cd8df31527\"",
+  "Last-Modified": "Sun, 29 Nov 2026 04:38:25 GMT",
   "base": {
     "repo": {
       "name": "cvxpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-29T04:38:21Z",
   "closed_by": null,
   "created_at": "2026-11-29T00:27:48Z",
   "draft": false,
   "e_tag": "\"33d54edf9bdeda9f0604b371312794382e06bc15f546ed47607e134252f2a418\"",
   "head": {
-    "ref": "1.9.4_hc03d4d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cvxpy-feedstock/pull/133",
   "id": 5546029475,
-  "labels": [],
-  "last_fetched": "2026-11-29T01:58:12.762617",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890863470,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODYzNDcw",
+      "url": "https://api.github.com/repos/conda-forge/cvxpy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-29T04:38:49.558313",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-29T04:38:20Z",
   "number": 133,
-  "state": "open",
-  "updated_at": "2026-11-29T00:29:28Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T04:38:25Z"
 }

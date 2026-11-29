@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3688e748f5c9ea1e5ed17b2ba8c8b9f3636363f03f951265f61ae045fbb8bcc8\"",
-  "Last-Modified": "Sun, 29 Nov 2026 20:17:05 GMT",
+  "ETag": "W/\"26a33fac5511be4c010bf4dbc19025a068c5fcd83a9f2f1921a0d13c429a29d5\"",
+  "Last-Modified": "Sun, 29 Nov 2026 20:17:03 GMT",
   "base": {
     "repo": {
       "name": "awscrt-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/awscrt-feedstock/pull/732",
   "id": 5433951425,
-  "labels": [],
-  "last_fetched": "2026-11-29T20:18:36.221894",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T20:17:06.138576",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 732,
   "state": "closed",
-  "updated_at": "2026-11-29T20:17:05Z"
+  "updated_at": "2026-11-29T20:17:03Z"
 }

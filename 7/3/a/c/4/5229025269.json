@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1e686be7b505a8c15f2df6b03fc5960ca84c1767c04f70968a4cd8d14331db7b\"",
-  "Last-Modified": "Sun, 29 Nov 2026 22:44:22 GMT",
+  "ETag": "W/\"ddabcd410ce512dc8c630e2abf6011c3be561c19fb04d7c288a2c88c1c9aaab7\"",
+  "Last-Modified": "Sun, 29 Nov 2026 22:44:19 GMT",
   "base": {
     "repo": {
       "name": "django-pydantic-field-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/django-pydantic-field-feedstock/pull/4",
   "id": 5229025269,
-  "labels": [],
-  "last_fetched": "2026-11-29T22:46:05.446658",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T22:44:23.057738",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-11-29T22:44:22Z"
+  "updated_at": "2026-11-29T22:44:19Z"
 }

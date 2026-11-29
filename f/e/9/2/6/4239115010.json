@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0581a92c166a84b64fbb349ad1af4abfa0cd812b9846db9ef2eb8e64f21d1f01\"",
-  "Last-Modified": "Sun, 29 Nov 2026 22:43:18 GMT",
+  "ETag": "W/\"47cb6da11378f9d95ec7eef785833d38e043672e72a0c5f910ea9924feef7198\"",
+  "Last-Modified": "Sun, 29 Nov 2026 22:43:16 GMT",
   "base": {
     "repo": {
       "name": "refnx-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/refnx-feedstock/pull/95",
   "id": 4239115010,
-  "labels": [],
-  "last_fetched": "2026-11-29T22:44:32.535787",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T22:43:18.963186",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 95,
   "state": "closed",
-  "updated_at": "2026-11-29T22:43:18Z"
+  "updated_at": "2026-11-29T22:43:16Z"
 }

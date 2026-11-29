@@ -1,6 +1,6 @@
 {
-  "ETag": "\"20df0c3e88a0ce9cb042e3bff2e1b64b43f47f868b872cca9ef5a3d007dbee25\"",
-  "Last-Modified": "Sun, 29 Nov 2026 19:43:18 GMT",
+  "ETag": "W/\"9524698fdf99bc6f35f2b357b0a9e41eeb4f79f9416fb0062e2a9ad6f0e49a73\"",
+  "Last-Modified": "Sun, 29 Nov 2026 19:43:15 GMT",
   "base": {
     "repo": {
       "name": "openusd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/openusd-feedstock/pull/37",
   "id": 4946353483,
-  "labels": [],
-  "last_fetched": "2026-11-29T19:44:44.158294",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T19:43:18.206608",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 37,
   "state": "closed",
-  "updated_at": "2026-11-29T19:43:18Z"
+  "updated_at": "2026-11-29T19:43:15Z"
 }

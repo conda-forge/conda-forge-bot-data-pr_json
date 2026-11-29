@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f65b1ce48f3fccc18543c5f957b6b0a2a0c9410593aa8a9cdb819dee5d8d582e\"",
-  "Last-Modified": "Thu, 26 Nov 2026 11:57:20 GMT",
+  "ETag": "\"1bf2faba669618241084abd91d861a5ac5b586f0420787c361ca1ed3021f6041\"",
+  "Last-Modified": "Sun, 29 Nov 2026 20:32:41 GMT",
   "base": {
     "repo": {
       "name": "boto3-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-29T20:32:41Z",
   "closed_by": null,
   "created_at": "2026-11-26T11:55:41Z",
   "draft": false,
   "e_tag": "\"e36bf10fd6f4a5cedbb4835395546efdd81e7cea2c38d71e692ad85a98532d78\"",
   "head": {
-    "ref": "1.44.12_h66031e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/boto3-feedstock/pull/2171",
   "id": 5509569979,
   "labels": [],
-  "last_fetched": "2026-11-26T11:58:39.223848",
+  "last_fetched": "2026-11-29T20:34:15.807737",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-29T20:32:41Z",
   "number": 2171,
-  "state": "open",
-  "updated_at": "2026-11-26T11:57:20Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T20:32:41Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f71e432c534cc05115c97bbfdb86ab6117c42588a19a19fa0ca2f63ff974408\"",
+  "Last-Modified": "Sun, 29 Nov 2026 03:42:31 GMT",
   "base": {
     "repo": {
       "name": "bblean-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-29T03:42:31Z",
   "closed_by": null,
   "created_at": "2026-11-29T03:06:55Z",
   "draft": false,
   "e_tag": "\"9a86b970ee5f969b4ddeef9ed613e0cbe16bdb9a8cfc183b7b81a64ad40c0181\"",
   "head": {
-    "ref": "0.15.0_hdd0b36"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bblean-feedstock/pull/12",
   "id": 5547053660,
   "labels": [],
-  "last_fetched": "2026-11-29T03:06:56.017645",
+  "last_fetched": "2026-11-29T03:43:51.088606",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-29T03:42:31Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-11-29T03:06:55Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T03:42:31Z"
 }

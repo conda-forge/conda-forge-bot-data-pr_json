@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c409e95b7494ba4a23028d7996f592b384be0e88ff82030599fc0ae9748f5b21\"",
-  "Last-Modified": "Sun, 29 Nov 2026 21:01:18 GMT",
+  "ETag": "W/\"7acadb8bfe0a159f01da11e4ee31d3b00f988aca7ff9e6c814c30c4491f2f29f\"",
+  "Last-Modified": "Sun, 29 Nov 2026 21:01:15 GMT",
   "base": {
     "repo": {
       "name": "regex-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/regex-feedstock/pull/187",
   "id": 5335392579,
-  "labels": [],
-  "last_fetched": "2026-11-29T21:02:44.759622",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T21:01:18.984267",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 187,
   "state": "closed",
-  "updated_at": "2026-11-29T21:01:18Z"
+  "updated_at": "2026-11-29T21:01:15Z"
 }

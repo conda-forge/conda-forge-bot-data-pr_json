@@ -1,6 +1,6 @@
 {
-  "ETag": "\"acbef839e30672a53a0e306454d6c6f3212f91fefbee7c76109f3085429fee28\"",
-  "Last-Modified": "Sun, 29 Nov 2026 23:45:03 GMT",
+  "ETag": "W/\"2a9589065b61457cb11a202b19f291835535de960208af21a9957140f53236f6\"",
+  "Last-Modified": "Sun, 29 Nov 2026 23:45:00 GMT",
   "base": {
     "repo": {
       "name": "libhiredis-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libhiredis-feedstock/pull/25",
   "id": 5401995253,
-  "labels": [],
-  "last_fetched": "2026-11-29T23:46:36.347192",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T23:45:04.295862",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 25,
   "state": "closed",
-  "updated_at": "2026-11-29T23:45:03Z"
+  "updated_at": "2026-11-29T23:45:00Z"
 }

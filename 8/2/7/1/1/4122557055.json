@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e0334dde0f3de5c775b75a09d5468ab1b81459aef71553833bfa8f67f4b946ce\"",
-  "Last-Modified": "Sun, 29 Nov 2026 20:45:20 GMT",
+  "ETag": "W/\"5cb418b1f932cf87c69347087437ab3c1c240e173129b8931b686e232bd4b08c\"",
+  "Last-Modified": "Sun, 29 Nov 2026 20:45:18 GMT",
   "base": {
     "repo": {
       "name": "clarabel-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/clarabel-feedstock/pull/18",
   "id": 4122557055,
-  "labels": [],
-  "last_fetched": "2026-11-29T20:46:51.753789",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T20:45:21.369808",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-11-29T20:45:20Z"
+  "updated_at": "2026-11-29T20:45:18Z"
 }

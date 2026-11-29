@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b0ed2027122a1f5cde466d73a3b25c9bd0921ce5d93eb4486124c45f73eb95e9\"",
-  "Last-Modified": "Sun, 29 Nov 2026 20:44:50 GMT",
+  "ETag": "W/\"f25114bec8b9d6630d98a2e1d909f46190167b3e049eaf6905c841f72ed40948\"",
+  "Last-Modified": "Sun, 29 Nov 2026 20:44:47 GMT",
   "base": {
     "repo": {
       "name": "ccr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ccr-feedstock/pull/14",
   "id": 3441031735,
-  "labels": [],
-  "last_fetched": "2026-11-29T20:45:57.059215",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T20:44:50.754442",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-11-29T20:44:50Z"
+  "updated_at": "2026-11-29T20:44:47Z"
 }

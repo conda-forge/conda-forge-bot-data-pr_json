@@ -1,6 +1,6 @@
 {
-  "ETag": "\"01205420e4754009c4fb2a2cd276a5a7ff36e9f2dc934ada1d94f4d3a26c2b1f\"",
-  "Last-Modified": "Sun, 29 Nov 2026 12:21:15 GMT",
+  "ETag": "\"2c36ab7aa71e93fac08eef1e746acd7ba9e1b6b036cf276e980bd5d914ee1943\"",
+  "Last-Modified": "Sun, 29 Nov 2026 16:51:35 GMT",
   "base": {
     "repo": {
       "name": "torchvision-extra-decoders-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/torchvision-extra-decoders-feedstock/pull/14",
   "id": 5550637944,
-  "labels": [],
-  "last_fetched": "2026-11-29T16:28:59.633233",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8159489775,
+      "name": "automerge",
+      "node_id": "LA_kwDON6i4pc8AAAAB5lfu7w",
+      "url": "https://api.github.com/repos/conda-forge/torchvision-extra-decoders-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-29T16:53:09.793609",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 14,
   "state": "open",
-  "updated_at": "2026-11-29T12:21:15Z"
+  "updated_at": "2026-11-29T16:51:35Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3fa2f56e07a9fc7e6569c54db85f3b4ae73bbdc637af07334e218f421db6f80e\"",
-  "Last-Modified": "Sun, 29 Nov 2026 23:46:05 GMT",
+  "ETag": "W/\"38a6c04ba316a52076f484096da6e244318052be56e1a9362cb163244bf92fc6\"",
+  "Last-Modified": "Sun, 29 Nov 2026 23:46:03 GMT",
   "base": {
     "repo": {
       "name": "python-gilt-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/python-gilt-feedstock/pull/3",
   "id": 2269031569,
-  "labels": [],
-  "last_fetched": "2026-11-29T23:47:17.024993",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T23:46:06.139747",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-11-29T23:46:05Z"
+  "updated_at": "2026-11-29T23:46:03Z"
 }

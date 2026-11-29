@@ -1,29 +1,29 @@
 {
-  "ETag": "\"e8a7a7e7dd6f52f9fd32d2640ae27d26b31e33be87f4ba8e37a17d2a9c9467d6\"",
-  "Last-Modified": "Fri, 27 Nov 2026 07:48:56 GMT",
+  "ETag": "\"4fcb0c909152ecc9067847735968cc1c4b30583ca8db18bcd17f5bd3489786e3\"",
+  "Last-Modified": "Sun, 29 Nov 2026 04:40:02 GMT",
   "base": {
     "repo": {
       "name": "mariadb-connector-c-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-29T04:40:02Z",
   "closed_by": null,
   "created_at": "2026-11-27T07:48:56Z",
   "draft": false,
   "e_tag": "\"c8fe5e8ce8d2637dde95ef7ea00c0fce3eada5e6158776d68d670d69e0d2dec4\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_h88a939"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mariadb-connector-c-feedstock/pull/38",
   "id": 5523107147,
   "labels": [],
-  "last_fetched": "2026-11-27T11:42:59.829054",
+  "last_fetched": "2026-11-29T04:41:43.748690",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-29T04:40:02Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-11-27T07:50:31Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T04:40:02Z"
 }

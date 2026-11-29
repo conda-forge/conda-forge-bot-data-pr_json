@@ -1,13 +1,13 @@
 {
-  "ETag": "\"24142ae061e2e2429e0d9850d5a06321fbb877123299928caaa9982e8e6abdb3\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"783636ed9f78d0853919e99211cfc77c94a3cdbe840519c7e6d507c751afc004\"",
+  "Last-Modified": "Sun, 29 Nov 2026 19:44:21 GMT",
   "base": {
     "repo": {
       "name": "libdate-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-11-29T19:44:21Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-19T00:54:48Z",
   "draft": false,
   "e_tag": "\"8129fc1419050c517c411b97bc8496d8d2ca758f7e1b60fe86c95813ebe2fd69\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libdate-feedstock/pull/9",
   "id": 5386760763,
-  "labels": [],
-  "last_fetched": "2026-11-22T19:29:25.403640",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T19:44:24.186628",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-11-19T00:56:21Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T19:44:21Z"
 }

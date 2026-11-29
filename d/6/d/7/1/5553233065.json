@@ -1,18 +1,18 @@
 {
-  "ETag": "\"cc862e8f275b830b56612050264e292de826580d3d2b40775006d9c996e0a2e3\"",
-  "Last-Modified": "Sun, 29 Nov 2026 19:25:45 GMT",
+  "ETag": "\"83e5b1f092f7528dba5eed6babc0e579522179a0fd94f87b9638660da9fc6832\"",
+  "Last-Modified": "Sun, 29 Nov 2026 20:33:54 GMT",
   "base": {
     "repo": {
       "name": "flash-attn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-29T20:33:50Z",
   "closed_by": null,
   "created_at": "2026-11-29T17:28:10Z",
   "draft": false,
   "e_tag": "\"79ab77589788199fe052c10cd194203d4895dda50f20d5b5f4bb50906fe72e1e\"",
   "head": {
-    "ref": "rebuild-pytorch215-0-1_h19d541"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/flash-attn-feedstock/pull/65",
   "id": 5553233065,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/flash-attn-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-11-29T19:26:51.818824",
+  "last_fetched": "2026-11-29T20:35:07.803329",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-29T20:33:50Z",
   "number": 65,
-  "state": "open",
-  "updated_at": "2026-11-29T19:25:45Z"
+  "state": "closed",
+  "updated_at": "2026-11-29T20:33:54Z"
 }

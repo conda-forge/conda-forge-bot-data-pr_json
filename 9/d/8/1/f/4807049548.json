@@ -1,6 +1,6 @@
 {
-  "ETag": "\"61e770f39da37d92f0a28fdafd4cb74b7b91b3f49a95f2e1a66f4b2bf702e325\"",
-  "Last-Modified": "Sun, 29 Nov 2026 21:48:38 GMT",
+  "ETag": "W/\"a00031fe56f54ab395818c86e069d1395fd105479694a5358c4a6e6fab70a7c4\"",
+  "Last-Modified": "Sun, 29 Nov 2026 21:48:35 GMT",
   "base": {
     "repo": {
       "name": "pytorch-cpu-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pytorch-cpu-feedstock/pull/548",
   "id": 4807049548,
-  "labels": [],
-  "last_fetched": "2026-11-29T21:50:04.661263",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T21:48:39.040554",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 548,
   "state": "closed",
-  "updated_at": "2026-11-29T21:48:38Z"
+  "updated_at": "2026-11-29T21:48:35Z"
 }

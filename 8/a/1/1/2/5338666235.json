@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1163e793d9b666b1a8e4e4127c3858abd2aab9d00c0f3aea05027b6f5c9bde98\"",
-  "Last-Modified": "Sun, 29 Nov 2026 22:05:44 GMT",
+  "ETag": "W/\"1b1d975b16da7e55499033f95d8e12fffaa8c40e51d4245ba58f3145d514858a\"",
+  "Last-Modified": "Sun, 29 Nov 2026 22:05:42 GMT",
   "base": {
     "repo": {
       "name": "multiprocess-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/multiprocess-feedstock/pull/63",
   "id": 5338666235,
-  "labels": [],
-  "last_fetched": "2026-11-29T22:07:20.233089",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-29T22:05:45.066198",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 63,
   "state": "closed",
-  "updated_at": "2026-11-29T22:05:44Z"
+  "updated_at": "2026-11-29T22:05:42Z"
 }

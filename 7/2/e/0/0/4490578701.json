@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b0ff4f8ff1c7fbd2740159fd1bed0f5da933c20469a79ca95d9dd9f3731196d9\"",
-  "Last-Modified": "Mon, 30 Nov 2026 04:00:57 GMT",
+  "ETag": "W/\"72705e588a039f75935239f9c54daff9dcc625363f090b22d87536abe75f6e71\"",
+  "Last-Modified": "Mon, 30 Nov 2026 04:00:55 GMT",
   "base": {
     "repo": {
       "name": "zope.hookable-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/zope.hookable-feedstock/pull/24",
   "id": 4490578701,
-  "labels": [],
-  "last_fetched": "2026-11-30T04:02:09.487395",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T04:00:58.055082",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-11-30T04:00:57Z"
+  "updated_at": "2026-11-30T04:00:55Z"
 }

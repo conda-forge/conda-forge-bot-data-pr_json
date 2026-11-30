@@ -1,4 +1,6 @@
 {
+  "ETag": "\"45ab45dda2203f69e8cd72da0933bc373420f7cb6bc4cbd497d24691f501d00c\"",
+  "Last-Modified": "Mon, 30 Nov 2026 22:40:13 GMT",
   "base": {
     "repo": {
       "name": "pysplashsurf-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pysplashsurf-feedstock/pull/6",
   "id": 5574418618,
-  "labels": [],
-  "last_fetched": "2026-11-30T21:52:02.868022",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12165444824,
+      "name": "automerge",
+      "node_id": "LA_kwDOUX9ihs8AAAAC1R302A",
+      "url": "https://api.github.com/repos/conda-forge/pysplashsurf-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T22:41:32.888385",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 6,
   "state": "open",
-  "updated_at": "2026-11-30T21:52:01Z"
+  "updated_at": "2026-11-30T22:40:13Z"
 }

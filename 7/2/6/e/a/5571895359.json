@@ -1,18 +1,18 @@
 {
-  "ETag": "\"56ca5cad6ba08521da06819edc4884fd92e72fdfbdff3aaeb765ecdf95096133\"",
-  "Last-Modified": "Mon, 30 Nov 2026 19:08:47 GMT",
+  "ETag": "\"65a9ee0d46c01444afee72452f69e10d062f5cfd8989c4da907c942bbf1c8ac6\"",
+  "Last-Modified": "Mon, 30 Nov 2026 19:38:20 GMT",
   "base": {
     "repo": {
       "name": "piqp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T19:38:15Z",
   "closed_by": null,
   "created_at": "2026-11-30T19:06:26Z",
   "draft": false,
   "e_tag": "\"6d6c411dc69eb5f97c32dd74fdaff108990a4e999cb5e9e9e7ab8c3eec738e1e\"",
   "head": {
-    "ref": "0.8.1_h1afe0c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/piqp-feedstock/pull/32",
   "id": 5571895359,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/piqp-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-11-30T19:09:55.518885",
+  "last_fetched": "2026-11-30T19:39:29.373492",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T19:38:15Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-11-30T19:08:47Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T19:38:20Z"
 }

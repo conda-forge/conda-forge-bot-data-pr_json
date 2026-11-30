@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b3ba9b4cdbdd257586087f21f1b9513ff54fd639d7a3b6b8ff8abc02344e96de\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:42:20 GMT",
   "base": {
     "repo": {
       "name": "libmetatomic-torch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:42:20Z",
   "closed_by": null,
   "created_at": "2026-11-30T12:17:48Z",
   "draft": false,
   "e_tag": "\"c2394d65019e87dda4a802e2204ac7feae9d4ad00055e1e6fbbe5b602a6e435d\"",
   "head": {
-    "ref": "rebuild-pytorch215-0-1_h913c06"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libmetatomic-torch-feedstock/pull/28",
   "id": 5565116997,
   "labels": [],
-  "last_fetched": "2026-11-30T12:17:49.484975",
+  "last_fetched": "2026-11-30T13:43:32.456770",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-30T13:42:20Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-11-30T12:17:48Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T13:42:20Z"
 }

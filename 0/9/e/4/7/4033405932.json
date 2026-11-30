@@ -1,6 +1,6 @@
 {
-  "ETag": "\"03204b7a0b94c7146c8d1a395fb1c76c99b8d2c77810ca2d2d15dc144ee2f9a8\"",
-  "Last-Modified": "Mon, 30 Nov 2026 04:31:03 GMT",
+  "ETag": "W/\"4381f6f3dc2a1e083078eef5b21560b7ded81d39e1f79ab24f72519e5b694e1c\"",
+  "Last-Modified": "Mon, 30 Nov 2026 04:31:00 GMT",
   "base": {
     "repo": {
       "name": "diffpy.srreal-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/diffpy.srreal-feedstock/pull/4",
   "id": 4033405932,
-  "labels": [],
-  "last_fetched": "2026-11-30T04:32:19.909622",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T04:31:03.443202",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-11-30T04:31:03Z"
+  "updated_at": "2026-11-30T04:31:00Z"
 }

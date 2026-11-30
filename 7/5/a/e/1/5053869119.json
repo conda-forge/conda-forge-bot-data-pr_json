@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4527036ea99a27539c2054b2cf13992cba229d7a327293e871d2186eec01caa8\"",
-  "Last-Modified": "Mon, 30 Nov 2026 09:27:53 GMT",
+  "ETag": "W/\"45bbac16c54a48729322a22c433b10a3cb045194f367120b6ac9c865b332ca35\"",
+  "Last-Modified": "Mon, 30 Nov 2026 09:27:50 GMT",
   "base": {
     "repo": {
       "name": "nim-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/nim-feedstock/pull/32",
   "id": 5053869119,
-  "labels": [],
-  "last_fetched": "2026-11-30T09:29:21.876735",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T09:27:53.882563",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 32,
   "state": "closed",
-  "updated_at": "2026-11-30T09:27:53Z"
+  "updated_at": "2026-11-30T09:27:50Z"
 }

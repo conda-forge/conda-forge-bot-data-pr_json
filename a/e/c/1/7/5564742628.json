@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2be629cf88701994adc1062a7192c68279d0971d30f83636380b454866073895\"",
-  "Last-Modified": "Mon, 30 Nov 2026 13:18:22 GMT",
+  "ETag": "W/\"80da4ebe133e88fe669b7aefdb68d3afe9882a3f9664426e19edfdadbe5b18d0\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:34:53 GMT",
   "base": {
     "repo": {
       "name": "gpaw-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:34:49Z",
   "closed_by": null,
   "created_at": "2026-11-30T11:54:11Z",
   "draft": false,
   "e_tag": "\"e96aef6d92fd9804a3d891410cd8b9d6213e7915d139c0ebb60ce099882afb0f\"",
   "head": {
-    "ref": "26.11.0_h1ad55b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gpaw-feedstock/pull/72",
   "id": 5564742628,
   "labels": [],
-  "last_fetched": "2026-11-30T13:21:27.591408",
+  "last_fetched": "2026-11-30T13:36:17.814827",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T13:34:49Z",
   "number": 72,
-  "state": "open",
-  "updated_at": "2026-11-30T13:18:22Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T13:34:53Z"
 }

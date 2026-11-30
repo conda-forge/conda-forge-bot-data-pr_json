@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3c6d8d050738648b9289a942f9ab471f4aee4eb5d98c8300709f74bf38ff59e4\"",
-  "Last-Modified": "Mon, 30 Nov 2026 07:32:36 GMT",
+  "ETag": "W/\"7278ef5df5324c40c085eb1b6c8568359bf549753e68fbd2fa7517eab802339c\"",
+  "Last-Modified": "Mon, 30 Nov 2026 07:32:33 GMT",
   "base": {
     "repo": {
       "name": "apbs-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/apbs-feedstock/pull/11",
   "id": 5372370334,
-  "labels": [],
-  "last_fetched": "2026-11-30T07:33:50.225045",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T07:32:37.313986",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-11-30T07:32:36Z"
+  "updated_at": "2026-11-30T07:32:33Z"
 }

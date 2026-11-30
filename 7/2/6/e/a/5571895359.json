@@ -1,4 +1,6 @@
 {
+  "ETag": "\"56ca5cad6ba08521da06819edc4884fd92e72fdfbdff3aaeb765ecdf95096133\"",
+  "Last-Modified": "Mon, 30 Nov 2026 19:08:47 GMT",
   "base": {
     "repo": {
       "name": "piqp-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/piqp-feedstock/pull/32",
   "id": 5571895359,
-  "labels": [],
-  "last_fetched": "2026-11-30T19:06:27.177036",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5843083075,
+      "name": "automerge",
+      "node_id": "LA_kwDOKG4we88AAAABXEZfQw",
+      "url": "https://api.github.com/repos/conda-forge/piqp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T19:09:55.518885",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 32,
   "state": "open",
-  "updated_at": "2026-11-30T19:06:26Z"
+  "updated_at": "2026-11-30T19:08:47Z"
 }

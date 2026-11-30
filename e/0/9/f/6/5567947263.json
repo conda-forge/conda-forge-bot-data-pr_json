@@ -1,4 +1,6 @@
 {
+  "ETag": "\"e03c0f848f7e19febd7b3001a578f6f7d5397c2eeb6e80e44fb5a4ea2bd85b1f\"",
+  "Last-Modified": "Mon, 30 Nov 2026 16:04:10 GMT",
   "base": {
     "repo": {
       "name": "ansys-tools-visualization-interface-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/ansys-tools-visualization-interface-feedstock/pull/36",
   "id": 5567947263,
-  "labels": [],
-  "last_fetched": "2026-11-30T15:09:44.653988",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7036717523,
+      "name": "automerge",
+      "node_id": "LA_kwDOMEp1X88AAAABo2vJ0w",
+      "url": "https://api.github.com/repos/conda-forge/ansys-tools-visualization-interface-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T16:04:33.989631",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 36,
   "state": "open",
-  "updated_at": "2026-11-30T15:09:43Z"
+  "updated_at": "2026-11-30T16:04:10Z"
 }

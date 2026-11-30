@@ -1,13 +1,13 @@
 {
-  "ETag": "\"4631560c04c98a938cd46a8be53a3acc767f15ce7e68e05e021698314ac35edb\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"9a838cda17757d6bf85eeded7fdd8f36351fb5ac064fb20644eea19c07a9e96c\"",
+  "Last-Modified": "Mon, 30 Nov 2026 04:01:30 GMT",
   "base": {
     "repo": {
       "name": "unordered_dense-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-11-30T04:01:30Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-23T07:42:39Z",
   "draft": false,
   "e_tag": "\"bc6635ba33447726d600e32e0551b8353138e9ed1d24c5cc95babdbace0e4a15\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/unordered_dense-feedstock/pull/20",
   "id": 4979526592,
-  "labels": [],
-  "last_fetched": "2026-11-23T01:51:12.809078",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T04:01:33.523129",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-10-23T07:53:30Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T04:01:30Z"
 }

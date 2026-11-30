@@ -1,12 +1,13 @@
 {
-  "ETag": "\"56a0822ad9a916f3fd374f3b8c7548a85945e4bb61a7cdaf0c1f1cda6c0956d4\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"b3cdf17971fece3308aa987fc1beb9713f27d882fc3892de46b8c7d9e849f05c\"",
+  "Last-Modified": "Mon, 30 Nov 2026 09:07:34 GMT",
   "base": {
     "repo": {
       "name": "ccr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T09:07:31Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-02-28T18:36:46Z",
   "draft": false,
   "e_tag": "\"bf75c1c0a39201abdc7fff9d5a9031a9eee4092d654e0eb18fda5f33ef26a189\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/ccr-feedstock/pull/13",
   "id": 3339174733,
   "labels": [],
-  "last_fetched": "2026-11-23T06:56:07.209802",
+  "last_fetched": "2026-11-30T09:08:44.457130",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-02-28T18:38:17Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T09:07:34Z"
 }

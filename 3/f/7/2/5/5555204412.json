@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4e2f4f5a14146ecc7a05dea881f29f80bd32178f88fd96e6eb801d459a3abf77\"",
-  "Last-Modified": "Sun, 29 Nov 2026 21:17:40 GMT",
+  "ETag": "\"4c6d8c90206bff9e1246b5cebf83df4317b073cb0340dec28b0a90d2f731cbef\"",
+  "Last-Modified": "Mon, 30 Nov 2026 04:43:41 GMT",
   "base": {
     "repo": {
       "name": "surelog-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T04:43:37Z",
   "closed_by": null,
   "created_at": "2026-11-29T21:16:06Z",
   "draft": false,
   "e_tag": "\"b69dca7e9e0bfc6b843571558f92482ba936681ceaf76243f8aab0c14c6a640d\"",
   "head": {
-    "ref": "1.93_h293579"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/surelog-feedstock/pull/22",
   "id": 5555204412,
-  "labels": [],
-  "last_fetched": "2026-11-29T23:04:32.127715",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7078085503,
+      "name": "automerge",
+      "node_id": "LA_kwDOMJAZOM8AAAABpeMDfw",
+      "url": "https://api.github.com/repos/conda-forge/surelog-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T04:43:58.066354",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T04:43:36Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-11-29T21:17:40Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T04:43:41Z"
 }

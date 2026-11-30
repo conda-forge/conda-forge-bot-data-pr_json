@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f56ec26ae25e96526ed1d312f61326b8d87ec0b9fa11ff6c37a7c40e076a775\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:22:04 GMT",
   "base": {
     "repo": {
       "name": "mypy_boto3_ec2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:22:00Z",
   "closed_by": null,
   "created_at": "2026-11-30T13:19:56Z",
   "draft": false,
   "e_tag": "\"7bcbe6b5c2b17aac4c59e03251be4935c239bac8848fe8e16952f5d4530dde25\"",
   "head": {
-    "ref": "1.44.14_h3327ef"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mypy_boto3_ec2-feedstock/pull/515",
   "id": 5566078883,
   "labels": [],
-  "last_fetched": "2026-11-30T13:19:57.700865",
+  "last_fetched": "2026-11-30T13:23:32.719929",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-30T13:22:00Z",
   "number": 515,
-  "state": "open",
-  "updated_at": "2026-11-30T13:19:56Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T13:22:04Z"
 }

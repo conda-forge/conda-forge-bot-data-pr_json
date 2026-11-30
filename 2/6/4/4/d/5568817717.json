@@ -1,29 +1,41 @@
 {
-  "ETag": "\"98aa8fe590337df41198120b3f8772ecb12cc84b68971ee95958169724d026a0\"",
-  "Last-Modified": "Mon, 30 Nov 2026 16:00:13 GMT",
+  "ETag": "\"ffc718b9b9c06472a4904e4002792f9bbb3f3b04dacecefcbb433bd133d09647\"",
+  "Last-Modified": "Mon, 30 Nov 2026 19:20:43 GMT",
   "base": {
     "repo": {
       "name": "pyinstrument-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T19:20:38Z",
   "closed_by": null,
   "created_at": "2026-11-30T15:58:32Z",
   "draft": false,
   "e_tag": "\"9e3ff4b8c7a252d4026eb7d36535a81c9f6dbbbca2d3ade8e26df91ce9519b9d\"",
   "head": {
-    "ref": "rebuild-python315t-0-1_h0494be"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyinstrument-feedstock/pull/77",
   "id": 5568817717,
-  "labels": [],
-  "last_fetched": "2026-11-30T17:42:20.067584",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891105095,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTA1MDk1",
+      "url": "https://api.github.com/repos/conda-forge/pyinstrument-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T19:21:45.275165",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T19:20:38Z",
   "number": 77,
-  "state": "open",
-  "updated_at": "2026-11-30T16:00:13Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T19:20:43Z"
 }

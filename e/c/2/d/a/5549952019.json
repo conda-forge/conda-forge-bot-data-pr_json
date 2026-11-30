@@ -1,29 +1,29 @@
 {
-  "ETag": "\"84e9a3c88b4150af0930389ac144f788212aca8a8e0de20f567ab480ce1f46b4\"",
-  "Last-Modified": "Sun, 29 Nov 2026 10:45:28 GMT",
+  "ETag": "\"d971e6375c439c1d58b68fab671d53fc57f0103a8ce7f41ea62c9c0cf5f87a34\"",
+  "Last-Modified": "Mon, 30 Nov 2026 09:35:16 GMT",
   "base": {
     "repo": {
       "name": "torchao-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T09:35:16Z",
   "closed_by": null,
   "created_at": "2026-11-29T10:45:27Z",
   "draft": false,
   "e_tag": "\"c20ed5a3385f48c468101c135d1c0a3b68cb4aed5fa3f4f39e0a68258d28c6ca\"",
   "head": {
-    "ref": "rebuild-pytorch215-0-1_h09a364"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torchao-feedstock/pull/23",
   "id": 5549952019,
   "labels": [],
-  "last_fetched": "2026-11-29T12:42:49.842827",
+  "last_fetched": "2026-11-30T09:36:33.088941",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T09:35:15Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-11-29T10:46:56Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T09:35:16Z"
 }

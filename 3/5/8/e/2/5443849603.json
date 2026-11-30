@@ -1,13 +1,13 @@
 {
-  "ETag": "\"e82bb0bf9d5c4478208fdf61f84617475281297d777fe716deb272207087ff20\"",
-  "Last-Modified": "Sun, 22 Nov 2026 22:02:47 GMT",
+  "ETag": "W/\"eb86c5fc44075954dc9a77e715d9510a8f0f5e7131af8fcb2228b9724af6538d\"",
+  "Last-Modified": "Mon, 30 Nov 2026 05:33:12 GMT",
   "base": {
     "repo": {
       "name": "panda3d-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-11-30T05:33:11Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-22T22:01:00Z",
   "draft": false,
   "e_tag": "\"9c5b469041d9e636be38be67942567d970c3b189fee72a8984c3f5c9d2634a31\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/panda3d-feedstock/pull/87",
   "id": 5443849603,
-  "labels": [],
-  "last_fetched": "2026-11-22T23:35:43.709672",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T05:33:15.490869",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 87,
-  "state": "open",
-  "updated_at": "2026-11-22T22:02:47Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T05:33:12Z"
 }

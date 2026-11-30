@@ -1,6 +1,6 @@
 {
-  "ETag": "\"79d31b3a7d3cad4f9fe61f85feb57ee459dd0e3a78f4fab54861a9d814b60dac\"",
-  "Last-Modified": "Sun, 29 Nov 2026 17:31:01 GMT",
+  "ETag": "\"73d671032702b7e806de7b079474b5485b59cb63199f64412756fc6251c43aa5\"",
+  "Last-Modified": "Mon, 30 Nov 2026 01:37:58 GMT",
   "base": {
     "repo": {
       "name": "flash-attn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/flash-attn-feedstock/pull/66",
   "id": 5553243241,
-  "labels": [],
-  "last_fetched": "2026-11-29T17:41:37.769319",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6921450334,
+      "name": "automerge",
+      "node_id": "LA_kwDOL4gpKs8AAAABnIzzXg",
+      "url": "https://api.github.com/repos/conda-forge/flash-attn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T01:39:22.212202",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 66,
   "state": "open",
-  "updated_at": "2026-11-29T17:31:01Z"
+  "updated_at": "2026-11-30T01:37:58Z"
 }

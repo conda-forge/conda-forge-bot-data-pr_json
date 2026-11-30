@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e73d9fcb9b0e179091cb3ca99ce48958d19a6f0d89e90020323ac111f9012182\"",
-  "Last-Modified": "Mon, 30 Nov 2026 11:12:10 GMT",
+  "ETag": "W/\"6335d251c5d0c807b104a936f9100bf5c8813684a6d3b5dfa48beee95530ea33\"",
+  "Last-Modified": "Mon, 30 Nov 2026 11:12:07 GMT",
   "base": {
     "repo": {
       "name": "segyio-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/segyio-feedstock/pull/46",
   "id": 5448515020,
-  "labels": [],
-  "last_fetched": "2026-11-30T11:13:34.926951",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T11:12:10.759118",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 46,
   "state": "closed",
-  "updated_at": "2026-11-30T11:12:10Z"
+  "updated_at": "2026-11-30T11:12:07Z"
 }

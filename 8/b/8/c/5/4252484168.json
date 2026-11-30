@@ -1,6 +1,6 @@
 {
-  "ETag": "\"92c9a8149f6690d8eb6f1a9059dae1af17ff8032e4a2443c6bb1c7ffb856d311\"",
-  "Last-Modified": "Mon, 30 Nov 2026 03:59:32 GMT",
+  "ETag": "W/\"099f1a7bab678a4e8cf844279618647ef50fe0dcf3476e0cfcc87f66a4a68372\"",
+  "Last-Modified": "Mon, 30 Nov 2026 03:59:29 GMT",
   "base": {
     "repo": {
       "name": "libmbd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libmbd-feedstock/pull/41",
   "id": 4252484168,
-  "labels": [],
-  "last_fetched": "2026-11-30T04:01:01.251667",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T03:59:32.386946",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 41,
   "state": "closed",
-  "updated_at": "2026-11-30T03:59:32Z"
+  "updated_at": "2026-11-30T03:59:29Z"
 }

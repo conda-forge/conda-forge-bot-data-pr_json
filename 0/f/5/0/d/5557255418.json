@@ -1,4 +1,6 @@
 {
+  "ETag": "\"24a154e2e194310c388d32aa341cdf3d60eee5ab963cbda07f8577511ab92f58\"",
+  "Last-Modified": "Mon, 30 Nov 2026 01:36:32 GMT",
   "base": {
     "repo": {
       "name": "fairseq-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/fairseq-feedstock/pull/57",
   "id": 5557255418,
-  "labels": [],
-  "last_fetched": "2026-11-30T01:16:43.386243",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2228145521,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMjI4MTQ1NTIx",
+      "url": "https://api.github.com/repos/conda-forge/fairseq-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T01:37:44.853109",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 57,
   "state": "open",
-  "updated_at": "2026-11-30T01:16:42Z"
+  "updated_at": "2026-11-30T01:36:32Z"
 }

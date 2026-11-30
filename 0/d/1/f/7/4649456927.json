@@ -1,6 +1,6 @@
 {
-  "ETag": "\"80de4d87f0403dd3b15b7984485fc180a49b35c632f92b3278390fac16f0b4c2\"",
-  "Last-Modified": "Mon, 30 Nov 2026 01:06:00 GMT",
+  "ETag": "W/\"0bb6b42ca5368a0afd33dbabdbfbd61779e67a92c3cff20683550c0c3b91b6e7\"",
+  "Last-Modified": "Mon, 30 Nov 2026 01:05:57 GMT",
   "base": {
     "repo": {
       "name": "boost-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/boost-feedstock/pull/279",
   "id": 4649456927,
-  "labels": [],
-  "last_fetched": "2026-11-30T01:07:07.408707",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T01:06:00.775815",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 279,
   "state": "closed",
-  "updated_at": "2026-11-30T01:06:00Z"
+  "updated_at": "2026-11-30T01:05:57Z"
 }

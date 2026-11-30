@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1752568674be7f0f8ed86a989fd824a894a2698e2475b9d58a94bf3fe5a7bcba\"",
-  "Last-Modified": "Mon, 30 Nov 2026 06:00:03 GMT",
+  "ETag": "W/\"68d7dcf74d99a9f0d524431d9e1aed3def532b3c9280e5250617b038c7814960\"",
+  "Last-Modified": "Mon, 30 Nov 2026 06:00:00 GMT",
   "base": {
     "repo": {
       "name": "fpsim2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/fpsim2-feedstock/pull/34",
   "id": 5018558497,
-  "labels": [],
-  "last_fetched": "2026-11-30T06:01:42.310965",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T06:00:03.593341",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 34,
   "state": "closed",
-  "updated_at": "2026-11-30T06:00:03Z"
+  "updated_at": "2026-11-30T06:00:00Z"
 }

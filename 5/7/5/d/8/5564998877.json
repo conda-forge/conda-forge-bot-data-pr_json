@@ -1,4 +1,6 @@
 {
+  "ETag": "\"6e725dcda4664e0b2965d97cd4ba411e2c50dea3648603d3365fe484f043a73b\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:15:24 GMT",
   "base": {
     "repo": {
       "name": "pymilvus-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pymilvus-feedstock/pull/41",
   "id": 5564998877,
-  "labels": [],
-  "last_fetched": "2026-11-30T12:10:30.085081",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2965959982,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyOTY1OTU5OTgy",
+      "url": "https://api.github.com/repos/conda-forge/pymilvus-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-11-30T13:15:39.700192",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 41,
   "state": "open",
-  "updated_at": "2026-11-30T12:10:29Z"
+  "updated_at": "2026-11-30T13:15:24Z"
 }

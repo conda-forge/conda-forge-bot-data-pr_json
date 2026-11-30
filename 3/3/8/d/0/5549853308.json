@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ef0841058c6bd4768c7110f4dc0c3365c82f67866f49c4c428753abc16208e73\"",
-  "Last-Modified": "Sun, 29 Nov 2026 10:33:00 GMT",
+  "ETag": "\"1e78fdc5aebece871c04d67ec59577132f7b37b1aa98e8f792915af6acc2dc6e\"",
+  "Last-Modified": "Mon, 30 Nov 2026 11:28:07 GMT",
   "base": {
     "repo": {
       "name": "polylith-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T11:28:07Z",
   "closed_by": null,
   "created_at": "2026-11-29T10:31:29Z",
   "draft": false,
   "e_tag": "\"431326d2adb85f91738e2f504a35847fb0fb1ad1367f1646d19cbcf3c370be87\"",
   "head": {
-    "ref": "1.54.0_ha02553"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/polylith-cli-feedstock/pull/29",
   "id": 5549853308,
   "labels": [],
-  "last_fetched": "2026-11-29T12:34:03.034401",
+  "last_fetched": "2026-11-30T11:29:48.616824",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T11:28:07Z",
   "number": 29,
-  "state": "open",
-  "updated_at": "2026-11-29T10:33:00Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T11:28:07Z"
 }

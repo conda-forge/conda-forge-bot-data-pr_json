@@ -1,27 +1,29 @@
 {
+  "ETag": "\"62482083a069dcc952e57bb9c1705d85637d7b880667046ace1e0ec5131d3441\"",
+  "Last-Modified": "Mon, 30 Nov 2026 23:15:41 GMT",
   "base": {
     "repo": {
       "name": "orbax-checkpoint-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T23:15:38Z",
   "closed_by": null,
   "created_at": "2026-11-30T23:13:07Z",
   "draft": false,
   "e_tag": "\"fdc9f2b4018eef89d599d5ba8b820a992b6305aa09db4f06b0806da9a2efb115\"",
   "head": {
-    "ref": "0.12.13_h8f1e6c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/orbax-checkpoint-feedstock/pull/46",
   "id": 5575494891,
   "labels": [],
-  "last_fetched": "2026-11-30T23:13:08.521244",
+  "last_fetched": "2026-11-30T23:16:33.075485",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-30T23:15:38Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-11-30T23:13:07Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T23:15:41Z"
 }

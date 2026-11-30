@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f6da738a31b783ac92c1059b4b1ee486e4c538702eb4b10798e9dd4462f61636\"",
-  "Last-Modified": "Mon, 30 Nov 2026 11:13:57 GMT",
+  "ETag": "W/\"f42961e6ee16d98bb9d3eb3cbee5ff2b77fb409a9b2551d8126eb630ace39cb6\"",
+  "Last-Modified": "Mon, 30 Nov 2026 11:13:54 GMT",
   "base": {
     "repo": {
       "name": "mujoco-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/mujoco-feedstock/pull/140",
   "id": 5193850510,
-  "labels": [],
-  "last_fetched": "2026-11-30T11:15:10.700986",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T11:13:58.490111",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 140,
   "state": "closed",
-  "updated_at": "2026-11-30T11:13:57Z"
+  "updated_at": "2026-11-30T11:13:54Z"
 }

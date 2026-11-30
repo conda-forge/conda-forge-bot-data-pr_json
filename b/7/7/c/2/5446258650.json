@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bf0ca973ca496a624be04ea21af2abb16325d76a1646f5470af5309d8966c34a\"",
-  "Last-Modified": "Mon, 30 Nov 2026 10:56:07 GMT",
+  "ETag": "W/\"0511defea29cbc33f1ba94681a18222ee31bc884435a560b87114714d5e07bdd\"",
+  "Last-Modified": "Mon, 30 Nov 2026 10:56:04 GMT",
   "base": {
     "repo": {
       "name": "tmuxp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/tmuxp-feedstock/pull/51",
   "id": 5446258650,
-  "labels": [],
-  "last_fetched": "2026-11-30T10:57:52.047620",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T10:56:07.662208",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-11-30T10:56:07Z"
+  "updated_at": "2026-11-30T10:56:04Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"3e87392622adbf7257992d58bf85423ed84915fa1b772f30639445dc0c722cff\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"7198636aba24660e39ca8d6460916ef3fe127a8a6ca38530a803ebff869c7211\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:18:31 GMT",
   "base": {
     "repo": {
       "name": "nep-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:18:31Z",
   "closed_by": null,
   "created_at": "2026-11-06T20:19:51Z",
   "draft": false,
   "e_tag": "\"419283b9494cb0277ae2f4f3b4c37c9d6128b33030a0f2d9ec6106fe64ad2dec\"",
   "head": {
-    "ref": "rebuild-hdf52-0-1_hf1024e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nep-feedstock/pull/1",
   "id": 5194058747,
   "labels": [],
-  "last_fetched": "2026-11-30T03:28:21.656417",
+  "last_fetched": "2026-11-30T13:19:57.970157",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T13:18:31Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-11-06T20:21:32Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T13:18:31Z"
 }

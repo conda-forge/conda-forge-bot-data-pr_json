@@ -1,27 +1,29 @@
 {
+  "ETag": "\"83ebcb028025b7ae13d28e4f15479cdd35c027c299d026d27f8c6a5b9c203731\"",
+  "Last-Modified": "Mon, 30 Nov 2026 13:55:12 GMT",
   "base": {
     "repo": {
       "name": "pysjef-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T13:55:08Z",
   "closed_by": null,
   "created_at": "2026-11-30T13:34:22Z",
   "draft": false,
   "e_tag": "\"f69997b338ab427dc90cca0b79496a21582b6ad78b12c412983edba658c2d4e2\"",
   "head": {
-    "ref": "1.45.35_hf0c1b1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pysjef-feedstock/pull/200",
   "id": 5566307215,
   "labels": [],
-  "last_fetched": "2026-11-30T13:34:23.876470",
+  "last_fetched": "2026-11-30T13:56:20.316572",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-30T13:55:08Z",
   "number": 200,
-  "state": "open",
-  "updated_at": "2026-11-30T13:34:22Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T13:55:12Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3c3f68d7581e6bcde1486e20f8322d3a32c510f660b2e75f8e2bd38838be06c8\"",
+  "Last-Modified": "Mon, 30 Nov 2026 16:33:58 GMT",
   "base": {
     "repo": {
       "name": "caveman-installer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T16:33:53Z",
   "closed_by": null,
   "created_at": "2026-11-30T16:27:55Z",
   "draft": false,
   "e_tag": "\"0379baae66e3f2540ea03af54331f00076b2dbfbdcbeab7ecce4095751ff1175\"",
   "head": {
-    "ref": "5.1.0_ha3b510"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/caveman-installer-feedstock/pull/15",
   "id": 5569333320,
   "labels": [],
-  "last_fetched": "2026-11-30T16:27:58.009561",
+  "last_fetched": "2026-11-30T16:35:25.722134",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-11-30T16:33:53Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-11-30T16:27:56Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T16:33:58Z"
 }

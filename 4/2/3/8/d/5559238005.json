@@ -1,29 +1,29 @@
 {
-  "ETag": "\"d165946960916e7ec7d39c4c32cc367369afe075ab6dc631d91c24eafedc31d8\"",
-  "Last-Modified": "Mon, 30 Nov 2026 16:30:35 GMT",
+  "ETag": "\"a39400ef56de37d3dd2710fb38e6e49a43589b7ea2ed318d7cf38f3ce42ea39e\"",
+  "Last-Modified": "Mon, 30 Nov 2026 19:37:22 GMT",
   "base": {
     "repo": {
       "name": "ghapi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T19:37:22Z",
   "closed_by": null,
   "created_at": "2026-11-30T04:54:14Z",
   "draft": false,
   "e_tag": "\"aa843dced91a249ea0e7f5a3a7859658a7c8a93a400d5b0950156a3623a716e4\"",
   "head": {
-    "ref": "2.1.6_hcb7000"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ghapi-feedstock/pull/38",
   "id": 5559238005,
   "labels": [],
-  "last_fetched": "2026-11-30T17:18:38.889895",
+  "last_fetched": "2026-11-30T19:38:31.797103",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T19:37:21Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-11-30T16:30:35Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T19:37:22Z"
 }

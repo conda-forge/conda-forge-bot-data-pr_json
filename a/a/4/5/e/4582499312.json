@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ef394cdb6028d620f598adee7555071b9816e869fc88156cf176ac05aa2bb065\"",
-  "Last-Modified": "Mon, 30 Nov 2026 07:32:32 GMT",
+  "ETag": "W/\"67fc52a42c7800868c060bcfd99d564a44840ef1ebcfc7d55167ed76fd70d86e\"",
+  "Last-Modified": "Mon, 30 Nov 2026 07:32:29 GMT",
   "base": {
     "repo": {
       "name": "pyjs_code_runner-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pyjs_code_runner-feedstock/pull/19",
   "id": 4582499312,
-  "labels": [],
-  "last_fetched": "2026-11-30T07:33:54.844971",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T07:32:32.676183",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-11-30T07:32:32Z"
+  "updated_at": "2026-11-30T07:32:29Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1b1e6cec032b3a0b4cc38ec8c2175a7619872a3745c8325119b5c5868796ffcc\"",
-  "Last-Modified": "Mon, 30 Nov 2026 02:03:48 GMT",
+  "ETag": "W/\"9c0460261144e20580de7a7f27ac5c74ccdd9998c84bb088e20d705f0a8d9e90\"",
+  "Last-Modified": "Mon, 30 Nov 2026 02:03:46 GMT",
   "base": {
     "repo": {
       "name": "libignition-math4-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libignition-math4-feedstock/pull/48",
   "id": 4447638091,
-  "labels": [],
-  "last_fetched": "2026-11-30T02:04:53.664582",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T02:03:48.631081",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 48,
   "state": "closed",
-  "updated_at": "2026-11-30T02:03:48Z"
+  "updated_at": "2026-11-30T02:03:46Z"
 }

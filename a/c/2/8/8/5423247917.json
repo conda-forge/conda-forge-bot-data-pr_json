@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e489de0c4e87c72a9909fe711455e43d2dfa0f674b6ec59242b66fa5f588e5f2\"",
-  "Last-Modified": "Mon, 30 Nov 2026 01:34:56 GMT",
+  "ETag": "W/\"22584b28825337be7e850d72df15e1848f470f067d5ae71818fc96e4b33ddf82\"",
+  "Last-Modified": "Mon, 30 Nov 2026 01:34:53 GMT",
   "base": {
     "repo": {
       "name": "mujoco-usd-converter-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/mujoco-usd-converter-feedstock/pull/19",
   "id": 5423247917,
-  "labels": [],
-  "last_fetched": "2026-11-30T01:36:17.031737",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T01:34:56.439305",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-11-30T01:34:56Z"
+  "updated_at": "2026-11-30T01:34:53Z"
 }

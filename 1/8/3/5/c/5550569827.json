@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4392c3a9fa166fc8417ddbd0ae88f238d029b3fb7589e3e0eec06d18faa9125b\"",
-  "Last-Modified": "Sun, 29 Nov 2026 12:12:29 GMT",
+  "ETag": "\"d800c5fe335be98558627e029aecd057a3e99c845869e049601f4b1296a282ef\"",
+  "Last-Modified": "Mon, 30 Nov 2026 16:51:35 GMT",
   "base": {
     "repo": {
       "name": "spec42-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-11-30T16:51:35Z",
   "closed_by": null,
   "created_at": "2026-11-29T12:10:39Z",
   "draft": false,
   "e_tag": "\"117f200fdb77f6ce31384fcb317de0c097f5cf2d5308a41fbb857a05174df2a0\"",
   "head": {
-    "ref": "0.64.0_hbe6f54"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spec42-feedstock/pull/21",
   "id": 5550569827,
   "labels": [],
-  "last_fetched": "2026-11-29T17:42:12.435457",
+  "last_fetched": "2026-11-30T16:53:12.939496",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-11-30T16:51:35Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-11-29T12:12:29Z"
+  "state": "closed",
+  "updated_at": "2026-11-30T16:51:35Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8021293529a930c9eecaff39011658bc8038627a835c4bcd951f981ee31c547b\"",
-  "Last-Modified": "Mon, 30 Nov 2026 07:05:05 GMT",
+  "ETag": "W/\"9e48d96028f42ba988e436be3ef8c4d1ca588a9a0e9078698fe59ba28a2e54d7\"",
+  "Last-Modified": "Mon, 30 Nov 2026 07:05:02 GMT",
   "base": {
     "repo": {
       "name": "libmicrohttpd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libmicrohttpd-feedstock/pull/22",
   "id": 4255581967,
-  "labels": [],
-  "last_fetched": "2026-11-30T07:06:16.053929",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-11-30T07:05:06.130706",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 22,
   "state": "closed",
-  "updated_at": "2026-11-30T07:05:05Z"
+  "updated_at": "2026-11-30T07:05:02Z"
 }

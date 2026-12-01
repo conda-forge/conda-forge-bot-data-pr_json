@@ -1,18 +1,18 @@
 {
-  "ETag": "\"4ac497b6e40e49f8169544fadb7634e133cd4654d901d09a84bc6b0ac2a74e2e\"",
-  "Last-Modified": "Tue, 01 Dec 2026 21:09:24 GMT",
+  "ETag": "\"fee49a895d12696ed4ee6bfd81f11b0b2b00ce29a1f22e887d826125be58d74c\"",
+  "Last-Modified": "Tue, 01 Dec 2026 21:11:16 GMT",
   "base": {
     "repo": {
       "name": "pystow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T21:11:12Z",
   "closed_by": null,
   "created_at": "2026-12-01T20:30:42Z",
   "draft": false,
   "e_tag": "\"a9f3be25372ca9a7fed15c7b9e34d508e131d04c2d13fc7025d4711f32b78c67\"",
   "head": {
-    "ref": "0.10.4_hf0c4aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pystow-feedstock/pull/27",
   "id": 5593979656,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pystow-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-01T21:10:34.995504",
+  "last_fetched": "2026-12-01T21:12:44.180475",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T21:11:12Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-01T21:09:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T21:11:16Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"717b8e2b86a2d07ce6d9975e71ddc7f76824e20236e57d9270807e7b066f589f\"",
+  "Last-Modified": "Tue, 01 Dec 2026 13:15:47 GMT",
   "base": {
     "repo": {
       "name": "openimageio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:15:47Z",
   "closed_by": null,
   "created_at": "2026-12-01T10:03:17Z",
   "draft": false,
   "e_tag": "\"c9ce26431548be7de321e7247b4124c4b75d3aeeb218c25face5e79eb08a933c\"",
   "head": {
-    "ref": "3.2.3.0_h356fd2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openimageio-feedstock/pull/181",
   "id": 5583395350,
   "labels": [],
-  "last_fetched": "2026-12-01T10:03:18.302227",
+  "last_fetched": "2026-12-01T13:17:28.222409",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-01T13:15:46Z",
   "number": 181,
-  "state": "open",
-  "updated_at": "2026-12-01T10:03:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T13:15:47Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2d41a98cf7e8b1bc7d9b20c66800c035a889d0daf2b111523e149fd0b0caebc6\"",
+  "Last-Modified": "Tue, 01 Dec 2026 01:40:08 GMT",
   "base": {
     "repo": {
       "name": "aws-c-mqtt-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T01:40:03Z",
   "closed_by": null,
   "created_at": "2026-12-01T01:24:18Z",
   "draft": false,
   "e_tag": "\"33996135dec7f27ca825ffb3f85260015fc7e73a24a8864ebc9634154b75d3f3\"",
   "head": {
-    "ref": "1.1.5_hf49d54"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-c-mqtt-feedstock/pull/311",
   "id": 5576994887,
   "labels": [],
-  "last_fetched": "2026-12-01T01:24:19.268262",
+  "last_fetched": "2026-12-01T01:41:18.374848",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-01T01:40:03Z",
   "number": 311,
-  "state": "open",
-  "updated_at": "2026-12-01T01:24:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T01:40:08Z"
 }

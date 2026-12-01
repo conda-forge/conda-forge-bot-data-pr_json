@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ae853974b4b511c0986b0d9d22bf4737eda72f8055c0e9bee1f8d346cb547ba1\"",
-  "Last-Modified": "Mon, 30 Nov 2026 22:15:49 GMT",
+  "ETag": "\"339fc0b40e7620641c76f780aa4828e09c5f9a80099ec401c8c03b3f9ab571e9\"",
+  "Last-Modified": "Tue, 01 Dec 2026 02:17:43 GMT",
   "base": {
     "repo": {
       "name": "torchvision-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T02:17:43Z",
   "closed_by": null,
   "created_at": "2026-11-29T06:19:59Z",
   "draft": false,
   "e_tag": "\"20f20f3cce3777268c5f06e1824d5bee0b2823e6ca0ff19235f64561877c42b3\"",
   "head": {
-    "ref": "rebuild-pytorch215-0-1_h0468f7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torchvision-feedstock/pull/170",
   "id": 5548217385,
   "labels": [],
-  "last_fetched": "2026-11-30T22:30:24.293567",
+  "last_fetched": "2026-12-01T02:19:01.176464",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T02:17:43Z",
   "number": 170,
-  "state": "open",
-  "updated_at": "2026-11-30T22:15:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T02:17:43Z"
 }

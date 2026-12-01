@@ -1,27 +1,29 @@
 {
+  "ETag": "\"10a82c058051f43259b05843d97606249292a185ccc698b378588a829756ea30\"",
+  "Last-Modified": "Tue, 01 Dec 2026 13:00:45 GMT",
   "base": {
     "repo": {
       "name": "gaspype-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:00:45Z",
   "closed_by": null,
   "created_at": "2026-12-01T10:13:29Z",
   "draft": false,
   "e_tag": "\"41feae6a9248935ff1d0ace720432fbba87074e8f2354d43675db2f0b3203ea3\"",
   "head": {
-    "ref": "1.1.8_hb6175e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gaspype-feedstock/pull/9",
   "id": 5583562454,
   "labels": [],
-  "last_fetched": "2026-12-01T10:13:30.106525",
+  "last_fetched": "2026-12-01T13:02:22.407339",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-01T13:00:45Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-01T10:13:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T13:00:45Z"
 }

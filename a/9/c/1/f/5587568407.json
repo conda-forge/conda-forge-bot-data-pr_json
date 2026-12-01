@@ -1,29 +1,29 @@
 {
-  "ETag": "W/\"72d2fb68134dcfd3ebce86a42c4208d66f4cf9890dcfe3cf996a4d01718f8aa3\"",
-  "Last-Modified": "Tue, 01 Dec 2026 14:19:24 GMT",
+  "ETag": "\"cd2aa0b806d3be46b0d07bab515bd9abe863217616924a2e2086f566a8fd4fc0\"",
+  "Last-Modified": "Tue, 01 Dec 2026 17:19:33 GMT",
   "base": {
     "repo": {
       "name": "zope-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T17:19:32Z",
   "closed_by": null,
   "created_at": "2026-12-01T14:17:41Z",
   "draft": false,
   "e_tag": "\"14a4b9f83cf8ea3899d64071a666136f27ec10fb423270c2e195fa811fd946a3\"",
   "head": {
-    "ref": "6.4_hb369f1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/zope-feedstock/pull/1",
   "id": 5587568407,
   "labels": [],
-  "last_fetched": "2026-12-01T15:50:51.279104",
+  "last_fetched": "2026-12-01T17:21:06.910638",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T17:19:32Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-01T14:19:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T17:19:33Z"
 }

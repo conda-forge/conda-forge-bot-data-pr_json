@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9f00e54318d078603338a0664cb297482815b8eb08e3477812c538fb32ccea51\"",
-  "Last-Modified": "Sun, 29 Nov 2026 08:38:20 GMT",
+  "ETag": "\"5d0450688d25282da2003a9423d2669931dcbe7331c044770653cb88292ed7d5\"",
+  "Last-Modified": "Tue, 01 Dec 2026 20:40:50 GMT",
   "base": {
     "repo": {
       "name": "arrow-cpp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T20:40:50Z",
   "closed_by": null,
   "created_at": "2026-11-29T08:36:32Z",
   "draft": false,
   "e_tag": "\"6f53a1113a67123eef842244951e1f2020611bdf6cf8c5e31d03bebda8a90952\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_h2075fa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arrow-cpp-feedstock/pull/2131",
   "id": 5549065628,
   "labels": [],
-  "last_fetched": "2026-11-29T13:27:36.612755",
+  "last_fetched": "2026-12-01T20:42:21.396841",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T20:40:50Z",
   "number": 2131,
-  "state": "open",
-  "updated_at": "2026-11-29T08:38:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T20:40:50Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"15b5e213c5c50591d21594258fc8e1f074e6cfd4cdded25e83060689c9292174\"",
-  "Last-Modified": "Tue, 01 Dec 2026 12:47:29 GMT",
+  "ETag": "\"b82acbd75dd45cd35f1b4faaf8ebefceb58f65c21ed1104cdbab4c429f4956e3\"",
+  "Last-Modified": "Tue, 01 Dec 2026 12:49:33 GMT",
   "base": {
     "repo": {
       "name": "weaviate-client-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T12:49:29Z",
   "closed_by": null,
   "created_at": "2026-11-30T22:57:26Z",
   "draft": false,
   "e_tag": "\"c353a7b714fe6668f63aae72599c174ba2153db3e055f18f6ee17d7a393f94c5\"",
   "head": {
-    "ref": "4.25.1_hf29eb6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/weaviate-client-feedstock/pull/42",
   "id": 5575300350,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/weaviate-client-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-01T12:49:03.709425",
+  "last_fetched": "2026-12-01T12:50:47.946636",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T12:49:29Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-01T12:47:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T12:49:33Z"
 }

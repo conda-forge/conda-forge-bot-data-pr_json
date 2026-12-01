@@ -1,4 +1,6 @@
 {
+  "ETag": "\"1c53f7bed1cd58501c82ce008d200d27e6ead7dbbbed4bfef2dfaf5e8f8d6bb3\"",
+  "Last-Modified": "Tue, 01 Dec 2026 14:33:26 GMT",
   "base": {
     "repo": {
       "name": "cyclonedx-bom-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/cyclonedx-bom-feedstock/pull/68",
   "id": 5587818205,
-  "labels": [],
-  "last_fetched": "2026-12-01T14:31:16.878296",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3738716799,
+      "name": "automerge",
+      "node_id": "LA_kwDOGsMn2s7e2Ep_",
+      "url": "https://api.github.com/repos/conda-forge/cyclonedx-bom-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-01T14:34:18.698254",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 68,
   "state": "open",
-  "updated_at": "2026-12-01T14:31:15Z"
+  "updated_at": "2026-12-01T14:33:26Z"
 }

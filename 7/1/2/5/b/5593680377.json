@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4ee306a932cdc16a511e9049b243f40583b89cddbccd29e0a27c64cf3132323a\"",
-  "Last-Modified": "Tue, 01 Dec 2026 20:14:27 GMT",
+  "ETag": "\"30330c6881b1b0d11e02f1e168bde6263b5f57d4640e916a6fc3dbdc2e94fb7b\"",
+  "Last-Modified": "Tue, 01 Dec 2026 23:45:02 GMT",
   "base": {
     "repo": {
       "name": "foamlib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T23:45:01Z",
   "closed_by": null,
   "created_at": "2026-12-01T20:12:50Z",
   "draft": false,
   "e_tag": "\"24d3d5fc549a1129bca8deab578bf3d91364ddaf20c2f968e9e4935c13f33be6\"",
   "head": {
-    "ref": "1.10.7_h2ceb96"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/foamlib-feedstock/pull/101",
   "id": 5593680377,
   "labels": [],
-  "last_fetched": "2026-12-01T20:59:34.761528",
+  "last_fetched": "2026-12-01T23:46:30.287088",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T23:45:01Z",
   "number": 101,
-  "state": "open",
-  "updated_at": "2026-12-01T20:14:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T23:45:02Z"
 }

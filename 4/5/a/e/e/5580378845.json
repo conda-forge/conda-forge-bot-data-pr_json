@@ -1,29 +1,29 @@
 {
-  "ETag": "\"921526456a687fb4099f4e0c285e7a886e96f501963cb99824cd827acec83895\"",
-  "Last-Modified": "Tue, 01 Dec 2026 06:30:40 GMT",
+  "ETag": "\"badac47391eeb48ae952e0acb78e8c74056d24fa4b0c4221e15b5896a61b1f09\"",
+  "Last-Modified": "Tue, 01 Dec 2026 13:33:00 GMT",
   "base": {
     "repo": {
       "name": "parsl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:33:00Z",
   "closed_by": null,
   "created_at": "2026-12-01T06:29:13Z",
   "draft": false,
   "e_tag": "\"b203ae2dcddbccfc117b481fe5121e69d282e24c121920a7f994f722c5575228\"",
   "head": {
-    "ref": "2026.11.30_h3e395c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/parsl-feedstock/pull/203",
   "id": 5580378845,
   "labels": [],
-  "last_fetched": "2026-12-01T11:23:36.435064",
+  "last_fetched": "2026-12-01T13:34:27.343487",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T13:33:00Z",
   "number": 203,
-  "state": "open",
-  "updated_at": "2026-12-01T06:30:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T13:33:00Z"
 }

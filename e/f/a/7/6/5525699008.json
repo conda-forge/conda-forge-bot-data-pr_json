@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9851581e8b9cc070c168dccfb0759bc837d82b3826a315834fa231945e905ca5\"",
-  "Last-Modified": "Fri, 27 Nov 2026 11:17:41 GMT",
+  "ETag": "\"fb3ed5055d5de01fcc837f3525d02c61cb1c1c95b16788ffd3c90bd1eb675b0f\"",
+  "Last-Modified": "Tue, 01 Dec 2026 22:11:47 GMT",
   "base": {
     "repo": {
       "name": "mcp-server-fetch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T22:11:47Z",
   "closed_by": null,
   "created_at": "2026-11-27T11:15:49Z",
   "draft": false,
   "e_tag": "\"9b53f6a6194eada4df805cd417b2d821a60cebae5339d873fe5c5c8dfe1f61b2\"",
   "head": {
-    "ref": "2026.11.27_h913ef8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mcp-server-fetch-feedstock/pull/13",
   "id": 5525699008,
   "labels": [],
-  "last_fetched": "2026-11-27T15:59:43.427151",
+  "last_fetched": "2026-12-01T22:13:12.709017",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T22:11:47Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-11-27T11:17:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T22:11:47Z"
 }

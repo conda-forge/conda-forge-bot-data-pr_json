@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e25c8a2e72cca48dc6cde2015c7a03c6a3542902f395f6997fc64f1aee8ee7e6\"",
+  "Last-Modified": "Tue, 01 Dec 2026 20:46:18 GMT",
   "base": {
     "repo": {
       "name": "ty-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T20:46:14Z",
   "closed_by": null,
   "created_at": "2026-12-01T20:25:26Z",
   "draft": false,
   "e_tag": "\"83c475e14dfd43d2a243b85f18ed33b143d77998484e6e9b38b7cbfebfa640a1\"",
   "head": {
-    "ref": "1.0.0_h94095e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ty-feedstock/pull/173",
   "id": 5593890378,
   "labels": [],
-  "last_fetched": "2026-12-01T20:25:27.306175",
+  "last_fetched": "2026-12-01T20:48:01.443027",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-01T20:46:13Z",
   "number": 173,
-  "state": "open",
-  "updated_at": "2026-12-01T20:25:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T20:46:18Z"
 }

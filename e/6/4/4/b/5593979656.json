@@ -1,4 +1,6 @@
 {
+  "ETag": "\"4ac497b6e40e49f8169544fadb7634e133cd4654d901d09a84bc6b0ac2a74e2e\"",
+  "Last-Modified": "Tue, 01 Dec 2026 21:09:24 GMT",
   "base": {
     "repo": {
       "name": "pystow-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pystow-feedstock/pull/27",
   "id": 5593979656,
-  "labels": [],
-  "last_fetched": "2026-12-01T20:30:42.910031",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4405721622,
+      "name": "automerge",
+      "node_id": "LA_kwDOHyVNX88AAAABBpn6Fg",
+      "url": "https://api.github.com/repos/conda-forge/pystow-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-01T21:10:34.995504",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 27,
   "state": "open",
-  "updated_at": "2026-12-01T20:30:42Z"
+  "updated_at": "2026-12-01T21:09:24Z"
 }

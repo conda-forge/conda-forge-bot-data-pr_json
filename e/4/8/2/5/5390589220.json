@@ -1,29 +1,29 @@
 {
-  "ETag": "\"dcd4939156e26ae4a3fe5b767fceda9eae575e61d764734d1ba6580abbc573f0\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"3c329c439c9d08da73c9df81341c1c412d554bf7f236b6e21ec7f187d610e898\"",
+  "Last-Modified": "Tue, 01 Dec 2026 22:12:00 GMT",
   "base": {
     "repo": {
       "name": "apache-tvm-ffi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T22:12:00Z",
   "closed_by": null,
   "created_at": "2026-11-19T07:17:41Z",
   "draft": false,
   "e_tag": "\"2ac63d00d04d54fca1129919a7d5d38efdb45ebce7ce38cf42f1d90864c61ab2\"",
   "head": {
-    "ref": "bot-pr_riscv64_h74b3ad"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-tvm-ffi-feedstock/pull/35",
   "id": 5390589220,
   "labels": [],
-  "last_fetched": "2026-11-30T09:06:47.153643",
+  "last_fetched": "2026-12-01T22:13:38.145508",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T22:12:00Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-11-19T07:19:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T22:12:00Z"
 }

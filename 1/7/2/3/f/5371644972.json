@@ -1,29 +1,29 @@
 {
-  "ETag": "\"99171d10514babfe8f30465429128bdd4db755dcde6e30daeed664a4e04ca5c9\"",
-  "Last-Modified": "Tue, 01 Dec 2026 08:55:54 GMT",
+  "ETag": "\"5b0d31974f821b495b1bd379917b0d2c35ee303295d8d71b2fb4cb828a5cc884\"",
+  "Last-Modified": "Tue, 01 Dec 2026 13:58:05 GMT",
   "base": {
     "repo": {
       "name": "phasespace-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T13:58:05Z",
   "closed_by": null,
   "created_at": "2026-11-18T07:17:05Z",
   "draft": false,
   "e_tag": "\"1f6fb39624bc79971fa43ebe892b42eb8cb773767c793778c300e0ba6e5afba7\"",
   "head": {
-    "ref": "2.0.0_h1552cd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/phasespace-feedstock/pull/19",
   "id": 5371644972,
   "labels": [],
-  "last_fetched": "2026-12-01T09:48:28.390745",
+  "last_fetched": "2026-12-01T13:59:44.721272",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T13:58:04Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-01T08:55:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T13:58:05Z"
 }

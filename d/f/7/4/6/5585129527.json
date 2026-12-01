@@ -1,29 +1,41 @@
 {
-  "ETag": "\"dda9e3cdacee438a252e633b8ae36a7b8bf5ffb054aa94214ea182d0100d6b90\"",
-  "Last-Modified": "Tue, 01 Dec 2026 11:57:02 GMT",
+  "ETag": "W/\"88fa51492f6bb1ac2e6f6bdfc6147231d862587313d7d4a1d16baf116184759b\"",
+  "Last-Modified": "Tue, 01 Dec 2026 15:58:54 GMT",
   "base": {
     "repo": {
       "name": "wfdb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-01T15:58:54Z",
   "closed_by": null,
   "created_at": "2026-12-01T11:53:07Z",
   "draft": false,
   "e_tag": "\"2f094f5540ed433291be4c4cdc57fb3208a627d928b30963cdd75a09e5105ce3\"",
   "head": {
-    "ref": "5.12.0_habd6c3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wfdb-feedstock/pull/43",
   "id": 5585129527,
-  "labels": [],
-  "last_fetched": "2026-12-01T15:37:47.737486",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891427174,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDI3MTc0",
+      "url": "https://api.github.com/repos/conda-forge/wfdb-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-01T16:00:14.257686",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-01T15:58:54Z",
   "number": 43,
-  "state": "open",
-  "updated_at": "2026-12-01T11:57:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-01T15:58:54Z"
 }

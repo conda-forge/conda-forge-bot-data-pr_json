@@ -1,18 +1,18 @@
 {
-  "ETag": "\"6816fcbd21432e475884b7ee352e973c7c7a9285b5baaeafbd8b99acdb962082\"",
-  "Last-Modified": "Wed, 02 Dec 2026 08:42:09 GMT",
+  "ETag": "\"24bbf65681db7471219701bee176882af9d14f1b947114c09b05c89c8b91ca26\"",
+  "Last-Modified": "Wed, 02 Dec 2026 08:50:48 GMT",
   "base": {
     "repo": {
       "name": "cryptography-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T08:50:44Z",
   "closed_by": null,
   "created_at": "2026-12-02T08:39:47Z",
   "draft": false,
   "e_tag": "\"3d315961cdcdc875b3d081f9c569245cdecfa741f0e61244e2287d826485f175\"",
   "head": {
-    "ref": "51.0.0_h4c750c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cryptography-feedstock/pull/187",
   "id": 5602873959,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/cryptography-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-02T08:43:25.941075",
+  "last_fetched": "2026-12-02T08:52:08.615199",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T08:50:44Z",
   "number": 187,
-  "state": "open",
-  "updated_at": "2026-12-02T08:42:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T08:50:48Z"
 }

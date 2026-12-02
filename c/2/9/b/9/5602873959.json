@@ -1,4 +1,6 @@
 {
+  "ETag": "\"6816fcbd21432e475884b7ee352e973c7c7a9285b5baaeafbd8b99acdb962082\"",
+  "Last-Modified": "Wed, 02 Dec 2026 08:42:09 GMT",
   "base": {
     "repo": {
       "name": "cryptography-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/cryptography-feedstock/pull/187",
   "id": 5602873959,
-  "labels": [],
-  "last_fetched": "2026-12-02T08:39:48.556076",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890813208,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODEzMjA4",
+      "url": "https://api.github.com/repos/conda-forge/cryptography-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T08:43:25.941075",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 187,
   "state": "open",
-  "updated_at": "2026-12-02T08:39:47Z"
+  "updated_at": "2026-12-02T08:42:09Z"
 }

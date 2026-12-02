@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9beaf8ab57039c0ba94cb10b3d428e4b15b74e7140ca7a6a0cc302673e44f0f8\"",
+  "Last-Modified": "Wed, 02 Dec 2026 15:04:25 GMT",
   "base": {
     "repo": {
       "name": "strsimpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T15:04:25Z",
   "closed_by": null,
   "created_at": "2026-12-02T14:36:32Z",
   "draft": false,
   "e_tag": "\"44a0f9cd6ecb7f8ba22e2d32304dc649d536617e332581d3a752f9417307550e\"",
   "head": {
-    "ref": "0.4.3_h0402cd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/strsimpy-feedstock/pull/12",
   "id": 5608609483,
   "labels": [],
-  "last_fetched": "2026-12-02T14:36:33.574922",
+  "last_fetched": "2026-12-02T15:06:06.478781",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T15:04:25Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-02T14:36:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T15:04:25Z"
 }

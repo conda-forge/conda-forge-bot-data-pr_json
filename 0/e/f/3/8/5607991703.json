@@ -1,27 +1,29 @@
 {
+  "ETag": "\"55990ec40f19899ea35a0f812c7c43a5a6c01963060505d6b51236ec5fef48a9\"",
+  "Last-Modified": "Wed, 02 Dec 2026 14:26:14 GMT",
   "base": {
     "repo": {
       "name": "kache-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T14:26:09Z",
   "closed_by": null,
   "created_at": "2026-12-02T14:01:56Z",
   "draft": false,
   "e_tag": "\"145f661224f91c6b2b0ae3949fcc0f0eb0ca168f1104b0747f2fe392ec8b1422\"",
   "head": {
-    "ref": "2.4.0_h6f3839"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kache-feedstock/pull/39",
   "id": 5607991703,
   "labels": [],
-  "last_fetched": "2026-12-02T14:01:57.309103",
+  "last_fetched": "2026-12-02T14:27:29.688401",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T14:26:09Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2026-12-02T14:01:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T14:26:14Z"
 }

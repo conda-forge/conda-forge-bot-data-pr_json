@@ -1,18 +1,18 @@
 {
-  "ETag": "\"80c3584a1c70a68720899198c9612940ef7d4e33c5d60127663e02c7c36b9045\"",
-  "Last-Modified": "Wed, 02 Dec 2026 01:49:36 GMT",
+  "ETag": "\"9c898face51473a69decdf3e9f90f2f2b90e470bf9ace8cbe825ce4589bcdb61\"",
+  "Last-Modified": "Wed, 02 Dec 2026 01:55:06 GMT",
   "base": {
     "repo": {
       "name": "phono3py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T01:55:03Z",
   "closed_by": null,
   "created_at": "2026-12-01T11:49:48Z",
   "draft": false,
   "e_tag": "\"305d47e274cae36fde2143bc16659a414dd7df7977eac591b50a6c7ce4fb1381\"",
   "head": {
-    "ref": "4.13.0_hf62f7a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/phono3py-feedstock/pull/161",
   "id": 5585075578,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/phono3py-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-02T01:50:43.965219",
+  "last_fetched": "2026-12-02T01:56:14.650530",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T01:55:03Z",
   "number": 161,
-  "state": "open",
-  "updated_at": "2026-12-02T01:49:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T01:55:06Z"
 }

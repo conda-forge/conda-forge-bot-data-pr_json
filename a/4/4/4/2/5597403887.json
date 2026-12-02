@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bcdc2a06ea0d8cb484e7bf75e81a332e9be26aab1bd41e8e0ea7fcb9cbd436a3\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:44:02 GMT",
   "base": {
     "repo": {
       "name": "piou-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:44:02Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:40:23Z",
   "draft": false,
   "e_tag": "\"722c55b07673e089713195c6100f03fc84dab00dc2cf1cbf9a975dacf75a48a5\"",
   "head": {
-    "ref": "0.38.4_h5a55e4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/piou-feedstock/pull/99",
   "id": 5597403887,
   "labels": [],
-  "last_fetched": "2026-12-02T00:40:24.138807",
+  "last_fetched": "2026-12-02T00:45:49.399090",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:44:01Z",
   "number": 99,
-  "state": "open",
-  "updated_at": "2026-12-02T00:40:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:44:04Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f68d69fb3d519676b6f996d21eef70b11468d33ec913f09078662bdeb8fc9d6c\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"6ccee2baeb3cf7f49c254b7ca3863661ad9b428748b6a94967722415541e765c\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:02:25 GMT",
   "base": {
     "repo": {
       "name": "libmongoc-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-02T00:02:25Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-27T00:02:02Z",
   "draft": false,
   "e_tag": "\"ca1f72d642b86e77301cb633c491bee24bed0e85b7a443f9c05e275fe6b281fa\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/libmongoc-feedstock/pull/36",
   "id": 5026486697,
-  "labels": [],
-  "last_fetched": "2026-11-30T01:07:15.458413",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3243782493,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMjQzNzgyNDkz",
+      "url": "https://api.github.com/repos/conda-forge/libmongoc-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-02T00:02:28.590183",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-10-27T00:03:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:02:25Z"
 }

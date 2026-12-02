@@ -1,27 +1,29 @@
 {
+  "ETag": "\"30ba91ff610a3e271040761cfe75e16b7033847e8c9aba580dee601823dcffa6\"",
+  "Last-Modified": "Wed, 02 Dec 2026 07:50:21 GMT",
   "base": {
     "repo": {
       "name": "pyfock-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T07:50:17Z",
   "closed_by": null,
   "created_at": "2026-12-02T07:48:00Z",
   "draft": false,
   "e_tag": "\"a1e66fa8110454affe56ee4ad7c87f3c00739ce5469eb3e2742beb5010e73d24\"",
   "head": {
-    "ref": "0.2.7_h9a5d73"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyfock-feedstock/pull/7",
   "id": 5602143175,
   "labels": [],
-  "last_fetched": "2026-12-02T07:48:01.615141",
+  "last_fetched": "2026-12-02T07:51:58.896642",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T07:50:17Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-02T07:48:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T07:50:21Z"
 }

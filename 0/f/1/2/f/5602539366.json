@@ -1,18 +1,18 @@
 {
-  "ETag": "\"bf89b1e40175f694c1bd7c3103cc44262ee2c22495f5fb5cc4f598c1ff20a547\"",
-  "Last-Modified": "Wed, 02 Dec 2026 13:14:23 GMT",
+  "ETag": "\"3ff10dcb1f80a49aec4c259a81e205a25dfa32cb2844a0b79091871f0662a3d9\"",
+  "Last-Modified": "Wed, 02 Dec 2026 13:44:24 GMT",
   "base": {
     "repo": {
       "name": "flux-core-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T13:44:20Z",
   "closed_by": null,
   "created_at": "2026-12-02T08:16:02Z",
   "draft": false,
   "e_tag": "\"a3e196daabaeaf0bf2db60a6b3aaa2770917076c84637616ce8abab24bf851b0\"",
   "head": {
-    "ref": "0.92.0_h784f90"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/flux-core-feedstock/pull/130",
   "id": 5602539366,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/flux-core-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-02T13:15:37.323881",
+  "last_fetched": "2026-12-02T13:46:02.297463",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T13:44:20Z",
   "number": 130,
-  "state": "open",
-  "updated_at": "2026-12-02T13:14:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T13:44:24Z"
 }

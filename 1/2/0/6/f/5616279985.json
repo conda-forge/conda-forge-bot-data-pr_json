@@ -1,27 +1,29 @@
 {
+  "ETag": "\"534a0eebdc34982dc28b1622539bbd01f94d2135f5924517034145b799b47226\"",
+  "Last-Modified": "Wed, 02 Dec 2026 23:20:00 GMT",
   "base": {
     "repo": {
       "name": "fastavro-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T23:19:56Z",
   "closed_by": null,
   "created_at": "2026-12-02T23:03:13Z",
   "draft": false,
   "e_tag": "\"bde74059ba98102599807a174eb9d0a7d1554a4a0ba0d0afc03b34e74ac77a43\"",
   "head": {
-    "ref": "1.14.0_h20a7a3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fastavro-feedstock/pull/183",
   "id": 5616279985,
   "labels": [],
-  "last_fetched": "2026-12-02T23:03:14.785521",
+  "last_fetched": "2026-12-02T23:21:27.116072",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T23:19:56Z",
   "number": 183,
-  "state": "open",
-  "updated_at": "2026-12-02T23:03:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T23:20:00Z"
 }

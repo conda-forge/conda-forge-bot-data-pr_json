@@ -1,27 +1,29 @@
 {
+  "ETag": "\"281f28f65cfa9bb13a091c51876457cd6b2fc91ade8d822be167c297512799f3\"",
+  "Last-Modified": "Wed, 02 Dec 2026 05:35:15 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T05:35:11Z",
   "closed_by": null,
   "created_at": "2026-12-02T05:31:18Z",
   "draft": false,
   "e_tag": "\"dd32a2ff8cae0e84e9144ba7e3b837596bf8183591731cf07d4a832cbb0c156d\"",
   "head": {
-    "ref": "1.45.3_he98d3b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-sdk-feedstock/pull/90",
   "id": 5600505480,
   "labels": [],
-  "last_fetched": "2026-12-02T05:31:18.969201",
+  "last_fetched": "2026-12-02T05:36:23.061172",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T05:35:11Z",
   "number": 90,
-  "state": "open",
-  "updated_at": "2026-12-02T05:31:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T05:35:15Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"b6ddbc323f98666c8068c0206a88daf8688c49c1770adcb6127f951ffabc3d71\"",
-  "Last-Modified": "Wed, 02 Dec 2026 05:39:51 GMT",
+  "ETag": "\"a9bd4c57ba5f0f77e682b24d932c494927f593b221b1081cce129ad53fcea965\"",
+  "Last-Modified": "Wed, 02 Dec 2026 12:41:22 GMT",
   "base": {
     "repo": {
       "name": "benched-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T12:41:18Z",
   "closed_by": null,
   "created_at": "2026-12-02T05:38:15Z",
   "draft": false,
   "e_tag": "\"228dff25c969e346996e7efc9723ac16cfad8c08bcc24e8ef9ca54663a1e33da\"",
   "head": {
-    "ref": "0.7.0_hc7d1fa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/benched-feedstock/pull/4",
   "id": 5600577245,
-  "labels": [],
-  "last_fetched": "2026-12-02T05:53:35.904134",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11831565478,
+      "name": "automerge",
+      "node_id": "LA_kwDOT4R_Ac8AAAACwTdcpg",
+      "url": "https://api.github.com/repos/conda-forge/benched-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T12:41:57.749796",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T12:41:18Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-02T05:39:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T12:41:22Z"
 }

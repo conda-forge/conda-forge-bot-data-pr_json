@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b6bf913b18bc73df53bcc452aa8952323ccc5cf70c7114e82473a961bcb031d5\"",
+  "Last-Modified": "Wed, 02 Dec 2026 11:07:27 GMT",
   "base": {
     "repo": {
       "name": "xmltodict-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T11:07:27Z",
   "closed_by": null,
   "created_at": "2026-12-02T11:03:46Z",
   "draft": false,
   "e_tag": "\"609d87460d75a2ad7a53fec12fa4fa0ec6764f23252a82f8ece7e6d249cd6d80\"",
   "head": {
-    "ref": "1.0.5_h767d3e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/xmltodict-feedstock/pull/24",
   "id": 5605107145,
   "labels": [],
-  "last_fetched": "2026-12-02T11:03:47.670739",
+  "last_fetched": "2026-12-02T11:08:56.481044",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T11:07:27Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-02T11:03:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T11:07:27Z"
 }

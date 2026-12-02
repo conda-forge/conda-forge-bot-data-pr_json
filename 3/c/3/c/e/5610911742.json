@@ -1,29 +1,29 @@
 {
-  "ETag": "\"87a8e3457a5b6291064414c5aa9d271f749d20dd28531cb40cfa8f402221d2e4\"",
-  "Last-Modified": "Wed, 02 Dec 2026 17:01:11 GMT",
+  "ETag": "\"b48d870aa16d34de0584707558fc121fa6239c91f95054a5bc27fd653ad4ea8e\"",
+  "Last-Modified": "Wed, 02 Dec 2026 23:39:25 GMT",
   "base": {
     "repo": {
       "name": "evo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T23:39:25Z",
   "closed_by": null,
   "created_at": "2026-12-02T16:47:23Z",
   "draft": false,
   "e_tag": "\"0b26b55fd6ec1fd40b8e016667167953fec67968b06b49df156e994d116ba70e\"",
   "head": {
-    "ref": "1.38.3_h0d52e4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/evo-feedstock/pull/18",
   "id": 5610911742,
   "labels": [],
-  "last_fetched": "2026-12-02T18:55:55.178877",
+  "last_fetched": "2026-12-02T23:41:07.793327",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T23:39:25Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-02T17:01:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T23:39:25Z"
 }

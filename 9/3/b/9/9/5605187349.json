@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9453f63de44f95f88460c6a456ebf80a10d60bd08f8af84da3e2cecd4c425eda\"",
-  "Last-Modified": "Wed, 02 Dec 2026 11:08:59 GMT",
+  "ETag": "\"e25caacb01f830d339d1d71d66095e1e938db4379b5c22f5f11e6d2145822766\"",
+  "Last-Modified": "Wed, 02 Dec 2026 23:15:05 GMT",
   "base": {
     "repo": {
       "name": "pyopenssl-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pyopenssl-feedstock/pull/56",
   "id": 5605187349,
-  "labels": [],
-  "last_fetched": "2026-12-02T11:49:27.891609",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891108297,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTA4Mjk3",
+      "url": "https://api.github.com/repos/conda-forge/pyopenssl-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T23:15:16.854696",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 56,
   "state": "open",
-  "updated_at": "2026-12-02T11:10:41Z"
+  "updated_at": "2026-12-02T23:15:05Z"
 }

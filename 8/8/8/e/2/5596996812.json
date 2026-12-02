@@ -1,27 +1,29 @@
 {
+  "ETag": "\"40a61ef938f9a2ab0d0caa5ae44d40169e1d3a0dd243dc41bbb7a134942efdca\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:40:15 GMT",
   "base": {
     "repo": {
       "name": "awscli2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:40:15Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:04:54Z",
   "draft": false,
   "e_tag": "\"9aa2ab85fc940c07cbfe327a38e988baba924c0c23530a0e938c2b760fd1e3df\"",
   "head": {
-    "ref": "2.43.1_hb0f82b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/awscli2-feedstock/pull/761",
   "id": 5596996812,
   "labels": [],
-  "last_fetched": "2026-12-02T00:04:55.007570",
+  "last_fetched": "2026-12-02T00:41:44.704085",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:40:15Z",
   "number": 761,
-  "state": "open",
-  "updated_at": "2026-12-02T00:04:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:40:15Z"
 }

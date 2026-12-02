@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4628e1f964d9909eca6427128664d4307164e3d59e70e975b47579c6e2108014\"",
-  "Last-Modified": "Tue, 01 Dec 2026 23:05:58 GMT",
+  "ETag": "\"847338f33d327e60c58a9f63a78b454f11b4af1c19398121243687a7e6842463\"",
+  "Last-Modified": "Wed, 02 Dec 2026 08:55:44 GMT",
   "base": {
     "repo": {
       "name": "lld-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/lld-feedstock/pull/177",
   "id": 5596278077,
-  "labels": [],
-  "last_fetched": "2026-12-02T00:48:54.839982",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891014072,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDE0MDcy",
+      "url": "https://api.github.com/repos/conda-forge/lld-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T08:57:19.617044",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 177,
   "state": "open",
-  "updated_at": "2026-12-01T23:07:47Z"
+  "updated_at": "2026-12-02T08:55:44Z"
 }

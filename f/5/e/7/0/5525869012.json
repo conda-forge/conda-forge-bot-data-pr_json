@@ -1,29 +1,29 @@
 {
-  "ETag": "\"be0be10b9f0f1ea37052a7ba2842018353394b4a4a096b98c850348d3bb02845\"",
-  "Last-Modified": "Fri, 27 Nov 2026 11:30:53 GMT",
+  "ETag": "\"1a54e9cd656e83bd5834d62be7fa19bdaa673f6e23111f9fcf9f2e5100595cd0\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:00:16 GMT",
   "base": {
     "repo": {
       "name": "libmongoc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:00:15Z",
   "closed_by": null,
   "created_at": "2026-11-27T11:29:26Z",
   "draft": false,
   "e_tag": "\"aaf6352c172ff627b7ed3a0a92afaeef25dbea6422be2e31ddbd703ca9ab0528\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_h3a5716"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libmongoc-feedstock/pull/39",
   "id": 5525869012,
   "labels": [],
-  "last_fetched": "2026-11-27T12:58:16.036931",
+  "last_fetched": "2026-12-02T00:01:29.652450",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T00:00:15Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2026-11-27T11:30:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:00:16Z"
 }

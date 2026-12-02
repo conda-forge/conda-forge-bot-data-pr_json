@@ -1,13 +1,13 @@
 {
-  "ETag": "\"08d80045387e09cb3d08aff89522c98876496314999e948249508c2be7cb31cc\"",
-  "Last-Modified": "Thu, 26 Nov 2026 03:41:19 GMT",
+  "ETag": "W/\"287dcab8206a018829d2208bb14ac63fb5075d32bde3a175dc1edd7fe47fb534\"",
+  "Last-Modified": "Wed, 02 Dec 2026 17:44:53 GMT",
   "base": {
     "repo": {
       "name": "tiledb-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-02T17:44:53Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-26T03:37:49Z",
   "draft": false,
   "e_tag": "\"ff2d261a9199891589d3e4bfdbbdcfdf21eec5a2f7e8160f31d467a12f63881d\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tiledb-feedstock/pull/523",
   "id": 5503538816,
-  "labels": [],
-  "last_fetched": "2026-11-26T07:31:00.898788",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891418353,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxNDE4MzUz",
+      "url": "https://api.github.com/repos/conda-forge/tiledb-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-02T17:44:57.622562",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 523,
-  "state": "open",
-  "updated_at": "2026-11-26T03:41:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T17:44:53Z"
 }

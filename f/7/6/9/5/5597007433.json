@@ -1,18 +1,18 @@
 {
-  "ETag": "\"37f2c4df5628a72413fb48f0cd121e8a2c590390cdf43a4fb6b9eb0c72fb7627\"",
-  "Last-Modified": "Wed, 02 Dec 2026 15:18:53 GMT",
+  "ETag": "\"528ef3dc7a63c1c4b2bb268fc1ecc5932d7088ec49df8d62a65823a06dbc6b1c\"",
+  "Last-Modified": "Wed, 02 Dec 2026 15:27:26 GMT",
   "base": {
     "repo": {
       "name": "herdr-core-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T15:27:23Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:05:50Z",
   "draft": false,
   "e_tag": "\"657b47bce8ff35715d3cf987650a82fc07767f02717b039b8057c43b95122f7a\"",
   "head": {
-    "ref": "0.1.23_h4420a0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/herdr-core-feedstock/pull/10",
   "id": 5597007433,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/herdr-core-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-02T15:20:45.341417",
+  "last_fetched": "2026-12-02T15:28:44.118466",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T15:27:23Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-02T15:18:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T15:27:26Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a20f8692e517746100b1e4abd755937a3f7957d2bf8c15af528a0a0fdb981873\"",
+  "Last-Modified": "Wed, 02 Dec 2026 08:35:03 GMT",
   "base": {
     "repo": {
       "name": "uv-build-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T08:34:59Z",
   "closed_by": null,
   "created_at": "2026-12-02T08:11:28Z",
   "draft": false,
   "e_tag": "\"88fd3496c95d0b00d0057b88b18a961bbbf8e7199bc783594ba3802138b3bb4b\"",
   "head": {
-    "ref": "0.13.12_hb4314f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/uv-build-feedstock/pull/167",
   "id": 5602474506,
   "labels": [],
-  "last_fetched": "2026-12-02T08:11:28.877848",
+  "last_fetched": "2026-12-02T08:36:33.927555",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T08:34:59Z",
   "number": 167,
-  "state": "open",
-  "updated_at": "2026-12-02T08:11:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T08:35:03Z"
 }

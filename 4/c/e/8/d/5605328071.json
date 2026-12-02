@@ -1,27 +1,29 @@
 {
+  "ETag": "\"233c8832c2481298a32487e788fe056b49a67a4ef13f44d0c7dafa86ba9b208a\"",
+  "Last-Modified": "Wed, 02 Dec 2026 11:20:01 GMT",
   "base": {
     "repo": {
       "name": "ansible-creator-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T11:19:57Z",
   "closed_by": null,
   "created_at": "2026-12-02T11:18:04Z",
   "draft": false,
   "e_tag": "\"e60f3fd7911fc1c714b1eee2fe2307168dcf1732bf171b3001c11fd416bfdebc\"",
   "head": {
-    "ref": "26.12.0_h4772b9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ansible-creator-feedstock/pull/7",
   "id": 5605328071,
   "labels": [],
-  "last_fetched": "2026-12-02T11:18:05.032027",
+  "last_fetched": "2026-12-02T11:21:11.573720",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T11:19:57Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-02T11:18:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T11:20:01Z"
 }

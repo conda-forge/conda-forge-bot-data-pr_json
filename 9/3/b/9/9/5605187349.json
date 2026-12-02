@@ -1,18 +1,18 @@
 {
-  "ETag": "\"e25caacb01f830d339d1d71d66095e1e938db4379b5c22f5f11e6d2145822766\"",
-  "Last-Modified": "Wed, 02 Dec 2026 23:15:05 GMT",
+  "ETag": "\"0c9d36c26e3b99163c7a71a586688b2fdf678e3a815c6802c39270bb73b28ded\"",
+  "Last-Modified": "Wed, 02 Dec 2026 23:15:50 GMT",
   "base": {
     "repo": {
       "name": "pyopenssl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T23:15:46Z",
   "closed_by": null,
   "created_at": "2026-12-02T11:08:58Z",
   "draft": false,
   "e_tag": "\"60a85ab482a47b4f40ec37ba2b6ae3aa047e153ec321f3c9a54d6d408965a0d2\"",
   "head": {
-    "ref": "26.5.1_h4df632"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyopenssl-feedstock/pull/56",
   "id": 5605187349,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pyopenssl-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-02T23:15:16.854696",
+  "last_fetched": "2026-12-02T23:16:57.298895",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T23:15:46Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-02T23:15:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T23:15:50Z"
 }

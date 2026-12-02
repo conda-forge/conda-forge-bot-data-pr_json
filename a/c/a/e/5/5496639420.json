@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a70dd3617303625bb61c4571f254a72a7f65d74a649411fb522b47a26d6900f3\"",
-  "Last-Modified": "Wed, 02 Dec 2026 22:34:15 GMT",
+  "ETag": "W/\"704e2b620959e48d3d8c3140677b1ede5f0ded1fc4a1a6380914329f56184acf\"",
+  "Last-Modified": "Wed, 02 Dec 2026 22:34:12 GMT",
   "base": {
     "repo": {
       "name": "extensionclass-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/extensionclass-feedstock/pull/1",
   "id": 5496639420,
-  "labels": [],
-  "last_fetched": "2026-12-02T22:35:22.897793",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-02T22:34:16.066066",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1,
   "state": "closed",
-  "updated_at": "2026-12-02T22:34:15Z"
+  "updated_at": "2026-12-02T22:34:12Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f13d0bdfb4391f2cf7a1dc068bd273de78df368f55bdd2c2bb429a6115c74523\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:31:13 GMT",
   "base": {
     "repo": {
       "name": "gradio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:31:08Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:26:58Z",
   "draft": false,
   "e_tag": "\"249292764ba5d0de6bee8f25a746cb2d6aee05b857b537865307482684bd8993\"",
   "head": {
-    "ref": "6.33.0_h4b1185"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gradio-feedstock/pull/215",
   "id": 5597255248,
   "labels": [],
-  "last_fetched": "2026-12-02T00:26:59.083751",
+  "last_fetched": "2026-12-02T00:32:45.999882",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:31:08Z",
   "number": 215,
-  "state": "open",
-  "updated_at": "2026-12-02T00:26:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:31:13Z"
 }

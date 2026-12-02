@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9afb8cbdaf777fd8b1996675f35a8aad1bc584aa17125e085fa8c4d96c41ebd8\"",
-  "Last-Modified": "Wed, 02 Dec 2026 00:03:16 GMT",
+  "ETag": "\"3ef87fe93a34dd294fcacd51dae8ac3841585d9656fe138ffc1c8cc2d61dfad4\"",
+  "Last-Modified": "Wed, 02 Dec 2026 19:26:27 GMT",
   "base": {
     "repo": {
       "name": "pipda-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T19:26:27Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:01:20Z",
   "draft": false,
   "e_tag": "\"05f043db5fa4a8ade9068242953f71ead38c19a1ad45a43d674f7524638117b9\"",
   "head": {
-    "ref": "0.14.2_h358a21"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pipda-feedstock/pull/34",
   "id": 5596954645,
   "labels": [],
-  "last_fetched": "2026-12-02T00:48:19.014840",
+  "last_fetched": "2026-12-02T19:28:08.183748",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T19:26:26Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-02T00:03:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T19:26:27Z"
 }

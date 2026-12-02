@@ -1,27 +1,29 @@
 {
+  "ETag": "\"79057a71384c389d16a40d30c2f46dd3e12e7a03d9e286f3ce546455fa7b436c\"",
+  "Last-Modified": "Wed, 02 Dec 2026 23:19:40 GMT",
   "base": {
     "repo": {
       "name": "aws-c-common-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T23:19:36Z",
   "closed_by": null,
   "created_at": "2026-12-02T23:14:43Z",
   "draft": false,
   "e_tag": "\"eda92cc8df2ee4e2cafc5b224e259f2205d01276163f8abf13869904b4f052d7\"",
   "head": {
-    "ref": "1.0.7_h754dcb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-c-common-feedstock/pull/148",
   "id": 5616423469,
   "labels": [],
-  "last_fetched": "2026-12-02T23:14:44.455659",
+  "last_fetched": "2026-12-02T23:21:12.355772",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T23:19:35Z",
   "number": 148,
-  "state": "open",
-  "updated_at": "2026-12-02T23:14:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T23:19:40Z"
 }

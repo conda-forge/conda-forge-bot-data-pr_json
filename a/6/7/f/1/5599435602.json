@@ -1,13 +1,13 @@
 {
-  "ETag": "\"cb97edaf4e72557e0c657ae970774954771438a4848fbedf52fb823f22acde38\"",
-  "Last-Modified": "Wed, 02 Dec 2026 16:38:11 GMT",
+  "ETag": "W/\"6208cb1401c563be03e610adba6a5c8ce8c040121b34b7f1a4d11283e953e9b8\"",
+  "Last-Modified": "Wed, 02 Dec 2026 17:15:55 GMT",
   "base": {
     "repo": {
       "name": "pz-rail-base-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-02T17:15:55Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-02T03:48:10Z",
   "draft": false,
   "e_tag": "\"46c1e690506d59faac7e4ac395c9efd0d22568e4f7b690d00000851e37583de9\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pz-rail-base-feedstock/pull/40",
   "id": 5599435602,
-  "labels": [],
-  "last_fetched": "2026-12-02T16:59:37.029346",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 7308120254,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOMhNYw88AAAABs5kQvg",
+      "url": "https://api.github.com/repos/conda-forge/pz-rail-base-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-02T17:15:58.706740",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-12-02T16:38:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T17:15:55Z"
 }

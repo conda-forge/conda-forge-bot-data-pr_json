@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b9f8c6272358e707348d5149cddd8718933573527fad3bf4a0491661980f0716\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:56:40 GMT",
   "base": {
     "repo": {
       "name": "r-optparse-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:56:36Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:53:19Z",
   "draft": false,
   "e_tag": "\"93def26713942e337a4093a41223b6f9c1847fa4c85d812ae1626b4a2dcc1e01\"",
   "head": {
-    "ref": "1.9.1_hc67243"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-optparse-feedstock/pull/21",
   "id": 5597541577,
   "labels": [],
-  "last_fetched": "2026-12-02T00:53:20.869168",
+  "last_fetched": "2026-12-02T00:58:07.692871",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:56:36Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-02T00:53:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:56:40Z"
 }

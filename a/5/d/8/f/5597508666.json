@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5cb526ca25c8ff878097e51b2f4547d0fe45e892e30f76211bfa1d027a03decb\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:53:46 GMT",
   "base": {
     "repo": {
       "name": "tiny-retriever-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:53:41Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:50:09Z",
   "draft": false,
   "e_tag": "\"c513e35ea4aad256f57d7a4b1fb5f00f1d012302e6e1fa05a4d42e0f237bead4\"",
   "head": {
-    "ref": "0.4.0_hcc8380"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tiny-retriever-feedstock/pull/15",
   "id": 5597508666,
   "labels": [],
-  "last_fetched": "2026-12-02T00:50:10.336163",
+  "last_fetched": "2026-12-02T00:55:16.126693",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:53:41Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-02T00:50:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:53:46Z"
 }

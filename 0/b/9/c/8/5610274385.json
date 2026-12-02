@@ -1,29 +1,41 @@
 {
-  "ETag": "\"f3d0d404681eeb8954c0307bfa1dd5634a7a9c60a16955a236709c7751b2ab56\"",
-  "Last-Modified": "Wed, 02 Dec 2026 16:16:05 GMT",
+  "ETag": "\"0b2de83cb7876ac1ced1028e09f1be4ec7f790cd58ea60f362bd94bace5c9ae6\"",
+  "Last-Modified": "Wed, 02 Dec 2026 22:42:11 GMT",
   "base": {
     "repo": {
       "name": "filament-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T22:42:07Z",
   "closed_by": null,
   "created_at": "2026-12-02T16:09:28Z",
   "draft": false,
   "e_tag": "\"b43cb4ff8cd6f1136e6a1a4a46eba52b3b31c16d18522c5a9fd3edd7a16049d1\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_h1a0b89"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/filament-feedstock/pull/32",
   "id": 5610274385,
-  "labels": [],
-  "last_fetched": "2026-12-02T18:00:10.335560",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11958631315,
+      "name": "automerge",
+      "node_id": "LA_kwDOUEVoA88AAAACyMo7kw",
+      "url": "https://api.github.com/repos/conda-forge/filament-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T22:43:07.000732",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T22:42:07Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-02T16:16:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T22:42:11Z"
 }

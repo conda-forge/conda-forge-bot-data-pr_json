@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a3533ed8655b759ec039e9a2cef8fb164fe76207bf22cfaf08f30a72eca849ad\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:39:48 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-exporter-zipkin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:39:45Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:36:03Z",
   "draft": false,
   "e_tag": "\"7ac607b28e34600371e65a1bc72d5452cb7c98da3f241f4ecea65128097f1688\"",
   "head": {
-    "ref": "1.45.3_hda4751"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-exporter-zipkin-feedstock/pull/55",
   "id": 5597359246,
   "labels": [],
-  "last_fetched": "2026-12-02T00:36:04.695216",
+  "last_fetched": "2026-12-02T00:41:25.792592",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:39:45Z",
   "number": 55,
-  "state": "open",
-  "updated_at": "2026-12-02T00:36:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:39:48Z"
 }

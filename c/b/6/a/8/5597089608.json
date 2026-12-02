@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7d5cccb047ebe464bb71096c0f6355f3b283014fa0eb3d21028eba7862e49b7a\"",
+  "Last-Modified": "Wed, 02 Dec 2026 00:14:56 GMT",
   "base": {
     "repo": {
       "name": "easydict-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T00:14:52Z",
   "closed_by": null,
   "created_at": "2026-12-02T00:12:49Z",
   "draft": false,
   "e_tag": "\"54c38136a0213ed10710d0aae2bb419e3dfe737aedf3057c45a3bde66c695b05\"",
   "head": {
-    "ref": "1.15_h5116f9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/easydict-feedstock/pull/16",
   "id": 5597089608,
   "labels": [],
-  "last_fetched": "2026-12-02T00:12:50.282770",
+  "last_fetched": "2026-12-02T00:16:26.371698",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-02T00:14:52Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-02T00:12:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T00:14:56Z"
 }

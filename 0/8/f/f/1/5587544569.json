@@ -1,29 +1,29 @@
 {
-  "ETag": "\"6cf088f87e99605a0288ee23823889f091a7a891c8e45f02c69da4866e57a3f0\"",
-  "Last-Modified": "Tue, 01 Dec 2026 19:10:24 GMT",
+  "ETag": "\"a3acf907aa655e70aaba239af0ef54dfb7292f4c22ac4680ab041d945c58109a\"",
+  "Last-Modified": "Wed, 02 Dec 2026 07:47:02 GMT",
   "base": {
     "repo": {
       "name": "moab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T07:47:02Z",
   "closed_by": null,
   "created_at": "2026-12-01T14:16:29Z",
   "draft": false,
   "e_tag": "\"85a563be247844519c41d337d978c88acbdf75efb87709463d5875edf9d764f9\"",
   "head": {
-    "ref": "5.7.0_h896d7e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/moab-feedstock/pull/125",
   "id": 5587544569,
   "labels": [],
-  "last_fetched": "2026-12-01T22:22:01.207741",
+  "last_fetched": "2026-12-02T07:48:26.170187",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T07:47:02Z",
   "number": 125,
-  "state": "open",
-  "updated_at": "2026-12-01T19:10:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T07:47:02Z"
 }

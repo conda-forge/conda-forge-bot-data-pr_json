@@ -1,29 +1,29 @@
 {
-  "ETag": "\"366cc3b4c230fd69392e5c7aff20b3c405acc8d5c6dc0e9282542ac8b736900d\"",
-  "Last-Modified": "Wed, 02 Dec 2026 10:24:03 GMT",
+  "ETag": "\"c86ca56b011dae87f6a8088717a60292e1310790ebcbf995814f1e2295737085\"",
+  "Last-Modified": "Wed, 02 Dec 2026 13:04:37 GMT",
   "base": {
     "repo": {
       "name": "openvdb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T13:04:37Z",
   "closed_by": null,
   "created_at": "2026-11-28T17:20:23Z",
   "draft": false,
   "e_tag": "\"6031a605f36197362292a043b17711eea5e790414c105ed88dd34879f1ee5997\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_ha79377"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openvdb-feedstock/pull/56",
   "id": 5542730636,
   "labels": [],
-  "last_fetched": "2026-12-02T10:51:32.832424",
+  "last_fetched": "2026-12-02T13:06:12.579272",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T13:04:37Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-02T10:24:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T13:04:37Z"
 }

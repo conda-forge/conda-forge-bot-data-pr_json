@@ -1,29 +1,29 @@
 {
-  "ETag": "\"a2cd6e249597f897004d32892b6b52dcc474269eb2cecbcdcf31b9ebbc877f9c\"",
-  "Last-Modified": "Tue, 01 Dec 2026 19:38:26 GMT",
+  "ETag": "\"1b6e7304208fc219024b37b9786d3be77a2a28399c2998b23b463101033523f0\"",
+  "Last-Modified": "Wed, 02 Dec 2026 11:10:19 GMT",
   "base": {
     "repo": {
       "name": "bump-my-version-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T11:10:19Z",
   "closed_by": null,
   "created_at": "2026-12-01T19:36:42Z",
   "draft": false,
   "e_tag": "\"a487069bf053728cbb5b4e2ec246c06bcbf5c23a1e2c294d7ff62759413691d2\"",
   "head": {
-    "ref": "1.8.7_h8d94d1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bump-my-version-feedstock/pull/94",
   "id": 5593074477,
   "labels": [],
-  "last_fetched": "2026-12-01T23:57:23.209831",
+  "last_fetched": "2026-12-02T11:11:43.076232",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T11:10:19Z",
   "number": 94,
-  "state": "open",
-  "updated_at": "2026-12-01T19:38:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T11:10:19Z"
 }

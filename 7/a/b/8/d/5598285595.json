@@ -1,29 +1,41 @@
 {
-  "ETag": "\"524a3c357e7210d712d7db172d54ca9af96876fe11acb608813be5026038ba2d\"",
-  "Last-Modified": "Wed, 02 Dec 2026 02:01:07 GMT",
+  "ETag": "\"a671ae9b427417dd81c19ed938689a120a77d41029373f3946e1216c547ebb7b\"",
+  "Last-Modified": "Wed, 02 Dec 2026 04:12:21 GMT",
   "base": {
     "repo": {
       "name": "dau-core-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-02T04:12:17Z",
   "closed_by": null,
   "created_at": "2026-12-02T01:59:27Z",
   "draft": false,
   "e_tag": "\"d00f6dd82bb1baa2e8d086516383b69f447d0903f38d0392723e3446d700cd88\"",
   "head": {
-    "ref": "0.17.0_h03b4c5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dau-core-feedstock/pull/10",
   "id": 5598285595,
-  "labels": [],
-  "last_fetched": "2026-12-02T02:30:19.213030",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12866303974,
+      "name": "automerge",
+      "node_id": "LA_kwDOVaPnTs8AAAAC_uQ35g",
+      "url": "https://api.github.com/repos/conda-forge/dau-core-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-02T04:13:09.535135",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-02T04:12:17Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-02T02:01:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-02T04:12:21Z"
 }

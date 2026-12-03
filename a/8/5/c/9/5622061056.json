@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f03a7ce96d981d5f704deab712f8a4ee7e3f2bb0812943e400e99fd957085518\"",
-  "Last-Modified": "Thu, 03 Dec 2026 11:54:18 GMT",
+  "ETag": "\"b525b0828385033fcbad3a8add4b6647685d3944c90c3d2b8f512a86ec24325c\"",
+  "Last-Modified": "Thu, 03 Dec 2026 11:57:56 GMT",
   "base": {
     "repo": {
       "name": "kern-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T11:57:51Z",
   "closed_by": null,
   "created_at": "2026-12-03T07:33:46Z",
   "draft": false,
   "e_tag": "\"6ca61ebd7b167221695c2bf63c41a00db6ee4919e8646d080084d1236fca7451\"",
   "head": {
-    "ref": "0.62.0_h4f1f8b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kern-feedstock/pull/25",
   "id": 5622061056,
   "labels": [],
-  "last_fetched": "2026-12-03T11:55:30.019917",
+  "last_fetched": "2026-12-03T11:59:05.818990",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T11:57:51Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-03T11:54:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T11:57:56Z"
 }

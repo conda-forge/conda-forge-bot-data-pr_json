@@ -1,27 +1,29 @@
 {
+  "ETag": "\"88473005f998ad39c8e2c2c101b7af8b6be912afb704eca131f11b71f27522e9\"",
+  "Last-Modified": "Thu, 03 Dec 2026 08:51:27 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-grpc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T08:51:27Z",
   "closed_by": null,
   "created_at": "2026-12-03T07:54:07Z",
   "draft": false,
   "e_tag": "\"1266fd8e50923aff0e5e1dde6676053a43e7712c34fcdbe696a9bbe0fe921ee5\"",
   "head": {
-    "ref": "0.66b3_h407316"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-grpc-feedstock/pull/58",
   "id": 5622323062,
   "labels": [],
-  "last_fetched": "2026-12-03T07:54:08.638189",
+  "last_fetched": "2026-12-03T08:52:53.114971",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T08:51:27Z",
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-12-03T07:54:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T08:51:27Z"
 }

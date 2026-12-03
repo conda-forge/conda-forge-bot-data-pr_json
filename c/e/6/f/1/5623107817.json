@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f1be647cdfdc7037293e7bfb433431d3ead2bcee8ce8786592c5a6720b75dd4e\"",
-  "Last-Modified": "Thu, 03 Dec 2026 08:51:35 GMT",
+  "ETag": "\"bb46448a44941846d4c6a76ace4f79bd2f54c51b3306ce16625fc1dd96c65da5\"",
+  "Last-Modified": "Thu, 03 Dec 2026 16:49:11 GMT",
   "base": {
     "repo": {
       "name": "gtk3-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T16:49:10Z",
   "closed_by": null,
   "created_at": "2026-12-03T08:49:53Z",
   "draft": false,
   "e_tag": "\"0dee8120c3657582afdd313923f29a5e33aaf9412cc6d943d2368dd5fa563525\"",
   "head": {
-    "ref": "rebuild-libintl10-0-1_he8ef08"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gtk3-feedstock/pull/88",
   "id": 5623107817,
   "labels": [],
-  "last_fetched": "2026-12-03T11:48:35.591540",
+  "last_fetched": "2026-12-03T16:50:51.741014",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T16:49:10Z",
   "number": 88,
-  "state": "open",
-  "updated_at": "2026-12-03T08:51:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T16:49:11Z"
 }

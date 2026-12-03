@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7830581f0a9a36bf364e0fae46ad52e24bd06875e7c89dc5fe90372fbde8ce21\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"6a9e160925ee0fb880e8b7e02444a538d069666e201a00d0d5b7998dc4ce1bc1\"",
+  "Last-Modified": "Thu, 03 Dec 2026 19:16:42 GMT",
   "base": {
     "repo": {
       "name": "r-base-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-base-feedstock/pull/446",
   "id": 5270817063,
-  "labels": [],
-  "last_fetched": "2026-11-30T07:56:16.184876",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891180451,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTgwNDUx",
+      "url": "https://api.github.com/repos/conda-forge/r-base-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-03T19:18:18.412405",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 446,
   "state": "open",
-  "updated_at": "2026-11-20T08:15:14Z"
+  "updated_at": "2026-12-03T19:16:42Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dbb6d501235c2e7f09cb250a4369b2937072ac4336d82a8ba3b6a9d95037ad85\"",
+  "Last-Modified": "Thu, 03 Dec 2026 12:40:28 GMT",
   "base": {
     "repo": {
       "name": "croaring-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T12:40:23Z",
   "closed_by": null,
   "created_at": "2026-12-03T12:33:25Z",
   "draft": false,
   "e_tag": "\"049b694441b301d9b93cb7206d65ba48e5bf30ca317765e6e6d5db53214b2924\"",
   "head": {
-    "ref": "5.6.0_h3f8b6e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/croaring-feedstock/pull/52",
   "id": 5626568535,
   "labels": [],
-  "last_fetched": "2026-12-03T12:33:26.343497",
+  "last_fetched": "2026-12-03T12:42:09.330336",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T12:40:23Z",
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-03T12:33:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T12:40:28Z"
 }

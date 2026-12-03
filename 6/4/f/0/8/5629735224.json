@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bdb44cab74afb0293de2f1192a9d2b40d7d9f00b1e2992f87c98135525d80c2c\"",
+  "Last-Modified": "Thu, 03 Dec 2026 16:37:23 GMT",
   "base": {
     "repo": {
       "name": "gz-launch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T16:37:23Z",
   "closed_by": null,
   "created_at": "2026-12-03T15:40:01Z",
   "draft": false,
   "e_tag": "\"f850c2f8a6531e62b810ddc455e4c5cedf81117a6c40e53ecea777e363d59efe\"",
   "head": {
-    "ref": "rebuild-elfutils0197-0-1_ha14803"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gz-launch-feedstock/pull/105",
   "id": 5629735224,
   "labels": [],
-  "last_fetched": "2026-12-03T15:40:02.219416",
+  "last_fetched": "2026-12-03T16:39:13.873424",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T16:37:23Z",
   "number": 105,
-  "state": "open",
-  "updated_at": "2026-12-03T15:40:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T16:37:23Z"
 }

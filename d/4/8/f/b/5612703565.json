@@ -1,18 +1,18 @@
 {
-  "ETag": "\"c15fc9dfc9fa5c844f000c747e8ee195062eb5c700dc57f2a5dfd4c96755d7b5\"",
-  "Last-Modified": "Thu, 03 Dec 2026 20:39:42 GMT",
+  "ETag": "\"132e3f22309f4a3908ff737b2c45b118291c3eb6f8364fa501798a0eca80a1c8\"",
+  "Last-Modified": "Thu, 03 Dec 2026 21:08:05 GMT",
   "base": {
     "repo": {
       "name": "r-base-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T21:08:01Z",
   "closed_by": null,
   "created_at": "2026-12-02T18:50:16Z",
   "draft": false,
   "e_tag": "\"608ff64e68ed6392e69b81aca885a7d3f482a1e70c28c6c165c3368655ceb48a\"",
   "head": {
-    "ref": "rebuild-libdeflate127-0-1_h8988ff"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-base-feedstock/pull/458",
   "id": 5612703565,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-base-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-03T20:41:14.124757",
+  "last_fetched": "2026-12-03T21:10:12.157504",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T21:08:01Z",
   "number": 458,
-  "state": "open",
-  "updated_at": "2026-12-03T20:39:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T21:08:05Z"
 }

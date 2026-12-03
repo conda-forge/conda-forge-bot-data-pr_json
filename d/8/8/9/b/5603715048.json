@@ -1,29 +1,29 @@
 {
-  "ETag": "\"a0562a08e84c8474b0ef4898231336ddb4c55f2b79b20fc844014a90213fe065\"",
-  "Last-Modified": "Wed, 02 Dec 2026 09:36:17 GMT",
+  "ETag": "\"fab464db240d419f1143e1f960c1a033ce47878a64d849dabbf256fe768291ee\"",
+  "Last-Modified": "Thu, 03 Dec 2026 01:58:08 GMT",
   "base": {
     "repo": {
       "name": "vrs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T01:58:07Z",
   "closed_by": null,
   "created_at": "2026-12-02T09:34:33Z",
   "draft": false,
   "e_tag": "\"3a11cb2be087330f5b5b31e4f64336bc03e8256c67ff396dc48a0e4c8b53168b\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_he8a9d9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/vrs-feedstock/pull/27",
   "id": 5603715048,
   "labels": [],
-  "last_fetched": "2026-12-02T10:00:20.064496",
+  "last_fetched": "2026-12-03T01:59:19.788911",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T01:58:07Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-02T09:36:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T01:58:08Z"
 }

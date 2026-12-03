@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ca8880186700a55b83d623dab7c0113f282d6b43f527699a9d52963189174095\"",
+  "Last-Modified": "Thu, 03 Dec 2026 01:14:38 GMT",
   "base": {
     "repo": {
       "name": "aiortc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T01:14:38Z",
   "closed_by": null,
   "created_at": "2026-12-02T23:16:11Z",
   "draft": false,
   "e_tag": "\"f3816b0ce0e6ee413e7757301168a94702f202eabd2159f53e61854a0a7fca9f\"",
   "head": {
-    "ref": "1.17.1_h0ae08e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aiortc-feedstock/pull/5",
   "id": 5616441813,
   "labels": [],
-  "last_fetched": "2026-12-02T23:16:13.028404",
+  "last_fetched": "2026-12-03T01:16:35.639272",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T01:14:38Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-02T23:16:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T01:14:38Z"
 }

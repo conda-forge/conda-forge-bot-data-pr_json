@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f8f4eb364af93ce5195ea27ca47f25f0d049fd5d6b58886d173e8f3c58920402\"",
-  "Last-Modified": "Thu, 03 Dec 2026 21:56:05 GMT",
+  "ETag": "\"77a3223bd7bf84cd64b5bc57683ef2ecec68999366ef8d0dfaf68405327952f7\"",
+  "Last-Modified": "Thu, 03 Dec 2026 22:29:59 GMT",
   "base": {
     "repo": {
       "name": "krb5-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T22:29:59Z",
   "closed_by": null,
   "created_at": "2026-11-10T01:21:05Z",
   "draft": false,
   "e_tag": "\"0ea38e122cb2697fefebecb8fe67490c3f41affd46124e57b93b7f741312ad8f\"",
   "head": {
-    "ref": "1.22.3_h418545"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/krb5-feedstock/pull/57",
   "id": 5234049794,
   "labels": [],
-  "last_fetched": "2026-12-03T21:58:20.471872",
+  "last_fetched": "2026-12-03T22:31:44.345869",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T22:29:59Z",
   "number": 57,
-  "state": "open",
-  "updated_at": "2026-12-03T21:56:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T22:29:59Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"728b47fbb57c188eb8ddf1b49245da1c288e07261b296e49ab0d86591a2259a1\"",
-  "Last-Modified": "Thu, 03 Dec 2026 08:16:45 GMT",
+  "ETag": "\"6131e29b85f2fe9a2ba3f5d11ebd3acd480a7669597939657ea1e276357f5fb4\"",
+  "Last-Modified": "Thu, 03 Dec 2026 08:27:23 GMT",
   "base": {
     "repo": {
       "name": "boost-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/boost-feedstock/pull/287",
   "id": 5558751779,
-  "labels": [],
-  "last_fetched": "2026-12-03T08:18:19.441658",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890801642,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODAxNjQy",
+      "url": "https://api.github.com/repos/conda-forge/boost-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-03T08:28:24.933182",
   "last_modified": null,
-  "mergeable": false,
-  "mergeable_state": "dirty",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 287,
   "state": "open",
-  "updated_at": "2026-12-03T08:16:45Z"
+  "updated_at": "2026-12-03T08:27:23Z"
 }

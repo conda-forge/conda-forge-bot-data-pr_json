@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1be67244edc5a138a48d77c90c9fc7ed37b93c118c09d93a4919982fe38e926e\"",
+  "Last-Modified": "Thu, 03 Dec 2026 14:11:07 GMT",
   "base": {
     "repo": {
       "name": "glab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T14:11:07Z",
   "closed_by": null,
   "created_at": "2026-12-03T07:55:04Z",
   "draft": false,
   "e_tag": "\"184ebdee35fc29660750296dc00036ff535e458848b1b758562bab7b42ddb307\"",
   "head": {
-    "ref": "1.135.0_h5d1373"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/glab-feedstock/pull/160",
   "id": 5622336693,
   "labels": [],
-  "last_fetched": "2026-12-03T07:55:05.711948",
+  "last_fetched": "2026-12-03T14:12:53.059846",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T14:11:07Z",
   "number": 160,
-  "state": "open",
-  "updated_at": "2026-12-03T07:55:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T14:11:07Z"
 }

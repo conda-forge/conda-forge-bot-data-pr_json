@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a73db8190fb9b10dd03a3670fed8aceb1247734c2a588911a058f682488b403d\"",
-  "Last-Modified": "Thu, 03 Dec 2026 18:11:07 GMT",
+  "ETag": "\"26eb0157b8b9fecdbab889830885f3f8cd44b20ab5edfa60fbb0bd7747fffbbc\"",
+  "Last-Modified": "Thu, 03 Dec 2026 20:41:44 GMT",
   "base": {
     "repo": {
       "name": "gtsam-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/gtsam-feedstock/pull/48",
   "id": 5632240819,
-  "labels": [],
-  "last_fetched": "2026-12-03T19:32:56.941668",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3821853424,
+      "name": "automerge",
+      "node_id": "LA_kwDOG07iQc7jzNrw",
+      "url": "https://api.github.com/repos/conda-forge/gtsam-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-03T20:43:14.426659",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 48,
   "state": "open",
-  "updated_at": "2026-12-03T18:11:07Z"
+  "updated_at": "2026-12-03T20:41:44Z"
 }

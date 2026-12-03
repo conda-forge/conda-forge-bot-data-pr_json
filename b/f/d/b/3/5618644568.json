@@ -1,27 +1,29 @@
 {
+  "ETag": "\"694122e8d0f5ad17074a5cb60f502eff74635b12d3168262240bd35d31a62b25\"",
+  "Last-Modified": "Thu, 03 Dec 2026 02:34:18 GMT",
   "base": {
     "repo": {
       "name": "azure-storage-queue-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T02:34:13Z",
   "closed_by": null,
   "created_at": "2026-12-03T02:29:40Z",
   "draft": false,
   "e_tag": "\"91f1f0d6885c774cafc336455eaf36e86628e22fe6107823f4b28be8b9990b05\"",
   "head": {
-    "ref": "12.18.2_hab8414"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/azure-storage-queue-feedstock/pull/46",
   "id": 5618644568,
   "labels": [],
-  "last_fetched": "2026-12-03T02:29:41.333038",
+  "last_fetched": "2026-12-03T02:35:34.593323",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T02:34:12Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-12-03T02:29:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T02:34:18Z"
 }

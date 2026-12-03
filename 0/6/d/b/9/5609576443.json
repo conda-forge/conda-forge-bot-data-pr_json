@@ -1,18 +1,18 @@
 {
-  "ETag": "\"5aa1be2c2b1d21abe5a101f83b2637c05af157fab7b024b7a08d8350b6f8dd60\"",
-  "Last-Modified": "Thu, 03 Dec 2026 00:36:26 GMT",
+  "ETag": "\"d248a60a4e6a71cc54f25b90ca6c8e1b272aa1435819d4d662c7eaa66feda5d0\"",
+  "Last-Modified": "Thu, 03 Dec 2026 00:39:34 GMT",
   "base": {
     "repo": {
       "name": "libraqm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T00:39:30Z",
   "closed_by": null,
   "created_at": "2026-12-02T15:29:35Z",
   "draft": false,
   "e_tag": "\"0e903a4df457af3df89a0f42a28d27bd67a25835f02fe2f4ef746b81c970f64e\"",
   "head": {
-    "ref": "bot-pr_riscv64_h3532da"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libraqm-feedstock/pull/7",
   "id": 5609576443,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/libraqm-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-03T00:36:32.521853",
+  "last_fetched": "2026-12-03T00:41:05.118987",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T00:39:30Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-03T00:36:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T00:39:34Z"
 }

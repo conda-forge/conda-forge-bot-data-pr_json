@@ -1,18 +1,18 @@
 {
-  "ETag": "\"2cbbe5d4082a6a626d1290a5e8253cb6dc9c7d2de72d207c8925e2499ef76837\"",
-  "Last-Modified": "Thu, 03 Dec 2026 03:07:43 GMT",
+  "ETag": "\"2a8ca0552e897b7768224752af4e2612209c991cdd3dff530b4a360020a302f4\"",
+  "Last-Modified": "Thu, 03 Dec 2026 03:10:39 GMT",
   "base": {
     "repo": {
       "name": "flyctl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T03:10:37Z",
   "closed_by": null,
   "created_at": "2026-12-03T02:38:45Z",
   "draft": false,
   "e_tag": "\"0a4dbf168b869aa285c2cddaf6c2b62c21fc6751e51097500b5e4200ab95b5cd\"",
   "head": {
-    "ref": "0.5.24_h3eb68d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/flyctl-feedstock/pull/113",
   "id": 5618761197,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/flyctl-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-03T03:09:25.010823",
+  "last_fetched": "2026-12-03T03:11:55.892886",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T03:10:37Z",
   "number": 113,
-  "state": "open",
-  "updated_at": "2026-12-03T03:07:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T03:10:39Z"
 }

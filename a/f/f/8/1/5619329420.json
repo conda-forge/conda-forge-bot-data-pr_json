@@ -1,18 +1,18 @@
 {
-  "ETag": "\"ac6fe4af83f1d68c3391a438d76d0da7c356c3e84d3507ea5210fa532f5b0f56\"",
-  "Last-Modified": "Thu, 03 Dec 2026 03:46:57 GMT",
+  "ETag": "\"74ceacf914be9d304e5f042fe534a2b64b8730f82b5016210aecf4312a2f7a56\"",
+  "Last-Modified": "Thu, 03 Dec 2026 04:09:05 GMT",
   "base": {
     "repo": {
       "name": "open3d-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T04:09:05Z",
   "closed_by": null,
   "created_at": "2026-12-03T03:28:14Z",
   "draft": false,
   "e_tag": "\"91a34e2b17cd8734a98d1c031bf680f523274d269626df3976ae6c293c4f0109\"",
   "head": {
-    "ref": "rebuild-zstd16-0-1_hde1ac5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/open3d-feedstock/pull/84",
   "id": 5619329420,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/open3d-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-03T03:48:13.159985",
+  "last_fetched": "2026-12-03T04:10:24.980154",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T04:09:05Z",
   "number": 84,
-  "state": "open",
-  "updated_at": "2026-12-03T03:46:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T04:09:10Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"f8d3c413e08f71dd46dbfb300edf49848938324c50fda34cbcabc6b262b195fc\"",
-  "Last-Modified": "Thu, 03 Dec 2026 05:44:12 GMT",
+  "ETag": "\"0c6bee4a290cb9729fe6344d5bb8a032422aeaf9e8700a425421b32d6c2a7d6b\"",
+  "Last-Modified": "Thu, 03 Dec 2026 13:43:55 GMT",
   "base": {
     "repo": {
       "name": "polars-io-tools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T13:43:50Z",
   "closed_by": null,
   "created_at": "2026-12-03T05:42:30Z",
   "draft": false,
   "e_tag": "\"ce1c98f59a7cf8ed67d23669b7105435f2a389fcd18eac7556b736a1375f4852\"",
   "head": {
-    "ref": "0.4.0_hc8319c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/polars-io-tools-feedstock/pull/35",
   "id": 5620741739,
-  "labels": [],
-  "last_fetched": "2026-12-03T06:36:35.901206",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11366984727,
+      "name": "automerge",
+      "node_id": "LA_kwDOTIUExc8AAAACpYZsFw",
+      "url": "https://api.github.com/repos/conda-forge/polars-io-tools-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-03T13:44:39.781370",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T13:43:50Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-03T05:44:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T13:43:55Z"
 }

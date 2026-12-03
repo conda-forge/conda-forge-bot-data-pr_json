@@ -1,27 +1,29 @@
 {
+  "ETag": "\"232a7444e75cb10784dedea21c83a088b938441de217a88c1ef65fadb1daefbc\"",
+  "Last-Modified": "Thu, 03 Dec 2026 10:15:19 GMT",
   "base": {
     "repo": {
       "name": "cloud-sql-proxy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T10:15:15Z",
   "closed_by": null,
   "created_at": "2026-12-03T10:08:26Z",
   "draft": false,
   "e_tag": "\"4098d43999ac0c0f8a008c47b8544fb874ea3d1a5de751a93ad01aef1db2d381\"",
   "head": {
-    "ref": "2.28.2_hcf808e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cloud-sql-proxy-feedstock/pull/64",
   "id": 5624318598,
   "labels": [],
-  "last_fetched": "2026-12-03T10:08:27.768001",
+  "last_fetched": "2026-12-03T10:17:05.738344",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T10:15:15Z",
   "number": 64,
-  "state": "open",
-  "updated_at": "2026-12-03T10:08:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T10:15:19Z"
 }

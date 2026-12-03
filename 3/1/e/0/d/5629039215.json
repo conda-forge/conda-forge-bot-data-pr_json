@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5152e25ed4c512242aadfdf0eb6942f73ae1b30df913738d5f1e24f6fd35fb70\"",
+  "Last-Modified": "Thu, 03 Dec 2026 15:05:13 GMT",
   "base": {
     "repo": {
       "name": "simple-build-dgcode-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T15:05:08Z",
   "closed_by": null,
   "created_at": "2026-12-03T15:00:45Z",
   "draft": false,
   "e_tag": "\"3bb711ffbf1518c3c7c80a17e3b6d403e03d1091a2b315f127257aa02793928b\"",
   "head": {
-    "ref": "2.2.0_hd03336"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/simple-build-dgcode-feedstock/pull/57",
   "id": 5629039215,
   "labels": [],
-  "last_fetched": "2026-12-03T15:00:47.498128",
+  "last_fetched": "2026-12-03T15:06:56.078540",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T15:05:08Z",
   "number": 57,
-  "state": "open",
-  "updated_at": "2026-12-03T15:00:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T15:05:13Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"6bedf766757205d1abf649bdb857957552d22ca2c6e3139f8b7f0b40e80fd601\"",
-  "Last-Modified": "Thu, 03 Dec 2026 07:23:43 GMT",
+  "ETag": "\"1c1f4aad638f88c7876a307f7ee8f7668a6a9bb68a29c992a83cc9814867c4d5\"",
+  "Last-Modified": "Thu, 03 Dec 2026 19:56:07 GMT",
   "base": {
     "repo": {
       "name": "vmex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T19:56:03Z",
   "closed_by": null,
   "created_at": "2026-12-03T07:22:14Z",
   "draft": false,
   "e_tag": "\"48e47d7e84ab145e2d8e17e8aa7cf0519962bd2178e86728797bb8fae5b11495\"",
   "head": {
-    "ref": "0.16.0_hdfcd2f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/vmex-feedstock/pull/24",
   "id": 5621916497,
-  "labels": [],
-  "last_fetched": "2026-12-03T08:30:22.880497",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11779732008,
+      "name": "automerge",
+      "node_id": "LA_kwDOTzA_Zc8AAAACviByKA",
+      "url": "https://api.github.com/repos/conda-forge/vmex-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-03T19:56:36.773055",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T19:56:03Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-03T07:23:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T19:56:07Z"
 }

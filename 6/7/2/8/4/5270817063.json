@@ -1,18 +1,18 @@
 {
-  "ETag": "\"6a9e160925ee0fb880e8b7e02444a538d069666e201a00d0d5b7998dc4ce1bc1\"",
-  "Last-Modified": "Thu, 03 Dec 2026 19:16:42 GMT",
+  "ETag": "\"a9bca53aa54fe30db1de9077d375e417d48b9d554e57d92d664eb07960a882d2\"",
+  "Last-Modified": "Thu, 03 Dec 2026 20:08:37 GMT",
   "base": {
     "repo": {
       "name": "r-base-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T20:08:32Z",
   "closed_by": null,
   "created_at": "2026-11-12T03:20:15Z",
   "draft": false,
   "e_tag": "\"55abb2d318ba9f6643a0b07acd42590a8fbe9bff49c894673c6967427c3479e5\"",
   "head": {
-    "ref": "rebuild-icu79-0-1_he14649"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-base-feedstock/pull/446",
   "id": 5270817063,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-base-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-03T19:18:18.412405",
+  "last_fetched": "2026-12-03T20:10:20.355747",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-03T20:08:32Z",
   "number": 446,
-  "state": "open",
-  "updated_at": "2026-12-03T19:16:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T20:08:37Z"
 }

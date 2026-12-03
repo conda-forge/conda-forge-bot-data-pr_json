@@ -1,12 +1,13 @@
 {
-  "ETag": "\"1e21bab209193a77c43aab8795b5f05b8d92cb8bca16272bdf5f7bf2709c9d07\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"8b5368d52f0eca507c9f833501e17ad75bec47d441f3c19ef426dee7015488b8\"",
+  "Last-Modified": "Thu, 03 Dec 2026 14:55:01 GMT",
   "base": {
     "repo": {
       "name": "backward-cpp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T14:55:01Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-22T02:18:39Z",
   "draft": false,
   "e_tag": "\"420f60e3b98e220aacd43ed23a9bb2dad9aaeb9b33952d009ea1d789d542bf16\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/backward-cpp-feedstock/pull/27",
   "id": 4597852108,
-  "labels": [],
-  "last_fetched": "2026-11-29T23:04:38.675379",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1890798009,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkwNzk4MDA5",
+      "url": "https://api.github.com/repos/conda-forge/backward-cpp-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-03T14:55:04.574176",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-09-22T02:20:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T14:55:01Z"
 }

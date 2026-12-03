@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7caed67ddc4af498ce154b6ee90cf97ffa588b6d3136bc2eb8ba16fd284c358e\"",
-  "Last-Modified": "Thu, 26 Nov 2026 07:15:38 GMT",
+  "ETag": "W/\"26619dee4c97de2cbcbab3a8069d4f3784cf567ce912606310337a60d164334c\"",
+  "Last-Modified": "Thu, 03 Dec 2026 07:28:38 GMT",
   "base": {
     "repo": {
       "name": "imagecodecs-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-03T07:28:38Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-26T07:14:08Z",
   "draft": false,
   "e_tag": "\"13658a7c953cee3a6f1d6e5f61e03e3bc9df969b4f88555d399893d5355200a5\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/imagecodecs-feedstock/pull/185",
   "id": 5505676815,
-  "labels": [],
-  "last_fetched": "2026-11-26T07:19:12.813573",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-03T07:28:41.200599",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 185,
-  "state": "open",
-  "updated_at": "2026-11-26T07:15:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T07:28:38Z"
 }

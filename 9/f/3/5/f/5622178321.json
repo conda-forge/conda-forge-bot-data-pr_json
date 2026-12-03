@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b48fb684852e12106bb9d7cf6c2c180e057df1e8c00fd9e827c5d298280d1134\"",
+  "Last-Modified": "Thu, 03 Dec 2026 08:29:30 GMT",
   "base": {
     "repo": {
       "name": "tornado-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T08:29:30Z",
   "closed_by": null,
   "created_at": "2026-12-03T07:42:57Z",
   "draft": false,
   "e_tag": "\"b3a535fd35243e939bae565037b6a41c1edaae591da979919cf512e9d5242409\"",
   "head": {
-    "ref": "6.6.2_hd4fcb1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tornado-feedstock/pull/92",
   "id": 5622178321,
   "labels": [],
-  "last_fetched": "2026-12-03T07:42:58.352827",
+  "last_fetched": "2026-12-03T08:31:08.469885",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T08:29:30Z",
   "number": 92,
-  "state": "open",
-  "updated_at": "2026-12-03T07:42:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T08:29:30Z"
 }

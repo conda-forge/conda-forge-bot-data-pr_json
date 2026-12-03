@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7c317e6a90479f8d144a645e3c75a09ad674ab32acf0f16bf662bdb65f235a4e\"",
+  "Last-Modified": "Thu, 03 Dec 2026 02:37:40 GMT",
   "base": {
     "repo": {
       "name": "regex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T02:37:40Z",
   "closed_by": null,
   "created_at": "2026-12-03T02:32:48Z",
   "draft": false,
   "e_tag": "\"91e83019fd4820a257a773cceb592226ea24064fb0f9a1cbe9ba920767c3c50f\"",
   "head": {
-    "ref": "2026.12.2_he529dc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/regex-feedstock/pull/197",
   "id": 5618684848,
   "labels": [],
-  "last_fetched": "2026-12-03T02:32:49.000638",
+  "last_fetched": "2026-12-03T02:38:56.549740",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T02:37:40Z",
   "number": 197,
-  "state": "open",
-  "updated_at": "2026-12-03T02:32:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T02:37:45Z"
 }

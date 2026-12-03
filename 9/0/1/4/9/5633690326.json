@@ -1,27 +1,29 @@
 {
+  "ETag": "\"02acbd87b067a52941a297a316c2f5fe70f5384a1db4606bea0836c5ca819ca2\"",
+  "Last-Modified": "Thu, 03 Dec 2026 19:46:06 GMT",
   "base": {
     "repo": {
       "name": "twilio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T19:46:02Z",
   "closed_by": null,
   "created_at": "2026-12-03T19:42:24Z",
   "draft": false,
   "e_tag": "\"e4fc8d6b33601398294be794e5ff55677e2cb1c7b23f0b50f98ac139f1f04fb6\"",
   "head": {
-    "ref": "9.14.0_h72c483"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/twilio-feedstock/pull/184",
   "id": 5633690326,
   "labels": [],
-  "last_fetched": "2026-12-03T19:42:25.985589",
+  "last_fetched": "2026-12-03T19:47:18.583414",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T19:46:02Z",
   "number": 184,
-  "state": "open",
-  "updated_at": "2026-12-03T19:42:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T19:46:06Z"
 }

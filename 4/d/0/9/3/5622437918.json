@@ -1,27 +1,29 @@
 {
+  "ETag": "\"017818c6c226edb418a7238cc03f5f0bca58b7760ccd035de40e6f05cbcef2cd\"",
+  "Last-Modified": "Thu, 03 Dec 2026 08:10:26 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-requests-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-03T08:10:22Z",
   "closed_by": null,
   "created_at": "2026-12-03T08:02:39Z",
   "draft": false,
   "e_tag": "\"fa7540560f6f9d67b02e7b96fd875484c3978236635ed5e7dd0d94cbefdd69a8\"",
   "head": {
-    "ref": "0.66b3_hbbd530"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-requests-feedstock/pull/56",
   "id": 5622437918,
   "labels": [],
-  "last_fetched": "2026-12-03T08:02:40.486954",
+  "last_fetched": "2026-12-03T08:12:28.311003",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-03T08:10:22Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-03T08:02:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-03T08:10:26Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"ac9a38cc656d7efdc4154c144d2da7cbde7efeee7398492200ebf16f2b030173\"",
-  "Last-Modified": "Fri, 04 Dec 2026 18:53:15 GMT",
+  "ETag": "\"f64d95a972f8178b4074471d30e7632d36fab663379e1541d6dc120a6160476b\"",
+  "Last-Modified": "Fri, 04 Dec 2026 22:11:47 GMT",
   "base": {
     "repo": {
       "name": "yosys-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T22:11:42Z",
   "closed_by": null,
   "created_at": "2026-12-04T18:17:28Z",
   "draft": false,
   "e_tag": "\"19a5aef4ab7d91354cab3ab70f0038f37ce2bc5d12efbd4c95fecd29c58fd2c7\"",
   "head": {
-    "ref": "rebuild-mimalloc372-0-1_hf7edef"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/yosys-feedstock/pull/60",
   "id": 5651935406,
-  "labels": [],
-  "last_fetched": "2026-12-04T19:16:10.083338",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5800323546,
+      "name": "automerge",
+      "node_id": "LA_kwDOKCYJi88AAAABWbnp2g",
+      "url": "https://api.github.com/repos/conda-forge/yosys-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T22:12:33.464635",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T22:11:42Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-04T18:53:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T22:11:47Z"
 }

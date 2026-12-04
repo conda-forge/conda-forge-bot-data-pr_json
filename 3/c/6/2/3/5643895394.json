@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b9dbc3580bded3299181b77e70c47139a68be6f320d98dbda04235cff6eb6966\"",
+  "Last-Modified": "Fri, 04 Dec 2026 18:43:29 GMT",
   "base": {
     "repo": {
       "name": "torchani-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T18:43:26Z",
   "closed_by": null,
   "created_at": "2026-12-04T09:28:16Z",
   "draft": false,
   "e_tag": "\"a339ea8e0aee8095064d06baac0850d3e8acf4c3d8a7c7a87a7338fc09b5fca9\"",
   "head": {
-    "ref": "2.16.0_h00db80"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torchani-feedstock/pull/87",
   "id": 5643895394,
   "labels": [],
-  "last_fetched": "2026-12-04T09:28:17.150497",
+  "last_fetched": "2026-12-04T18:45:06.680196",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T18:43:26Z",
   "number": 87,
-  "state": "open",
-  "updated_at": "2026-12-04T09:28:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T18:43:29Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"158af455b544c3d44f0e71d46b03aa467f2e9ca5490d6959877b14f38d888286\"",
+  "Last-Modified": "Fri, 04 Dec 2026 15:34:01 GMT",
   "base": {
     "repo": {
       "name": "io4dolfinx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T15:34:01Z",
   "closed_by": null,
   "created_at": "2026-12-04T15:00:01Z",
   "draft": false,
   "e_tag": "\"4dfbe00a06dee318d4a23fc63f0c5526fe729a07c6ef3cbe7505c4c4144ba571\"",
   "head": {
-    "ref": "2.2.1_h2262f4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/io4dolfinx-feedstock/pull/11",
   "id": 5648811389,
   "labels": [],
-  "last_fetched": "2026-12-04T15:00:02.810742",
+  "last_fetched": "2026-12-04T15:35:34.158863",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T15:34:01Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-04T15:00:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T15:34:01Z"
 }

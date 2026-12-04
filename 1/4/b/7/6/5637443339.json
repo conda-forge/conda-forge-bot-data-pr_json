@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fc3fc6d0355f4241f3efdeb26f0e19bbe025afae5bdb9be2ed3665edf5a4aff5\"",
+  "Last-Modified": "Fri, 04 Dec 2026 00:19:28 GMT",
   "base": {
     "repo": {
       "name": "dumbpipe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T00:19:28Z",
   "closed_by": null,
   "created_at": "2026-12-04T00:08:35Z",
   "draft": false,
   "e_tag": "\"d354ef2c1f62f77d15d5bda19697d7041b744aa9841da8331a67902722c5001d\"",
   "head": {
-    "ref": "0.40.3_h79123f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dumbpipe-feedstock/pull/14",
   "id": 5637443339,
   "labels": [],
-  "last_fetched": "2026-12-04T00:08:36.759355",
+  "last_fetched": "2026-12-04T00:21:07.924309",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T00:19:28Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-04T00:08:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T00:19:33Z"
 }

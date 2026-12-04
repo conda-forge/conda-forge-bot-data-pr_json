@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4ad15d5528acf137600eaa92fabaf32fc4cfab928cdadb0075879162c8161323\"",
+  "Last-Modified": "Fri, 04 Dec 2026 11:26:29 GMT",
   "base": {
     "repo": {
       "name": "codex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T11:26:25Z",
   "closed_by": null,
   "created_at": "2026-12-04T08:17:42Z",
   "draft": false,
   "e_tag": "\"67a7bcb3e61132aa0700b10136b7ac748f77b771c11b1c57966646e5084d12ea\"",
   "head": {
-    "ref": "0.174.0_h16c4f6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/codex-feedstock/pull/206",
   "id": 5642921665,
   "labels": [],
-  "last_fetched": "2026-12-04T08:17:43.367905",
+  "last_fetched": "2026-12-04T11:27:35.378626",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T11:26:25Z",
   "number": 206,
-  "state": "open",
-  "updated_at": "2026-12-04T08:17:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T11:26:29Z"
 }

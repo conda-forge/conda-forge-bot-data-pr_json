@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e99fcf66a1fb2100f9779dd6e4df0e2b638c631a145e0795958e06c746d463ae\"",
+  "Last-Modified": "Fri, 04 Dec 2026 17:10:09 GMT",
   "base": {
     "repo": {
       "name": "purgedcv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T17:10:04Z",
   "closed_by": null,
   "created_at": "2026-12-04T17:06:08Z",
   "draft": false,
   "e_tag": "\"4cae68a5ed84e64a3e7fe817c439ba6b9ee811477ac5394ddb6c296428830f1c\"",
   "head": {
-    "ref": "1.0.5_hb97096"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/purgedcv-feedstock/pull/18",
   "id": 5650839311,
   "labels": [],
-  "last_fetched": "2026-12-04T17:06:09.396067",
+  "last_fetched": "2026-12-04T17:11:38.058749",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T17:10:04Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-04T17:06:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T17:10:09Z"
 }

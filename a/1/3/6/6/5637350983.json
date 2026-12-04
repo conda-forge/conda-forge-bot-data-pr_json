@@ -1,27 +1,29 @@
 {
+  "ETag": "W/\"54e6e311d9e65e15bbf9abea3a88b2273a2d486e56ed586dd97f7f5624295a24\"",
+  "Last-Modified": "Fri, 04 Dec 2026 02:48:19 GMT",
   "base": {
     "repo": {
       "name": "ofiber-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T02:48:19Z",
   "closed_by": null,
   "created_at": "2026-12-04T00:01:32Z",
   "draft": false,
   "e_tag": "\"5dade1b8a6b2faa12ace15e5dd79c595d289d78441ed0b77f27ad05b5db06dbe\"",
   "head": {
-    "ref": "1.0.2_h7c1497"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ofiber-feedstock/pull/8",
   "id": 5637350983,
   "labels": [],
-  "last_fetched": "2026-12-04T00:01:33.247528",
+  "last_fetched": "2026-12-04T02:50:05.930346",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T02:48:19Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-04T00:01:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T02:48:19Z"
 }

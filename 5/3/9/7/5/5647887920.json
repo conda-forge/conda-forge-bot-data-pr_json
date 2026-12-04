@@ -1,18 +1,18 @@
 {
-  "ETag": "W/\"3816e95cdcff055a96feef8def9e832ef0c63a023e6c02113531a1b0d4c76887\"",
-  "Last-Modified": "Fri, 04 Dec 2026 15:02:27 GMT",
+  "ETag": "\"af4141e869623abd7b935aa363f5d23d53ba84732aa67812089d62b396140f82\"",
+  "Last-Modified": "Fri, 04 Dec 2026 15:45:45 GMT",
   "base": {
     "repo": {
       "name": "wasmer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T15:45:42Z",
   "closed_by": null,
   "created_at": "2026-12-04T14:02:23Z",
   "draft": false,
   "e_tag": "\"f75f632909e6538198dcfd2c3020aff687efd771348babf743794662b57fc4a4\"",
   "head": {
-    "ref": "7.6.0_h4de4e8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wasmer-feedstock/pull/77",
   "id": 5647887920,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/wasmer-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-04T15:03:49.109113",
+  "last_fetched": "2026-12-04T15:47:03.829524",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T15:45:42Z",
   "number": 77,
-  "state": "open",
-  "updated_at": "2026-12-04T15:02:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T15:45:45Z"
 }

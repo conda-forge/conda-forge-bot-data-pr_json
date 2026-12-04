@@ -1,27 +1,29 @@
 {
+  "ETag": "\"47ab28d8a94f07052977d97f932e8d9968adf13397da6fd3d307f941468a1d75\"",
+  "Last-Modified": "Fri, 04 Dec 2026 14:09:01 GMT",
   "base": {
     "repo": {
       "name": "openspec-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T14:08:56Z",
   "closed_by": null,
   "created_at": "2026-12-04T14:03:27Z",
   "draft": false,
   "e_tag": "\"768991c4b770ca788c4335f12ee8e382b01d762340ae1f7e0fb30569a8e276a7\"",
   "head": {
-    "ref": "2.3.0_hd3cf4f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openspec-feedstock/pull/32",
   "id": 5647904295,
   "labels": [],
-  "last_fetched": "2026-12-04T14:03:28.705133",
+  "last_fetched": "2026-12-04T14:10:31.401335",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T14:08:56Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-04T14:03:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T14:09:01Z"
 }

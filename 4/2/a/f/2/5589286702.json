@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f54d2c71575ce204d48dfcd18f39f4e3b67b040d430cd27edc3b809dcc0315b4\"",
-  "Last-Modified": "Tue, 01 Dec 2026 22:06:31 GMT",
+  "ETag": "W/\"3effd877ca47c9e5ae52697f22e2df5e913f94f9e5d92bff1165ed8a4d449a65\"",
+  "Last-Modified": "Fri, 04 Dec 2026 20:10:40 GMT",
   "base": {
     "repo": {
       "name": "pytensor-suite-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-04T20:10:40Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-01T15:52:39Z",
   "draft": false,
   "e_tag": "\"ef47b61be48f28b1bf9c27c7800b8eafde1c4663a0ce4a8e922ff03589df8fb9\"",
@@ -27,15 +27,26 @@
       "name": "automerge",
       "node_id": "LA_kwDOIf2fIc8AAAABIFpi0Q",
       "url": "https://api.github.com/repos/conda-forge/pytensor-suite-feedstock/labels/automerge"
+    },
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 4837761751,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOIf2fIc8AAAABIFpi1w",
+      "url": "https://api.github.com/repos/conda-forge/pytensor-suite-feedstock/labels/bot-rerun"
     }
   ],
-  "last_fetched": "2026-12-02T02:30:31.829985",
+  "last_fetched": "2026-12-04T20:10:44.573260",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 265,
-  "state": "open",
-  "updated_at": "2026-12-01T22:06:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T20:10:40Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"df08e763ed29008029346ebeca39bcdfc2afdc06ab074120286c76551b7f8ab4\"",
+  "Last-Modified": "Fri, 04 Dec 2026 13:48:14 GMT",
   "base": {
     "repo": {
       "name": "dulwich-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/dulwich-feedstock/pull/139",
   "id": 5647488042,
-  "labels": [],
-  "last_fetched": "2026-12-04T13:36:17.271098",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890871283,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODcxMjgz",
+      "url": "https://api.github.com/repos/conda-forge/dulwich-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T13:49:57.832702",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 139,
   "state": "open",
-  "updated_at": "2026-12-04T13:36:16Z"
+  "updated_at": "2026-12-04T13:48:14Z"
 }

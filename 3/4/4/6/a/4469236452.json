@@ -1,12 +1,13 @@
 {
-  "ETag": "\"d23407686fbb9041acc717d5fe69e1da21f19c0ae1a8250432ee33ef9db0f99b\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"8fb07b6b994d54c4bd42bd01027ddc4cde0d56f2b2665362ac1d27819910a18d\"",
+  "Last-Modified": "Fri, 04 Dec 2026 20:13:14 GMT",
   "base": {
     "repo": {
       "name": "raspalib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T20:13:14Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-08T01:40:08Z",
   "draft": false,
   "e_tag": "\"1b3f81e993c3c137cf8fce55fabdb4bf1edf261a630532a1636d6429d43fad7d\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/raspalib-feedstock/pull/70",
   "id": 4469236452,
-  "labels": [],
-  "last_fetched": "2026-11-30T00:09:10.173569",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 8223449290,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOOBPPXs8AAAAB6ifgyg",
+      "url": "https://api.github.com/repos/conda-forge/raspalib-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-04T20:13:18.098989",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 70,
-  "state": "open",
-  "updated_at": "2026-09-08T01:42:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T20:13:14Z"
 }

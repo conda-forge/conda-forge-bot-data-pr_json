@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e9c1a5f2e8bb128edbe9d430253ec94e57302f3ddba81d883582166901d1b67c\"",
+  "Last-Modified": "Fri, 04 Dec 2026 21:07:41 GMT",
   "base": {
     "repo": {
       "name": "saqc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T21:07:41Z",
   "closed_by": null,
   "created_at": "2026-12-04T20:51:25Z",
   "draft": false,
   "e_tag": "\"f56f98a4a7290944335de070ca744744266bf6a22a33184b84d7907d5cf9d728\"",
   "head": {
-    "ref": "2.10.1_h3962f4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/saqc-feedstock/pull/11",
   "id": 5654170700,
   "labels": [],
-  "last_fetched": "2026-12-04T20:51:26.597191",
+  "last_fetched": "2026-12-04T21:09:09.824761",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T21:07:41Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-04T20:51:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T21:07:41Z"
 }

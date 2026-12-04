@@ -1,4 +1,6 @@
 {
+  "ETag": "\"19e26a435c7121c67962ed881e6bc01c443e61ca87273d35f86adf9575c0d929\"",
+  "Last-Modified": "Fri, 04 Dec 2026 06:40:31 GMT",
   "base": {
     "repo": {
       "name": "ucx-split-feedstock"
@@ -7,7 +9,7 @@
   "closed_at": null,
   "closed_by": null,
   "created_at": "2026-12-04T06:14:35Z",
-  "draft": false,
+  "draft": true,
   "e_tag": "\"b6bdbcbd606e91edaf9b457bbcab415d2430cb73b6fd1e29745fd27f36460a24\"",
   "head": {
     "ref": "bot-pr_riscv64_h956da4"
@@ -15,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/ucx-split-feedstock/pull/247",
   "id": 5641404764,
   "labels": [],
-  "last_fetched": "2026-12-04T06:14:36.454058",
+  "last_fetched": "2026-12-04T09:20:03.698093",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 247,
   "state": "open",
-  "updated_at": "2026-12-04T06:14:35Z"
+  "updated_at": "2026-12-04T06:40:31Z"
 }

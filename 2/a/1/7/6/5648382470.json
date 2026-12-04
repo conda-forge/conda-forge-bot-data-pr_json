@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4eb20020d5fec0dbafd0fbe99ec1ee21760100142cf309565c383ae99cfd1403\"",
+  "Last-Modified": "Fri, 04 Dec 2026 14:35:37 GMT",
   "base": {
     "repo": {
       "name": "pgqueuer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T14:35:33Z",
   "closed_by": null,
   "created_at": "2026-12-04T14:33:21Z",
   "draft": false,
   "e_tag": "\"2ed3d949b94985328826cb0e7ea57a4e30a6a3e7ef39e57e375cc249632e1b05\"",
   "head": {
-    "ref": "2.3.1_hcc10cd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pgqueuer-feedstock/pull/10",
   "id": 5648382470,
   "labels": [],
-  "last_fetched": "2026-12-04T14:33:22.114053",
+  "last_fetched": "2026-12-04T14:36:56.691961",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T14:35:33Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-04T14:33:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T14:35:37Z"
 }

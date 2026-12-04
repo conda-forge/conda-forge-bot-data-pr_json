@@ -1,28 +1,28 @@
 {
-  "ETag": "\"3e33066284f905eaf327809d6a189d7d07ee2e61a05c9a9f9345942e930489e2\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "W/\"bf4ee2348bb0d783f7c615246056df1448b8e8ae435954eb38564ffd2ff6ad33\"",
+  "Last-Modified": "Fri, 04 Dec 2026 17:23:35 GMT",
   "base": {
     "repo": {
       "name": "nuflux-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T17:23:35Z",
   "created_at": "2026-04-25T03:39:38Z",
   "draft": false,
   "e_tag": "\"c30f14841e28b3b3ccacf0c135a994ce1c119ac59a9c05d35b7619a30d501d07\"",
   "head": {
-    "ref": "rebuild-libboost190-0-1_hfca3ff"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nuflux-feedstock/pull/44",
   "id": 3582568043,
   "labels": [],
-  "last_fetched": "2026-11-29T20:46:06.953424",
+  "last_fetched": "2026-12-04T17:25:09.390639",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T17:23:35Z",
   "number": 44,
-  "state": "open",
-  "updated_at": "2026-04-25T03:41:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T17:23:35Z"
 }

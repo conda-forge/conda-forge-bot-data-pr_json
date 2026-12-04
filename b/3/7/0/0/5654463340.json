@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cb51761d54ac83f1f14a844e8e63da5cde4173b075869c59f7cd0eb71db7f026\"",
+  "Last-Modified": "Fri, 04 Dec 2026 21:16:24 GMT",
   "base": {
     "repo": {
       "name": "aws-c-s3-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T21:16:20Z",
   "closed_by": null,
   "created_at": "2026-12-04T21:12:33Z",
   "draft": false,
   "e_tag": "\"50be1507b0aaceca23ef0eb85d20465eb853f3ba1bc9e0f31ae45ab649ae40f2\"",
   "head": {
-    "ref": "1.5.3_h86a01d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-c-s3-feedstock/pull/492",
   "id": 5654463340,
   "labels": [],
-  "last_fetched": "2026-12-04T21:12:34.017528",
+  "last_fetched": "2026-12-04T21:17:55.478958",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T21:16:20Z",
   "number": 492,
-  "state": "open",
-  "updated_at": "2026-12-04T21:12:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T21:16:24Z"
 }

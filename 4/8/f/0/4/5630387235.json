@@ -1,6 +1,6 @@
 {
-  "ETag": "\"680a280992ffc4e890a8f15eaa1f423f6f8df50f220398cd0744e3a9c68a2bc0\"",
-  "Last-Modified": "Thu, 03 Dec 2026 16:20:25 GMT",
+  "ETag": "\"fd3b09c3fb825a6171327cd9cc3424de2bcfaf11f24222cebb2382ef11c1a58e\"",
+  "Last-Modified": "Fri, 04 Dec 2026 19:40:43 GMT",
   "base": {
     "repo": {
       "name": "gdal-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/gdal-feedstock/pull/1269",
   "id": 5630387235,
-  "labels": [],
-  "last_fetched": "2026-12-03T19:32:47.268187",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890881978,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODgxOTc4",
+      "url": "https://api.github.com/repos/conda-forge/gdal-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T19:42:41.419825",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 1269,
   "state": "open",
-  "updated_at": "2026-12-03T16:20:25Z"
+  "updated_at": "2026-12-04T19:40:52Z"
 }

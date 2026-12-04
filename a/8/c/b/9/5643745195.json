@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d5722684a1d1cf93725faa7b9c8de5c61d9135714fe29fc6d576bfa327fc1683\"",
+  "Last-Modified": "Fri, 04 Dec 2026 09:19:29 GMT",
   "base": {
     "repo": {
       "name": "types-pymysql-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T09:19:24Z",
   "closed_by": null,
   "created_at": "2026-12-04T09:17:28Z",
   "draft": false,
   "e_tag": "\"126c027d1f4c8a7666c366580952b4e8359bf18a801a4d49d064166df176dbe3\"",
   "head": {
-    "ref": "1.2.4.20261204_hc769ac"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-pymysql-feedstock/pull/56",
   "id": 5643745195,
   "labels": [],
-  "last_fetched": "2026-12-04T09:17:28.988804",
+  "last_fetched": "2026-12-04T09:20:56.954507",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T09:19:24Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-04T09:17:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T09:19:29Z"
 }

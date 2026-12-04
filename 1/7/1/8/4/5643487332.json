@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2ce677e62c55f3fb4651b209e4e64f1f521f42dd53b712c0f63208e411c9e21e\"",
+  "Last-Modified": "Fri, 04 Dec 2026 09:01:27 GMT",
   "base": {
     "repo": {
       "name": "types-openpyxl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T09:01:23Z",
   "closed_by": null,
   "created_at": "2026-12-04T08:59:22Z",
   "draft": false,
   "e_tag": "\"5a2576d29984a715e91b1e25558a25aff7e3aa647e8daeabb6dbe481180c7d0d\"",
   "head": {
-    "ref": "3.1.5.20261204_h776577"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-openpyxl-feedstock/pull/84",
   "id": 5643487332,
   "labels": [],
-  "last_fetched": "2026-12-04T08:59:23.144396",
+  "last_fetched": "2026-12-04T09:03:00.933014",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T09:01:23Z",
   "number": 84,
-  "state": "open",
-  "updated_at": "2026-12-04T08:59:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T09:01:27Z"
 }

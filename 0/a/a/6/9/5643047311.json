@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2608d67fc4aa2fb6af0822b0915e555ac42357e5fcf09b046c244a5fcd275a49\"",
-  "Last-Modified": "Fri, 04 Dec 2026 08:28:43 GMT",
+  "ETag": "\"1307d7e99719909893a850701845394455ef0c42b9022edf52b7be1e5eec09b1\"",
+  "Last-Modified": "Fri, 04 Dec 2026 19:01:58 GMT",
   "base": {
     "repo": {
       "name": "xz-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T19:01:58Z",
   "closed_by": null,
   "created_at": "2026-12-04T08:27:04Z",
   "draft": false,
   "e_tag": "\"57eabd04ba053a9da6aaf5903e31fcd7570028079db6abc72d6476749c2a8c32\"",
   "head": {
-    "ref": "5.8.5_h42e175"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/xz-feedstock/pull/61",
   "id": 5643047311,
   "labels": [],
-  "last_fetched": "2026-12-04T09:43:32.334579",
+  "last_fetched": "2026-12-04T19:03:41.030204",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T19:01:58Z",
   "number": 61,
-  "state": "open",
-  "updated_at": "2026-12-04T08:28:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T19:01:58Z"
 }

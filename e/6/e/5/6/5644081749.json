@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fff3c25cf516e53320dbca0a76c7c4ee46cac8372c93abc3ccc04bb2c020029e\"",
+  "Last-Modified": "Fri, 04 Dec 2026 09:45:10 GMT",
   "base": {
     "repo": {
       "name": "cron-descriptor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T09:45:05Z",
   "closed_by": null,
   "created_at": "2026-12-04T09:41:40Z",
   "draft": false,
   "e_tag": "\"9b4c2e19b76d525ee0f2098fa0a812b74ba9ad63485f5df51f5858f5fc0c2a2c\"",
   "head": {
-    "ref": "2.3.11_he135df"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cron-descriptor-feedstock/pull/26",
   "id": 5644081749,
   "labels": [],
-  "last_fetched": "2026-12-04T09:41:41.298966",
+  "last_fetched": "2026-12-04T09:46:54.533146",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T09:45:05Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-04T09:41:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T09:45:10Z"
 }

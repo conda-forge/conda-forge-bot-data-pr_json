@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7177d7ed792e29ebe88d15ecb61e4abfb7f40be1cdeb87db1ed047c9039b9787\"",
-  "Last-Modified": "Sat, 28 Nov 2026 00:49:56 GMT",
+  "ETag": "W/\"1c77fd50098e1291efb7566e322c7c559303bde605dd52304f40c12b7900ee4d\"",
+  "Last-Modified": "Fri, 04 Dec 2026 07:00:05 GMT",
   "base": {
     "repo": {
       "name": "qgis-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-04T07:00:05Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-28T00:48:11Z",
   "draft": false,
   "e_tag": "\"4f8f29177ece56634945aa13fec3902ed414f5e438da6aec1aa8986824bc06e8\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/qgis-feedstock/pull/628",
   "id": 5535077071,
-  "labels": [],
-  "last_fetched": "2026-11-28T03:32:44.596290",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1314451532,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxMzE0NDUxNTMy",
+      "url": "https://api.github.com/repos/conda-forge/qgis-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-04T07:00:08.088092",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 628,
-  "state": "open",
-  "updated_at": "2026-11-28T00:49:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T07:00:05Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7c0303fc53f4654cb1fe66b3077506134a283ceadeea4cb55ce9e1cba386f81b\"",
-  "Last-Modified": "Fri, 04 Dec 2026 09:33:32 GMT",
+  "ETag": "\"0b7063c7eb1fc1ce1795464833dba10556b6b38f05dc2c5ae1b92a6e5b59f511\"",
+  "Last-Modified": "Fri, 04 Dec 2026 12:47:29 GMT",
   "base": {
     "repo": {
       "name": "mpg123-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/mpg123-feedstock/pull/54",
   "id": 5643965892,
-  "labels": [],
-  "last_fetched": "2026-12-04T09:45:25.204156",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891020677,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDIwNjc3",
+      "url": "https://api.github.com/repos/conda-forge/mpg123-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T12:48:40.211163",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 54,
   "state": "open",
-  "updated_at": "2026-12-04T09:35:07Z"
+  "updated_at": "2026-12-04T12:47:29Z"
 }

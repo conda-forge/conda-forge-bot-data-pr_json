@@ -1,27 +1,29 @@
 {
+  "ETag": "\"55e60f4b727df08dac98b9691e2ae5c379b07c60e17008287fc243a42b65e35d\"",
+  "Last-Modified": "Fri, 04 Dec 2026 15:05:50 GMT",
   "base": {
     "repo": {
       "name": "newrelic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T15:05:49Z",
   "closed_by": null,
   "created_at": "2026-12-04T14:46:27Z",
   "draft": false,
   "e_tag": "\"6147ea757cb5095b2d684809ffbd7085433096046bea577e4b3ac773a67128cd\"",
   "head": {
-    "ref": "14.4.0_h26bb18"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/newrelic-feedstock/pull/198",
   "id": 5648591747,
   "labels": [],
-  "last_fetched": "2026-12-04T14:46:28.723216",
+  "last_fetched": "2026-12-04T15:07:02.627877",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T15:05:49Z",
   "number": 198,
-  "state": "open",
-  "updated_at": "2026-12-04T14:46:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T15:05:50Z"
 }

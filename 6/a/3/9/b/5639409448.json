@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f1a475769a97c2f65b76fc2a066a3816e81646560866fd5f83fe8c07f69a8608\"",
-  "Last-Modified": "Fri, 04 Dec 2026 03:15:32 GMT",
+  "ETag": "\"2bb3bb6af569a60361a335acf2c8e3ca2baa1afc4656c68fb9505f1cd545710c\"",
+  "Last-Modified": "Fri, 04 Dec 2026 14:42:39 GMT",
   "base": {
     "repo": {
       "name": "friendly-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T14:42:39Z",
   "closed_by": null,
   "created_at": "2026-12-04T03:13:57Z",
   "draft": false,
   "e_tag": "\"c27b761012c209fcb80ccfc3ff2225f586ae9c9a37d98315ef72bcf17db49dde\"",
   "head": {
-    "ref": "0.7.22_h2fcde3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/friendly-feedstock/pull/58",
   "id": 5639409448,
   "labels": [],
-  "last_fetched": "2026-12-04T04:42:59.608776",
+  "last_fetched": "2026-12-04T14:44:09.646268",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T14:42:39Z",
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-12-04T03:15:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T14:42:39Z"
 }

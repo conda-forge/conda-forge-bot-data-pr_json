@@ -1,27 +1,29 @@
 {
+  "ETag": "\"38eef116983b4a1021e0635fea3f58d113fc6cfba7629622c8f85cc7d9a8bdce\"",
+  "Last-Modified": "Fri, 04 Dec 2026 11:48:04 GMT",
   "base": {
     "repo": {
       "name": "tailscale-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T11:48:00Z",
   "closed_by": null,
   "created_at": "2026-12-04T11:38:17Z",
   "draft": false,
   "e_tag": "\"86cfd34a5a2bc209db57582dc22bf7881037ca22e6d3fea45a618a242d277894\"",
   "head": {
-    "ref": "1.106.4_h8742bc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tailscale-feedstock/pull/69",
   "id": 5645726924,
   "labels": [],
-  "last_fetched": "2026-12-04T11:38:18.343210",
+  "last_fetched": "2026-12-04T11:49:21.947788",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T11:48:00Z",
   "number": 69,
-  "state": "open",
-  "updated_at": "2026-12-04T11:38:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T11:48:04Z"
 }

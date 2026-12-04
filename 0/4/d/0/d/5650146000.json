@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8eda00d5708d506ec16bebc2c063c9b2c4b87af9146d13f841a8772f4a3d02b5\"",
+  "Last-Modified": "Fri, 04 Dec 2026 19:02:52 GMT",
   "base": {
     "repo": {
       "name": "heyoka-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T19:02:51Z",
   "closed_by": null,
   "created_at": "2026-12-04T16:21:55Z",
   "draft": false,
   "e_tag": "\"be38ec63d959c1585f055596b2b8faebf64fb72381dda26a9878218cbf76e8f8\"",
   "head": {
-    "ref": "rebuild-mppp30-0-1_he51d0b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/heyoka-feedstock/pull/114",
   "id": 5650146000,
   "labels": [],
-  "last_fetched": "2026-12-04T16:21:56.506051",
+  "last_fetched": "2026-12-04T19:04:14.140577",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T19:02:51Z",
   "number": 114,
-  "state": "open",
-  "updated_at": "2026-12-04T16:21:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T19:02:52Z"
 }

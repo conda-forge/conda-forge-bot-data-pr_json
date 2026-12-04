@@ -1,29 +1,41 @@
 {
-  "ETag": "\"2505cfc3efbce3d4e5630071f871c0cd628f8b79351392c8ba21c3bbef6efb3b\"",
-  "Last-Modified": "Thu, 03 Dec 2026 20:15:03 GMT",
+  "ETag": "\"265671e59a801c75b5714301fd7aca6d91aeb793552f9b83b9f7120fc0255c28\"",
+  "Last-Modified": "Fri, 04 Dec 2026 01:30:25 GMT",
   "base": {
     "repo": {
       "name": "airflow-balancer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T01:30:21Z",
   "closed_by": null,
   "created_at": "2026-12-03T20:13:29Z",
   "draft": false,
   "e_tag": "\"9f0b5fc11d73107496580fd6162b260c22aed664233769f01207ef8b551f1ce5\"",
   "head": {
-    "ref": "0.7.14_h6e93aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-balancer-feedstock/pull/30",
   "id": 5634159055,
-  "labels": [],
-  "last_fetched": "2026-12-03T22:47:38.885206",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7997831120,
+      "name": "automerge",
+      "node_id": "LA_kwDONpllns8AAAAB3LU30A",
+      "url": "https://api.github.com/repos/conda-forge/airflow-balancer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T01:31:12.366694",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T01:30:21Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-03T20:15:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T01:30:25Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3669de77f18876a3e01c70bcb3356a994a3ca93c255a7b3771978255fd8090ab\"",
+  "Last-Modified": "Fri, 04 Dec 2026 06:36:26 GMT",
   "base": {
     "repo": {
       "name": "rattler-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T06:36:22Z",
   "closed_by": null,
   "created_at": "2026-12-04T06:01:34Z",
   "draft": false,
   "e_tag": "\"597ee26bdf36cb388ad9e082912659e8ce97ca087f02a82d3a572e81a12b2f85\"",
   "head": {
-    "ref": "0.6.0_h7f3eb2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rattler-feedstock/pull/64",
   "id": 5641259582,
   "labels": [],
-  "last_fetched": "2026-12-04T06:01:35.934832",
+  "last_fetched": "2026-12-04T06:37:56.228933",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T06:36:22Z",
   "number": 64,
-  "state": "open",
-  "updated_at": "2026-12-04T06:01:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T06:36:26Z"
 }

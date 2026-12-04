@@ -1,41 +1,29 @@
 {
-  "ETag": "\"d46ef69e5038909692ded7224ca6f8dce79a4501d634de17363234079448ddbe\"",
-  "Last-Modified": "Fri, 04 Dec 2026 07:42:50 GMT",
+  "ETag": "\"4f40416d82e5b440fa22d9dd347d25ae7254fe7832330ddd1b30a82745ed605f\"",
+  "Last-Modified": "Fri, 04 Dec 2026 07:57:40 GMT",
   "base": {
     "repo": {
       "name": "protobuf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T07:57:40Z",
   "closed_by": null,
   "created_at": "2026-11-18T07:39:36Z",
   "draft": false,
   "e_tag": "\"dda8e871c027d24ae750c0fe48ca55d7768ba781d0e668b58113da6db20402e2\"",
   "head": {
-    "ref": "bot-pr_riscv64_ha2b5a7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/protobuf-feedstock/pull/292",
   "id": 5371914584,
-  "labels": [
-    {
-      "archived_at": null,
-      "archived_by": null,
-      "color": "0e8a16",
-      "default": false,
-      "description": "Merge the PR when CI passes",
-      "id": 1891098696,
-      "name": "automerge",
-      "node_id": "MDU6TGFiZWwxODkxMDk4Njk2",
-      "url": "https://api.github.com/repos/conda-forge/protobuf-feedstock/labels/automerge"
-    }
-  ],
-  "last_fetched": "2026-12-04T07:44:10.062836",
+  "labels": [],
+  "last_fetched": "2026-12-04T07:58:53.787230",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-04T07:57:39Z",
   "number": 292,
-  "state": "open",
-  "updated_at": "2026-12-04T07:42:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T07:57:40Z"
 }

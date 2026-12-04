@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4c06d1042ff51b4eb7f9ed504ca3ef3bfa5ad3396f312728b833341f35e8c2c1\"",
+  "Last-Modified": "Fri, 04 Dec 2026 09:09:35 GMT",
   "base": {
     "repo": {
       "name": "essreflectometry-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T09:09:35Z",
   "closed_by": null,
   "created_at": "2026-12-04T08:36:33Z",
   "draft": false,
   "e_tag": "\"05030c531f11ee3e7f2142ecd3088df13dd220d58ff8ab210ee4beb2acd92b3a\"",
   "head": {
-    "ref": "26.12.0_h021510"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/essreflectometry-feedstock/pull/22",
   "id": 5643170954,
   "labels": [],
-  "last_fetched": "2026-12-04T08:36:34.669485",
+  "last_fetched": "2026-12-04T09:11:17.584472",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T09:09:35Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-04T08:36:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T09:09:35Z"
 }

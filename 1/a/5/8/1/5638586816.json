@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a953d2c65046f11b4e05ffad23f07ae84c9f4eb407b7a7b7ec2c88cbf326c35a\"",
+  "Last-Modified": "Fri, 04 Dec 2026 02:00:03 GMT",
   "base": {
     "repo": {
       "name": "marimo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T01:59:58Z",
   "closed_by": null,
   "created_at": "2026-12-04T01:57:51Z",
   "draft": false,
   "e_tag": "\"77580b2da439666238f227c4edce3fc7af2dc65357b97dfd028252b3f1b9b288\"",
   "head": {
-    "ref": "0.26.1_h30eabe"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/marimo-feedstock/pull/340",
   "id": 5638586816,
   "labels": [],
-  "last_fetched": "2026-12-04T01:57:52.233209",
+  "last_fetched": "2026-12-04T02:01:33.781589",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T01:59:58Z",
   "number": 340,
-  "state": "open",
-  "updated_at": "2026-12-04T01:57:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T02:00:03Z"
 }

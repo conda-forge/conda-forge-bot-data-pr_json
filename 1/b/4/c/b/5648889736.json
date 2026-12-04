@@ -1,27 +1,41 @@
 {
+  "ETag": "\"26ae55414de3e2497419dd42353684866e718263cbb121f425c2f30c418bd7b7\"",
+  "Last-Modified": "Fri, 04 Dec 2026 15:13:23 GMT",
   "base": {
     "repo": {
       "name": "open-knowledge-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T15:13:19Z",
   "closed_by": null,
   "created_at": "2026-12-04T15:04:52Z",
   "draft": false,
   "e_tag": "\"7a7cfc004a83131cf36b7a2312dbc395a4291fd2df5c0e1cfc5f5d4ecc6f1bb0\"",
   "head": {
-    "ref": "0.89.21_h24f0e1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/open-knowledge-feedstock/pull/12",
   "id": 5648889736,
-  "labels": [],
-  "last_fetched": "2026-12-04T15:04:53.828642",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13096841687,
+      "name": "automerge",
+      "node_id": "LA_kwDOVv3nyc8AAAADDKHx1w",
+      "url": "https://api.github.com/repos/conda-forge/open-knowledge-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-04T15:14:23.890012",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T15:13:19Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-04T15:04:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T15:13:23Z"
 }

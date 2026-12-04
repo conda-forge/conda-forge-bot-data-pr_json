@@ -1,27 +1,29 @@
 {
+  "ETag": "\"491bc4de441fd732e809ffdea88a821b099297fe55132a2dec2c6f2b2ebc0e99\"",
+  "Last-Modified": "Fri, 04 Dec 2026 05:21:11 GMT",
   "base": {
     "repo": {
       "name": "slack-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T05:21:07Z",
   "closed_by": null,
   "created_at": "2026-12-04T05:18:54Z",
   "draft": false,
   "e_tag": "\"b91b45f4a7d89951d035ff0ad1d8cee57ab11e4243d7ab7c724bc8d75ea16b4d\"",
   "head": {
-    "ref": "3.49.0_h1d472f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/slack-sdk-feedstock/pull/98",
   "id": 5640809451,
   "labels": [],
-  "last_fetched": "2026-12-04T05:18:55.034394",
+  "last_fetched": "2026-12-04T05:22:36.841857",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T05:21:07Z",
   "number": 98,
-  "state": "open",
-  "updated_at": "2026-12-04T05:18:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T05:21:11Z"
 }

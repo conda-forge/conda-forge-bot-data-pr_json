@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ba474bff2ad5c73b2d7deb2ed4f99bca0c3251c57102314c7eafbaf7b702e3e3\"",
+  "Last-Modified": "Fri, 04 Dec 2026 01:37:43 GMT",
   "base": {
     "repo": {
       "name": "sqlfluff-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-04T01:36:06Z",
   "closed_by": null,
   "created_at": "2026-12-04T01:34:02Z",
   "draft": false,
   "e_tag": "\"d23fbac82eb1d4b790870df983c12287990c7a15abd023a72e5c639c9983811c\"",
   "head": {
-    "ref": "4.6.0_h4ab43e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlfluff-feedstock/pull/98",
   "id": 5638338775,
   "labels": [],
-  "last_fetched": "2026-12-04T01:34:03.844922",
+  "last_fetched": "2026-12-04T01:37:56.382603",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-04T01:36:06Z",
   "number": 98,
-  "state": "open",
-  "updated_at": "2026-12-04T01:34:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-04T01:37:43Z"
 }

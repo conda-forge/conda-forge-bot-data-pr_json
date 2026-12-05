@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4c83322262a10c9ec38eeaa2f593cea8a03da09363cabd82d3040e964f69c7ac\"",
-  "Last-Modified": "Sat, 05 Dec 2026 02:54:21 GMT",
+  "ETag": "\"24b5fb270f90e0bc2e09e7c22bb48175287e791ed318224848fd0f1253a059cb\"",
+  "Last-Modified": "Sat, 05 Dec 2026 03:17:08 GMT",
   "base": {
     "repo": {
       "name": "redis-server-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T03:17:03Z",
   "closed_by": null,
   "created_at": "2026-12-05T02:52:09Z",
   "draft": false,
   "e_tag": "\"623ab9b4668bb92f37d95dfff5a2e669c63fc715e7ba7fde158d9132bbfdffd0\"",
   "head": {
-    "ref": "8.12.1_h205629"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/redis-server-feedstock/pull/66",
   "id": 5658030453,
   "labels": [],
-  "last_fetched": "2026-12-05T02:57:11.715247",
+  "last_fetched": "2026-12-05T03:18:36.963216",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T03:17:03Z",
   "number": 66,
-  "state": "open",
-  "updated_at": "2026-12-05T02:54:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T03:17:08Z"
 }

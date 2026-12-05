@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c4f55a691e2c36d08a457012c8c09eaada6f7695d715e210b6ead9c3ffd717d0\"",
+  "Last-Modified": "Sat, 05 Dec 2026 07:36:33 GMT",
   "base": {
     "repo": {
       "name": "spec-kit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:36:29Z",
   "closed_by": null,
   "created_at": "2026-12-05T07:33:19Z",
   "draft": false,
   "e_tag": "\"51c2fb5d2177e06720633196823232b365ffbd1fa3dfc8032e4140c56dba3f54\"",
   "head": {
-    "ref": "1.4.8_hce6b17"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spec-kit-feedstock/pull/153",
   "id": 5660249028,
   "labels": [],
-  "last_fetched": "2026-12-05T07:33:20.463337",
+  "last_fetched": "2026-12-05T07:37:33.222181",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T07:36:29Z",
   "number": 153,
-  "state": "open",
-  "updated_at": "2026-12-05T07:33:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T07:36:33Z"
 }

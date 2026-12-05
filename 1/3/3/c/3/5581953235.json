@@ -1,29 +1,29 @@
 {
-  "ETag": "\"baf57fff14f5a23fe46d30f11d650de9fa6ede8c2db37ebe8950ef3b4f5261f8\"",
-  "Last-Modified": "Sat, 05 Dec 2026 01:04:38 GMT",
+  "ETag": "\"63684eef2273de8829d66bf1bb144fed6626e0468822e021dd7e1ba26af1a4fb\"",
+  "Last-Modified": "Sat, 05 Dec 2026 16:24:18 GMT",
   "base": {
     "repo": {
       "name": "pandas-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T16:24:18Z",
   "closed_by": null,
   "created_at": "2026-12-01T08:30:04Z",
   "draft": false,
   "e_tag": "\"837c7a64e11896cf897db3fdd587a2db95d6645ff26631dc104c3bd168b5a2f7\"",
   "head": {
-    "ref": "bot-pr_riscv64_h97477f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pandas-feedstock/pull/268",
   "id": 5581953235,
   "labels": [],
-  "last_fetched": "2026-12-05T04:58:08.173779",
+  "last_fetched": "2026-12-05T16:25:53.476890",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T16:24:17Z",
   "number": 268,
-  "state": "open",
-  "updated_at": "2026-12-05T01:04:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T16:24:18Z"
 }

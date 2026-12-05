@@ -1,18 +1,18 @@
 {
-  "ETag": "\"ce8ed2039345d8c995f8521f2dd29440513a48ef636f9160b1fd27dbe5a60435\"",
-  "Last-Modified": "Sat, 05 Dec 2026 08:57:59 GMT",
+  "ETag": "\"1c8c36843b2f34b83e9a5d62c681db11b93e6f7445b9559d3ef4bd94a953ad54\"",
+  "Last-Modified": "Sat, 05 Dec 2026 09:02:05 GMT",
   "base": {
     "repo": {
       "name": "micromagneticdata-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T09:02:00Z",
   "closed_by": null,
   "created_at": "2026-12-04T00:15:22Z",
   "draft": false,
   "e_tag": "\"97d01965181a1a8b578e764ca0b94b248ec38cd1253046d10ff6e80a004c0e58\"",
   "head": {
-    "ref": "0.67.0_heaf994"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/micromagneticdata-feedstock/pull/18",
   "id": 5637534563,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/micromagneticdata-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-05T08:59:28.228569",
+  "last_fetched": "2026-12-05T09:03:09.325527",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T09:02:00Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-05T08:57:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T09:02:05Z"
 }

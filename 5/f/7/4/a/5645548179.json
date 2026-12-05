@@ -1,6 +1,6 @@
 {
-  "ETag": "\"03028a3070af975db3c9e3571883949c18823aba76d1ca6148b26da125a49c60\"",
-  "Last-Modified": "Fri, 04 Dec 2026 11:25:02 GMT",
+  "ETag": "\"bff4093a4aa22ffad572dac8bcd50991762bbef02b2ec428cfc3871a66dd40c4\"",
+  "Last-Modified": "Sat, 05 Dec 2026 12:41:10 GMT",
   "base": {
     "repo": {
       "name": "libpass-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/libpass-feedstock/pull/3",
   "id": 5645548179,
-  "labels": [],
-  "last_fetched": "2026-12-04T11:29:29.521547",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9647774083,
+      "name": "automerge",
+      "node_id": "LA_kwDOQV0sLs8AAAACPw1Zgw",
+      "url": "https://api.github.com/repos/conda-forge/libpass-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T12:42:13.711412",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 3,
   "state": "open",
-  "updated_at": "2026-12-04T11:26:42Z"
+  "updated_at": "2026-12-05T12:41:10Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0260e3d0ff72217a59fcd6fe3767803362056e48feb02dc759d6faf2e20212fe\"",
+  "Last-Modified": "Sat, 05 Dec 2026 21:10:41 GMT",
   "base": {
     "repo": {
       "name": "qpdf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T21:10:41Z",
   "closed_by": null,
   "created_at": "2026-12-05T19:21:28Z",
   "draft": false,
   "e_tag": "\"280401f8ae770d3247fb15efb77e5bee0bfb6d46eed0636d192fb9783c82023e\"",
   "head": {
-    "ref": "12.4.3_h8a3b49"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/qpdf-feedstock/pull/56",
   "id": 5666825219,
   "labels": [],
-  "last_fetched": "2026-12-05T19:21:29.112115",
+  "last_fetched": "2026-12-05T21:12:04.719828",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T21:10:40Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-05T19:21:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T21:10:41Z"
 }

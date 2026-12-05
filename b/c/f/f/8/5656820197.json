@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e8a475db77659a60ee3ae79e6afdba0625c28c949a1891b56bc72c5625e708ba\"",
+  "Last-Modified": "Sat, 05 Dec 2026 00:41:44 GMT",
   "base": {
     "repo": {
       "name": "apache-flink-libraries-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T00:41:39Z",
   "closed_by": null,
   "created_at": "2026-12-05T00:39:08Z",
   "draft": false,
   "e_tag": "\"208d3858922a6f2f2721f104661e65149e0f211f9cfe94006cce9bb0d729ed00\"",
   "head": {
-    "ref": "2.3.1_hd6ddae"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-flink-libraries-feedstock/pull/16",
   "id": 5656820197,
   "labels": [],
-  "last_fetched": "2026-12-05T00:39:09.647298",
+  "last_fetched": "2026-12-05T00:43:03.130925",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T00:41:39Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-05T00:39:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T00:41:44Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bfb93a7afff96172c0ff5026522cd969c24efdfe31410409437933fd446553f5\"",
-  "Last-Modified": "Thu, 03 Dec 2026 23:51:52 GMT",
+  "ETag": "\"176f6f1bb9662b50f1f73f86bc7d8ebe6aab980b45ac5d7f924e5cc8661a22f2\"",
+  "Last-Modified": "Sat, 05 Dec 2026 12:18:59 GMT",
   "base": {
     "repo": {
       "name": "mumax3c-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/mumax3c-feedstock/pull/5",
   "id": 5637205893,
-  "labels": [],
-  "last_fetched": "2026-12-04T04:44:04.412570",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4292222692,
+      "name": "automerge",
+      "node_id": "LA_kwDOHmZaWM7_1h7k",
+      "url": "https://api.github.com/repos/conda-forge/mumax3c-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T12:19:56.645700",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-03T23:51:52Z"
+  "updated_at": "2026-12-05T12:18:59Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a8d151f4ed2eeea30e8be5d9bcb5dddf747edd9798a540799710a4b152ae3c4f\"",
-  "Last-Modified": "Sat, 05 Dec 2026 05:18:10 GMT",
+  "ETag": "\"d736dce6453e7777456da6acf878b132a7f82696562c0aa628e3f4ab16706734\"",
+  "Last-Modified": "Sat, 05 Dec 2026 07:56:26 GMT",
   "base": {
     "repo": {
       "name": "pytensor-suite-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/pytensor-suite-feedstock/pull/268",
   "id": 5659154875,
-  "labels": [],
-  "last_fetched": "2026-12-05T07:18:45.390429",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4837761745,
+      "name": "automerge",
+      "node_id": "LA_kwDOIf2fIc8AAAABIFpi0Q",
+      "url": "https://api.github.com/repos/conda-forge/pytensor-suite-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T07:57:48.051703",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 268,
   "state": "open",
-  "updated_at": "2026-12-05T05:18:10Z"
+  "updated_at": "2026-12-05T07:56:26Z"
 }

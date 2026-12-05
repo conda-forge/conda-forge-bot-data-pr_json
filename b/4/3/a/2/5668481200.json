@@ -1,27 +1,29 @@
 {
+  "ETag": "\"16d7670a5b82b38a011f354fa44095a4616a7e5d15e6ba842ad3bcd316bef6af\"",
+  "Last-Modified": "Sat, 05 Dec 2026 22:20:19 GMT",
   "base": {
     "repo": {
       "name": "httpx-aiohttp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T22:20:15Z",
   "closed_by": null,
   "created_at": "2026-12-05T22:17:53Z",
   "draft": false,
   "e_tag": "\"b85a8b53917822bc3dc90e8fcc5b520851564ca1963059fb6640eb9a8f95b412\"",
   "head": {
-    "ref": "0.3.0_h7e5ded"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/httpx-aiohttp-feedstock/pull/8",
   "id": 5668481200,
   "labels": [],
-  "last_fetched": "2026-12-05T22:17:54.260050",
+  "last_fetched": "2026-12-05T22:21:52.593971",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T22:20:15Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-05T22:17:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T22:20:19Z"
 }

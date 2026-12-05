@@ -1,27 +1,41 @@
 {
+  "ETag": "\"6f4bcdf347db2840b848f10002c9c77474ea6beed0b5b21e437d73cc27c31968\"",
+  "Last-Modified": "Sat, 05 Dec 2026 21:14:59 GMT",
   "base": {
     "repo": {
       "name": "ada-py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T21:14:55Z",
   "closed_by": null,
   "created_at": "2026-12-05T20:09:08Z",
   "draft": false,
   "e_tag": "\"b84edea7c89f37466751052aa781d624a5c0e167621b5710b1e568a0562c48b5\"",
   "head": {
-    "ref": "0.195.0_h8f1640"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ada-py-feedstock/pull/452",
   "id": 5667250769,
-  "labels": [],
-  "last_fetched": "2026-12-05T20:09:09.398884",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6681751457,
+      "name": "automerge",
+      "node_id": "LA_kwDOLfSzVM8AAAABjkNvoQ",
+      "url": "https://api.github.com/repos/conda-forge/ada-py-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T21:15:35.197370",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T21:14:55Z",
   "number": 452,
-  "state": "open",
-  "updated_at": "2026-12-05T20:09:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T21:14:59Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"eef7ddbac4400e8b3c3ec84e7958b6fc5fc71d69253837ed27084a48eb6bf341\"",
+  "Last-Modified": "Sat, 05 Dec 2026 07:54:59 GMT",
   "base": {
     "repo": {
       "name": "filament-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T07:54:55Z",
   "closed_by": null,
   "created_at": "2026-12-05T07:04:36Z",
   "draft": false,
   "e_tag": "\"e107f87682d1239b8dd9d9a3b491523b759a7c823bdc8752c18a8362d9d0c79c\"",
   "head": {
-    "ref": "1.81.1_h855e98"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/filament-feedstock/pull/33",
   "id": 5660005669,
   "labels": [],
-  "last_fetched": "2026-12-05T07:04:37.166878",
+  "last_fetched": "2026-12-05T07:56:22.598781",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T07:54:55Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-05T07:04:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T07:54:59Z"
 }

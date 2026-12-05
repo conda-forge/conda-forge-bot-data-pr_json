@@ -1,18 +1,18 @@
 {
-  "ETag": "\"da02fee5ccf2147821e4c7ff98cdb55790846ef367a8dd51c90445e7b1c4906e\"",
-  "Last-Modified": "Sat, 05 Dec 2026 13:07:14 GMT",
+  "ETag": "\"3292ffa39666e152c1c079cb2cac6e4708e4d58b545fee27c6390da3656c15f0\"",
+  "Last-Modified": "Sat, 05 Dec 2026 13:10:48 GMT",
   "base": {
     "repo": {
       "name": "sqlalchemy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T13:10:43Z",
   "closed_by": null,
   "created_at": "2026-12-05T07:17:35Z",
   "draft": false,
   "e_tag": "\"1ed6517d8515385c1875d4bbec9fd53e3fed4c1bfc3ad7defa2a0a8e58351e18\"",
   "head": {
-    "ref": "2.1.10_h8d32ba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlalchemy-feedstock/pull/217",
   "id": 5660117840,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/sqlalchemy-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-05T13:08:21.299063",
+  "last_fetched": "2026-12-05T13:12:15.973649",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T13:10:43Z",
   "number": 217,
-  "state": "open",
-  "updated_at": "2026-12-05T13:07:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T13:10:48Z"
 }

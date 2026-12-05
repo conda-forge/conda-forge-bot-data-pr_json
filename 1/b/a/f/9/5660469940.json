@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fdc5b7529ae2e6f953342d3537babf9934e119f0b0547e752a0716f3a3123b44\"",
-  "Last-Modified": "Sat, 05 Dec 2026 08:00:42 GMT",
+  "ETag": "W/\"ef682fd4142882e8dfa71c8f6717cebce0d841c73458d5078a229d62d3f05af7\"",
+  "Last-Modified": "Sat, 05 Dec 2026 12:45:30 GMT",
   "base": {
     "repo": {
       "name": "flask-security-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/flask-security-feedstock/pull/21",
   "id": 5660469940,
-  "labels": [],
-  "last_fetched": "2026-12-05T11:26:49.952138",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890878804,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc4ODA0",
+      "url": "https://api.github.com/repos/conda-forge/flask-security-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T12:46:47.749350",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 21,
   "state": "open",
-  "updated_at": "2026-12-05T08:00:42Z"
+  "updated_at": "2026-12-05T12:45:30Z"
 }

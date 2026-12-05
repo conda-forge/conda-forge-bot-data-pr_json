@@ -1,18 +1,18 @@
 {
-  "ETag": "\"83a751318f558de8a205ec1d0e2ba2eb7f0c6c2269b3c8b13b28d7980932833c\"",
-  "Last-Modified": "Sat, 05 Dec 2026 15:18:17 GMT",
+  "ETag": "\"48dc8849fdd4a2cf6424b3ea7f1f19bed0aafb9f62b8ac76be4c1f8dcdbfc978\"",
+  "Last-Modified": "Sat, 05 Dec 2026 15:55:02 GMT",
   "base": {
     "repo": {
       "name": "opencv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T15:54:57Z",
   "closed_by": null,
   "created_at": "2026-12-05T14:46:59Z",
   "draft": false,
   "e_tag": "\"ca2268c154ba928c842a46e1583839c08b810e3d798143ca1d48fea53944a8ed\"",
   "head": {
-    "ref": "rebuild-libopenvino202650-0-1_haad0a7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opencv-feedstock/pull/573",
   "id": 5664098397,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/opencv-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-05T15:19:57.331208",
+  "last_fetched": "2026-12-05T15:56:17.517129",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T15:54:57Z",
   "number": 573,
-  "state": "open",
-  "updated_at": "2026-12-05T15:18:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T15:55:02Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"489c2a99c13a8a34178ba5c63376730e1810b360b119dc30426380122d21410d\"",
-  "Last-Modified": "Sat, 05 Dec 2026 21:52:36 GMT",
+  "ETag": "\"ca6169a1ef69fbf8c8f95855b3f6cccc7a73f7f2d31442bcfeb2b244c8c684d1\"",
+  "Last-Modified": "Sat, 05 Dec 2026 21:56:09 GMT",
   "base": {
     "repo": {
       "name": "libplacebo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T21:56:05Z",
   "closed_by": null,
   "created_at": "2026-12-05T21:04:11Z",
   "draft": false,
   "e_tag": "\"1aed1cf55af0f270991dd24782022791b0968b7c2fbb78e010b3e80a787a2e53\"",
   "head": {
-    "ref": "rebuild-shaderc20265-0-1_hffc4d9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libplacebo-feedstock/pull/14",
   "id": 5667756610,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/libplacebo-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-05T21:52:54.781372",
+  "last_fetched": "2026-12-05T21:57:43.116226",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-05T21:56:05Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-05T21:52:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T21:56:09Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"769caf9a693397b3b53eb9b0e25d1f8f77c5217e436ca92c5d32439bcb20342f\"",
-  "Last-Modified": "Fri, 04 Dec 2026 01:42:07 GMT",
+  "ETag": "\"c5c82a90823c5a3bbe39cf57454419e7760f158f9da1b94557898d48ea3b4cd1\"",
+  "Last-Modified": "Sat, 05 Dec 2026 10:39:18 GMT",
   "base": {
     "repo": {
       "name": "micromagnetictests-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/micromagnetictests-feedstock/pull/24",
   "id": 5638401807,
-  "labels": [],
-  "last_fetched": "2026-12-04T04:43:42.841166",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1902715558,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxOTAyNzE1NTU4",
+      "url": "https://api.github.com/repos/conda-forge/micromagnetictests-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T10:40:39.839588",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 24,
   "state": "open",
-  "updated_at": "2026-12-04T01:42:07Z"
+  "updated_at": "2026-12-05T10:39:18Z"
 }

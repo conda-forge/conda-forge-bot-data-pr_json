@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d0cdbd84fc89964b0120ac4729577ad15222a7fb58e5d4faa51c9daab8c39530\"",
+  "Last-Modified": "Sat, 05 Dec 2026 10:28:17 GMT",
   "base": {
     "repo": {
       "name": "a2wsgi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-05T10:28:12Z",
   "closed_by": null,
   "created_at": "2026-12-05T10:26:23Z",
   "draft": false,
   "e_tag": "\"cd05e8b866d21c9f905b7634843539577ca023a35a30af3f9664df229cc8ff6b\"",
   "head": {
-    "ref": "1.10.11_h4c0006"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/a2wsgi-feedstock/pull/5",
   "id": 5661790769,
   "labels": [],
-  "last_fetched": "2026-12-05T10:26:24.585561",
+  "last_fetched": "2026-12-05T10:29:38.441628",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-05T10:28:12Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-05T10:26:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-05T10:28:17Z"
 }

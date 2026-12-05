@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b2883de1551ee98f576802e7582a99441872a26becdea9e653d61a7af3e6fe15\"",
-  "Last-Modified": "Wed, 25 Nov 2026 02:58:32 GMT",
+  "ETag": "\"aa61c751c9ca090f43c6bd872d8ee5f193c37980d2f7bd6b7bb56f7591011fab\"",
+  "Last-Modified": "Sat, 05 Dec 2026 01:37:43 GMT",
   "base": {
     "repo": {
       "name": "google-cloud-cpp-bigquery-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/google-cloud-cpp-bigquery-feedstock/pull/55",
   "id": 5484296157,
-  "labels": [],
-  "last_fetched": "2026-12-02T08:52:16.719431",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6542414810,
+      "name": "automerge",
+      "node_id": "LA_kwDOLQmFP88AAAABhfVT2g",
+      "url": "https://api.github.com/repos/conda-forge/google-cloud-cpp-bigquery-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-05T01:39:27.150608",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 55,
   "state": "open",
-  "updated_at": "2026-11-25T02:58:32Z"
+  "updated_at": "2026-12-05T01:37:43Z"
 }

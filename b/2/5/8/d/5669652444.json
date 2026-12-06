@@ -1,27 +1,29 @@
 {
+  "ETag": "\"83e0ccd4ee65f7856cfb535afb8f35ab07c74ec89597ba7bf8be926a0f0db433\"",
+  "Last-Modified": "Sun, 06 Dec 2026 00:37:57 GMT",
   "base": {
     "repo": {
       "name": "feast-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T00:37:54Z",
   "closed_by": null,
   "created_at": "2026-12-06T00:35:39Z",
   "draft": false,
   "e_tag": "\"ab071ab31522806883a842327885f8897253016c8f2bb3dca74bdb7fea970664\"",
   "head": {
-    "ref": "0.69.0_hbd2440"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/feast-feedstock/pull/45",
   "id": 5669652444,
   "labels": [],
-  "last_fetched": "2026-12-06T00:35:40.424367",
+  "last_fetched": "2026-12-06T00:39:06.948468",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T00:37:54Z",
   "number": 45,
-  "state": "open",
-  "updated_at": "2026-12-06T00:35:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T00:37:57Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"78bb3acfc06b00ebb9a28d9b985bc2e1ab48ab4c2daf0608b6a38f88ce1cc621\"",
-  "Last-Modified": "Sun, 06 Dec 2026 20:43:40 GMT",
+  "ETag": "\"30d7d12fb274aaae3fd08f3c59c0e966b28f186b56cd1875492e4ea7ddd6c92d\"",
+  "Last-Modified": "Sun, 06 Dec 2026 20:43:37 GMT",
   "base": {
     "repo": {
       "name": "pytorchrl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pytorchrl-feedstock/pull/34",
   "id": 5552141974,
-  "labels": [],
-  "last_fetched": "2026-12-06T20:45:12.867313",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T20:43:40.960966",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 34,
   "state": "closed",
-  "updated_at": "2026-12-06T20:43:40Z"
+  "updated_at": "2026-12-06T20:43:37Z"
 }

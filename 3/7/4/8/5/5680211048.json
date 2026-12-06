@@ -1,4 +1,6 @@
 {
+  "ETag": "\"70d48830feb6d6e15738c750437bca00b11913b32dcc8e64c98adb3fdc4a413c\"",
+  "Last-Modified": "Sun, 06 Dec 2026 21:50:40 GMT",
   "base": {
     "repo": {
       "name": "colmap-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/colmap-feedstock/pull/121",
   "id": 5680211048,
-  "labels": [],
-  "last_fetched": "2026-12-06T20:42:51.008602",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3208784075,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMjA4Nzg0MDc1",
+      "url": "https://api.github.com/repos/conda-forge/colmap-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T21:52:29.380242",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 121,
   "state": "open",
-  "updated_at": "2026-12-06T20:42:50Z"
+  "updated_at": "2026-12-06T21:50:40Z"
 }

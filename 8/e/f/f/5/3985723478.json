@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b5de95ad9392bdb8589dba3beb2b59929dae9e9d2ab75ca843c901e6abef751e\"",
-  "Last-Modified": "Sun, 06 Dec 2026 21:57:31 GMT",
+  "ETag": "\"3fc9092506f195e82d3d5d9fca0d4f360b414e5f8f561ee6647f74a19438453c\"",
+  "Last-Modified": "Sun, 06 Dec 2026 21:57:28 GMT",
   "base": {
     "repo": {
       "name": "gradle-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/gradle-feedstock/pull/120",
   "id": 3985723478,
-  "labels": [],
-  "last_fetched": "2026-12-06T21:59:00.932537",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T21:57:31.957577",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 120,
   "state": "closed",
-  "updated_at": "2026-12-06T21:57:31Z"
+  "updated_at": "2026-12-06T21:57:28Z"
 }

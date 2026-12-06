@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fbcf434d73cc05d19bb7f34a4c57fc65374cd73b9f0a941db0d0ef28d6fd25db\"",
+  "Last-Modified": "Sun, 06 Dec 2026 18:22:14 GMT",
   "base": {
     "repo": {
       "name": "cramjam-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T18:22:14Z",
   "closed_by": null,
   "created_at": "2026-12-06T16:44:38Z",
   "draft": false,
   "e_tag": "\"e07906d3502598b24bae9757df4ac9cf21f8b528177873f5559dea0f2b3819ae\"",
   "head": {
-    "ref": "2.15.0_h0469aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cramjam-feedstock/pull/60",
   "id": 5677833303,
   "labels": [],
-  "last_fetched": "2026-12-06T16:44:39.491773",
+  "last_fetched": "2026-12-06T18:23:46.403609",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T18:22:14Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-06T16:44:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T18:22:14Z"
 }

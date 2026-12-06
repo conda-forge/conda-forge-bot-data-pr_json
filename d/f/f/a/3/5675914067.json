@@ -1,29 +1,41 @@
 {
-  "ETag": "\"bad6be52d96e6e5ccff933e99eaeb15d7f53eda459d84631b79cdcb39a887edc\"",
-  "Last-Modified": "Sun, 06 Dec 2026 13:28:11 GMT",
+  "ETag": "\"96b9be6e91d2b2de80bc94930fe83c3fb9623d51fdd8afa7875f8fa3ea80715f\"",
+  "Last-Modified": "Sun, 06 Dec 2026 23:18:37 GMT",
   "base": {
     "repo": {
       "name": "arrow-cpp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T23:18:33Z",
   "closed_by": null,
   "created_at": "2026-12-06T13:26:37Z",
   "draft": false,
   "e_tag": "\"c9da98485fb5f08f6adf2463582913f27cee4800f7a3b70bc51caf221d66e721\"",
   "head": {
-    "ref": "rebuild-simdjson54-0-1_h4aa32f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arrow-cpp-feedstock/pull/2135",
   "id": 5675914067,
-  "labels": [],
-  "last_fetched": "2026-12-06T15:29:06.848032",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890794230,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzk0MjMw",
+      "url": "https://api.github.com/repos/conda-forge/arrow-cpp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T23:19:18.893743",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T23:18:33Z",
   "number": 2135,
-  "state": "open",
-  "updated_at": "2026-12-06T13:28:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T23:18:37Z"
 }

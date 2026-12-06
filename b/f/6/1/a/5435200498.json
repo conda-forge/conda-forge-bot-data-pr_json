@@ -1,6 +1,6 @@
 {
-  "ETag": "\"15bd2ebbe9892adec0b5e162944e6cdc6d38212719ebb0ea4c5a6a626db240af\"",
-  "Last-Modified": "Sun, 06 Dec 2026 19:58:38 GMT",
+  "ETag": "\"05404c32e56d43222b3f5e97b8d17c07ef534625a6985382f58a86b5cf157544\"",
+  "Last-Modified": "Sun, 06 Dec 2026 19:58:35 GMT",
   "base": {
     "repo": {
       "name": "levenshtein-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/levenshtein-feedstock/pull/40",
   "id": 5435200498,
-  "labels": [],
-  "last_fetched": "2026-12-06T20:00:03.170834",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T19:58:39.446245",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-06T19:58:38Z"
+  "updated_at": "2026-12-06T19:58:35Z"
 }

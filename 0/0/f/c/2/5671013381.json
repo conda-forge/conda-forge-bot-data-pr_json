@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dfabd5720e6c4263a664dffac4f4f78a6d589a9adb6ac2eaedf41fa4b8e09d76\"",
+  "Last-Modified": "Sun, 06 Dec 2026 03:40:24 GMT",
   "base": {
     "repo": {
       "name": "hole2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T03:40:24Z",
   "closed_by": null,
   "created_at": "2026-12-06T03:19:39Z",
   "draft": false,
   "e_tag": "\"3ca616e07f22d81397f655181bece45ecda3a16747589b6de489c4fadf4c5517\"",
   "head": {
-    "ref": "bot-pr_arch_arm_osx_h80daf6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hole2-feedstock/pull/6",
   "id": 5671013381,
   "labels": [],
-  "last_fetched": "2026-12-06T03:19:40.558607",
+  "last_fetched": "2026-12-06T03:41:56.363384",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T03:40:24Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-06T03:19:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T03:40:24Z"
 }

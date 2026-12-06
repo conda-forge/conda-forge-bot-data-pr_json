@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a1daf4a26c4c0e6f91ab519d09fd4b9e4cce923825abcad96cb7230a91c92e6b\"",
+  "Last-Modified": "Sun, 06 Dec 2026 19:48:13 GMT",
   "base": {
     "repo": {
       "name": "adaptive-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T19:48:09Z",
   "closed_by": null,
   "created_at": "2026-12-06T19:46:01Z",
   "draft": false,
   "e_tag": "\"fa1d8d17b7a7e16ead46a3df0712b84ef13be2c74a40006f6ffe999bcbd2967c\"",
   "head": {
-    "ref": "1.6.0_h45b564"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/adaptive-feedstock/pull/74",
   "id": 5679642819,
   "labels": [],
-  "last_fetched": "2026-12-06T19:46:01.931984",
+  "last_fetched": "2026-12-06T19:49:20.566614",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T19:48:09Z",
   "number": 74,
-  "state": "open",
-  "updated_at": "2026-12-06T19:46:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T19:48:13Z"
 }

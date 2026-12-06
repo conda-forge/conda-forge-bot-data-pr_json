@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1e972d968fa752284883029acdd24b8623e2bc84a052aaf18722b872d81a0cca\"",
+  "Last-Modified": "Sun, 06 Dec 2026 21:41:52 GMT",
   "base": {
     "repo": {
       "name": "syncpack-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T21:41:48Z",
   "closed_by": null,
   "created_at": "2026-12-06T21:33:27Z",
   "draft": false,
   "e_tag": "\"7d913df65a30568ec3297c4caba2a01fc10a6c47566e714049cf1a7d2eb58b73\"",
   "head": {
-    "ref": "15.5.0_h91090c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/syncpack-feedstock/pull/26",
   "id": 5680691855,
   "labels": [],
-  "last_fetched": "2026-12-06T21:33:27.996927",
+  "last_fetched": "2026-12-06T21:43:18.777756",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T21:41:48Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-06T21:33:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T21:41:52Z"
 }

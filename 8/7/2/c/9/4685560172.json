@@ -1,5 +1,5 @@
 {
-  "ETag": "\"64784da153ae3affb14909758e4c214d42e7abe813106de3c1c8684d55a46a04\"",
+  "ETag": "\"f2bffe996baf87de6bee29f16973b44f0b6ac43df6b177177ff9298d17bdd2fd\"",
   "Last-Modified": "Sun, 06 Dec 2026 23:28:54 GMT",
   "base": {
     "repo": {
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/freecad-feedstock/pull/176",
   "id": 4685560172,
-  "labels": [],
-  "last_fetched": "2026-12-06T23:30:10.236504",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T23:28:54.745409",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",

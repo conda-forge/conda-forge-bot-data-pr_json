@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a7cc31317ef0bc5fd2f80983cc4e950e5cf1b38130fbdc2dcf00195a278a1473\"",
-  "Last-Modified": "Sun, 06 Dec 2026 22:16:58 GMT",
+  "ETag": "\"526df16780a28c381297f08d3614f697e426cbe2d3e95426619e84cc72301cda\"",
+  "Last-Modified": "Sun, 06 Dec 2026 22:16:55 GMT",
   "base": {
     "repo": {
       "name": "pyopengl-accelerate-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pyopengl-accelerate-feedstock/pull/8",
   "id": 5416704263,
-  "labels": [],
-  "last_fetched": "2026-12-06T22:18:00.320001",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T22:16:59.103623",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-06T22:16:58Z"
+  "updated_at": "2026-12-06T22:16:55Z"
 }

@@ -1,28 +1,28 @@
 {
-  "ETag": "\"5f39bbd6e47f8e281d0d82ca612bfa3fa15b22331e4821497f5cfe83a7090b38\"",
-  "Last-Modified": "Sun, 06 Dec 2026 08:31:32 GMT",
+  "ETag": "\"2ec85349f2a83715a7c7e7be9fa46538b71bbab0db7485afd6bd018dc98d8e88\"",
+  "Last-Modified": "Sun, 06 Dec 2026 13:20:27 GMT",
   "base": {
     "repo": {
       "name": "lame-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T13:20:27Z",
   "created_at": "2026-08-25T19:09:57Z",
   "draft": false,
   "e_tag": "\"530e60c5382986ce14af2962f86d5f46925cd94db58161a9e15344bad1b8c7ef\"",
   "head": {
-    "ref": "bot-pr_riscv64_h74e58c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/lame-feedstock/pull/13",
   "id": 4360844303,
   "labels": [],
-  "last_fetched": "2026-12-06T09:42:06.372488",
+  "last_fetched": "2026-12-06T13:21:31.335475",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T13:20:27Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-06T08:31:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T13:20:27Z"
 }

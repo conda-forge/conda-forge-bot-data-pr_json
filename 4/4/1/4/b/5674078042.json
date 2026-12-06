@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1f91b606128e5fd0063c7994de2912d0afd6a42baf712c448701adbc51a739df\"",
-  "Last-Modified": "Sun, 06 Dec 2026 09:46:56 GMT",
+  "ETag": "\"cca08d4599426c806553a50631da36574052771cd1d1aa3c4dff7d8b90623619\"",
+  "Last-Modified": "Sun, 06 Dec 2026 18:36:14 GMT",
   "base": {
     "repo": {
       "name": "semver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T18:36:13Z",
   "closed_by": null,
   "created_at": "2026-12-06T09:45:17Z",
   "draft": false,
   "e_tag": "\"9ab8ab18df4cf864978cf6af53e95ea1b3c5de8a5ca414afd3bf5068b0af4203\"",
   "head": {
-    "ref": "3.2.1_h2d4f35"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/semver-feedstock/pull/33",
   "id": 5674078042,
   "labels": [],
-  "last_fetched": "2026-12-06T12:34:16.628200",
+  "last_fetched": "2026-12-06T18:37:37.538645",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T18:36:13Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-06T09:46:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T18:36:14Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"abf145d717742b41bad4aeb5d9b357ed82df926d0b7594b69b92769b0a3eb0cb\"",
+  "Last-Modified": "Sun, 06 Dec 2026 07:37:57 GMT",
   "base": {
     "repo": {
       "name": "undoc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T07:37:53Z",
   "closed_by": null,
   "created_at": "2026-12-06T07:09:09Z",
   "draft": false,
   "e_tag": "\"424046c6e872012166c6a26e3254a3158531bd2fda7bda8f1debbecc63b777c6\"",
   "head": {
-    "ref": "0.31.0_h8c844c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/undoc-feedstock/pull/50",
   "id": 5672853742,
   "labels": [],
-  "last_fetched": "2026-12-06T07:09:10.355703",
+  "last_fetched": "2026-12-06T07:39:20.483390",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T07:37:52Z",
   "number": 50,
-  "state": "open",
-  "updated_at": "2026-12-06T07:09:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T07:37:57Z"
 }

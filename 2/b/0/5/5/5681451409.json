@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1026b12c74ab9a2e25252fee68acb1551e346e8ecb11770010313d807dc934b9\"",
+  "Last-Modified": "Sun, 06 Dec 2026 22:55:55 GMT",
   "base": {
     "repo": {
       "name": "unidep-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T22:55:52Z",
   "closed_by": null,
   "created_at": "2026-12-06T22:54:09Z",
   "draft": false,
   "e_tag": "\"4a2a4fc9625f3c6d0eff2e1d2cbde8ee8fcb201527457ba902d1a05dbe38ef51\"",
   "head": {
-    "ref": "3.5.0_hbb3338"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/unidep-feedstock/pull/82",
   "id": 5681451409,
   "labels": [],
-  "last_fetched": "2026-12-06T22:54:10.101833",
+  "last_fetched": "2026-12-06T22:57:20.282103",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T22:55:52Z",
   "number": 82,
-  "state": "open",
-  "updated_at": "2026-12-06T22:54:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T22:55:55Z"
 }

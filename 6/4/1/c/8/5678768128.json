@@ -1,27 +1,29 @@
 {
+  "ETag": "\"166bd20231d8df95fef28fd641163a1f16b5014558605bceda628d4fa5a98f58\"",
+  "Last-Modified": "Sun, 06 Dec 2026 18:30:24 GMT",
   "base": {
     "repo": {
       "name": "cargo-llvm-cov-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T18:28:56Z",
   "closed_by": null,
   "created_at": "2026-12-06T18:18:30Z",
   "draft": false,
   "e_tag": "\"b0d41feb869cc7a185094bad53e1f37043dc57b2548cc5eb55f7e75c13183397\"",
   "head": {
-    "ref": "0.9.4_h3f12fa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cargo-llvm-cov-feedstock/pull/30",
   "id": 5678768128,
   "labels": [],
-  "last_fetched": "2026-12-06T18:18:30.893812",
+  "last_fetched": "2026-12-06T18:30:35.700818",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T18:28:56Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-06T18:18:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T18:30:24Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4bae3521155953bbb03fde2d0097c92fa2c86bcf7e1bb648398ff931723a19d2\"",
-  "Last-Modified": "Sun, 06 Dec 2026 18:02:38 GMT",
+  "ETag": "\"7144481b669c38cf207c2be7d816d758650ce819824d41fa229e3ddedb04b39c\"",
+  "Last-Modified": "Sun, 06 Dec 2026 22:50:32 GMT",
   "base": {
     "repo": {
       "name": "torch-harmonics-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T22:50:29Z",
   "closed_by": null,
   "created_at": "2026-12-06T18:00:37Z",
   "draft": false,
   "e_tag": "\"e4838fccedfec3e782023dd343f77c798373515d3abfdfbdb92409f2ac7de003\"",
   "head": {
-    "ref": "rebuild-python315-0-1_h649660"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torch-harmonics-feedstock/pull/41",
   "id": 5678580636,
-  "labels": [],
-  "last_fetched": "2026-12-06T18:30:00.431177",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7493134202,
+      "name": "automerge",
+      "node_id": "LA_kwDOM0p-iM8AAAABvqAneg",
+      "url": "https://api.github.com/repos/conda-forge/torch-harmonics-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T22:51:10.348784",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T22:50:29Z",
   "number": 41,
-  "state": "open",
-  "updated_at": "2026-12-06T18:02:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T22:50:32Z"
 }

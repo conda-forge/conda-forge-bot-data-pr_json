@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a3c25a8bbf9a1b581bec8c4fe131a694a041adf3350b760d6cdeaab3a357ed99\"",
-  "Last-Modified": "Fri, 04 Dec 2026 08:33:17 GMT",
+  "ETag": "\"94c4fb4734c4c9509038f1f5932776f78dd83f9c601e11f22dd056f97e92be32\"",
+  "Last-Modified": "Sun, 06 Dec 2026 11:24:24 GMT",
   "base": {
     "repo": {
       "name": "ubermag-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/ubermag-feedstock/pull/27",
   "id": 5643106327,
-  "labels": [],
-  "last_fetched": "2026-12-04T09:21:09.677066",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891421770,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDIxNzcw",
+      "url": "https://api.github.com/repos/conda-forge/ubermag-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T11:26:02.013857",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 27,
   "state": "open",
-  "updated_at": "2026-12-04T08:33:17Z"
+  "updated_at": "2026-12-06T11:24:24Z"
 }

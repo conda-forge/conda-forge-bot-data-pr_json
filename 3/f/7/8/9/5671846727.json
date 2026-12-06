@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2314898d85fafe7ae1dce832698361ee9be7a17bcded9b0dc2f4c9e8b21233a4\"",
+  "Last-Modified": "Sun, 06 Dec 2026 04:58:14 GMT",
   "base": {
     "repo": {
       "name": "phonopy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T04:58:09Z",
   "closed_by": null,
   "created_at": "2026-12-06T04:54:16Z",
   "draft": false,
   "e_tag": "\"c7e962c022baff85514e6f4e3e831fcabac1fcad5cffdc6e868266da1407026d\"",
   "head": {
-    "ref": "4.14.0_hda7655"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/phonopy-feedstock/pull/275",
   "id": 5671846727,
   "labels": [],
-  "last_fetched": "2026-12-06T04:54:17.308900",
+  "last_fetched": "2026-12-06T04:59:44.878218",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T04:58:09Z",
   "number": 275,
-  "state": "open",
-  "updated_at": "2026-12-06T04:54:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T04:58:14Z"
 }

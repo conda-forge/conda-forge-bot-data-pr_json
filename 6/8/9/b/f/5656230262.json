@@ -1,29 +1,41 @@
 {
-  "ETag": "\"a3c35ca6a9e64f7d5651cc4b25794062cb4670f6b4d1e1b2ab9c3a9da43ec49b\"",
-  "Last-Modified": "Fri, 04 Dec 2026 23:47:07 GMT",
+  "ETag": "\"80cdd1e57c334980685ffb044fec81afec754d812f2c096093c87fbcbe282ed5\"",
+  "Last-Modified": "Sun, 06 Dec 2026 23:51:21 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-threading-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T23:51:19Z",
   "closed_by": null,
   "created_at": "2026-12-04T23:44:19Z",
   "draft": false,
   "e_tag": "\"8a34641810f8663199e6e8c2a513392d19129f476814b356c5e0eb1bb4e1afcf\"",
   "head": {
-    "ref": "0.67b1_h134e83"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-threading-feedstock/pull/33",
   "id": 5656230262,
-  "labels": [],
-  "last_fetched": "2026-12-05T00:55:28.386280",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8313653274,
+      "name": "automerge",
+      "node_id": "LA_kwDOOKpwbc8AAAAB74hIGg",
+      "url": "https://api.github.com/repos/conda-forge/opentelemetry-instrumentation-threading-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T23:52:10.548121",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T23:51:19Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-04T23:47:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T23:51:21Z"
 }

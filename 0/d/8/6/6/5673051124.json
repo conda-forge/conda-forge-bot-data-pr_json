@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d2ee6935c532cc53dd5d33b9be377014c9f38cb4a3a979d6834cde78bc6ce041\"",
+  "Last-Modified": "Sun, 06 Dec 2026 07:40:50 GMT",
   "base": {
     "repo": {
       "name": "checkmate-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T07:40:46Z",
   "closed_by": null,
   "created_at": "2026-12-06T07:35:29Z",
   "draft": false,
   "e_tag": "\"68538bfdc9f2e6bdcb13eaf61437897857e4fd6c2af51754f8147cee762191e4\"",
   "head": {
-    "ref": "1.10.0_h363f48"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/checkmate-feedstock/pull/27",
   "id": 5673051124,
   "labels": [],
-  "last_fetched": "2026-12-06T07:35:30.200898",
+  "last_fetched": "2026-12-06T07:42:22.813683",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T07:40:46Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-06T07:35:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T07:40:50Z"
 }

@@ -1,27 +1,41 @@
 {
+  "ETag": "\"e9839ce2f2f31a481905b2519020d259586b4fed3e38e6367f22017834293232\"",
+  "Last-Modified": "Sun, 06 Dec 2026 07:03:32 GMT",
   "base": {
     "repo": {
       "name": "solvax-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T07:03:27Z",
   "closed_by": null,
   "created_at": "2026-12-06T04:48:48Z",
   "draft": false,
   "e_tag": "\"261b29db52d97806211f0ab6c1cf79e3cb88aeea134eb2b899dac5c5f5063952\"",
   "head": {
-    "ref": "0.39.0_hfd1026"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/solvax-feedstock/pull/44",
   "id": 5671794467,
-  "labels": [],
-  "last_fetched": "2026-12-06T04:48:49.280148",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11571427283,
+      "name": "automerge",
+      "node_id": "LA_kwDOTdfh588AAAACsbX30w",
+      "url": "https://api.github.com/repos/conda-forge/solvax-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T07:04:12.912012",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T07:03:27Z",
   "number": 44,
-  "state": "open",
-  "updated_at": "2026-12-06T04:48:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T07:03:32Z"
 }

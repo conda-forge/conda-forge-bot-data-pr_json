@@ -1,27 +1,29 @@
 {
+  "ETag": "\"45dc124a68219d13056f2861dfbe42ce39591c9ad5ea609df976cbc51bbc6a6c\"",
+  "Last-Modified": "Sun, 06 Dec 2026 21:46:45 GMT",
   "base": {
     "repo": {
       "name": "lib4sbom-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T21:46:41Z",
   "closed_by": null,
   "created_at": "2026-12-06T21:44:36Z",
   "draft": false,
   "e_tag": "\"226de0ceb83312767b87fda1056bbe136ad641deefaa953632012811086ac7e3\"",
   "head": {
-    "ref": "0.11.2_hcfe6a9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/lib4sbom-feedstock/pull/17",
   "id": 5680801348,
   "labels": [],
-  "last_fetched": "2026-12-06T21:44:37.159864",
+  "last_fetched": "2026-12-06T21:48:09.909373",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-06T21:46:41Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-06T21:44:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T21:46:45Z"
 }

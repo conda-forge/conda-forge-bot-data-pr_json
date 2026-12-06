@@ -1,17 +1,17 @@
 {
-  "ETag": "\"06cf1877f910f3ec80579d070353d76f0edfe493dcfd455d75cf6453e9396617\"",
-  "Last-Modified": "Sun, 06 Dec 2026 08:11:00 GMT",
+  "ETag": "\"a1c4f567e75b9bb04746c61efd4a4b43b85cf368461d0bef6ebe572957f92e7c\"",
+  "Last-Modified": "Sun, 06 Dec 2026 08:13:42 GMT",
   "base": {
     "repo": {
       "name": "libogg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T08:13:41Z",
   "created_at": "2026-08-20T17:51:13Z",
   "draft": false,
   "e_tag": "\"3009d9f4199c924b87218669aabd66e2bd8c9601ad81bf9c32bb3887014719e1\"",
   "head": {
-    "ref": "bot-pr_riscv64_hea9e1b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libogg-feedstock/pull/18",
   "id": 4325300346,
@@ -28,13 +28,13 @@
       "url": "https://api.github.com/repos/conda-forge/libogg-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-06T08:12:31.538685",
+  "last_fetched": "2026-12-06T08:15:12.782615",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T08:13:41Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-06T08:11:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T08:13:46Z"
 }

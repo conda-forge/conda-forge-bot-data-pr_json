@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ec5d69c013d82d94272fd2dedde230724ee1a13b89e9ff8e7ae73b45f6bed5f9\"",
-  "Last-Modified": "Sun, 06 Dec 2026 22:58:20 GMT",
+  "ETag": "\"25cbb694777ccef84ff21b05f30352c5f1b67168184497b968fe6a29e9cdfafc\"",
+  "Last-Modified": "Sun, 06 Dec 2026 22:58:18 GMT",
   "base": {
     "repo": {
       "name": "glog-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/glog-feedstock/pull/30",
   "id": 5294154154,
-  "labels": [],
-  "last_fetched": "2026-12-06T22:59:48.387160",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T22:58:20.826731",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 30,
   "state": "closed",
-  "updated_at": "2026-12-06T22:58:20Z"
+  "updated_at": "2026-12-06T22:58:18Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9903bddcf5cdbbca9ae3b832446bd866033736ffd66f41859c209b11556530fa\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"9a11150f0fc04d54330be0a68658468d8a9a29912e99e6bd17f19690c399a8e2\"",
+  "Last-Modified": "Sun, 06 Dec 2026 21:42:38 GMT",
   "base": {
     "repo": {
       "name": "capytaine-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-06T21:42:38Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-26T18:28:23Z",
   "draft": false,
   "e_tag": "\"5a5b44ae60b7541caffa0d366b9901dfc2e1b5d55ed7037b16dddada1ecf82d3\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/capytaine-feedstock/pull/57",
   "id": 5022628660,
-  "labels": [],
-  "last_fetched": "2026-11-29T21:00:09.431031",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-06T21:42:42.067549",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 57,
-  "state": "open",
-  "updated_at": "2026-10-27T13:04:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T21:42:38Z"
 }

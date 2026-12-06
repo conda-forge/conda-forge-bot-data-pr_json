@@ -1,29 +1,41 @@
 {
-  "ETag": "\"51cfd91c0275be2885e6bd34ad730c55e240fd129b3b81119fa996613b21b185\"",
-  "Last-Modified": "Sat, 05 Dec 2026 22:21:11 GMT",
+  "ETag": "\"648fd8f2943af08051ebab6d38e150619311d9d047ad196fd40abdf2f3244fcf\"",
+  "Last-Modified": "Sun, 06 Dec 2026 07:06:45 GMT",
   "base": {
     "repo": {
       "name": "neo-jax-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T07:06:40Z",
   "closed_by": null,
   "created_at": "2026-12-05T22:21:10Z",
   "draft": false,
   "e_tag": "\"505987b23d5f442db6af91ae8a6e7ea179124d411c088fe5d67907fc66f464c9\"",
   "head": {
-    "ref": "1.3.1_hcfdd8f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/neo-jax-feedstock/pull/11",
   "id": 5668514954,
-  "labels": [],
-  "last_fetched": "2026-12-05T22:42:52.365026",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10950899516,
+      "name": "automerge",
+      "node_id": "LA_kwDOSdUinc8AAAACjLl3PA",
+      "url": "https://api.github.com/repos/conda-forge/neo-jax-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-06T07:07:32.194942",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T07:06:40Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-05T22:22:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T07:06:45Z"
 }

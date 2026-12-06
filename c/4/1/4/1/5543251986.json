@@ -1,29 +1,29 @@
 {
-  "ETag": "\"e345bf605a69c9ff6c76f8ffbd135c45d9fb35e0a290c53e50e19492802fd60c\"",
-  "Last-Modified": "Sun, 06 Dec 2026 07:23:33 GMT",
+  "ETag": "\"14864009c10983af97b18284c6c2f31d13f49712edc59f1ec3d8160d95f08269\"",
+  "Last-Modified": "Sun, 06 Dec 2026 19:37:10 GMT",
   "base": {
     "repo": {
       "name": "ppl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-06T19:37:10Z",
   "closed_by": null,
   "created_at": "2026-11-28T18:21:01Z",
   "draft": false,
   "e_tag": "\"10c2d7e10a18d4489e5546eac4b3c4ae7e78f03acdd0e2e242649012de218d0e\"",
   "head": {
-    "ref": "2.0_hc33749"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ppl-feedstock/pull/13",
   "id": 5543251986,
   "labels": [],
-  "last_fetched": "2026-12-06T07:57:13.425994",
+  "last_fetched": "2026-12-06T19:38:22.232691",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-06T19:37:10Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-06T07:23:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-06T19:37:10Z"
 }

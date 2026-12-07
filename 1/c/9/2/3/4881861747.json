@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8440c09266b34fa2a529d40c2a42bdaafc4a5bdfd420d290796d5e82bc3e307a\"",
-  "Last-Modified": "Mon, 07 Dec 2026 03:23:07 GMT",
+  "ETag": "\"5735a5816be90e36600869e5b10cac50d8c123ea74370765e73742f3154ba070\"",
+  "Last-Modified": "Mon, 07 Dec 2026 03:23:05 GMT",
   "base": {
     "repo": {
       "name": "pysteps-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pysteps-feedstock/pull/62",
   "id": 4881861747,
-  "labels": [],
-  "last_fetched": "2026-12-07T03:24:34.853188",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T03:23:07.646513",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 62,
   "state": "closed",
-  "updated_at": "2026-12-07T03:23:07Z"
+  "updated_at": "2026-12-07T03:23:05Z"
 }

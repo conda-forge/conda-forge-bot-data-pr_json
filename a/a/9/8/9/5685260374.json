@@ -1,6 +1,6 @@
 {
-  "ETag": "\"13b83d875f5b7c07ee0e35c3704921a048c1b497fc49c60158708ffbdba50759\"",
-  "Last-Modified": "Mon, 07 Dec 2026 05:20:31 GMT",
+  "ETag": "\"bb5d6e463a8d9bb39fc43d7b48aed0c541bf85a85f7b893490976e6cc04fd539\"",
+  "Last-Modified": "Mon, 07 Dec 2026 14:13:25 GMT",
   "base": {
     "repo": {
       "name": "pytest-github-actions-annotate-failures-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pytest-github-actions-annotate-failures-feedstock/pull/17",
   "id": 5685260374,
-  "labels": [],
-  "last_fetched": "2026-12-07T09:22:46.673611",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2338846528,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMzM4ODQ2NTI4",
+      "url": "https://api.github.com/repos/conda-forge/pytest-github-actions-annotate-failures-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T14:14:55.339172",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 17,
   "state": "open",
-  "updated_at": "2026-12-07T05:20:31Z"
+  "updated_at": "2026-12-07T14:13:25Z"
 }

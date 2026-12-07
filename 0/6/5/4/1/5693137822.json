@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3478bd7606ba58ed0146405e0a18d3696f63de7825227f69d425ee0900e5d39c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 14:16:04 GMT",
   "base": {
     "repo": {
       "name": "freerdp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T14:16:00Z",
   "closed_by": null,
   "created_at": "2026-12-07T14:12:18Z",
   "draft": false,
   "e_tag": "\"2157d8c8634a6d1080c795de077847532198b7454e4c0a12ec102131bcaf0d57\"",
   "head": {
-    "ref": "3.34.2_hfb2bdd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/freerdp-feedstock/pull/16",
   "id": 5693137822,
   "labels": [],
-  "last_fetched": "2026-12-07T14:12:19.732672",
+  "last_fetched": "2026-12-07T14:17:12.722168",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T14:16:00Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-07T14:12:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T14:16:04Z"
 }

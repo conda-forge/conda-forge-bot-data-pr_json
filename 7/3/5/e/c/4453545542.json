@@ -1,12 +1,13 @@
 {
-  "ETag": "\"8a453d057ebbcc24c32af70b0b6e45ff842ddc9bbb91f742b15f085d2cdd9327\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"fba4965f2280ddf9dfeeccdd7adbbbac6841260dffe98985c4c90ce166b34a00\"",
+  "Last-Modified": "Mon, 07 Dec 2026 06:00:25 GMT",
   "base": {
     "repo": {
       "name": "autodiff-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T06:00:22Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-05T23:33:15Z",
   "draft": false,
   "e_tag": "\"683e1578dd4e6ce3ada57ae3bb411e98e75da590c8ba31fe58b75a43f63bc26f\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/autodiff-feedstock/pull/68",
   "id": 4453545542,
   "labels": [],
-  "last_fetched": "2026-11-30T05:01:44.191458",
+  "last_fetched": "2026-12-07T06:01:47.142355",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-09-05T23:34:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T06:00:25Z"
 }

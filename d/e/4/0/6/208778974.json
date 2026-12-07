@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7026700c9be43e74def506e74fc7d194f26e250e459756c7e3bf16014c6bbabc\"",
-  "Last-Modified": "Mon, 07 Dec 2026 03:50:14 GMT",
+  "ETag": "\"489e8b0a40f5ff34ee4888c4153e06dfbf9528c8b9e66d26d2cda8b9172ddfef\"",
+  "Last-Modified": "Mon, 07 Dec 2026 03:50:11 GMT",
   "base": {
     "repo": {
       "name": "electron-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/electron-feedstock/pull/17",
   "id": 208778974,
-  "labels": [],
-  "last_fetched": "2026-12-07T03:51:32.540134",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T03:50:14.679015",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 17,
   "state": "closed",
-  "updated_at": "2026-12-07T03:50:14Z"
+  "updated_at": "2026-12-07T03:50:11Z"
 }

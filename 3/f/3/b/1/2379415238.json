@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3b9b3a3e7723bbf9a49b0c313090b6d24a82b6c58419d76e03ead7ddb6bbd0a8\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:18:27 GMT",
+  "ETag": "\"f5c005edc6025d02ac34bcb676b112309939e08c48d2a06255edef2321f382ff\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:18:25 GMT",
   "base": {
     "repo": {
       "name": "ringtail-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ringtail-feedstock/pull/4",
   "id": 2379415238,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:19:45.873960",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T11:18:28.220686",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-07T11:18:27Z"
+  "updated_at": "2026-12-07T11:18:25Z"
 }

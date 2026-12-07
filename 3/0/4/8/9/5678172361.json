@@ -1,29 +1,41 @@
 {
-  "ETag": "\"31fda4dd3c6e6f4dc682c06ef918cb727670d509c55c27baead5ab3afbde1196\"",
-  "Last-Modified": "Sun, 06 Dec 2026 17:20:03 GMT",
+  "ETag": "\"eff0f1a7e55baf0c4ab979d9387d482f59d112a63e04def735b3ec23fdae7d94\"",
+  "Last-Modified": "Mon, 07 Dec 2026 16:10:29 GMT",
   "base": {
     "repo": {
       "name": "kaolin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T16:10:27Z",
   "closed_by": null,
   "created_at": "2026-12-06T17:18:28Z",
   "draft": false,
   "e_tag": "\"0c7350c792f3ea7e05bb9e3f8ac7ec60d7b3477aa670664c7847c01132c8e324\"",
   "head": {
-    "ref": "rebuild-pytorch215-0-1_h9430c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kaolin-feedstock/pull/57",
   "id": 5678172361,
-  "labels": [],
-  "last_fetched": "2026-12-06T18:17:28.044700",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3380145574,
+      "name": "automerge",
+      "node_id": "LA_kwDOGGaR0M7JeO2m",
+      "url": "https://api.github.com/repos/conda-forge/kaolin-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T16:11:15.326073",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T16:10:27Z",
   "number": 57,
-  "state": "open",
-  "updated_at": "2026-12-06T17:20:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T16:10:29Z"
 }

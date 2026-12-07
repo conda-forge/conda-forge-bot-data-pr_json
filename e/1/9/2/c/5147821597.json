@@ -1,6 +1,6 @@
 {
-  "ETag": "\"821ae95d696c1e1a91bc1dd074dd219182e1a3ce70e65d87271218ae4f2ca5ae\"",
-  "Last-Modified": "Mon, 07 Dec 2026 06:59:02 GMT",
+  "ETag": "\"da89b3b3af11dfcd781827dfcd6d9cd0cf5dc7de84f0eb536b0f2ec4c2405cc0\"",
+  "Last-Modified": "Mon, 07 Dec 2026 06:58:59 GMT",
   "base": {
     "repo": {
       "name": "xpustat-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/xpustat-feedstock/pull/8",
   "id": 5147821597,
-  "labels": [],
-  "last_fetched": "2026-12-07T07:00:25.344458",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T06:59:03.298537",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-07T06:59:02Z"
+  "updated_at": "2026-12-07T06:58:59Z"
 }

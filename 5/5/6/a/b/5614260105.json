@@ -1,29 +1,29 @@
 {
-  "ETag": "\"21ba340091566e06fd4461a8a87d69a60f1159dcf2f04acc8a254b953fb9b828\"",
-  "Last-Modified": "Wed, 02 Dec 2026 20:55:20 GMT",
+  "ETag": "\"339d4ed442d41fa19de5190b644c6149ed9b9539d330f09cb08503d9e3755c8d\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:08:41 GMT",
   "base": {
     "repo": {
       "name": "steampipe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T11:08:38Z",
   "closed_by": null,
   "created_at": "2026-12-02T20:35:58Z",
   "draft": false,
   "e_tag": "\"452c3b2550333b4c257b3e3eb56c42d87a1aab2eccd0ae6904d15b88fc107a61\"",
   "head": {
-    "ref": "2.5.5_heeca50"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/steampipe-feedstock/pull/88",
   "id": 5614260105,
   "labels": [],
-  "last_fetched": "2026-12-02T21:36:17.670235",
+  "last_fetched": "2026-12-07T11:10:05.051399",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T11:08:38Z",
   "number": 88,
-  "state": "open",
-  "updated_at": "2026-12-02T20:55:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T11:08:41Z"
 }

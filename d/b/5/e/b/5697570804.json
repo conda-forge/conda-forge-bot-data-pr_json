@@ -1,27 +1,29 @@
 {
+  "ETag": "\"12e77b8c8340ab273a736d78081d5334d8741e6a4e6ed8c296e159a8106afe7b\"",
+  "Last-Modified": "Mon, 07 Dec 2026 18:23:34 GMT",
   "base": {
     "repo": {
       "name": "markuplint-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T18:23:30Z",
   "closed_by": null,
   "created_at": "2026-12-07T18:21:08Z",
   "draft": false,
   "e_tag": "\"1e425971397c7f26219b4172fcd8f6e219483f2090eff2827510b01840fb4bc1\"",
   "head": {
-    "ref": "5.9.0_h8dd968"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/markuplint-feedstock/pull/27",
   "id": 5697570804,
   "labels": [],
-  "last_fetched": "2026-12-07T18:21:09.632526",
+  "last_fetched": "2026-12-07T18:24:57.698668",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T18:23:30Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-07T18:21:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T18:23:34Z"
 }

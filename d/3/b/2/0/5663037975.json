@@ -1,13 +1,13 @@
 {
-  "ETag": "\"6d1c63d71083b5b10fd8dd539ae155cf9ff49f55f4d6d7df9bfd551559ca7207\"",
-  "Last-Modified": "Sat, 05 Dec 2026 12:52:55 GMT",
+  "ETag": "\"1e028256b39b3a77440f410830380d2ea74569ef285f6cea65a2375e25c1a65c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 22:42:04 GMT",
   "base": {
     "repo": {
       "name": "dwave-inspector-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-07T22:42:04Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-05T12:51:29Z",
   "draft": false,
   "e_tag": "\"7654c27f7fe8f60d8b2fe417b98b925cd44bc15643924aa4b5a895c4e154badd\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/dwave-inspector-feedstock/pull/21",
   "id": 5663037975,
-  "labels": [],
-  "last_fetched": "2026-12-05T16:18:46.779513",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3999088979,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOHHjXus7uXUFT",
+      "url": "https://api.github.com/repos/conda-forge/dwave-inspector-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T22:42:07.857089",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-05T12:52:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T22:42:04Z"
 }

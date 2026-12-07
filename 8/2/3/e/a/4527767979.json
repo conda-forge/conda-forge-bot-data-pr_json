@@ -1,6 +1,6 @@
 {
-  "ETag": "\"81a9905e1a4d9649e754273e5c4a07af1bcf8b0fad34edd54a746998fac84137\"",
-  "Last-Modified": "Mon, 07 Dec 2026 13:30:43 GMT",
+  "ETag": "\"df1cd1cd2afc2944f8e2e467545c8c1a7cd10fa106c99d23412fc3fd8f83ca8c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 13:30:41 GMT",
   "base": {
     "repo": {
       "name": "livekit-local-inference-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/livekit-local-inference-feedstock/pull/3",
   "id": 4527767979,
-  "labels": [],
-  "last_fetched": "2026-12-07T13:31:50.119546",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T13:30:44.230833",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-12-07T13:30:43Z"
+  "updated_at": "2026-12-07T13:30:41Z"
 }

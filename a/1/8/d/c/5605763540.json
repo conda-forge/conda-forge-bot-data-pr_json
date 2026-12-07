@@ -1,6 +1,6 @@
 {
-  "ETag": "\"846b8ad2eaa30c5da91338e282a282bc1ffa037faf42f02ec83f499dae21bb8a\"",
-  "Last-Modified": "Wed, 02 Dec 2026 11:49:59 GMT",
+  "ETag": "\"20510c28f8fd389fd43fb2992542a027bda0dc0126706098514d580c01b9030a\"",
+  "Last-Modified": "Mon, 07 Dec 2026 00:23:28 GMT",
   "base": {
     "repo": {
       "name": "flang-activation-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/flang-activation-feedstock/pull/68",
   "id": 5605763540,
-  "labels": [],
-  "last_fetched": "2026-12-02T13:25:12.332006",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7445751615,
+      "name": "automerge",
+      "node_id": "LA_kwDOMvq80M8AAAABu80nPw",
+      "url": "https://api.github.com/repos/conda-forge/flang-activation-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T00:24:59.992207",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 68,
   "state": "open",
-  "updated_at": "2026-12-02T11:49:59Z"
+  "updated_at": "2026-12-07T00:23:28Z"
 }

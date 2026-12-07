@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d80e6b99d1e69ccbbd93dfb81f918c5f591a7e3d87019efdf51c3aea3a4d5735\"",
+  "Last-Modified": "Mon, 07 Dec 2026 08:14:52 GMT",
   "base": {
     "repo": {
       "name": "pipefunc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T08:14:47Z",
   "closed_by": null,
   "created_at": "2026-12-07T08:12:23Z",
   "draft": false,
   "e_tag": "\"f220130fe5ff8203c9235b803d14e0e7661e2ace818a95c02d34bdebfaeaafc0\"",
   "head": {
-    "ref": "0.94.0_hfde8bd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pipefunc-feedstock/pull/173",
   "id": 5687437043,
   "labels": [],
-  "last_fetched": "2026-12-07T08:12:23.933936",
+  "last_fetched": "2026-12-07T08:16:25.190995",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T08:14:47Z",
   "number": 173,
-  "state": "open",
-  "updated_at": "2026-12-07T08:12:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T08:14:52Z"
 }

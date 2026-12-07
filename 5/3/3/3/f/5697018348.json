@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c5e47540cb84b560713b419154eade43b8223f53e832788a63b988329380a616\"",
+  "Last-Modified": "Mon, 07 Dec 2026 17:54:53 GMT",
   "base": {
     "repo": {
       "name": "tox-gh-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T17:54:53Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:47:51Z",
   "draft": false,
   "e_tag": "\"64e9d6c856470b2602150aecba5a9c52a041c4d9f636888a095ac8fa1865c99b\"",
   "head": {
-    "ref": "1.9.5_hc9f174"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tox-gh-feedstock/pull/15",
   "id": 5697018348,
   "labels": [],
-  "last_fetched": "2026-12-07T17:47:52.845188",
+  "last_fetched": "2026-12-07T17:56:28.804527",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T17:54:53Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-07T17:47:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T17:54:53Z"
 }

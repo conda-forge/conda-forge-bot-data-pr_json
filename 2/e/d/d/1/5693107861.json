@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1afdb150f05b96cee3e54428a2dd3951219776cbaedb595ac9adf9f7b7ebf179\"",
-  "Last-Modified": "Mon, 07 Dec 2026 14:12:20 GMT",
+  "ETag": "\"0711ef9cca031c46208ec1b98456bce2d0771bf697c7c4e2d15c78f0d65cc425\"",
+  "Last-Modified": "Mon, 07 Dec 2026 14:49:52 GMT",
   "base": {
     "repo": {
       "name": "mammos-spindynamics-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/mammos-spindynamics-feedstock/pull/7",
   "id": 5693107861,
-  "labels": [],
-  "last_fetched": "2026-12-07T14:31:25.056922",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9762631039,
+      "name": "automerge",
+      "node_id": "LA_kwDOQhyGGc8AAAACReXtfw",
+      "url": "https://api.github.com/repos/conda-forge/mammos-spindynamics-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T14:51:08.315817",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-07T14:12:20Z"
+  "updated_at": "2026-12-07T14:49:52Z"
 }

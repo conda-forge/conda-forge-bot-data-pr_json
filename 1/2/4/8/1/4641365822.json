@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c69d0fcd39f93e52cd41a6787670440a59e92c7f2e0d62f90035c15edf7e5613\"",
-  "Last-Modified": "Mon, 07 Dec 2026 06:59:49 GMT",
+  "ETag": "\"88d91c950e5308185893996b126e45e2fbe3504d44ea0bca07d04a807e4c6a0c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 06:59:46 GMT",
   "base": {
     "repo": {
       "name": "langgraph-runtime-inmem-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/langgraph-runtime-inmem-feedstock/pull/5",
   "id": 4641365822,
-  "labels": [],
-  "last_fetched": "2026-12-07T07:01:24.106743",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T06:59:49.446199",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-07T06:59:49Z"
+  "updated_at": "2026-12-07T06:59:46Z"
 }

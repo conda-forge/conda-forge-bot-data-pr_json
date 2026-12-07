@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c8445536cf0c95c293640433369f2e128ded8743b62647383ebb80c747d9420a\"",
-  "Last-Modified": "Mon, 07 Dec 2026 08:25:02 GMT",
+  "ETag": "\"50812e2c81787d721e407485d6709840b01fbec2de3f49356a451c1b34591a9b\"",
+  "Last-Modified": "Mon, 07 Dec 2026 08:24:59 GMT",
   "base": {
     "repo": {
       "name": "geomet-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/geomet-feedstock/pull/4",
   "id": 2243703818,
-  "labels": [],
-  "last_fetched": "2026-12-07T08:26:09.834290",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T08:25:02.708858",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-07T08:25:02Z"
+  "updated_at": "2026-12-07T08:24:59Z"
 }

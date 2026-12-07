@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1d7b1abbdd9206bc2b8fdb3f2fc7ff4b03b28d06fc77c42fcdbce0e5029052b4\"",
-  "Last-Modified": "Mon, 07 Dec 2026 01:44:45 GMT",
+  "ETag": "\"e5c55855741eb3ddeeba0ab0a7ee00a7f7454b68795dd56c7c0c2d3761d8818c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 01:44:42 GMT",
   "base": {
     "repo": {
       "name": "stare-atlas-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/stare-atlas-feedstock/pull/33",
   "id": 5335993578,
-  "labels": [],
-  "last_fetched": "2026-12-07T01:45:54.229997",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T01:44:45.103990",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 33,
   "state": "closed",
-  "updated_at": "2026-12-07T01:44:45Z"
+  "updated_at": "2026-12-07T01:44:42Z"
 }

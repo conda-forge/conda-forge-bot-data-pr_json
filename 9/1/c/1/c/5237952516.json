@@ -1,6 +1,6 @@
 {
-  "ETag": "\"06cee031891c2e50e56f7976944a5527c353dc5c9468e2ddb54f6bec4d48e655\"",
-  "Last-Modified": "Mon, 07 Dec 2026 05:33:17 GMT",
+  "ETag": "\"2f7479d41c9cc0c557631a4cd07a1a7e8786f8cf55cfe856d52a86933dfd1244\"",
+  "Last-Modified": "Mon, 07 Dec 2026 05:33:15 GMT",
   "base": {
     "repo": {
       "name": "ryaml-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ryaml-feedstock/pull/4",
   "id": 5237952516,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:34:23.230053",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T05:33:17.561967",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-07T05:33:17Z"
+  "updated_at": "2026-12-07T05:33:15Z"
 }

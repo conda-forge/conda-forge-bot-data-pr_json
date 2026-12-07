@@ -1,12 +1,13 @@
 {
-  "ETag": "\"cf066473a8e6759f72b067aabc39d811174c4a0a2bfef7088109a00a20b486b3\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"256b2a9296786ef167f3a677cb855fed92df34c5f88ce8fb9fecb8c80b13b351\"",
+  "Last-Modified": "Mon, 07 Dec 2026 07:06:50 GMT",
   "base": {
     "repo": {
       "name": "multipers-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T07:06:50Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-04T05:39:04Z",
   "draft": false,
   "e_tag": "\"8cb61d723e5f3da987b93eddc5cc71bab3594124243ecee136340d6ca9fcc7d3\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/multipers-feedstock/pull/28",
   "id": 4732168643,
-  "labels": [],
-  "last_fetched": "2026-12-07T00:40:46.867826",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 8141147077,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDON4l8wc8AAAAB5UALxQ",
+      "url": "https://api.github.com/repos/conda-forge/multipers-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T07:06:53.052670",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-10-04T05:41:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T07:06:50Z"
 }

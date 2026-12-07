@@ -1,6 +1,6 @@
 {
-  "ETag": "\"55a7fce2f63eb84818ef7e5da17a167f96d19a80b9720c5c71e8b65f4ef14541\"",
-  "Last-Modified": "Mon, 07 Dec 2026 06:58:22 GMT",
+  "ETag": "\"692b478fb774659c2380d38d2c2ea354461a10fa1a4e2a036873df281df391c2\"",
+  "Last-Modified": "Mon, 07 Dec 2026 06:58:19 GMT",
   "base": {
     "repo": {
       "name": "pymeep-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pymeep-feedstock/pull/115",
   "id": 5235380323,
-  "labels": [],
-  "last_fetched": "2026-12-07T06:59:39.951699",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T06:58:22.485263",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 115,
   "state": "closed",
-  "updated_at": "2026-12-07T06:58:22Z"
+  "updated_at": "2026-12-07T06:58:19Z"
 }

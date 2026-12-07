@@ -1,6 +1,6 @@
 {
-  "ETag": "\"35ab8cccd131315095fd04fd9f0451b0c1e85a7c9ed1dece42d7c9fcf1df8ee5\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:01:25 GMT",
+  "ETag": "\"de76ee40efa052255ae6548d37a09ddf00c4b8bfdb8a522f2ee07e75d595e005\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:01:22 GMT",
   "base": {
     "repo": {
       "name": "extra-cmake-modules-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/extra-cmake-modules-feedstock/pull/89",
   "id": 4804408284,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:03:15.073195",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T11:01:26.162562",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 89,
   "state": "closed",
-  "updated_at": "2026-12-07T11:01:25Z"
+  "updated_at": "2026-12-07T11:01:22Z"
 }

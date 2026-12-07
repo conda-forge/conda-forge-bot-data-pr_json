@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e2585dbe8e16ac3e46c43795fb888f71c70d44edb15bdd6dc58eaa0088d5c844\"",
-  "Last-Modified": "Mon, 07 Dec 2026 10:05:22 GMT",
+  "ETag": "\"b6f8a6a01e446ed7d5667955b94e157ccb51bf571e8a7a710a8c8818f831f8a7\"",
+  "Last-Modified": "Mon, 07 Dec 2026 10:05:20 GMT",
   "base": {
     "repo": {
       "name": "libcbor-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/libcbor-feedstock/pull/8",
   "id": 1710136588,
-  "labels": [],
-  "last_fetched": "2026-12-07T10:07:05.230494",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T10:05:23.279199",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-07T10:05:22Z"
+  "updated_at": "2026-12-07T10:05:20Z"
 }

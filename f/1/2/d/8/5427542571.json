@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e296ce9857c111255612d3adb20d6c501d2ae34ec8b807ef08c51d5d2c73a4c2\"",
-  "Last-Modified": "Mon, 07 Dec 2026 01:57:41 GMT",
+  "ETag": "\"633c5d277d65671b9c7b9a8e1f97aa6826314f256b278666dd33a5ac1b03a223\"",
+  "Last-Modified": "Mon, 07 Dec 2026 01:57:38 GMT",
   "base": {
     "repo": {
       "name": "msgspec-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/msgspec-feedstock/pull/65",
   "id": 5427542571,
-  "labels": [],
-  "last_fetched": "2026-12-07T01:58:59.485916",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T01:57:41.522580",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 65,
   "state": "closed",
-  "updated_at": "2026-12-07T01:57:41Z"
+  "updated_at": "2026-12-07T01:57:38Z"
 }

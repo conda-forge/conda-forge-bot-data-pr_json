@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0dc77ad7c5b3db72a3066930e8c1e8d123d5e777f0817c0301849377263a84f4\"",
-  "Last-Modified": "Mon, 07 Dec 2026 10:31:26 GMT",
+  "ETag": "\"e438b46976b787d3427396e84baa0ae1955f0e46e88686b3aa7b585d6f4b838e\"",
+  "Last-Modified": "Mon, 07 Dec 2026 10:31:24 GMT",
   "base": {
     "repo": {
       "name": "fastexcel-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/fastexcel-feedstock/pull/40",
   "id": 5405547802,
-  "labels": [],
-  "last_fetched": "2026-12-07T10:32:39.890195",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T10:31:27.080980",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-07T10:31:26Z"
+  "updated_at": "2026-12-07T10:31:24Z"
 }

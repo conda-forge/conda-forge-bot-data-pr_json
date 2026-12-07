@@ -1,6 +1,6 @@
 {
-  "ETag": "\"652aa2a5cf627f30359f50b3c0075c7f314bc213a247aad99431f4bb01f8734a\"",
-  "Last-Modified": "Mon, 07 Dec 2026 08:59:10 GMT",
+  "ETag": "\"c3d16d556b67bc3a2037b997d88df4a1c3acdd1e387cac8fd29a3e896eb075ef\"",
+  "Last-Modified": "Mon, 07 Dec 2026 08:59:07 GMT",
   "base": {
     "repo": {
       "name": "rpm-tools-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rpm-tools-feedstock/pull/59",
   "id": 5430806865,
-  "labels": [],
-  "last_fetched": "2026-12-07T09:00:49.786642",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T08:59:11.090918",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 59,
   "state": "closed",
-  "updated_at": "2026-12-07T08:59:10Z"
+  "updated_at": "2026-12-07T08:59:07Z"
 }

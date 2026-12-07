@@ -1,27 +1,29 @@
 {
+  "ETag": "\"af412e6b5991afb3e02ea9502f52677938a471c067ae511775fbbc69e286cd22\"",
+  "Last-Modified": "Mon, 07 Dec 2026 17:22:50 GMT",
   "base": {
     "repo": {
       "name": "moto-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T17:22:46Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:20:17Z",
   "draft": false,
   "e_tag": "\"82b0084eba0265002950ed10b67d9006b8a885ed9e20a9e91cf6b3af2f24b2da\"",
   "head": {
-    "ref": "5.2.7_ha29e86"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/moto-feedstock/pull/208",
   "id": 5696554488,
   "labels": [],
-  "last_fetched": "2026-12-07T17:20:19.313987",
+  "last_fetched": "2026-12-07T17:24:27.025348",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T17:22:46Z",
   "number": 208,
-  "state": "open",
-  "updated_at": "2026-12-07T17:20:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T17:22:50Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"05c234da4c2a30ada28a58b6eec96c079eaefce0699523557945dc6203946b51\"",
-  "Last-Modified": "Mon, 07 Dec 2026 18:27:40 GMT",
+  "ETag": "\"56734e8802c31e1790863ff2e1ecae6d8d7df301899e72778652d3a7678210dd\"",
+  "Last-Modified": "Mon, 07 Dec 2026 18:34:42 GMT",
   "base": {
     "repo": {
       "name": "perspective-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T18:34:38Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:48:54Z",
   "draft": false,
   "e_tag": "\"af7890337ce3a3d337276d6d881ccdb027ce1e6badb6bc24c808f1c95546c050\"",
   "head": {
-    "ref": "5.12.0_h34033d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/perspective-feedstock/pull/264",
   "id": 5697035896,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/perspective-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-07T18:28:51.669139",
+  "last_fetched": "2026-12-07T18:36:02.847442",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T18:34:38Z",
   "number": 264,
-  "state": "open",
-  "updated_at": "2026-12-07T18:27:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T18:34:42Z"
 }

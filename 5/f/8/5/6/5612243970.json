@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9028600220a0d8684e6ccc62c186703cd16179bdf36236e1bc3d10dc8ed8f835\"",
-  "Last-Modified": "Wed, 02 Dec 2026 18:16:15 GMT",
+  "ETag": "\"d3523fee68441d765feeec4e752c6bc7b216a21d53b1cd0796c8722755125beb\"",
+  "Last-Modified": "Mon, 07 Dec 2026 08:20:29 GMT",
   "base": {
     "repo": {
       "name": "libhiredis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T08:20:29Z",
   "closed_by": null,
   "created_at": "2026-12-02T18:16:14Z",
   "draft": false,
   "e_tag": "\"f5a0d02f43eb99ac9628974008aa059778f8fd4f1cc8075c1ea502405d15b053\"",
   "head": {
-    "ref": "bot-pr_riscv64_h305284"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libhiredis-feedstock/pull/27",
   "id": 5612243970,
   "labels": [],
-  "last_fetched": "2026-12-02T21:01:01.208519",
+  "last_fetched": "2026-12-07T08:21:47.067400",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T08:20:29Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-02T18:21:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T08:20:29Z"
 }

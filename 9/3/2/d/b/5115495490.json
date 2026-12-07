@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b1fdc652a9327210f02ed782d2196c071039433c35fcb66a1e21659156b5ce5e\"",
-  "Last-Modified": "Mon, 07 Dec 2026 13:57:29 GMT",
+  "ETag": "\"b87b485defe44a6a5fd77fe71da7ecd63bfcf853fecf98024286888794b7cd2e\"",
+  "Last-Modified": "Mon, 07 Dec 2026 13:57:26 GMT",
   "base": {
     "repo": {
       "name": "vim-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/vim-feedstock/pull/1691",
   "id": 5115495490,
-  "labels": [],
-  "last_fetched": "2026-12-07T13:59:06.640917",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T13:57:29.886580",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1691,
   "state": "closed",
-  "updated_at": "2026-12-07T13:57:29Z"
+  "updated_at": "2026-12-07T13:57:26Z"
 }

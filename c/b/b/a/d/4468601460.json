@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e898af77f5aaad7558363a747b6d43ae2b32cb1f04539aaf3e072328312d637b\"",
-  "Last-Modified": "Mon, 07 Dec 2026 15:30:20 GMT",
+  "ETag": "\"050d238bebdab1775904801dfca63c803ab98266d1ec0dbcd6c95f5f478e91a1\"",
+  "Last-Modified": "Mon, 07 Dec 2026 15:30:17 GMT",
   "base": {
     "repo": {
       "name": "copybara-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/copybara-feedstock/pull/36",
   "id": 4468601460,
-  "labels": [],
-  "last_fetched": "2026-12-07T15:31:53.014552",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T15:30:21.168517",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 36,
   "state": "closed",
-  "updated_at": "2026-12-07T15:30:20Z"
+  "updated_at": "2026-12-07T15:30:17Z"
 }

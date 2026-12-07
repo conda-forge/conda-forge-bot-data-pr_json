@@ -1,6 +1,6 @@
 {
-  "ETag": "\"54a1d6dcc2f13b12a7cc665a704d5b6b77e79b2aeaf8d5e1bac20acea39cc7a9\"",
-  "Last-Modified": "Mon, 07 Dec 2026 06:58:15 GMT",
+  "ETag": "\"a5b85f96060f04ae5dd8a07b9e98f78746022e47861389d482456fa8bf17c3f5\"",
+  "Last-Modified": "Mon, 07 Dec 2026 06:58:12 GMT",
   "base": {
     "repo": {
       "name": "autodiff-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/autodiff-feedstock/pull/70",
   "id": 5372176858,
-  "labels": [],
-  "last_fetched": "2026-12-07T06:59:44.142640",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T06:58:15.663850",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 70,
   "state": "closed",
-  "updated_at": "2026-12-07T06:58:15Z"
+  "updated_at": "2026-12-07T06:58:12Z"
 }

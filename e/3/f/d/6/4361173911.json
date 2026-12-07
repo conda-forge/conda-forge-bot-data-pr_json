@@ -1,6 +1,6 @@
 {
-  "ETag": "\"460fd371d14bfc61522531c5140f057aa3bdcf427cb026fc5a52532f1c738ae3\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:42:06 GMT",
+  "ETag": "\"a43ea87a4363e283904985ec6911ebbbc7c565ff35be458253099b579c680312\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:42:04 GMT",
   "base": {
     "repo": {
       "name": "pytetwild-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pytetwild-feedstock/pull/2",
   "id": 4361173911,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:43:27.089309",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T11:42:07.262729",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-07T11:42:06Z"
+  "updated_at": "2026-12-07T11:42:04Z"
 }

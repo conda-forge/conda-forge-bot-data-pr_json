@@ -1,4 +1,6 @@
 {
+  "ETag": "\"78c7c24fa3754fe481bf0237809e51eec5334b8654e3641c7b88e0756f01c200\"",
+  "Last-Modified": "Mon, 07 Dec 2026 16:07:15 GMT",
   "base": {
     "repo": {
       "name": "vim-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/vim-feedstock/pull/1695",
   "id": 5694932068,
-  "labels": [],
-  "last_fetched": "2026-12-07T15:49:53.098171",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891424747,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDI0NzQ3",
+      "url": "https://api.github.com/repos/conda-forge/vim-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T16:08:52.513890",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 1695,
   "state": "open",
-  "updated_at": "2026-12-07T15:49:52Z"
+  "updated_at": "2026-12-07T16:07:15Z"
 }

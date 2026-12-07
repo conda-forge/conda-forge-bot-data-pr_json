@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9ab5029cd0d5213e42d608f7e83d24a92e35ac945b072da2f1219ffe3cfc79af\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:37:55 GMT",
+  "ETag": "\"084992440a4c3fb1cc81250ae60b6c5396901f543d2a6e81692e041ab181b0d0\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:45:38 GMT",
   "base": {
     "repo": {
       "name": "ccache-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T11:45:38Z",
   "closed_by": null,
   "created_at": "2026-12-07T11:36:26Z",
   "draft": false,
   "e_tag": "\"4a0b48843dae908c43895d61c11d2dd2613712b626735e598de41dc98628e402\"",
   "head": {
-    "ref": "bot-pr_riscv64_hf82a68"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ccache-feedstock/pull/86",
   "id": 5690581697,
   "labels": [],
-  "last_fetched": "2026-12-07T11:44:33.063940",
+  "last_fetched": "2026-12-07T11:47:12.634341",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T11:45:38Z",
   "number": 86,
-  "state": "open",
-  "updated_at": "2026-12-07T11:37:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T11:45:38Z"
 }

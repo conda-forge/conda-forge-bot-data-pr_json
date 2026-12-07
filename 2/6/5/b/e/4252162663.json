@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a4ba838070788d55e6d5e88ea36f070da235f80bd63aa48bd1ed86b18e2133a5\"",
-  "Last-Modified": "Mon, 07 Dec 2026 05:01:22 GMT",
+  "ETag": "\"5aa052228a8b1745604a36de6444d6e7e21e6d9bddee9640378c19daff80ec71\"",
+  "Last-Modified": "Mon, 07 Dec 2026 05:01:19 GMT",
   "base": {
     "repo": {
       "name": "pycgns-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pycgns-feedstock/pull/59",
   "id": 4252162663,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:02:51.484529",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T05:01:22.771923",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 59,
   "state": "closed",
-  "updated_at": "2026-12-07T05:01:22Z"
+  "updated_at": "2026-12-07T05:01:19Z"
 }

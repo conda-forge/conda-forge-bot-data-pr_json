@@ -1,6 +1,6 @@
 {
-  "ETag": "\"12fab845d17d193d3fd761f6b15c1c1aee4e0af4aa220ab5a4b182d1722de8d0\"",
-  "Last-Modified": "Mon, 07 Dec 2026 09:22:31 GMT",
+  "ETag": "\"52bd704b4ea2c422b7503b922766f06abf0589a92db50c318acf778c1eb84553\"",
+  "Last-Modified": "Mon, 07 Dec 2026 09:22:29 GMT",
   "base": {
     "repo": {
       "name": "ml_dtypes-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ml_dtypes-feedstock/pull/32",
   "id": 5338266964,
-  "labels": [],
-  "last_fetched": "2026-12-07T09:23:41.251627",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T09:22:32.183808",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 32,
   "state": "closed",
-  "updated_at": "2026-12-07T09:22:31Z"
+  "updated_at": "2026-12-07T09:22:29Z"
 }

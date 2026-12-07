@@ -1,27 +1,29 @@
 {
+  "ETag": "\"399caf54949197138213fa0a7a075867488cc9a8ca8345c9dcc902a03dab03a1\"",
+  "Last-Modified": "Mon, 07 Dec 2026 14:20:13 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-psycopg2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T14:20:09Z",
   "closed_by": null,
   "created_at": "2026-12-07T14:16:15Z",
   "draft": false,
   "e_tag": "\"bf54b4e40f962185ab039be243c7a360b5c08d5d9ba82ed3d846dc5472f6ef84\"",
   "head": {
-    "ref": "0.67b1_h15e012"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-psycopg2-feedstock/pull/46",
   "id": 5693210576,
   "labels": [],
-  "last_fetched": "2026-12-07T14:16:16.118789",
+  "last_fetched": "2026-12-07T14:21:41.729567",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T14:20:09Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-12-07T14:16:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T14:20:13Z"
 }

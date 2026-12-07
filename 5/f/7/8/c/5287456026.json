@@ -1,6 +1,6 @@
 {
-  "ETag": "\"556b6da2b6c0a7335e5e6994ae1aaf4877ab8a0acd0aad5e3eb8f4ba07f2dff7\"",
-  "Last-Modified": "Mon, 07 Dec 2026 13:43:30 GMT",
+  "ETag": "\"031200c8ab41eee03aebd2a0a29103b7a569aece0ed00fcb01daf4d29ac42a1e\"",
+  "Last-Modified": "Mon, 07 Dec 2026 13:43:27 GMT",
   "base": {
     "repo": {
       "name": "wavespectra-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wavespectra-feedstock/pull/50",
   "id": 5287456026,
-  "labels": [],
-  "last_fetched": "2026-12-07T13:44:45.577362",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T13:43:30.781726",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 50,
   "state": "closed",
-  "updated_at": "2026-12-07T13:43:30Z"
+  "updated_at": "2026-12-07T13:43:27Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1020adee801bb126ed29f8cee8dfb19ca51680a61e045cc5c9283ab00e96b543\"",
-  "Last-Modified": "Mon, 07 Dec 2026 03:50:34 GMT",
+  "ETag": "\"a38def717f012885dada0dcf74df736f18790eeae7f9a6a46ee547468fb1b2d7\"",
+  "Last-Modified": "Mon, 07 Dec 2026 03:50:31 GMT",
   "base": {
     "repo": {
       "name": "libclc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libclc-feedstock/pull/29",
   "id": 5311136052,
-  "labels": [],
-  "last_fetched": "2026-12-07T03:52:09.718520",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T03:50:34.838942",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-07T03:50:34Z"
+  "updated_at": "2026-12-07T03:50:31Z"
 }

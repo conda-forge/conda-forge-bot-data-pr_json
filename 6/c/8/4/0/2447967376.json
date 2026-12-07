@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fd036b203241a1a25a4be196125f806d9d483e17d1ffcb87731ec39a7f20e48b\"",
-  "Last-Modified": "Mon, 07 Dec 2026 07:23:37 GMT",
+  "ETag": "\"827a02103952419240827a7bb57b0f8342a81a8512132083a60b729e7a063ff6\"",
+  "Last-Modified": "Mon, 07 Dec 2026 07:23:34 GMT",
   "base": {
     "repo": {
       "name": "nuflux-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/nuflux-feedstock/pull/40",
   "id": 2447967376,
-  "labels": [],
-  "last_fetched": "2026-12-07T07:24:49.582395",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T07:23:37.502483",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-07T07:23:37Z"
+  "updated_at": "2026-12-07T07:23:34Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dc93ffa0c02961d9ddc8f1e000cd7aa6a02dd4ed67599ef8c86a32fe68eaea34\"",
-  "Last-Modified": "Mon, 07 Dec 2026 08:03:42 GMT",
+  "ETag": "\"ab6328bb144e63ffd3d49e19abedb78da4bc0bb2fce76ad1782f229632be4a86\"",
+  "Last-Modified": "Mon, 07 Dec 2026 08:03:40 GMT",
   "base": {
     "repo": {
       "name": "nvcomp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/nvcomp-feedstock/pull/51",
   "id": 4862300506,
-  "labels": [],
-  "last_fetched": "2026-12-07T08:05:21.662644",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T08:03:42.887521",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-12-07T08:03:42Z"
+  "updated_at": "2026-12-07T08:03:40Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cb8b4a09d49148bf11cc4fe89006099b885918764e9e0c8fdef6039a42342012\"",
+  "Last-Modified": "Mon, 07 Dec 2026 17:20:16 GMT",
   "base": {
     "repo": {
       "name": "kedro-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T17:20:10Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:18:11Z",
   "draft": false,
   "e_tag": "\"853912ce77aba1013ef07708f0bb9679059dc689c4433ba4060dff29a28f1cd1\"",
   "head": {
-    "ref": "1.9.0_h70eff5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kedro-feedstock/pull/81",
   "id": 5696519552,
   "labels": [],
-  "last_fetched": "2026-12-07T17:18:12.732405",
+  "last_fetched": "2026-12-07T17:21:30.775101",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T17:20:10Z",
   "number": 81,
-  "state": "open",
-  "updated_at": "2026-12-07T17:18:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T17:20:16Z"
 }

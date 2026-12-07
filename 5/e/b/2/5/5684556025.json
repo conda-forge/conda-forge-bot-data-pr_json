@@ -1,4 +1,6 @@
 {
+  "ETag": "\"c3b803ad782f361354fdfd5a1cd3d07f74ed53f805e33c68f430cfde2e9b597f\"",
+  "Last-Modified": "Mon, 07 Dec 2026 04:34:37 GMT",
   "base": {
     "repo": {
       "name": "arrow-cpp-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/arrow-cpp-feedstock/pull/2138",
   "id": 5684556025,
-  "labels": [],
-  "last_fetched": "2026-12-07T04:10:57.472342",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890794230,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzk0MjMw",
+      "url": "https://api.github.com/repos/conda-forge/arrow-cpp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T04:36:13.010781",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 2138,
   "state": "open",
-  "updated_at": "2026-12-07T04:10:56Z"
+  "updated_at": "2026-12-07T04:34:37Z"
 }

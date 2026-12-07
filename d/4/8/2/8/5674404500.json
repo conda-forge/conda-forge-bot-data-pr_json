@@ -1,18 +1,18 @@
 {
-  "ETag": "\"adb74d6468fc42075d9fdeb4a3a3c61cb51ab60fd43fae7fac22e0c952ea4e2f\"",
-  "Last-Modified": "Mon, 07 Dec 2026 23:48:17 GMT",
+  "ETag": "\"d01ebd84957a838a579f8f37059256c709bfa7f5994d624543faa73b238778ef\"",
+  "Last-Modified": "Mon, 07 Dec 2026 23:50:47 GMT",
   "base": {
     "repo": {
       "name": "aws-c-auth-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T23:50:47Z",
   "closed_by": null,
   "created_at": "2026-12-06T10:25:35Z",
   "draft": false,
   "e_tag": "\"bdf07c21e6f9b02fe4c9ee6d972f125625292d0232c66a16d672d25d68f35f07\"",
   "head": {
-    "ref": "bot-pr_riscv64_hbd8347"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-c-auth-feedstock/pull/388",
   "id": 5674404500,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/aws-c-auth-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-07T23:49:57.289563",
+  "last_fetched": "2026-12-07T23:52:08.420819",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T23:50:47Z",
   "number": 388,
-  "state": "open",
-  "updated_at": "2026-12-07T23:48:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T23:50:52Z"
 }

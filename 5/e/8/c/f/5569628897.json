@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4eb5d7e4c74ec7e57142946f1432dce58ae5b064dbfb692ce2b29b261e8989d4\"",
-  "Last-Modified": "Mon, 07 Dec 2026 23:43:30 GMT",
+  "ETag": "\"26dc381a4b0b9acf065cd68bb3be500ea79ec37ef6a2fb07cea58532a85f47de\"",
+  "Last-Modified": "Mon, 07 Dec 2026 23:43:27 GMT",
   "base": {
     "repo": {
       "name": "eon-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/eon-feedstock/pull/40",
   "id": 5569628897,
-  "labels": [],
-  "last_fetched": "2026-12-07T23:45:22.855344",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T23:43:30.294105",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-07T23:43:30Z"
+  "updated_at": "2026-12-07T23:43:27Z"
 }

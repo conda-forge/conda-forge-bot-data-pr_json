@@ -1,13 +1,13 @@
 {
-  "ETag": "\"a45f09e0d070095a98eb3ba5f6bf5c1e58674a1694056291906fb8004eaa780e\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"fccbfd663f7d993d124497d21c53120ee106ce2aedc80d1b9ff9074d30808feb\"",
+  "Last-Modified": "Mon, 07 Dec 2026 15:36:43 GMT",
   "base": {
     "repo": {
       "name": "rio-tiler-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-07T15:36:43Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-20T20:08:11Z",
   "draft": false,
   "e_tag": "\"3361a9e2796c385a9c9071662554ede058541b7ddee1df40abc328742c2289ca\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rio-tiler-feedstock/pull/116",
   "id": 5419564793,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:32:41.791070",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 2174922318,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwyMTc0OTIyMzE4",
+      "url": "https://api.github.com/repos/conda-forge/rio-tiler-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T15:36:46.096822",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 116,
-  "state": "open",
-  "updated_at": "2026-11-20T20:11:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T15:36:43Z"
 }

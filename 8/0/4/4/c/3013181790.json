@@ -1,6 +1,6 @@
 {
-  "ETag": "\"89994c24e252679981977ec77841c8b7257e84eef22ac95ddd997bdab6d704c4\"",
-  "Last-Modified": "Mon, 07 Dec 2026 07:52:17 GMT",
+  "ETag": "\"854df45cf00f34b97785bc865febbd58a687471c6ce65c8257595f8ef4c5ddd0\"",
+  "Last-Modified": "Mon, 07 Dec 2026 07:52:14 GMT",
   "base": {
     "repo": {
       "name": "mopac-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/mopac-feedstock/pull/26",
   "id": 3013181790,
-  "labels": [],
-  "last_fetched": "2026-12-07T07:53:37.894168",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T07:52:17.829957",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 26,
   "state": "closed",
-  "updated_at": "2026-12-07T07:52:17Z"
+  "updated_at": "2026-12-07T07:52:14Z"
 }

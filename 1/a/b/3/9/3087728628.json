@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1355f1d92a5347b9d942889c81e31704083f14a35cdcf939dbfc1a8bcf5f3531\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:57:28 GMT",
+  "ETag": "\"56bd6ee8c95a3b33a713e73fca6d843cda8471128f0a45e2655e32cc59af9ffa\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:57:25 GMT",
   "base": {
     "repo": {
       "name": "sasview-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sasview-feedstock/pull/51",
   "id": 3087728628,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:59:01.842230",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T11:57:28.399179",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-12-07T11:57:28Z"
+  "updated_at": "2026-12-07T11:57:25Z"
 }

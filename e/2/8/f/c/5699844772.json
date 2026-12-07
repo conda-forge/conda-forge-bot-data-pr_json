@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c2b34845e3abce1225abd7d21a9fe565387cd210d4b63f24b5929e514238dffa\"",
+  "Last-Modified": "Mon, 07 Dec 2026 21:19:39 GMT",
   "base": {
     "repo": {
       "name": "r-sits-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T21:19:36Z",
   "closed_by": null,
   "created_at": "2026-12-07T20:49:24Z",
   "draft": false,
   "e_tag": "\"82d1edb6cb18ed0c76abc254342dff497ac46c62e4638d7f063403be778e2780\"",
   "head": {
-    "ref": "2.0.0_h7c463c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sits-feedstock/pull/38",
   "id": 5699844772,
   "labels": [],
-  "last_fetched": "2026-12-07T20:49:25.790766",
+  "last_fetched": "2026-12-07T21:21:10.392343",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-07T21:19:36Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-12-07T20:49:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T21:19:39Z"
 }

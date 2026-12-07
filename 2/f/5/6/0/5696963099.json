@@ -1,18 +1,18 @@
 {
-  "ETag": "\"59c51134215678bd25e2dc501cf924c83ef84b062e84e1f1ed6377129db777e8\"",
-  "Last-Modified": "Mon, 07 Dec 2026 17:52:52 GMT",
+  "ETag": "\"cfbd4cda3d26b427178316904e547b2fd2c7faf3ef562137aa958a84892595e3\"",
+  "Last-Modified": "Mon, 07 Dec 2026 17:55:56 GMT",
   "base": {
     "repo": {
       "name": "css_inline-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T17:55:52Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:44:33Z",
   "draft": false,
   "e_tag": "\"fbaac19b57a06901a741071d39f6e35e2944bca87c26f90afc076a8c64f1462f\"",
   "head": {
-    "ref": "0.27.0_hffd397"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/css_inline-feedstock/pull/35",
   "id": 5696963099,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/css_inline-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-07T17:54:11.903554",
+  "last_fetched": "2026-12-07T17:57:19.482549",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T17:55:52Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-07T17:52:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T17:55:56Z"
 }

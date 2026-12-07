@@ -1,4 +1,6 @@
 {
+  "ETag": "\"138603d2ba26c992d91f7dca426727dad02a5094b64457f0c4930803bfdedf40\"",
+  "Last-Modified": "Mon, 07 Dec 2026 00:32:56 GMT",
   "base": {
     "repo": {
       "name": "uriparser-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/uriparser-feedstock/pull/18",
   "id": 5682383674,
-  "labels": [],
-  "last_fetched": "2026-12-07T00:31:21.571977",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891422950,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDIyOTUw",
+      "url": "https://api.github.com/repos/conda-forge/uriparser-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-07T00:33:20.384126",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-07T00:31:20Z"
+  "updated_at": "2026-12-07T00:32:56Z"
 }

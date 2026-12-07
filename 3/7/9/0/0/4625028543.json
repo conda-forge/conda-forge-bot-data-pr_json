@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dcb8f211345d437a2850b2fc089bf4b25da2c3b8714aab27c25b1a9827329b9e\"",
-  "Last-Modified": "Mon, 07 Dec 2026 11:57:52 GMT",
+  "ETag": "\"c5043874fb1f44d1431404a477fe96823894567fbcc17e6855ae1d55d143d74c\"",
+  "Last-Modified": "Mon, 07 Dec 2026 11:57:49 GMT",
   "base": {
     "repo": {
       "name": "deeplabcut-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/deeplabcut-feedstock/pull/47",
   "id": 4625028543,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:59:12.018162",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T11:57:52.836727",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 47,
   "state": "closed",
-  "updated_at": "2026-12-07T11:57:52Z"
+  "updated_at": "2026-12-07T11:57:49Z"
 }

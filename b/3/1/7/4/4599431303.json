@@ -1,6 +1,6 @@
 {
-  "ETag": "\"77001ba68552abaa186485bce0bf070465ee8e81722cb4c04f443780ce0a1606\"",
-  "Last-Modified": "Mon, 07 Dec 2026 16:18:48 GMT",
+  "ETag": "\"616406c8346e19e9cadadbd92f6b25ada406f80607b4da726bb0bdf023959eb5\"",
+  "Last-Modified": "Mon, 07 Dec 2026 16:18:45 GMT",
   "base": {
     "repo": {
       "name": "gepetto-viewer-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/gepetto-viewer-feedstock/pull/67",
   "id": 4599431303,
-  "labels": [],
-  "last_fetched": "2026-12-07T16:19:59.409156",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T16:18:48.519494",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 67,
   "state": "closed",
-  "updated_at": "2026-12-07T16:18:48Z"
+  "updated_at": "2026-12-07T16:18:45Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5d7230b59e833ff913bc166997fb80c8a01b85b5c6bb6a92de7751060f9ad5db\"",
-  "Last-Modified": "Mon, 07 Dec 2026 05:59:56 GMT",
+  "ETag": "\"b69470906b128eb0937675b3f6ee49822983b5d056db8fb9f85eaedfd6276f9d\"",
+  "Last-Modified": "Mon, 07 Dec 2026 05:59:53 GMT",
   "base": {
     "repo": {
       "name": "wandb-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wandb-feedstock/pull/188",
   "id": 4519630433,
-  "labels": [],
-  "last_fetched": "2026-12-07T06:01:09.311802",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T05:59:56.931791",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 188,
   "state": "closed",
-  "updated_at": "2026-12-07T05:59:56Z"
+  "updated_at": "2026-12-07T05:59:53Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"ef0f208d607163bf8c8426de751f9f32733db3f5e80c82a2dc8d5e5a42c073bb\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"e1288206c4cb8ae471a1ebef49ede87d60009f7888d52b706e22f1dc943222d3\"",
+  "Last-Modified": "Mon, 07 Dec 2026 05:45:38 GMT",
   "base": {
     "repo": {
       "name": "libcbor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T05:45:38Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-04-07T00:27:44Z",
   "draft": false,
   "e_tag": "\"e99e913358f780c56000cb597da085b75a1029befa198b4756b8435ce5c09635\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libcbor-feedstock/pull/11",
   "id": 3495542591,
-  "labels": [],
-  "last_fetched": "2026-11-30T04:00:27.532484",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T05:45:41.410825",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-04-07T00:29:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T05:45:38Z"
 }

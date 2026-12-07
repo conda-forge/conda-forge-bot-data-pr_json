@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c3de69fb8aa145ecb5a196161cd192816b59058cf1c4bd5eff4ae578c8adeab1\"",
-  "Last-Modified": "Mon, 07 Dec 2026 05:03:18 GMT",
+  "ETag": "\"0bd084d289677e65b8684279ea979f75b9b2bec424c2abf6adfa5fee5ee4b845\"",
+  "Last-Modified": "Mon, 07 Dec 2026 05:03:15 GMT",
   "base": {
     "repo": {
       "name": "r-rpostgres-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rpostgres-feedstock/pull/38",
   "id": 5413134767,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:04:47.589251",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T05:03:18.750222",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 38,
   "state": "closed",
-  "updated_at": "2026-12-07T05:03:18Z"
+  "updated_at": "2026-12-07T05:03:15Z"
 }

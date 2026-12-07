@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0925d68f4dd4105b3daab8c7f173d7ddf4d096df02b4095151b3afdb92c41205\"",
-  "Last-Modified": "Mon, 07 Dec 2026 03:36:14 GMT",
+  "ETag": "\"3ac3ce5bc157fe887a83e51b3f20a342734bbb5cebd4f31d8d54208c23f9b600\"",
+  "Last-Modified": "Mon, 07 Dec 2026 03:36:11 GMT",
   "base": {
     "repo": {
       "name": "basemap-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/basemap-feedstock/pull/158",
   "id": 5203552158,
-  "labels": [],
-  "last_fetched": "2026-12-07T03:37:47.731709",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-07T03:36:14.881635",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 158,
   "state": "closed",
-  "updated_at": "2026-12-07T03:36:14Z"
+  "updated_at": "2026-12-07T03:36:11Z"
 }

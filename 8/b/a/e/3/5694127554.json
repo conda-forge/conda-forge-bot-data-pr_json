@@ -1,18 +1,18 @@
 {
-  "ETag": "\"6f6d9ae06ecfce021ec911c48e5b61c46a1be8e009ee54272012b1c258c8d5a0\"",
-  "Last-Modified": "Mon, 07 Dec 2026 15:13:57 GMT",
+  "ETag": "\"d6b82c2fb061268b9bf01e4a7bb74cce5591bbcea31b166550bb18f7f901a371\"",
+  "Last-Modified": "Mon, 07 Dec 2026 16:35:23 GMT",
   "base": {
     "repo": {
       "name": "postgresql-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-07T16:35:17Z",
   "closed_by": null,
   "created_at": "2026-12-07T15:06:34Z",
   "draft": false,
   "e_tag": "\"880dcf7a74bea385d7f3389fd2d8d3c4d1a906ed9d24935a3e906d4266e8a130\"",
   "head": {
-    "ref": "bot-pr_riscv64_h54633c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/postgresql-feedstock/pull/340",
   "id": 5694127554,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/postgresql-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-07T15:15:24.082084",
+  "last_fetched": "2026-12-07T16:36:54.140122",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-07T16:35:17Z",
   "number": 340,
-  "state": "open",
-  "updated_at": "2026-12-07T15:13:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-07T16:35:23Z"
 }

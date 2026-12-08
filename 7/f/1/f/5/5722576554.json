@@ -1,27 +1,29 @@
 {
+  "ETag": "\"96e0cf2ecdc49e76598db796ea634785732e552d4107046df8e83aff070aaae8\"",
+  "Last-Modified": "Tue, 08 Dec 2026 22:37:07 GMT",
   "base": {
     "repo": {
       "name": "r-numderiv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T22:37:02Z",
   "closed_by": null,
   "created_at": "2026-12-08T22:33:28Z",
   "draft": false,
   "e_tag": "\"4d30a878ae8ed1c18dc5b565c21471a3d4f4e815a6fe3e59ea531862fffcd0e3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6d6844"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-numderiv-feedstock/pull/12",
   "id": 5722576554,
   "labels": [],
-  "last_fetched": "2026-12-08T22:33:28.997996",
+  "last_fetched": "2026-12-08T22:38:11.956399",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T22:37:02Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-08T22:33:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T22:37:07Z"
 }

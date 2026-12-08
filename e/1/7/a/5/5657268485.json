@@ -1,29 +1,29 @@
 {
-  "ETag": "\"dbdc4be6121401cdd069c3e5c8e0b501c60fe30b1070443a704edf2e2e9b6bbc\"",
-  "Last-Modified": "Sat, 05 Dec 2026 01:26:15 GMT",
+  "ETag": "\"11c0f06942d01079b5a9230827274e924762afcf2b37f96be1223fb6afdce251\"",
+  "Last-Modified": "Tue, 08 Dec 2026 15:46:54 GMT",
   "base": {
     "repo": {
       "name": "onnx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T15:46:54Z",
   "closed_by": null,
   "created_at": "2026-12-05T01:24:46Z",
   "draft": false,
   "e_tag": "\"90359834432667a3cd363439d74080486e03e760f2def39398ad40665a6734d6\"",
   "head": {
-    "ref": "bot-pr_riscv64_h46c649"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/onnx-feedstock/pull/176",
   "id": 5657268485,
   "labels": [],
-  "last_fetched": "2026-12-05T01:57:29.881229",
+  "last_fetched": "2026-12-08T15:48:22.282719",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T15:46:54Z",
   "number": 176,
-  "state": "open",
-  "updated_at": "2026-12-05T01:26:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T15:46:54Z"
 }

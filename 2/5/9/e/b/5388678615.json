@@ -1,6 +1,6 @@
 {
-  "ETag": "\"762e469b5ad6db26cc41c58e534fe88b965025a3d16a795bf280a90bfe5a3170\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"6b7ee1802dbb593ebf734ab6b16fd5107301bdaf838b8414c21a3e7e2c2aa0ff\"",
+  "Last-Modified": "Tue, 08 Dec 2026 02:55:15 GMT",
   "base": {
     "repo": {
       "name": "openfst-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/openfst-feedstock/pull/40",
   "id": 5388678615,
-  "labels": [],
-  "last_fetched": "2026-12-07T11:00:35.493444",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891028562,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI4NTYy",
+      "url": "https://api.github.com/repos/conda-forge/openfst-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T02:56:19.574555",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 40,
   "state": "open",
-  "updated_at": "2026-11-19T04:14:59Z"
+  "updated_at": "2026-12-08T02:55:15Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0f4744e207cff339415392f8d4ee5783cadf55053381c72eb1fafb68a00c9441\"",
+  "Last-Modified": "Tue, 08 Dec 2026 16:15:41 GMT",
   "base": {
     "repo": {
       "name": "elevenlabs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T16:15:36Z",
   "closed_by": null,
   "created_at": "2026-12-08T16:13:32Z",
   "draft": false,
   "e_tag": "\"77744385ae8ca98a9ebf5a4fc47852a767f006051d475fec9f948adc85a3b90a\"",
   "head": {
-    "ref": "2.82.0_ha7ae5f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/elevenlabs-feedstock/pull/75",
   "id": 5716533388,
   "labels": [],
-  "last_fetched": "2026-12-08T16:13:32.861264",
+  "last_fetched": "2026-12-08T16:17:11.284473",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T16:15:36Z",
   "number": 75,
-  "state": "open",
-  "updated_at": "2026-12-08T16:13:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T16:15:41Z"
 }

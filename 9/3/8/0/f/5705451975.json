@@ -1,27 +1,29 @@
 {
+  "ETag": "\"716bd2105c04acff8174e373f3673a9f1043791cb91ba452b2a8d8792ff3683e\"",
+  "Last-Modified": "Tue, 08 Dec 2026 04:25:00 GMT",
   "base": {
     "repo": {
       "name": "macpow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T04:24:57Z",
   "closed_by": null,
   "created_at": "2026-12-08T04:18:05Z",
   "draft": false,
   "e_tag": "\"f1cb6f504fb41da7baac571d15f578715a5057a9f1bad480ed3b4e4844469ad2\"",
   "head": {
-    "ref": "0.3.0_h5d321d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/macpow-feedstock/pull/13",
   "id": 5705451975,
   "labels": [],
-  "last_fetched": "2026-12-08T04:18:06.656017",
+  "last_fetched": "2026-12-08T04:26:12.833216",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T04:24:56Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-08T04:18:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T04:25:00Z"
 }

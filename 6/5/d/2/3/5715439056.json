@@ -1,27 +1,29 @@
 {
+  "ETag": "\"539c006031c79344b41daf3f3aa47bcaaa7b8d3edb76863a7b86a3b6c8e1c3f2\"",
+  "Last-Modified": "Tue, 08 Dec 2026 15:23:13 GMT",
   "base": {
     "repo": {
       "name": "r-lattice-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T15:23:08Z",
   "closed_by": null,
   "created_at": "2026-12-08T15:11:05Z",
   "draft": false,
   "e_tag": "\"444b81daee32802877f777b37e2bdee09d43829980b7730fbb9417e735a33a5e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4c9fd4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lattice-feedstock/pull/31",
   "id": 5715439056,
   "labels": [],
-  "last_fetched": "2026-12-08T15:11:06.476871",
+  "last_fetched": "2026-12-08T15:24:23.766803",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T15:23:08Z",
   "number": 31,
-  "state": "open",
-  "updated_at": "2026-12-08T15:11:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T15:23:13Z"
 }

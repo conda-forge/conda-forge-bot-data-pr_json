@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e3e29f466929af36daa6cb9da6eb9f06875a645345631096db441f1019d62783\"",
-  "Last-Modified": "Tue, 08 Dec 2026 05:06:41 GMT",
+  "ETag": "\"f3ac86b10bdaf52493ba2137af6b4e961ce67947c1b133e45282a9d59de874df\"",
+  "Last-Modified": "Tue, 08 Dec 2026 11:34:16 GMT",
   "base": {
     "repo": {
       "name": "mapserver-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/mapserver-feedstock/pull/107",
   "id": 5705861785,
-  "labels": [],
-  "last_fetched": "2026-12-08T07:42:46.205646",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3627531918,
+      "name": "automerge",
+      "node_id": "LA_kwDOGgfPf87YN76O",
+      "url": "https://api.github.com/repos/conda-forge/mapserver-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T11:35:35.699412",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 107,
   "state": "open",
-  "updated_at": "2026-12-08T05:06:41Z"
+  "updated_at": "2026-12-08T11:34:16Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ffe59ac0bd840f8cd9e4428b4716a5d9299f89d35ce9c80683b3cd0f4edaab4c\"",
-  "Last-Modified": "Thu, 03 Dec 2026 17:59:12 GMT",
+  "ETag": "\"b9cbae865a2d250db819a36a8e67d6bdd23b98eec8da4a194ced1dec9bf207b3\"",
+  "Last-Modified": "Tue, 08 Dec 2026 03:13:01 GMT",
   "base": {
     "repo": {
       "name": "aws-c-cal-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/aws-c-cal-feedstock/pull/181",
   "id": 5294164743,
-  "labels": [],
-  "last_fetched": "2026-12-03T19:03:28.422565",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2521630672,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNTIxNjMwNjcy",
+      "url": "https://api.github.com/repos/conda-forge/aws-c-cal-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T03:14:26.221736",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 181,
   "state": "open",
-  "updated_at": "2026-12-03T17:59:12Z"
+  "updated_at": "2026-12-08T03:13:01Z"
 }

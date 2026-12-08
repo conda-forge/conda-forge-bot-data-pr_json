@@ -1,6 +1,6 @@
 {
-  "ETag": "\"caeaa25ca41e9c065d22080921d2aadb08a14ef5bd45cef99ebdecfd381cf0a3\"",
-  "Last-Modified": "Tue, 08 Dec 2026 09:18:30 GMT",
+  "ETag": "\"b92750614e628d208ea43b11e1f699561297b40e35af8c9ce64dcf8c3921311c\"",
+  "Last-Modified": "Tue, 08 Dec 2026 12:00:29 GMT",
   "base": {
     "repo": {
       "name": "pplpy-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/pplpy-feedstock/pull/30",
   "id": 5687600238,
-  "labels": [],
-  "last_fetched": "2026-12-08T10:29:35.226115",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891097612,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDk3NjEy",
+      "url": "https://api.github.com/repos/conda-forge/pplpy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T12:01:59.092238",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 30,
   "state": "open",
-  "updated_at": "2026-12-08T09:18:30Z"
+  "updated_at": "2026-12-08T12:00:29Z"
 }

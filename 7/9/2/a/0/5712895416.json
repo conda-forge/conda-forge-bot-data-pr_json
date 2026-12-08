@@ -1,4 +1,6 @@
 {
+  "ETag": "\"4c4993a2c902a2425def97cb2e0023162f220d33b2afad56842752ab0469dc29\"",
+  "Last-Modified": "Tue, 08 Dec 2026 14:25:27 GMT",
   "base": {
     "repo": {
       "name": "lazy-object-proxy-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/lazy-object-proxy-feedstock/pull/53",
   "id": 5712895416,
-  "labels": [],
-  "last_fetched": "2026-12-08T12:49:40.926821",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890953778,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTUzNzc4",
+      "url": "https://api.github.com/repos/conda-forge/lazy-object-proxy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T14:26:43.101335",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 53,
   "state": "open",
-  "updated_at": "2026-12-08T12:49:40Z"
+  "updated_at": "2026-12-08T14:25:27Z"
 }

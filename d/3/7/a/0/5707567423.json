@@ -1,6 +1,6 @@
 {
-  "ETag": "\"105f00ee723d88701496e93ec5ac8bccd867fd13737c1e4cdb4b7f73e946e1a4\"",
-  "Last-Modified": "Tue, 08 Dec 2026 07:10:34 GMT",
+  "ETag": "\"a3c23106ad4cea155ec2c91a55d59aba92f4814537aad1f306e69c27820c60da\"",
+  "Last-Modified": "Tue, 08 Dec 2026 08:20:18 GMT",
   "base": {
     "repo": {
       "name": "kaldi-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/kaldi-feedstock/pull/69",
   "id": 5707567423,
-  "labels": [],
-  "last_fetched": "2026-12-08T07:19:04.143121",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890950705,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTUwNzA1",
+      "url": "https://api.github.com/repos/conda-forge/kaldi-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T08:21:02.920450",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 69,
   "state": "open",
-  "updated_at": "2026-12-08T07:10:34Z"
+  "updated_at": "2026-12-08T08:20:18Z"
 }

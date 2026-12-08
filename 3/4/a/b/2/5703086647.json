@@ -1,27 +1,29 @@
 {
+  "ETag": "\"563d7c2afbd973129ab551cc5c8b7f1f72193348de2d770045d1ca20d8cedfec\"",
+  "Last-Modified": "Tue, 08 Dec 2026 01:00:26 GMT",
   "base": {
     "repo": {
       "name": "anthropic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T01:00:26Z",
   "closed_by": null,
   "created_at": "2026-12-08T00:58:02Z",
   "draft": false,
   "e_tag": "\"1fbb5346b8770e146c2842cf22d0d4570d46daa96a7874a1ad4e5a816619c204\"",
   "head": {
-    "ref": "2.18.0_h0af53d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/anthropic-feedstock/pull/234",
   "id": 5703086647,
   "labels": [],
-  "last_fetched": "2026-12-08T00:58:03.564799",
+  "last_fetched": "2026-12-08T01:01:46.900891",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T01:00:25Z",
   "number": 234,
-  "state": "open",
-  "updated_at": "2026-12-08T00:58:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T01:00:30Z"
 }

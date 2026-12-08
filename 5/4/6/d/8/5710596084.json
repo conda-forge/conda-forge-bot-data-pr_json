@@ -1,18 +1,18 @@
 {
-  "ETag": "\"faa773f4937bc88e48bf18eba1a17104c21c90ca91317ecde03e560f8f023d74\"",
-  "Last-Modified": "Tue, 08 Dec 2026 10:59:49 GMT",
+  "ETag": "\"b17d5a7dbd11c7c03d2043506c2a9a0f77166508a94f91de0e6d9714899f9bf7\"",
+  "Last-Modified": "Tue, 08 Dec 2026 11:04:07 GMT",
   "base": {
     "repo": {
       "name": "postgis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T11:04:03Z",
   "closed_by": null,
   "created_at": "2026-12-08T10:29:45Z",
   "draft": false,
   "e_tag": "\"8dcbd9c38df35503ed4718bb02b8df9872f3e1b68ed5886280bb771e42b85225\"",
   "head": {
-    "ref": "rebuild-libpq19-0-1_h165c6f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/postgis-feedstock/pull/166",
   "id": 5710596084,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/postgis-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T11:01:26.940392",
+  "last_fetched": "2026-12-08T11:05:24.558733",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T11:04:02Z",
   "number": 166,
-  "state": "open",
-  "updated_at": "2026-12-08T10:59:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T11:04:07Z"
 }

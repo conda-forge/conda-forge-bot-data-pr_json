@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c4868348027a07c1794204e6ff4c2a420cc26233f991710dbf5705bac1df8660\"",
+  "Last-Modified": "Tue, 08 Dec 2026 00:19:23 GMT",
   "base": {
     "repo": {
       "name": "wagtail-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T00:19:20Z",
   "closed_by": null,
   "created_at": "2026-12-08T00:16:59Z",
   "draft": false,
   "e_tag": "\"338d571abf78309ce988f2973065ae6a298bd6abf121a42a9f54a46accbc0bcc\"",
   "head": {
-    "ref": "8.1.1_h32e6c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wagtail-feedstock/pull/96",
   "id": 5702610269,
   "labels": [],
-  "last_fetched": "2026-12-08T00:17:00.814487",
+  "last_fetched": "2026-12-08T00:21:13.535546",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T00:19:19Z",
   "number": 96,
-  "state": "open",
-  "updated_at": "2026-12-08T00:16:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T00:19:23Z"
 }

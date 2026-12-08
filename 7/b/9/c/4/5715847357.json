@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8464a3594fc1a46df63a6fc588d47bb6c07f1aeab7b16610ee8ad185baf68784\"",
+  "Last-Modified": "Tue, 08 Dec 2026 15:49:29 GMT",
   "base": {
     "repo": {
       "name": "r-mass-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T15:49:26Z",
   "closed_by": null,
   "created_at": "2026-12-08T15:34:08Z",
   "draft": false,
   "e_tag": "\"02ce9da039da84a1805300e4abb91a153b6a6c9c6c61b6a97bde72d0525f90d2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0b04dd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mass-feedstock/pull/44",
   "id": 5715847357,
   "labels": [],
-  "last_fetched": "2026-12-08T15:34:09.076781",
+  "last_fetched": "2026-12-08T15:51:00.972330",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T15:49:26Z",
   "number": 44,
-  "state": "open",
-  "updated_at": "2026-12-08T15:34:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T15:49:29Z"
 }

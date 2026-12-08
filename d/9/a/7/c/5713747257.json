@@ -1,27 +1,41 @@
 {
+  "ETag": "\"75056554912332292ea5ed663502a72c4bd8d0518b8754bc9cd882a048ddedcc\"",
+  "Last-Modified": "Tue, 08 Dec 2026 14:03:03 GMT",
   "base": {
     "repo": {
       "name": "airflow-supervisor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T14:02:59Z",
   "closed_by": null,
   "created_at": "2026-12-08T13:39:20Z",
   "draft": false,
   "e_tag": "\"685bf4555e626b38c419c9c4dbe268e60e768ae231a84e8ee0e2dc137b0a49fc\"",
   "head": {
-    "ref": "1.13.4_h9413c9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-supervisor-feedstock/pull/59",
   "id": 5713747257,
-  "labels": [],
-  "last_fetched": "2026-12-08T13:39:21.832137",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7376496774,
+      "name": "automerge",
+      "node_id": "LA_kwDOMoZvj88AAAABt6xohg",
+      "url": "https://api.github.com/repos/conda-forge/airflow-supervisor-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T14:03:20.331899",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T14:02:58Z",
   "number": 59,
-  "state": "open",
-  "updated_at": "2026-12-08T13:39:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T14:03:03Z"
 }

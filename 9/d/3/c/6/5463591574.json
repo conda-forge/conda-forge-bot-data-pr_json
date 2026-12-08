@@ -1,18 +1,18 @@
 {
-  "ETag": "\"ee89263c6c26e52e374a1bbcd15a1dbbb5d44d70e1b2d807accdf405e76a5399\"",
-  "Last-Modified": "Mon, 07 Dec 2026 19:18:24 GMT",
+  "ETag": "\"76c40defbc0a1fd61a1dfc6b5aeea473b4dacc8a1e8adf9f156a87a694db3f97\"",
+  "Last-Modified": "Tue, 08 Dec 2026 18:21:32 GMT",
   "base": {
     "repo": {
       "name": "ray-packages-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T18:21:32Z",
   "closed_by": null,
   "created_at": "2026-11-24T00:15:35Z",
   "draft": false,
   "e_tag": "\"6bce5589a2a048cc4689fcb95dbb921edf50167a8639ca5634cb2d717c88030e\"",
   "head": {
-    "ref": "2.60.1_hca704b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ray-packages-feedstock/pull/296",
   "id": 5463591574,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/ray-packages-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-07T21:17:06.716581",
+  "last_fetched": "2026-12-08T18:23:10.237252",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T18:21:32Z",
   "number": 296,
-  "state": "open",
-  "updated_at": "2026-12-07T19:18:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T18:21:32Z"
 }

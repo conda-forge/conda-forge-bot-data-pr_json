@@ -1,29 +1,29 @@
 {
-  "ETag": "\"baac030a810d48aa228c2d0e1fa3659f0833a318e22bffe105d4c25d75434f3b\"",
-  "Last-Modified": "Tue, 08 Dec 2026 09:26:00 GMT",
+  "ETag": "\"42c738de34be1fb55d51d8cef4fb48c14e9939e4e1e395e4385900057ffce9b8\"",
+  "Last-Modified": "Tue, 08 Dec 2026 20:27:19 GMT",
   "base": {
     "repo": {
       "name": "blobfile-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T20:27:19Z",
   "closed_by": null,
   "created_at": "2026-12-08T09:24:23Z",
   "draft": false,
   "e_tag": "\"ea6a5ac22cdd492785416ad16d1fd55944d5d3f359eafba9ade009ea1f2baeb7\"",
   "head": {
-    "ref": "4.0.0_ha293e9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/blobfile-feedstock/pull/10",
   "id": 5709578642,
   "labels": [],
-  "last_fetched": "2026-12-08T10:00:11.698179",
+  "last_fetched": "2026-12-08T20:28:50.033130",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T20:27:19Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-08T09:26:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T20:27:19Z"
 }

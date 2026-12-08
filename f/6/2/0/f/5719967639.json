@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ee0c00d44265f9879aa746372865c6980d150f7c2c980479fab6d176bd2ef69b\"",
+  "Last-Modified": "Tue, 08 Dec 2026 20:04:01 GMT",
   "base": {
     "repo": {
       "name": "datalab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T20:04:01Z",
   "closed_by": null,
   "created_at": "2026-12-08T19:39:03Z",
   "draft": false,
   "e_tag": "\"a924e5108fdc04185b0bc9b3401e2633b3fc897a78762ea8c6cbe797a9bbb917\"",
   "head": {
-    "ref": "1.4.2_h50b8bd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/datalab-feedstock/pull/27",
   "id": 5719967639,
   "labels": [],
-  "last_fetched": "2026-12-08T19:39:04.449184",
+  "last_fetched": "2026-12-08T20:05:34.014586",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T20:04:01Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-08T19:39:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T20:04:01Z"
 }

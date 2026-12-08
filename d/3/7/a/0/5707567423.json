@@ -1,18 +1,18 @@
 {
-  "ETag": "\"53f9af3cc156ce17c07d2282b462fb130aa13a3d33d72e7721c8cd905580a108\"",
-  "Last-Modified": "Tue, 08 Dec 2026 09:10:55 GMT",
+  "ETag": "\"c1beb28fc8376a034ef6755c6245d1dc641f568363979501be55ec02f4e77749\"",
+  "Last-Modified": "Tue, 08 Dec 2026 10:31:50 GMT",
   "base": {
     "repo": {
       "name": "kaldi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T10:31:47Z",
   "closed_by": null,
   "created_at": "2026-12-08T07:09:01Z",
   "draft": false,
   "e_tag": "\"e72ad24db04e5ccaec27985afd0acb4e0b265b78472ff42196fbad54dd800481\"",
   "head": {
-    "ref": "bot-pr_riscv64_hcdbc17"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kaldi-feedstock/pull/69",
   "id": 5707567423,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/kaldi-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T09:44:19.816046",
+  "last_fetched": "2026-12-08T10:33:21.051364",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T10:31:47Z",
   "number": 69,
-  "state": "open",
-  "updated_at": "2026-12-08T09:10:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T10:31:50Z"
 }

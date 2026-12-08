@@ -1,27 +1,29 @@
 {
+  "ETag": "\"30487ba08cafb172f3e9fb0cc2c18da7c924016021e5f5127700857a4dfc67bf\"",
+  "Last-Modified": "Tue, 08 Dec 2026 03:49:49 GMT",
   "base": {
     "repo": {
       "name": "typespec-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T03:49:45Z",
   "closed_by": null,
   "created_at": "2026-12-08T03:47:30Z",
   "draft": false,
   "e_tag": "\"ab4ec49850da9b0d4a34d41726f12a18e2834df9daff72c12548a6a60eed4f96\"",
   "head": {
-    "ref": "1.18.1_ha0fab2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/typespec-feedstock/pull/31",
   "id": 5705090065,
   "labels": [],
-  "last_fetched": "2026-12-08T03:47:31.243582",
+  "last_fetched": "2026-12-08T03:51:05.936138",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T03:49:45Z",
   "number": 31,
-  "state": "open",
-  "updated_at": "2026-12-08T03:47:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T03:49:49Z"
 }

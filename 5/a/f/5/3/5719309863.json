@@ -1,27 +1,29 @@
 {
+  "ETag": "\"504c5c946a3e54bf65b416009f34442eb8ef3d3e49e168e76b3589c7da443937\"",
+  "Last-Modified": "Tue, 08 Dec 2026 19:22:17 GMT",
   "base": {
     "repo": {
       "name": "r-sourcetools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T19:22:17Z",
   "closed_by": null,
   "created_at": "2026-12-08T18:59:14Z",
   "draft": false,
   "e_tag": "\"e7485ed157aed1136d92b775a6308e143b7f8739269cb7fb9e35479475d9cdd6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h23b25f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sourcetools-feedstock/pull/16",
   "id": 5719309863,
   "labels": [],
-  "last_fetched": "2026-12-08T18:59:15.711645",
+  "last_fetched": "2026-12-08T19:23:26.523666",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T19:22:17Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-08T18:59:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T19:22:22Z"
 }

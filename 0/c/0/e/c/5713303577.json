@@ -1,29 +1,41 @@
 {
-  "ETag": "\"43dc355004051317e0a8c8c8e8b73604d6d921e0b8a7d386f79491f31117b84b\"",
-  "Last-Modified": "Tue, 08 Dec 2026 13:14:54 GMT",
+  "ETag": "\"c503ec61a75e45cc35c4a41ca77b31ad58eee20d302bd8c64a6e5d400075e9df\"",
+  "Last-Modified": "Tue, 08 Dec 2026 20:00:44 GMT",
   "base": {
     "repo": {
       "name": "pytest-redis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T20:00:40Z",
   "closed_by": null,
   "created_at": "2026-12-08T13:13:22Z",
   "draft": false,
   "e_tag": "\"7dd96a5497b7e1da80dade9105b386f12f9845eca6882fe25920eb6922a86465\"",
   "head": {
-    "ref": "5.1.1_h57d3bf"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pytest-redis-feedstock/pull/12",
   "id": 5713303577,
-  "labels": [],
-  "last_fetched": "2026-12-08T17:27:39.284550",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4651455984,
+      "name": "automerge",
+      "node_id": "LA_kwDOIMM9Cc8AAAABFT-V8A",
+      "url": "https://api.github.com/repos/conda-forge/pytest-redis-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T20:01:37.057057",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T20:00:39Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-08T13:14:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T20:00:44Z"
 }

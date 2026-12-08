@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ff0f1094cabdea2b96633d5f624b45479e1181ad6fb83a28f7a092803b857019\"",
+  "Last-Modified": "Tue, 08 Dec 2026 21:18:41 GMT",
   "base": {
     "repo": {
       "name": "steampipe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T21:18:37Z",
   "closed_by": null,
   "created_at": "2026-12-08T21:06:18Z",
   "draft": false,
   "e_tag": "\"60a0e49ab2d49d627e639d6857dd3d4b905188f1446b08e7708072eadd3c410f\"",
   "head": {
-    "ref": "2.6.0_h12f1a7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/steampipe-feedstock/pull/89",
   "id": 5721328059,
   "labels": [],
-  "last_fetched": "2026-12-08T21:06:19.600460",
+  "last_fetched": "2026-12-08T21:19:46.161959",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T21:18:37Z",
   "number": 89,
-  "state": "open",
-  "updated_at": "2026-12-08T21:06:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T21:18:41Z"
 }

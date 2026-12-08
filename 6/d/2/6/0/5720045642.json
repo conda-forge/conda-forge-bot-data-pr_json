@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ab74c8969eb97da8e464ed24c97b1549abd16ea4f340fafa2961cedf8b102866\"",
-  "Last-Modified": "Tue, 08 Dec 2026 19:45:38 GMT",
+  "ETag": "\"b0ac8a8fce36122e7a0e97e3a41a172b0e04937de54e5e2be193e9944fc3cb49\"",
+  "Last-Modified": "Tue, 08 Dec 2026 22:22:48 GMT",
   "base": {
     "repo": {
       "name": "psycopg-pool-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/psycopg-pool-feedstock/pull/13",
   "id": 5720045642,
-  "labels": [],
-  "last_fetched": "2026-12-08T19:57:46.394200",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6411822015,
+      "name": "automerge",
+      "node_id": "LA_kwDOLC2mpM8AAAABfiyjvw",
+      "url": "https://api.github.com/repos/conda-forge/psycopg-pool-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T22:23:57.479891",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 13,
   "state": "open",
-  "updated_at": "2026-12-08T19:45:38Z"
+  "updated_at": "2026-12-08T22:22:48Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"54f7351bf7ec29919b126811b2aa44fe2cba981daa3cbf2defe0ab0005bf1444\"",
+  "Last-Modified": "Tue, 08 Dec 2026 22:00:44 GMT",
   "base": {
     "repo": {
       "name": "r-munsell-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T22:00:40Z",
   "closed_by": null,
   "created_at": "2026-12-08T21:56:46Z",
   "draft": false,
   "e_tag": "\"dfc8719e9a0a360f7a1059c25f6dfdb2a061fd0588661fad7ccf1127c6256e55\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha129e6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-munsell-feedstock/pull/13",
   "id": 5722064052,
   "labels": [],
-  "last_fetched": "2026-12-08T21:56:46.958898",
+  "last_fetched": "2026-12-08T22:02:20.123450",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T22:00:39Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-08T21:56:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T22:00:44Z"
 }

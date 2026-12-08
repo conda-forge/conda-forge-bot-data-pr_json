@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9e2e457a5a70099b695ae69fdd1f65155c7046204f1aaf9b859c200a9dc0d048\"",
+  "Last-Modified": "Tue, 08 Dec 2026 18:03:17 GMT",
   "base": {
     "repo": {
       "name": "lux-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T18:03:13Z",
   "closed_by": null,
   "created_at": "2026-12-08T17:18:11Z",
   "draft": false,
   "e_tag": "\"aefd77aeef174e215f907267e158b34ba5da7b9e7b2dc8dbebfee5b91ccc01a0\"",
   "head": {
-    "ref": "0.55.5_h5629b1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/lux-cli-feedstock/pull/52",
   "id": 5717671577,
   "labels": [],
-  "last_fetched": "2026-12-08T17:18:12.782311",
+  "last_fetched": "2026-12-08T18:04:49.867509",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T18:03:13Z",
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-08T17:18:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T18:03:17Z"
 }

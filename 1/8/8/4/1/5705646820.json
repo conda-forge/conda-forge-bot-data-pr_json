@@ -1,29 +1,41 @@
 {
-  "ETag": "\"428b172079a457fbc5ceb079e9834911b8f627c61d2bce95b8c2eeb01ee72809\"",
-  "Last-Modified": "Tue, 08 Dec 2026 16:22:38 GMT",
+  "ETag": "\"57c8586637fb49ac79f3492d7a1711e99e00f54c141b146150c857f187b2694b\"",
+  "Last-Modified": "Tue, 08 Dec 2026 17:51:26 GMT",
   "base": {
     "repo": {
       "name": "dau-driver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T17:51:22Z",
   "closed_by": null,
   "created_at": "2026-12-08T04:35:03Z",
   "draft": false,
   "e_tag": "\"41d3924c91413c8194872bac72878e9f665d198603ca417e038353a498c35c99\"",
   "head": {
-    "ref": "0.6.0_h6e0fd1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dau-driver-feedstock/pull/8",
   "id": 5705646820,
-  "labels": [],
-  "last_fetched": "2026-12-08T16:59:51.201077",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12866298971,
+      "name": "automerge",
+      "node_id": "LA_kwDOVaPlfc8AAAAC_uQkWw",
+      "url": "https://api.github.com/repos/conda-forge/dau-driver-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T17:52:09.994572",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T17:51:22Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-08T16:22:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T17:51:26Z"
 }

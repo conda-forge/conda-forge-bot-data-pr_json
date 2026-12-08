@@ -1,18 +1,18 @@
 {
-  "ETag": "\"f3ac86b10bdaf52493ba2137af6b4e961ce67947c1b133e45282a9d59de874df\"",
-  "Last-Modified": "Tue, 08 Dec 2026 11:34:16 GMT",
+  "ETag": "\"75e39b47f12e1948fbf4d020bcb54be5ebef2cfbf26f83fe5de93a8cfdd02af0\"",
+  "Last-Modified": "Tue, 08 Dec 2026 11:39:53 GMT",
   "base": {
     "repo": {
       "name": "mapserver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T11:39:50Z",
   "closed_by": null,
   "created_at": "2026-12-08T04:53:44Z",
   "draft": false,
   "e_tag": "\"1de508b5c08d3254c5f48cb54dc1c60c433cbfaed3dc340fc4caf2a560e02fcf\"",
   "head": {
-    "ref": "rebuild-pcre21049-0-1_h0a8e11"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mapserver-feedstock/pull/107",
   "id": 5705861785,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/mapserver-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T11:35:35.699412",
+  "last_fetched": "2026-12-08T11:41:12.392729",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T11:39:49Z",
   "number": 107,
-  "state": "open",
-  "updated_at": "2026-12-08T11:34:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T11:39:53Z"
 }

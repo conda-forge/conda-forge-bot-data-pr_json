@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b844fa2b665f263cde11ea7d0e4ad059155ee40a9735281d94dfecd642f78abb\"",
+  "Last-Modified": "Tue, 08 Dec 2026 08:15:09 GMT",
   "base": {
     "repo": {
       "name": "r-withr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T08:15:04Z",
   "closed_by": null,
   "created_at": "2026-12-08T08:11:37Z",
   "draft": false,
   "e_tag": "\"1ef036490f9447bae5c9ceb8a323a58bdf3bbfef3ec7f8824ad33bc861cbadb6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf9fb18"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-withr-feedstock/pull/26",
   "id": 5708460592,
   "labels": [],
-  "last_fetched": "2026-12-08T08:11:38.241540",
+  "last_fetched": "2026-12-08T08:16:52.811055",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T08:15:04Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-08T08:11:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T08:15:09Z"
 }

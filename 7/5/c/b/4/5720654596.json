@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bf8faae07c54e80fe24ada9397b89e1dbd112fba901585ada91aba869cc502d0\"",
+  "Last-Modified": "Tue, 08 Dec 2026 20:29:54 GMT",
   "base": {
     "repo": {
       "name": "circleci-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T20:29:50Z",
   "closed_by": null,
   "created_at": "2026-12-08T20:22:27Z",
   "draft": false,
   "e_tag": "\"afa530b375c557dd82b83a09c3caf2c52f7721fda95c94056ce62948a85ffd23\"",
   "head": {
-    "ref": "1.23.0_hc43d7b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/circleci-feedstock/pull/81",
   "id": 5720654596,
   "labels": [],
-  "last_fetched": "2026-12-08T20:22:27.981460",
+  "last_fetched": "2026-12-08T20:31:37.773329",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T20:29:50Z",
   "number": 81,
-  "state": "open",
-  "updated_at": "2026-12-08T20:22:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T20:29:54Z"
 }

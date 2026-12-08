@@ -1,27 +1,29 @@
 {
+  "ETag": "\"86c848e24c1ff83d6205f3893a2e0c0457f133e9536861dbd29ad18447d10f61\"",
+  "Last-Modified": "Tue, 08 Dec 2026 11:49:11 GMT",
   "base": {
     "repo": {
       "name": "r-remotes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T11:49:11Z",
   "closed_by": null,
   "created_at": "2026-12-08T11:45:38Z",
   "draft": false,
   "e_tag": "\"33bd1740bbf696d50d19efa87dcf47842dfd3bb487c18578609260bfdd6f831c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h441688"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-remotes-feedstock/pull/22",
   "id": 5711823721,
   "labels": [],
-  "last_fetched": "2026-12-08T11:45:40.042599",
+  "last_fetched": "2026-12-08T11:50:43.538527",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T11:49:11Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-08T11:45:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T11:49:16Z"
 }

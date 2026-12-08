@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7958e01c532097d0f09a55d2639b589fb3590a6d1a6867cfca327757d888bdd0\"",
+  "Last-Modified": "Tue, 08 Dec 2026 04:19:12 GMT",
   "base": {
     "repo": {
       "name": "approval-utilities-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T04:19:08Z",
   "closed_by": null,
   "created_at": "2026-12-08T04:17:00Z",
   "draft": false,
   "e_tag": "\"9c0f63d98773250905360bf5b874ee64c1f75e0798ae8682d68b13906fc1ba20\"",
   "head": {
-    "ref": "21.1.3_h5a84d1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/approval-utilities-feedstock/pull/30",
   "id": 5705439777,
   "labels": [],
-  "last_fetched": "2026-12-08T04:17:00.837700",
+  "last_fetched": "2026-12-08T04:20:38.909833",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T04:19:08Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-08T04:17:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T04:19:12Z"
 }

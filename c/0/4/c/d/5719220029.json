@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ce1c2f8d2c99857d2927e83f8ec80fd57f8a9237c7ba49ab77d5edfe72e4a879\"",
+  "Last-Modified": "Tue, 08 Dec 2026 19:10:40 GMT",
   "base": {
     "repo": {
       "name": "r-cachem-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T19:10:36Z",
   "closed_by": null,
   "created_at": "2026-12-08T18:53:56Z",
   "draft": false,
   "e_tag": "\"adec5536d13765b65acc423d218d133a2bbc00909807b0f35b359eda390097bc\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6ed79b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-cachem-feedstock/pull/17",
   "id": 5719220029,
   "labels": [],
-  "last_fetched": "2026-12-08T18:53:57.078396",
+  "last_fetched": "2026-12-08T19:12:23.950917",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T19:10:36Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-08T18:53:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T19:10:40Z"
 }

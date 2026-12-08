@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f4d787cb57f1eb44775e773162c125067c004058c04b4011b86bd6913e1bb607\"",
-  "Last-Modified": "Tue, 24 Nov 2026 17:36:41 GMT",
+  "ETag": "\"be7ff1837cc2d0d0f4b9d70b33a526b9b9e9e545072e657bd7b75e024f60fd2d\"",
+  "Last-Modified": "Tue, 08 Dec 2026 03:16:17 GMT",
   "base": {
     "repo": {
       "name": "aws-c-compression-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/aws-c-compression-feedstock/pull/98",
   "id": 5294089342,
-  "labels": [],
-  "last_fetched": "2026-12-02T07:29:24.520331",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2987684632,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyOTg3Njg0NjMy",
+      "url": "https://api.github.com/repos/conda-forge/aws-c-compression-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T03:17:48.954654",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 98,
   "state": "open",
-  "updated_at": "2026-11-24T17:36:41Z"
+  "updated_at": "2026-12-08T03:16:17Z"
 }

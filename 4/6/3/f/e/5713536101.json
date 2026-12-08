@@ -1,27 +1,29 @@
 {
+  "ETag": "\"eb5e8f4fb70c3a95666620a36ed7a8ce7672c6dbd42ce4ae1a3d605666a4dc0e\"",
+  "Last-Modified": "Tue, 08 Dec 2026 13:31:53 GMT",
   "base": {
     "repo": {
       "name": "dart-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T13:31:49Z",
   "closed_by": null,
   "created_at": "2026-12-08T13:26:50Z",
   "draft": false,
   "e_tag": "\"6682d8f106059e61dea1020609b04bcfef8c0d3012619f455107d240cbf491bd\"",
   "head": {
-    "ref": "3.14.3_h2cd9a1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dart-sdk-feedstock/pull/36",
   "id": 5713536101,
   "labels": [],
-  "last_fetched": "2026-12-08T13:26:51.521469",
+  "last_fetched": "2026-12-08T13:33:37.895825",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T13:31:49Z",
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-12-08T13:26:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T13:31:53Z"
 }

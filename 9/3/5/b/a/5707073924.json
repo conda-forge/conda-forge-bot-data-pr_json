@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0ef93e7563715d96235e9316b96b8ac2716ade9086ba8be357dcd3da6475c90a\"",
+  "Last-Modified": "Tue, 08 Dec 2026 06:36:44 GMT",
   "base": {
     "repo": {
       "name": "hypothesis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T06:36:39Z",
   "closed_by": null,
   "created_at": "2026-12-08T06:32:16Z",
   "draft": false,
   "e_tag": "\"723556c53e27dfb0f6416f53d8a4577db8efa361756614326e8a20fc8003a917\"",
   "head": {
-    "ref": "6.170.33_h4e7b2d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hypothesis-feedstock/pull/1283",
   "id": 5707073924,
   "labels": [],
-  "last_fetched": "2026-12-08T06:32:16.885269",
+  "last_fetched": "2026-12-08T06:37:51.907411",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T06:36:39Z",
   "number": 1283,
-  "state": "open",
-  "updated_at": "2026-12-08T06:32:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T06:36:44Z"
 }

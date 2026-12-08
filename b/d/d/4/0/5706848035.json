@@ -1,18 +1,18 @@
 {
-  "ETag": "\"cf01b9d4b9bc0df4e66932ef6ba65d4f542741579d5dd8859955470741e8f998\"",
-  "Last-Modified": "Tue, 08 Dec 2026 08:24:11 GMT",
+  "ETag": "\"9749ef84eecd63a2eb9598c824d452685b66f24eaa323c26401e388a88d8f086\"",
+  "Last-Modified": "Tue, 08 Dec 2026 08:39:46 GMT",
   "base": {
     "repo": {
       "name": "power-grid-model-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T08:39:43Z",
   "closed_by": null,
   "created_at": "2026-12-08T06:14:05Z",
   "draft": false,
   "e_tag": "\"0f2a0d39ca598ef36eba767eda3fe7bbc63ff315f71d0fc13e46d0cd1b79a3dc\"",
   "head": {
-    "ref": "1.13.252_h0db73c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/power-grid-model-feedstock/pull/721",
   "id": 5706848035,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/power-grid-model-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T08:24:20.821750",
+  "last_fetched": "2026-12-08T08:41:01.135229",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T08:39:43Z",
   "number": 721,
-  "state": "open",
-  "updated_at": "2026-12-08T08:24:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T08:39:46Z"
 }

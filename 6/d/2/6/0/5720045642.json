@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b0ac8a8fce36122e7a0e97e3a41a172b0e04937de54e5e2be193e9944fc3cb49\"",
-  "Last-Modified": "Tue, 08 Dec 2026 22:22:48 GMT",
+  "ETag": "\"2f05a62932396adf92df0668f23939fac339d7f2771bd96f621ad501c9c06308\"",
+  "Last-Modified": "Tue, 08 Dec 2026 22:24:52 GMT",
   "base": {
     "repo": {
       "name": "psycopg-pool-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T22:24:48Z",
   "closed_by": null,
   "created_at": "2026-12-08T19:44:02Z",
   "draft": false,
   "e_tag": "\"ce3484b98dd163acc4d636bbea759db1d35677fcc716c5318c7df7fbb4c152d6\"",
   "head": {
-    "ref": "3.3.4_hbba52f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/psycopg-pool-feedstock/pull/13",
   "id": 5720045642,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/psycopg-pool-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T22:23:57.479891",
+  "last_fetched": "2026-12-08T22:25:56.850866",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T22:24:48Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-08T22:22:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T22:24:52Z"
 }

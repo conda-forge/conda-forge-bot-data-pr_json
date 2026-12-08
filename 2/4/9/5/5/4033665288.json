@@ -1,6 +1,6 @@
 {
-  "ETag": "\"841e07496185c982e05b945bc3dd05d4a7f2cbe1c199271c43da15dafeab7e1b\"",
-  "Last-Modified": "Tue, 08 Dec 2026 15:52:03 GMT",
+  "ETag": "\"59adc6334ec98a1b14f6b6e36c5ec0d4a33ff495a4db8aa10c865cb98067d147\"",
+  "Last-Modified": "Tue, 08 Dec 2026 16:21:28 GMT",
   "base": {
     "repo": {
       "name": "tcpypi-feedstock"
@@ -15,14 +15,26 @@
   },
   "html_url": "https://github.com/conda-forge/tcpypi-feedstock/pull/2",
   "id": 4033665288,
-  "labels": [],
-  "last_fetched": "2026-12-08T15:58:49.046397",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8013773824,
+      "name": "automerge",
+      "node_id": "LA_kwDONrP6Vc8AAAAB3ah8AA",
+      "url": "https://api.github.com/repos/conda-forge/tcpypi-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-08T16:22:42.638872",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "open",
-  "updated_at": "2026-12-08T15:52:03Z"
+  "updated_at": "2026-12-08T16:21:28Z"
 }

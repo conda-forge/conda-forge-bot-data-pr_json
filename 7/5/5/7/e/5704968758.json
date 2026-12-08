@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9fc979b41d04103fc7f73061cb4f7f534576a118d1a4d8141c9a4fa0b8607bd8\"",
-  "Last-Modified": "Tue, 08 Dec 2026 03:38:36 GMT",
+  "ETag": "\"79f04a8846ee074e6bbc5ec9b7b11c6b5ae0726d3cd2a9ebb5c73267920a3c21\"",
+  "Last-Modified": "Tue, 08 Dec 2026 03:53:31 GMT",
   "base": {
     "repo": {
       "name": "sqlite-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T03:53:31Z",
   "closed_by": null,
   "created_at": "2026-12-08T03:36:53Z",
   "draft": false,
   "e_tag": "\"0a0cddca958e16c1dce0b2a8ecfebc4dac9564ab2c2496db4e8f4a5fb2a869a1\"",
   "head": {
-    "ref": "3.55.0_h1f8a28"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlite-feedstock/pull/179",
   "id": 5704968758,
   "labels": [],
-  "last_fetched": "2026-12-08T03:43:49.219436",
+  "last_fetched": "2026-12-08T03:54:58.741396",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T03:53:31Z",
   "number": 179,
-  "state": "open",
-  "updated_at": "2026-12-08T03:38:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T03:53:31Z"
 }

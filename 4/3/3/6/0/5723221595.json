@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7b57607b5a468bbe73890923ef29f61d7f23bd046c77fa44dd76ab2def6edd6e\"",
+  "Last-Modified": "Tue, 08 Dec 2026 23:31:48 GMT",
   "base": {
     "repo": {
       "name": "terraform-provider-logicmonitor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T23:31:45Z",
   "closed_by": null,
   "created_at": "2026-12-08T23:21:47Z",
   "draft": false,
   "e_tag": "\"98da1ea9bfe6332f3ed550d01ec9552871ce1805caf4b9212992c7535ce388fc\"",
   "head": {
-    "ref": "2.1.9_hf428e3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terraform-provider-logicmonitor-feedstock/pull/44",
   "id": 5723221595,
   "labels": [],
-  "last_fetched": "2026-12-08T23:21:48.342371",
+  "last_fetched": "2026-12-08T23:33:19.442017",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-08T23:31:45Z",
   "number": 44,
-  "state": "open",
-  "updated_at": "2026-12-08T23:21:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T23:31:48Z"
 }

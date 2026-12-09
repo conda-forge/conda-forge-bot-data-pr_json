@@ -1,27 +1,29 @@
 {
+  "ETag": "\"50c2ac900cd6354ffc2aebe5d16bf760860cd62840ed6e45e0f4b847a4285226\"",
+  "Last-Modified": "Wed, 09 Dec 2026 16:07:55 GMT",
   "base": {
     "repo": {
       "name": "create-rslib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T16:07:50Z",
   "closed_by": null,
   "created_at": "2026-12-09T16:05:22Z",
   "draft": false,
   "e_tag": "\"4ef09a06275b3a8aad83ee06baee0ae1fb720efdd42746645c5ab0fadf0fdee7\"",
   "head": {
-    "ref": "1.1.2_h60df7b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/create-rslib-feedstock/pull/97",
   "id": 5737248429,
   "labels": [],
-  "last_fetched": "2026-12-09T16:05:23.548818",
+  "last_fetched": "2026-12-09T16:09:26.218819",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T16:07:50Z",
   "number": 97,
-  "state": "open",
-  "updated_at": "2026-12-09T16:05:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T16:07:55Z"
 }

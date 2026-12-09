@@ -1,29 +1,29 @@
 {
-  "ETag": "\"cc75f60eca215946043cadbe465bcc469a202cc1ecf7e7fc71189784138c8be5\"",
-  "Last-Modified": "Wed, 09 Dec 2026 02:33:36 GMT",
+  "ETag": "\"95f44ab46d61589fd08c1b462c405c5a2c72a1033e1c5a51fdced20c793159b2\"",
+  "Last-Modified": "Wed, 09 Dec 2026 15:59:29 GMT",
   "base": {
     "repo": {
       "name": "dolphin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T15:59:29Z",
   "closed_by": null,
   "created_at": "2026-12-09T02:32:08Z",
   "draft": false,
   "e_tag": "\"294786a1d5dc6c3084b8725bf225cd2163ac720d42d0088d0fb401639fbc5e5f\"",
   "head": {
-    "ref": "0.43.1_h612249"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dolphin-feedstock/pull/83",
   "id": 5725399786,
   "labels": [],
-  "last_fetched": "2026-12-09T05:21:04.033304",
+  "last_fetched": "2026-12-09T16:00:44.945230",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T15:59:29Z",
   "number": 83,
-  "state": "open",
-  "updated_at": "2026-12-09T02:33:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T15:59:29Z"
 }

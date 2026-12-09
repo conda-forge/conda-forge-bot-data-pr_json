@@ -1,29 +1,41 @@
 {
-  "ETag": "\"66d438c04d32a90bc49e4b0f1351b05db823f6307dda57c0f44a7501c371c8f9\"",
-  "Last-Modified": "Wed, 09 Dec 2026 00:36:41 GMT",
+  "ETag": "\"a74e60c462597aade3d1a9711fd52144af287ed7c67bc86b9579d504f14f3031\"",
+  "Last-Modified": "Wed, 09 Dec 2026 00:40:00 GMT",
   "base": {
     "repo": {
       "name": "r-sandpaper-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T00:39:55Z",
   "closed_by": null,
   "created_at": "2026-12-09T00:28:16Z",
   "draft": false,
   "e_tag": "\"054efebcfb450d4b9bc1a26f46efeab4e7c36060dbd7ed4b6c0e085e5bdd7ec7\"",
   "head": {
-    "ref": "0.21.3_h595fea"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sandpaper-feedstock/pull/18",
   "id": 5724014345,
-  "labels": [],
-  "last_fetched": "2026-12-09T00:37:41.871082",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8549563666,
+      "name": "automerge",
+      "node_id": "LA_kwDOOjTxdM8AAAAB_Zf9Eg",
+      "url": "https://api.github.com/repos/conda-forge/r-sandpaper-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T00:40:42.501087",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T00:39:55Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-09T00:36:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T00:40:00Z"
 }

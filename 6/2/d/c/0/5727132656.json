@@ -1,29 +1,29 @@
 {
-  "ETag": "\"597e0cb23edbf9ae69b965d3e20cca8608f4f37e9b7835cf7cfeba1113c821c0\"",
-  "Last-Modified": "Wed, 09 Dec 2026 05:16:59 GMT",
+  "ETag": "\"0b22eb4aaa4ae74cca75e2ee1c0bd15c5ea54112d5d2c0606f7d7f4ff4c1dcc6\"",
+  "Last-Modified": "Wed, 09 Dec 2026 12:42:30 GMT",
   "base": {
     "repo": {
       "name": "certbot-dns-google-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T12:42:30Z",
   "closed_by": null,
   "created_at": "2026-12-09T05:15:07Z",
   "draft": false,
   "e_tag": "\"e6ea8bb044f7ff6edca4610a824c19c077c4c45b7ce2ae6db720f4cf739640e8\"",
   "head": {
-    "ref": "5.11.0_h125ec9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/certbot-dns-google-feedstock/pull/15",
   "id": 5727132656,
   "labels": [],
-  "last_fetched": "2026-12-09T06:55:56.441161",
+  "last_fetched": "2026-12-09T12:43:52.138483",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T12:42:30Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-09T05:16:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T12:42:30Z"
 }

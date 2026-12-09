@@ -1,12 +1,13 @@
 {
-  "ETag": "\"ab12364db1c6c3e4d4cd51fe12b05a91756b7c9d2ae79c3825e91281b492102d\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"10e0aae85b7064d5d3f28997c07f7e9adc39c46540d260531aca3b6343dfa646\"",
+  "Last-Modified": "Wed, 09 Dec 2026 10:16:17 GMT",
   "base": {
     "repo": {
       "name": "tftest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T10:16:17Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-21T22:35:06Z",
   "draft": false,
   "e_tag": "\"55e8b659a4e125f4fc3e585a566866bdc78fda8bb8779734d7a7a720b0d2ac85\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tftest-feedstock/pull/2",
   "id": 2290976929,
-  "labels": [],
-  "last_fetched": "2026-12-07T01:20:30.855350",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 5693323799,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOJ3IltM8AAAABU1k6Fw",
+      "url": "https://api.github.com/repos/conda-forge/tftest-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-09T10:16:21.236251",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2025-01-21T22:36:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T10:16:17Z"
 }

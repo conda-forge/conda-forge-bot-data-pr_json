@@ -1,4 +1,6 @@
 {
+  "ETag": "\"1e5fe0682c2cb0b06f0a1a07f3d23736d9767e26403b6dd426f2559260bed1b5\"",
+  "Last-Modified": "Wed, 09 Dec 2026 19:29:56 GMT",
   "base": {
     "repo": {
       "name": "cachebox-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/cachebox-feedstock/pull/22",
   "id": 5740703481,
-  "labels": [],
-  "last_fetched": "2026-12-09T19:27:47.755211",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10967957653,
+      "name": "automerge",
+      "node_id": "LA_kwDOSfE2zc8AAAACjb3AlQ",
+      "url": "https://api.github.com/repos/conda-forge/cachebox-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T19:31:39.138849",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 22,
   "state": "open",
-  "updated_at": "2026-12-09T19:27:46Z"
+  "updated_at": "2026-12-09T19:29:56Z"
 }

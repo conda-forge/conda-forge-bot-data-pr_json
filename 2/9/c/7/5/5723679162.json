@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6b8161a808c1c24ff749377ec4b25439f4eb648c405386144187b41c95aa64f3\"",
+  "Last-Modified": "Wed, 09 Dec 2026 00:05:50 GMT",
   "base": {
     "repo": {
       "name": "hypercoast-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T00:05:45Z",
   "closed_by": null,
   "created_at": "2026-12-08T23:59:56Z",
   "draft": false,
   "e_tag": "\"8dd8fd2e7e76ff0ee1d9e91b1f7511cd0ec503ed936b8a0e1ccd0f589a77adca\"",
   "head": {
-    "ref": "0.28.1_hdcfa00"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hypercoast-feedstock/pull/79",
   "id": 5723679162,
   "labels": [],
-  "last_fetched": "2026-12-08T23:59:57.123933",
+  "last_fetched": "2026-12-09T00:07:07.928407",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T00:05:45Z",
   "number": 79,
-  "state": "open",
-  "updated_at": "2026-12-08T23:59:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T00:05:50Z"
 }

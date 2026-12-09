@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d0e5d12e14b724cef1bc6a5cafd7db068f35866fd13125e837381a0573de2ae8\"",
+  "Last-Modified": "Wed, 09 Dec 2026 19:15:30 GMT",
   "base": {
     "repo": {
       "name": "libbson-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T19:15:25Z",
   "closed_by": null,
   "created_at": "2026-12-09T19:10:47Z",
   "draft": false,
   "e_tag": "\"ba80b7c3c1b32bda89c5a34094fd80cbf1fbb5fe9269ec2fde23097049e92c0d\"",
   "head": {
-    "ref": "2.6.1_h191f14"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libbson-feedstock/pull/37",
   "id": 5740437112,
   "labels": [],
-  "last_fetched": "2026-12-09T19:10:48.411216",
+  "last_fetched": "2026-12-09T19:17:04.763466",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T19:15:25Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-09T19:10:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T19:15:30Z"
 }

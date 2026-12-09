@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b047b66e9dd38d4c2b9416e1f42e79b2523ee5b5b1e1670a52602d6ecb27346b\"",
-  "Last-Modified": "Tue, 08 Dec 2026 23:28:02 GMT",
+  "ETag": "\"6551e3c1b22d355218be80777d64272eaaf190ddc3ccb1649e64c7b6d65f5cb1\"",
+  "Last-Modified": "Tue, 08 Dec 2026 23:29:09 GMT",
   "base": {
     "repo": {
       "name": "dau-core-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-08T23:28:47Z",
   "closed_by": null,
   "created_at": "2026-12-08T23:13:20Z",
   "draft": false,
   "e_tag": "\"7d2258a850a24a05313b687f2dc7c69271ff2b0a44417cd1f1b7ce8abcad7622\"",
   "head": {
-    "ref": "0.19.0_h78dffc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dau-core-feedstock/pull/12",
   "id": 5723110699,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/dau-core-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-08T23:28:34.501483",
+  "last_fetched": "2026-12-09T02:45:16.701930",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-08T23:28:47Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-08T23:28:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-08T23:29:09Z"
 }

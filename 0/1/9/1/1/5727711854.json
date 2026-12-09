@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6446114a44df3f1236cd31b508fcf95072ea46ec22ad3a2298551bf72a050126\"",
-  "Last-Modified": "Wed, 09 Dec 2026 06:09:15 GMT",
+  "ETag": "\"e60e7815c91057af5e60457d7fc64b8ff446d0ee46eb76b976bdb9b32da16e96\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:35:10 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-odbc-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-odbc-feedstock/pull/43",
   "id": 5727711854,
-  "labels": [],
-  "last_fetched": "2026-12-09T10:57:18.529777",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746836617,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODM2NjE3",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-odbc-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T11:37:00.114950",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 43,
   "state": "open",
-  "updated_at": "2026-12-09T06:09:15Z"
+  "updated_at": "2026-12-09T11:35:10Z"
 }

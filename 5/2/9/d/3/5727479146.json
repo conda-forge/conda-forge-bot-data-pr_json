@@ -1,27 +1,29 @@
 {
+  "ETag": "\"32b3b4161310fbc66a0c0063aa3d848ac3718498b0da67bcad09ec6fca6b1268\"",
+  "Last-Modified": "Wed, 09 Dec 2026 05:51:16 GMT",
   "base": {
     "repo": {
       "name": "arelle-release-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T05:51:13Z",
   "closed_by": null,
   "created_at": "2026-12-09T05:47:05Z",
   "draft": false,
   "e_tag": "\"866c7e88ddff35a0f2140bd13dbd327db0d2ed3747d9093137b29fbf96aa7fce\"",
   "head": {
-    "ref": "2.48.1_hccb82a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arelle-release-feedstock/pull/394",
   "id": 5727479146,
   "labels": [],
-  "last_fetched": "2026-12-09T05:47:06.105115",
+  "last_fetched": "2026-12-09T05:52:32.060878",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T05:51:13Z",
   "number": 394,
-  "state": "open",
-  "updated_at": "2026-12-09T05:47:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T05:51:16Z"
 }

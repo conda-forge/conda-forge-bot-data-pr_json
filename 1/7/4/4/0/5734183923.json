@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cebdf98f6a3fb5400ce452b569d83d45050daf7e63b602312f510b9c0bb1194a\"",
+  "Last-Modified": "Wed, 09 Dec 2026 13:41:01 GMT",
   "base": {
     "repo": {
       "name": "kubernetes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T13:40:57Z",
   "closed_by": null,
   "created_at": "2026-12-09T13:23:39Z",
   "draft": false,
   "e_tag": "\"e1082f4ad4dedd7ca7b9fff9121b9f269d40a76df7ef8d87ce18d5b8bbc2c06c\"",
   "head": {
-    "ref": "1.37.4_h9f8822"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kubernetes-feedstock/pull/153",
   "id": 5734183923,
   "labels": [],
-  "last_fetched": "2026-12-09T13:23:40.902973",
+  "last_fetched": "2026-12-09T13:42:11.029862",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T13:40:56Z",
   "number": 153,
-  "state": "open",
-  "updated_at": "2026-12-09T13:23:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T13:41:01Z"
 }

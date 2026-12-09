@@ -1,6 +1,6 @@
 {
-  "ETag": "\"147223875202eb52ee9e0a3a3773976d6a8ef599c597e9448ec4e367984a4a21\"",
-  "Last-Modified": "Wed, 09 Dec 2026 05:15:13 GMT",
+  "ETag": "\"f04865ed9a20e27f2e0af6f9acdb39b9d69304c2be9f0a8e4abe4590d929d265\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:32:03 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-cncf-kubernetes-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-cncf-kubernetes-feedstock/pull/108",
   "id": 5727112142,
-  "labels": [],
-  "last_fetched": "2026-12-09T07:37:23.730011",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746833847,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODMzODQ3",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-cncf-kubernetes-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T11:33:39.481412",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 108,
   "state": "open",
-  "updated_at": "2026-12-09T05:15:13Z"
+  "updated_at": "2026-12-09T11:32:06Z"
 }

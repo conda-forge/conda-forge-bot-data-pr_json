@@ -1,27 +1,41 @@
 {
+  "ETag": "\"3b28f18350e7d56d3781051d0ca01d709bd2cb2ef2646823ff3d7e67cc3b6ec3\"",
+  "Last-Modified": "Wed, 09 Dec 2026 03:12:04 GMT",
   "base": {
     "repo": {
       "name": "sqlglot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T03:12:00Z",
   "closed_by": null,
   "created_at": "2026-12-09T02:25:01Z",
   "draft": false,
   "e_tag": "\"7936a64cb8a5f98d25a3dfa989aad87105bb012307f6deb5609a4c4ac4ccccc0\"",
   "head": {
-    "ref": "30.39.0_h76786e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlglot-feedstock/pull/609",
   "id": 5725321176,
-  "labels": [],
-  "last_fetched": "2026-12-09T02:25:02.028714",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3305933856,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMzA1OTMzODU2",
+      "url": "https://api.github.com/repos/conda-forge/sqlglot-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T03:12:21.657455",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T03:12:00Z",
   "number": 609,
-  "state": "open",
-  "updated_at": "2026-12-09T02:25:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T03:12:04Z"
 }

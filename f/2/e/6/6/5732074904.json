@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9e9f25ea233254505f916e1c7711a97a016bfae7175f4d3d679a589553b217db\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:16:04 GMT",
   "base": {
     "repo": {
       "name": "cache-dit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T11:16:00Z",
   "closed_by": null,
   "created_at": "2026-12-09T11:12:26Z",
   "draft": false,
   "e_tag": "\"0e8e8347e3b821473efa7eede35668dfc031f8958bee5bf335176d3b97ca4659\"",
   "head": {
-    "ref": "1.5.9_h91eeee"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cache-dit-feedstock/pull/8",
   "id": 5732074904,
   "labels": [],
-  "last_fetched": "2026-12-09T11:12:27.500897",
+  "last_fetched": "2026-12-09T11:17:13.311256",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T11:16:00Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-09T11:12:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T11:16:04Z"
 }

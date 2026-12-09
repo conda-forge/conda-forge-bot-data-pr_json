@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b047b2351e4f37cd28746fb0f3a40d43f53e3ddd43fea5f5db66f3c63bb9e043\"",
+  "Last-Modified": "Wed, 09 Dec 2026 18:27:38 GMT",
   "base": {
     "repo": {
       "name": "r-rematch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T18:27:33Z",
   "closed_by": null,
   "created_at": "2026-12-09T18:23:38Z",
   "draft": false,
   "e_tag": "\"6f62ab92d2a9265217d106ed824f0a6c773818d0c7f33f978595c32ff7a9fd9e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1ea986"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rematch-feedstock/pull/12",
   "id": 5739662562,
   "labels": [],
-  "last_fetched": "2026-12-09T18:23:39.063406",
+  "last_fetched": "2026-12-09T18:29:06.046358",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T18:27:33Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-09T18:23:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T18:27:38Z"
 }

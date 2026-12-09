@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cebc67f2157b06912689d0e8780b36d9ff5ca25c42420ab82767f4952ffeebcd\"",
+  "Last-Modified": "Wed, 09 Dec 2026 18:19:46 GMT",
   "base": {
     "repo": {
       "name": "r-testthat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T18:19:46Z",
   "closed_by": null,
   "created_at": "2026-12-09T17:59:05Z",
   "draft": false,
   "e_tag": "\"d4c7a6e24f0f5c8af35931b13f76b13be17c393775f0c4c95322a51d506b3032\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h8b3628"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-testthat-feedstock/pull/49",
   "id": 5739268696,
   "labels": [],
-  "last_fetched": "2026-12-09T17:59:06.815941",
+  "last_fetched": "2026-12-09T18:21:43.536881",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T18:19:46Z",
   "number": 49,
-  "state": "open",
-  "updated_at": "2026-12-09T17:59:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T18:19:51Z"
 }

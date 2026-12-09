@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bda528aa5304cf77ae72d24beed91b7cb78ee98c6195f22c2d1b753450ff37c3\"",
+  "Last-Modified": "Wed, 09 Dec 2026 07:22:42 GMT",
   "base": {
     "repo": {
       "name": "r-formula-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T07:22:38Z",
   "closed_by": null,
   "created_at": "2026-12-09T07:19:17Z",
   "draft": false,
   "e_tag": "\"918f271b56ed7d61b731d8b40a234abed901c57ecef55e84d22f6a247f0b959d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0d2b9a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-formula-feedstock/pull/13",
   "id": 5728574774,
   "labels": [],
-  "last_fetched": "2026-12-09T07:19:18.006123",
+  "last_fetched": "2026-12-09T07:23:48.178848",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T07:22:37Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-09T07:19:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T07:22:42Z"
 }

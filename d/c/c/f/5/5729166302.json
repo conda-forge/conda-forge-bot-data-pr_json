@@ -1,6 +1,6 @@
 {
-  "ETag": "\"28e3e62ec9b3be3141df2b4aa0d8dd0f7a1c37a598c7ed67751da3c179b88567\"",
-  "Last-Modified": "Wed, 09 Dec 2026 08:02:45 GMT",
+  "ETag": "\"a5cd429fd5a93091d1193b5b2335766137a00adb3901c7b0598106dfa1de9e65\"",
+  "Last-Modified": "Wed, 09 Dec 2026 14:32:21 GMT",
   "base": {
     "repo": {
       "name": "go-compiler-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/go-compiler-feedstock/pull/13",
   "id": 5729166302,
-  "labels": [],
-  "last_fetched": "2026-12-09T08:45:58.773969",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11740841121,
+      "name": "automerge",
+      "node_id": "LA_kwDOTu_NJc8AAAACu88EoQ",
+      "url": "https://api.github.com/repos/conda-forge/go-compiler-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T14:34:04.197112",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 13,
   "state": "open",
-  "updated_at": "2026-12-09T08:02:45Z"
+  "updated_at": "2026-12-09T14:32:21Z"
 }

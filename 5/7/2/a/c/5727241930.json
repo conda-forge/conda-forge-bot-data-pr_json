@@ -1,29 +1,29 @@
 {
-  "ETag": "\"bf43781e7ffe4a0a5ce4ad833d13a498a240b268eac1e74d51a211e1c74db452\"",
-  "Last-Modified": "Wed, 09 Dec 2026 05:25:25 GMT",
+  "ETag": "\"18977c71688f0c622e5d97ddc1fe2b5a226ea4bd8778d536316480e138cfa239\"",
+  "Last-Modified": "Wed, 09 Dec 2026 09:23:40 GMT",
   "base": {
     "repo": {
       "name": "certbot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T09:23:40Z",
   "closed_by": null,
   "created_at": "2026-12-09T05:25:24Z",
   "draft": false,
   "e_tag": "\"4948519cb3d62eb0c4d7fee8e59ed712e192be6d5589dc22e7460aa9f7e5efd2\"",
   "head": {
-    "ref": "5.11.0_h29950e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/certbot-feedstock/pull/65",
   "id": 5727241930,
   "labels": [],
-  "last_fetched": "2026-12-09T05:58:10.957981",
+  "last_fetched": "2026-12-09T09:25:28.111906",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T09:23:40Z",
   "number": 65,
-  "state": "open",
-  "updated_at": "2026-12-09T05:25:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T09:23:40Z"
 }

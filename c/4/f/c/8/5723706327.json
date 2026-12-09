@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6ee9df3e1cbda4041465a39320883f408e1965ba52fce3686827bf6d76f41150\"",
+  "Last-Modified": "Wed, 09 Dec 2026 00:05:50 GMT",
   "base": {
     "repo": {
       "name": "aws_lambda_builders-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T00:05:45Z",
   "closed_by": null,
   "created_at": "2026-12-09T00:02:12Z",
   "draft": false,
   "e_tag": "\"83caf01a20b98ae5227dc9f9e4a304b0f677f6ade7a3144cab5b1e41f11022bb\"",
   "head": {
-    "ref": "1.72.0_h997cae"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws_lambda_builders-feedstock/pull/74",
   "id": 5723706327,
   "labels": [],
-  "last_fetched": "2026-12-09T00:02:13.563411",
+  "last_fetched": "2026-12-09T00:07:00.093652",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T00:05:45Z",
   "number": 74,
-  "state": "open",
-  "updated_at": "2026-12-09T00:02:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T00:05:50Z"
 }

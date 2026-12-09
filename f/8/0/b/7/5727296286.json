@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ae1ed1dd17d50581151f82758556aa548c05bc28e52844585e397b9a23f4116f\"",
-  "Last-Modified": "Wed, 09 Dec 2026 05:32:12 GMT",
+  "ETag": "\"4513e2849b3314b97781761505d066ea6047f1e3bbbda9b87dff904c76ddf782\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:31:07 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-apache-hdfs-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-apache-hdfs-feedstock/pull/51",
   "id": 5727296286,
-  "labels": [],
-  "last_fetched": "2026-12-09T05:58:20.079997",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746832878,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODMyODc4",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-apache-hdfs-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T11:32:45.782427",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 51,
   "state": "open",
-  "updated_at": "2026-12-09T05:32:12Z"
+  "updated_at": "2026-12-09T11:31:07Z"
 }

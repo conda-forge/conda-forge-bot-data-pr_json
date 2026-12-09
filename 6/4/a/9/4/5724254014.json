@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a1258f3ac4dbccc8bdea6ceebcb12e02ff96c59c32aa4921c32eb79c9e1a11f5\"",
-  "Last-Modified": "Wed, 09 Dec 2026 14:20:22 GMT",
+  "ETag": "\"90b599c0cb6ce19af10b3806f738dea1582dc21aa758a6e6e6cf6601ed52ae80\"",
+  "Last-Modified": "Wed, 09 Dec 2026 15:01:53 GMT",
   "base": {
     "repo": {
       "name": "esi-core-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/esi-core-feedstock/pull/18",
   "id": 5724254014,
-  "labels": [],
-  "last_fetched": "2026-12-09T14:21:36.454299",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4816080573,
+      "name": "automerge",
+      "node_id": "LA_kwDOIdkOls8AAAABHw-OvQ",
+      "url": "https://api.github.com/repos/conda-forge/esi-core-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T15:03:18.700835",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-09T14:20:22Z"
+  "updated_at": "2026-12-09T15:01:53Z"
 }

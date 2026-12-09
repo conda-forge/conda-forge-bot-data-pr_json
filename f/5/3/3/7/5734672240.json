@@ -1,29 +1,41 @@
 {
-  "ETag": "\"29bd359916b4968ab01648a36aa426ea7fa13db7fd11607b82b6950af4ec7fa4\"",
-  "Last-Modified": "Wed, 09 Dec 2026 13:53:10 GMT",
+  "ETag": "\"1768c9de8de5b493268ca4cb58df44b0039535622edfa3a2391138d16e829138\"",
+  "Last-Modified": "Wed, 09 Dec 2026 22:33:48 GMT",
   "base": {
     "repo": {
       "name": "openjdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T22:33:48Z",
   "closed_by": null,
   "created_at": "2026-12-09T13:51:38Z",
   "draft": false,
   "e_tag": "\"903e0a92b5fae67facb948cc30b86821a0acd06dcddf077aa415e3ec0a4d7c06\"",
   "head": {
-    "ref": "rebuild-libcups-0-1_hf0eb7f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openjdk-feedstock/pull/242",
   "id": 5734672240,
-  "labels": [],
-  "last_fetched": "2026-12-09T15:58:07.187206",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891028624,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI4NjI0",
+      "url": "https://api.github.com/repos/conda-forge/openjdk-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T22:34:39.001910",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T22:33:48Z",
   "number": 242,
-  "state": "open",
-  "updated_at": "2026-12-09T13:53:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T22:33:53Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aac57806762ef8020925b39f71af4b0cee103f2c584c11866caf856d4a82bc24\"",
+  "Last-Modified": "Wed, 09 Dec 2026 00:22:20 GMT",
   "base": {
     "repo": {
       "name": "msgvault-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T00:22:16Z",
   "closed_by": null,
   "created_at": "2026-12-09T00:07:43Z",
   "draft": false,
   "e_tag": "\"2af0d2e2adea303047f3f9fbeee03fe2e3b26bf20e0185a03a3024ad4f1dd5ac\"",
   "head": {
-    "ref": "0.27.0_h98b1b1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/msgvault-feedstock/pull/35",
   "id": 5723774308,
   "labels": [],
-  "last_fetched": "2026-12-09T00:07:44.351978",
+  "last_fetched": "2026-12-09T00:23:28.118483",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T00:22:16Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-09T00:07:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T00:22:20Z"
 }

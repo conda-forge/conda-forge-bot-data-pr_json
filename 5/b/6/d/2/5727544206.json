@@ -1,29 +1,29 @@
 {
-  "ETag": "\"648b6f6bbc0415d2c15c344ab90d1e9a86e4c2fd60311919140108b098ce8b45\"",
-  "Last-Modified": "Wed, 09 Dec 2026 05:54:32 GMT",
+  "ETag": "\"035c603ecf2ec080f4cf77f1c894a64e0db04ddc75a1384b68f0512e40c1ddbe\"",
+  "Last-Modified": "Wed, 09 Dec 2026 12:50:31 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-edge3-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T12:50:31Z",
   "closed_by": null,
   "created_at": "2026-12-09T05:53:08Z",
   "draft": false,
   "e_tag": "\"2dfeafd5ebe315fbb0b46364093c79b8bcfb273d0d9ae5aff3c50a9a503e38a8\"",
   "head": {
-    "ref": "5.2.1_h5c1b8a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-edge3-feedstock/pull/34",
   "id": 5727544206,
   "labels": [],
-  "last_fetched": "2026-12-09T10:46:57.168071",
+  "last_fetched": "2026-12-09T12:51:39.798566",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T12:50:31Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-09T05:54:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T12:50:31Z"
 }

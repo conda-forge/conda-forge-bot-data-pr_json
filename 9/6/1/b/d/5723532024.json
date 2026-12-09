@@ -1,18 +1,18 @@
 {
-  "ETag": "\"24ff64a197bc50ebe991b3a1c51fdc6ef026e670d6ba966eb8d4f83a8a489ca6\"",
-  "Last-Modified": "Wed, 09 Dec 2026 11:34:52 GMT",
+  "ETag": "\"e8f2e41c7060175690a16c39e2fcb832ec5edf1613036b9a2cdf13236ff1703d\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:36:52 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-mysql-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T11:36:48Z",
   "closed_by": null,
   "created_at": "2026-12-08T23:47:42Z",
   "draft": false,
   "e_tag": "\"b0ad178d998d9b8635c093d14a6dc791ecc6f31abd87a6445247989e99d3f838\"",
   "head": {
-    "ref": "6.8.1_hf274d5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-mysql-feedstock/pull/66",
   "id": 5723532024,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-mysql-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-09T11:36:18.622275",
+  "last_fetched": "2026-12-09T11:38:41.778021",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T11:36:48Z",
   "number": 66,
-  "state": "open",
-  "updated_at": "2026-12-09T11:34:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T11:36:52Z"
 }

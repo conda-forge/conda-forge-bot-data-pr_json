@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ef5caacede72b397e21554eec57bf2afdf7d82b7ee21decc2a7c7e46d8606207\"",
-  "Last-Modified": "Mon, 07 Dec 2026 17:56:35 GMT",
+  "ETag": "\"bb704932e94858c236b88f7b1e683f87a01b7546fc65219bad7d6289ae3c8068\"",
+  "Last-Modified": "Wed, 09 Dec 2026 20:55:08 GMT",
   "base": {
     "repo": {
       "name": "uvicorn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T20:55:08Z",
   "closed_by": null,
   "created_at": "2026-12-07T17:54:53Z",
   "draft": false,
   "e_tag": "\"433fa81b987c3f9f3dafe8920dcd6544a36346080b2261d44e006af767847c00\"",
   "head": {
-    "ref": "0.56.0_h057d21"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/uvicorn-feedstock/pull/159",
   "id": 5697134650,
   "labels": [],
-  "last_fetched": "2026-12-07T20:58:38.665192",
+  "last_fetched": "2026-12-09T20:56:40.515301",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T20:55:08Z",
   "number": 159,
-  "state": "open",
-  "updated_at": "2026-12-07T17:56:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T20:55:08Z"
 }

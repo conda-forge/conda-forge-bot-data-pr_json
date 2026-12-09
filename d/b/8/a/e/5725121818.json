@@ -1,29 +1,41 @@
 {
-  "ETag": "\"5a2f3e7281e707e9c32dc4560be39583eeaeee66f5af013a231ddb2db630df25\"",
-  "Last-Modified": "Wed, 09 Dec 2026 02:06:50 GMT",
+  "ETag": "\"116c2417d389c41b38a481dd9c034c6d80bd8c5330c8cedc27e8e90cc41e19f1\"",
+  "Last-Modified": "Wed, 09 Dec 2026 20:11:34 GMT",
   "base": {
     "repo": {
       "name": "arraylake-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T20:11:30Z",
   "closed_by": null,
   "created_at": "2026-12-09T02:06:48Z",
   "draft": false,
   "e_tag": "\"955856ba37ee96f75d0607b3940bc0180ca6ab4758c64c065783e9705cd74d0e\"",
   "head": {
-    "ref": "1.11.0_h0a3122"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arraylake-feedstock/pull/123",
   "id": 5725121818,
-  "labels": [],
-  "last_fetched": "2026-12-09T06:32:37.103783",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6144555665,
+      "name": "automerge",
+      "node_id": "LA_kwDOKmrpVM8AAAABbj56kQ",
+      "url": "https://api.github.com/repos/conda-forge/arraylake-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T20:12:10.258007",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T20:11:30Z",
   "number": 123,
-  "state": "open",
-  "updated_at": "2026-12-09T02:08:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T20:11:34Z"
 }

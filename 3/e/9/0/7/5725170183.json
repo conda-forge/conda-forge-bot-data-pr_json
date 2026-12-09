@@ -1,29 +1,29 @@
 {
-  "ETag": "\"b9d883cf610c32619bb98f92e86be8851640203ade23701e73388c53065fa30d\"",
-  "Last-Modified": "Wed, 09 Dec 2026 02:12:42 GMT",
+  "ETag": "\"6c2e07df3a16e0fd2f58b6b6b206d3f1dc5ecbdf2c7071abc2337cf52104b93c\"",
+  "Last-Modified": "Wed, 09 Dec 2026 11:45:39 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-google-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T11:45:38Z",
   "closed_by": null,
   "created_at": "2026-12-09T02:11:09Z",
   "draft": false,
   "e_tag": "\"346a55f4b640fbf3973f8c128606efa0d0fd3bd7454d861436ff97c9bc44067d\"",
   "head": {
-    "ref": "23.1.0_h1406c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-google-feedstock/pull/97",
   "id": 5725170183,
   "labels": [],
-  "last_fetched": "2026-12-09T02:24:13.891283",
+  "last_fetched": "2026-12-09T11:47:08.711966",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T11:45:38Z",
   "number": 97,
-  "state": "open",
-  "updated_at": "2026-12-09T02:12:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T11:45:39Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"675f75643da99db6d6f7317ed6c1ccf77442a24049cc591e92495f98a51ad292\"",
-  "Last-Modified": "Wed, 09 Dec 2026 19:26:06 GMT",
+  "ETag": "\"b8867c239d78b870368eb79bfd42da7cd390ded7f7f1d43f2de49b13319bce40\"",
+  "Last-Modified": "Wed, 09 Dec 2026 20:09:47 GMT",
   "base": {
     "repo": {
       "name": "erlang-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T20:09:42Z",
   "closed_by": null,
   "created_at": "2026-12-09T19:24:29Z",
   "draft": false,
   "e_tag": "\"3bb42c3b7611818af0b0b71799faf6b2083a3683b2d497317673c4655ecf7bd9\"",
   "head": {
-    "ref": "29.2_hc39303"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/erlang-feedstock/pull/222",
   "id": 5740651523,
   "labels": [],
-  "last_fetched": "2026-12-09T19:44:43.230440",
+  "last_fetched": "2026-12-09T20:11:24.722518",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T20:09:42Z",
   "number": 222,
-  "state": "open",
-  "updated_at": "2026-12-09T19:26:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T20:09:47Z"
 }

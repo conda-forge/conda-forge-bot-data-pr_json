@@ -1,29 +1,29 @@
 {
-  "ETag": "\"0c5c4d7c70df354b63fe8b293a9241f8155b6c3ad62195b7bd8ed4b18db1bf4b\"",
-  "Last-Modified": "Wed, 09 Dec 2026 02:46:48 GMT",
+  "ETag": "\"0d2d92551fb1c3666f32a87e98b6d0c0ac56038eea7efeeeb49465da736ca7d8\"",
+  "Last-Modified": "Wed, 09 Dec 2026 12:50:40 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-microsoft-azure-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T12:50:40Z",
   "closed_by": null,
   "created_at": "2026-12-09T02:44:28Z",
   "draft": false,
   "e_tag": "\"c0007c754b9e2e4063fa37299f7441e2881e4b0d0e9b5aae2ef9af7dccfde929\"",
   "head": {
-    "ref": "15.5.0_h545e8c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-microsoft-azure-feedstock/pull/77",
   "id": 5725537143,
   "labels": [],
-  "last_fetched": "2026-12-09T03:53:16.300473",
+  "last_fetched": "2026-12-09T12:51:55.421423",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T12:50:40Z",
   "number": 77,
-  "state": "open",
-  "updated_at": "2026-12-09T02:46:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T12:50:40Z"
 }

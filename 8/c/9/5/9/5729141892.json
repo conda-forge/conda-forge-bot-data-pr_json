@@ -1,27 +1,29 @@
 {
+  "ETag": "\"089cbc475c05e95ef5c91a9427c25cffc602bb540f160762fd9172ca6a0a6a53\"",
+  "Last-Modified": "Wed, 09 Dec 2026 08:03:23 GMT",
   "base": {
     "repo": {
       "name": "slack-bolt-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T08:03:19Z",
   "closed_by": null,
   "created_at": "2026-12-09T07:59:46Z",
   "draft": false,
   "e_tag": "\"640a93cd4239600d8c68174b584100b0181f79bcebb3b83649a99bfd3ecac4c8\"",
   "head": {
-    "ref": "1.31.1_h4195d8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/slack-bolt-feedstock/pull/25",
   "id": 5729141892,
   "labels": [],
-  "last_fetched": "2026-12-09T07:59:47.181105",
+  "last_fetched": "2026-12-09T08:04:51.791788",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T08:03:18Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-09T07:59:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T08:03:23Z"
 }

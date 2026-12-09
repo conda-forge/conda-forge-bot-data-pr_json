@@ -1,4 +1,6 @@
 {
+  "ETag": "\"2765a686638e7219e39d261fbec5c1206ef1a3cac32f870c697b55dc510c56e2\"",
+  "Last-Modified": "Wed, 09 Dec 2026 10:36:40 GMT",
   "base": {
     "repo": {
       "name": "curl-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/curl-feedstock/pull/182",
   "id": 5731477464,
-  "labels": [],
-  "last_fetched": "2026-12-09T10:34:02.460007",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890863378,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODYzMzc4",
+      "url": "https://api.github.com/repos/conda-forge/curl-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T10:38:15.320923",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 182,
   "state": "open",
-  "updated_at": "2026-12-09T10:34:01Z"
+  "updated_at": "2026-12-09T10:36:40Z"
 }

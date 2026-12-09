@@ -1,18 +1,18 @@
 {
-  "ETag": "\"52e59065f71325734672cfcfc17b6713d3049edc6d68732920b4cede89af791b\"",
-  "Last-Modified": "Wed, 09 Dec 2026 12:27:03 GMT",
+  "ETag": "\"63d8bf75c0a807916737941e3bf120dae609e51402b3d271a22fec3a32860703\"",
+  "Last-Modified": "Wed, 09 Dec 2026 12:27:51 GMT",
   "base": {
     "repo": {
       "name": "parso-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T12:27:47Z",
   "closed_by": null,
   "created_at": "2026-12-09T08:34:34Z",
   "draft": false,
   "e_tag": "\"f5cf116e46b14137081ea618684a07aa909c536be326740b674122815fa92835\"",
   "head": {
-    "ref": "0.8.8_h62f2b5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/parso-feedstock/pull/30",
   "id": 5729634336,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/parso-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-09T12:27:29.338556",
+  "last_fetched": "2026-12-09T12:29:05.536201",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T12:27:46Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-09T12:27:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T12:27:51Z"
 }

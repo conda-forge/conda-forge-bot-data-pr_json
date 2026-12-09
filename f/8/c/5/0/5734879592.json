@@ -1,27 +1,29 @@
 {
+  "ETag": "\"20e0d35332bb8ccbe1f0731e8fa9b6afcd4366bf0ab4db6f79004fa2269ccf8a\"",
+  "Last-Modified": "Wed, 09 Dec 2026 14:07:14 GMT",
   "base": {
     "repo": {
       "name": "r-waldo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T14:07:09Z",
   "closed_by": null,
   "created_at": "2026-12-09T14:03:25Z",
   "draft": false,
   "e_tag": "\"65a53331b80d07d5b746872f60dfb03bf35fc8d9d99e871a2aacaad417de803d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h272b0f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-waldo-feedstock/pull/19",
   "id": 5734879592,
   "labels": [],
-  "last_fetched": "2026-12-09T14:03:26.587690",
+  "last_fetched": "2026-12-09T14:08:36.295151",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T14:07:09Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-09T14:03:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T14:07:14Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"018182375074a8fdb055ff8fd174827291b50617102ea7b5f73ded8862433cf3\"",
+  "Last-Modified": "Wed, 09 Dec 2026 07:56:28 GMT",
   "base": {
     "repo": {
       "name": "uproot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T07:56:24Z",
   "closed_by": null,
   "created_at": "2026-12-09T07:54:22Z",
   "draft": false,
   "e_tag": "\"5cf8b0578e7a05de8a755b673cdd78a74d851bdb172efb5891b67c99116eaaf2\"",
   "head": {
-    "ref": "5.7.9_hf06443"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/uproot-feedstock/pull/190",
   "id": 5729064144,
   "labels": [],
-  "last_fetched": "2026-12-09T07:54:23.092917",
+  "last_fetched": "2026-12-09T07:57:59.775474",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-09T07:56:24Z",
   "number": 190,
-  "state": "open",
-  "updated_at": "2026-12-09T07:54:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T07:56:28Z"
 }

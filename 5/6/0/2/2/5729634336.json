@@ -1,6 +1,6 @@
 {
-  "ETag": "\"378b274ddded4394ba02441853dffd010c556301d07eac68c34dcc1cd7a9dc61\"",
-  "Last-Modified": "Wed, 09 Dec 2026 08:36:04 GMT",
+  "ETag": "\"52e59065f71325734672cfcfc17b6713d3049edc6d68732920b4cede89af791b\"",
+  "Last-Modified": "Wed, 09 Dec 2026 12:27:03 GMT",
   "base": {
     "repo": {
       "name": "parso-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/parso-feedstock/pull/30",
   "id": 5729634336,
-  "labels": [],
-  "last_fetched": "2026-12-09T09:48:51.504186",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891092999,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDkyOTk5",
+      "url": "https://api.github.com/repos/conda-forge/parso-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-09T12:27:29.338556",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 30,
   "state": "open",
-  "updated_at": "2026-12-09T08:36:04Z"
+  "updated_at": "2026-12-09T12:27:03Z"
 }

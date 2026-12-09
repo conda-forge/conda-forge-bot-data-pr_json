@@ -1,18 +1,18 @@
 {
-  "ETag": "\"2765a686638e7219e39d261fbec5c1206ef1a3cac32f870c697b55dc510c56e2\"",
-  "Last-Modified": "Wed, 09 Dec 2026 10:36:40 GMT",
+  "ETag": "\"fb5ff6c635a84d23dc44b7a4dfd003dc907428dc3fa4bf8d5f923fea930517cd\"",
+  "Last-Modified": "Wed, 09 Dec 2026 10:57:26 GMT",
   "base": {
     "repo": {
       "name": "curl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-09T10:57:26Z",
   "closed_by": null,
   "created_at": "2026-12-09T10:34:01Z",
   "draft": false,
   "e_tag": "\"556581226a1bfe0ea3c7bf83ea4a44a40cf05ae2ea6648483e9813b7b7191145\"",
   "head": {
-    "ref": "8.24.0_h79cf5a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/curl-feedstock/pull/182",
   "id": 5731477464,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/curl-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-09T10:38:15.320923",
+  "last_fetched": "2026-12-09T10:59:06.062545",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-09T10:57:25Z",
   "number": 182,
-  "state": "open",
-  "updated_at": "2026-12-09T10:36:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-09T10:57:30Z"
 }

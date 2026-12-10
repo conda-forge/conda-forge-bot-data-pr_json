@@ -1,29 +1,29 @@
 {
-  "ETag": "\"aecfc1ed76e4f7ae253418b8931959689d98108a0f9d34ebc987aa5f50852071\"",
-  "Last-Modified": "Thu, 10 Dec 2026 07:54:21 GMT",
+  "ETag": "\"6d925200daf228e7146d0d0a8b6cb75fcedc4649e3f90ae87139e02d0d65030d\"",
+  "Last-Modified": "Thu, 10 Dec 2026 15:13:28 GMT",
   "base": {
     "repo": {
       "name": "maicos-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T15:13:28Z",
   "closed_by": null,
   "created_at": "2026-12-10T07:52:48Z",
   "draft": false,
   "e_tag": "\"5a8b16931703a332b8d417673c7e70c44cb59a782189d7c273ab5db169d95956\"",
   "head": {
-    "ref": "0.13.2_h67f4e6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/maicos-feedstock/pull/24",
   "id": 5750023733,
   "labels": [],
-  "last_fetched": "2026-12-10T10:57:19.515066",
+  "last_fetched": "2026-12-10T15:15:30.437686",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T15:13:28Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-10T07:54:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T15:13:28Z"
 }

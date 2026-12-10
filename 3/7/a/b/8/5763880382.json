@@ -1,4 +1,6 @@
 {
+  "ETag": "\"8dbe864ee81604f13bbf7ee90e823a2c89ff6d4da6747d46f3879e42ec95569e\"",
+  "Last-Modified": "Thu, 10 Dec 2026 22:01:58 GMT",
   "base": {
     "repo": {
       "name": "geant4-vmc-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/geant4-vmc-feedstock/pull/5",
   "id": 5763880382,
-  "labels": [],
-  "last_fetched": "2026-12-10T21:59:16.699976",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11512244050,
+      "name": "automerge",
+      "node_id": "LA_kwDOTXXigs8AAAACri7nUg",
+      "url": "https://api.github.com/repos/conda-forge/geant4-vmc-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T22:03:12.521879",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-10T21:59:15Z"
+  "updated_at": "2026-12-10T22:01:58Z"
 }

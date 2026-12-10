@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a44f433ddaf51ccd657a7c652b80156d83bc8b3743fdeade38dc13e102a4c1f5\"",
-  "Last-Modified": "Thu, 10 Dec 2026 11:45:02 GMT",
+  "ETag": "\"20db00210f19d2af0c434dfab1c8334a50747146a9822b22dd816e7104b15564\"",
+  "Last-Modified": "Thu, 10 Dec 2026 12:51:50 GMT",
   "base": {
     "repo": {
       "name": "azure-storage-common-cpp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T12:51:47Z",
   "closed_by": null,
   "created_at": "2026-12-10T11:43:27Z",
   "draft": false,
   "e_tag": "\"202c00aa5c6886cd3cb82c6b76439dcb656575759ae4e8610ebe061f9b2df341\"",
   "head": {
-    "ref": "rebuild-azure_core_cpp_1165-0-1_h29d7ab"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/azure-storage-common-cpp-feedstock/pull/41",
   "id": 5753600692,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/azure-storage-common-cpp-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T11:46:31.467245",
+  "last_fetched": "2026-12-10T12:53:22.075759",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T12:51:47Z",
   "number": 41,
-  "state": "open",
-  "updated_at": "2026-12-10T11:45:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T12:51:50Z"
 }

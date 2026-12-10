@@ -1,17 +1,17 @@
 {
-  "ETag": "\"615d05ad0837e225e1950d2dec8ac12334b14eac6e0481689e43952e1e2f7379\"",
-  "Last-Modified": "Thu, 10 Dec 2026 10:40:59 GMT",
+  "ETag": "\"7d6c929c3465cb3512a48e58ef9162955de1c575ac627437b6495a216d2d8427\"",
+  "Last-Modified": "Thu, 10 Dec 2026 10:41:36 GMT",
   "base": {
     "repo": {
       "name": "libprotobuf-bazel-systemlib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T10:41:36Z",
   "created_at": "2026-09-18T09:57:35Z",
   "draft": false,
   "e_tag": "\"0a0441452b73a63a2766b622fda945103bd6ebc260ec5f12269db4fb2ed1736a\"",
   "head": {
-    "ref": "36.2_h5420f9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libprotobuf-bazel-systemlib-feedstock/pull/6",
   "id": 4567614584,
@@ -28,13 +28,13 @@
       "url": "https://api.github.com/repos/conda-forge/libprotobuf-bazel-systemlib-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T10:41:20.089043",
+  "last_fetched": "2026-12-10T10:42:57.007176",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T10:41:36Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-10T10:40:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T10:41:37Z"
 }

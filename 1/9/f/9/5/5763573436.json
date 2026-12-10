@@ -1,27 +1,29 @@
 {
+  "ETag": "\"44bedbd72af333dfa31c340d042bd5ef280e239c261bfa63dfb5836f93e2f36a\"",
+  "Last-Modified": "Thu, 10 Dec 2026 21:40:27 GMT",
   "base": {
     "repo": {
       "name": "rq-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T21:40:22Z",
   "closed_by": null,
   "created_at": "2026-12-10T21:38:18Z",
   "draft": false,
   "e_tag": "\"67988b81b029f20d860c60f6f4c87abed80f34615b3b2203415c32b57156a564\"",
   "head": {
-    "ref": "3.1.0_h3140be"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rq-feedstock/pull/63",
   "id": 5763573436,
   "labels": [],
-  "last_fetched": "2026-12-10T21:38:19.766470",
+  "last_fetched": "2026-12-10T21:41:50.501790",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T21:40:22Z",
   "number": 63,
-  "state": "open",
-  "updated_at": "2026-12-10T21:38:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T21:40:27Z"
 }

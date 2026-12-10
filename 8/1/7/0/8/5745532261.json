@@ -1,27 +1,29 @@
 {
+  "ETag": "\"77b387d8590b03cdfd6d0892b578d0544ede9f4b830ae1ffa4d31a54ecca2e47\"",
+  "Last-Modified": "Thu, 10 Dec 2026 01:24:27 GMT",
   "base": {
     "repo": {
       "name": "girder-worker-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T01:24:23Z",
   "closed_by": null,
   "created_at": "2026-12-10T01:22:32Z",
   "draft": false,
   "e_tag": "\"9cf3ddda478d6fed08c0cef015c5e2d367544a2a62ba02bc4f5df2bfb3c06b75\"",
   "head": {
-    "ref": "5.0.27_h9131c5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/girder-worker-feedstock/pull/29",
   "id": 5745532261,
   "labels": [],
-  "last_fetched": "2026-12-10T01:22:32.878285",
+  "last_fetched": "2026-12-10T01:26:18.249887",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T01:24:23Z",
   "number": 29,
-  "state": "open",
-  "updated_at": "2026-12-10T01:22:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T01:24:27Z"
 }

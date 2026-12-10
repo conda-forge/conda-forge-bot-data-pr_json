@@ -1,18 +1,18 @@
 {
-  "ETag": "\"7a49cb9ea191ada79b3af47054d9366a2661fe2b6bc647ba533553174d4b2886\"",
-  "Last-Modified": "Thu, 10 Dec 2026 18:14:24 GMT",
+  "ETag": "\"0522ca97c9943e5db50bf63694b916c8476b3b0d53e8327b5558eec05dfaea88\"",
+  "Last-Modified": "Thu, 10 Dec 2026 18:16:55 GMT",
   "base": {
     "repo": {
       "name": "async-lru-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T18:16:52Z",
   "closed_by": null,
   "created_at": "2026-12-10T18:11:36Z",
   "draft": false,
   "e_tag": "\"afbb7eeb7cd279e115ac552cf8521c8eaff86fecd4f05c32e5fb2d6ef74e419b\"",
   "head": {
-    "ref": "2.5.0_hc7f18f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/async-lru-feedstock/pull/14",
   "id": 5760303563,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/async-lru-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T18:15:52.419633",
+  "last_fetched": "2026-12-10T18:18:35.404638",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T18:16:52Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-10T18:14:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T18:16:55Z"
 }

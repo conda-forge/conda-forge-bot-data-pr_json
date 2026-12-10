@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ba4f858c57bd9ded8a4ef2f84952ba1a252c4c7b120555da311dbe356e1aa7ab\"",
+  "Last-Modified": "Thu, 10 Dec 2026 17:27:32 GMT",
   "base": {
     "repo": {
       "name": "apm-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T17:27:32Z",
   "closed_by": null,
   "created_at": "2026-12-10T17:25:03Z",
   "draft": false,
   "e_tag": "\"298f6cfdc09d864f6eb0c6b6965a99ed4f9a14e2dd7e21f7ba768c56466ffcd0\"",
   "head": {
-    "ref": "0.40.1_h69e927"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apm-cli-feedstock/pull/44",
   "id": 5759513702,
   "labels": [],
-  "last_fetched": "2026-12-10T17:25:04.616337",
+  "last_fetched": "2026-12-10T17:28:46.658373",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T17:27:32Z",
   "number": 44,
-  "state": "open",
-  "updated_at": "2026-12-10T17:25:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T17:27:37Z"
 }

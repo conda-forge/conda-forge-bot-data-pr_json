@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7cc3f70d97e458a4d4cca87b2e2d236e64bfe3d0b7c1250be164fd3227259e29\"",
+  "Last-Modified": "Thu, 10 Dec 2026 16:50:35 GMT",
   "base": {
     "repo": {
       "name": "r-ranger-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T16:50:31Z",
   "closed_by": null,
   "created_at": "2026-12-10T16:35:24Z",
   "draft": false,
   "e_tag": "\"97e5284f0ca8fa8e1418286cd03689cc7c9219e425dab4e9a7d9157a30e96186\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h76c0ca"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ranger-feedstock/pull/26",
   "id": 5758735943,
   "labels": [],
-  "last_fetched": "2026-12-10T16:35:25.580239",
+  "last_fetched": "2026-12-10T16:51:59.274261",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T16:50:31Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-10T16:35:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T16:50:35Z"
 }

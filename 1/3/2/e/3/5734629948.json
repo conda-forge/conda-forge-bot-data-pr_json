@@ -1,29 +1,29 @@
 {
-  "ETag": "\"696419e32146371a35936d010b1ddbe325c7ef49d3197e8e435ae7a4487e0001\"",
-  "Last-Modified": "Wed, 09 Dec 2026 13:50:51 GMT",
+  "ETag": "\"f4f8a465aa0beb6c8b7a2adc535ac8fed27419d96e88cd89a86e6369550e4baf\"",
+  "Last-Modified": "Thu, 10 Dec 2026 00:22:06 GMT",
   "base": {
     "repo": {
       "name": "check-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T00:22:06Z",
   "closed_by": null,
   "created_at": "2026-12-09T13:49:12Z",
   "draft": false,
   "e_tag": "\"f79f759ecae85dac6fe95889224ee95e923975d6a1e1537891682bf8d6a9cb9e\"",
   "head": {
-    "ref": "bot-pr_riscv64_hc53a92"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/check-feedstock/pull/22",
   "id": 5734629948,
   "labels": [],
-  "last_fetched": "2026-12-09T15:58:14.834435",
+  "last_fetched": "2026-12-10T00:23:13.903612",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T00:22:06Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-09T13:50:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T00:22:06Z"
 }

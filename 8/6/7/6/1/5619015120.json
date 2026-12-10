@@ -1,13 +1,13 @@
 {
-  "ETag": "\"e44f96633c20134bad00e2c0c127301cb6da02a1fab77b27b2ba0471610130fb\"",
-  "Last-Modified": "Thu, 03 Dec 2026 03:02:46 GMT",
+  "ETag": "\"3f246c4dd63c7ff8c869b778bd8da733b3c20b4ebdb1817b62c54952729be06d\"",
+  "Last-Modified": "Thu, 10 Dec 2026 05:36:12 GMT",
   "base": {
     "repo": {
       "name": "libausaxs-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-10T05:36:12Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-03T03:00:57Z",
   "draft": false,
   "e_tag": "\"2be26ea0aa4bded6314860e49873ea0a25abbb5bd2d400de77d60f2d5e5408d7\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libausaxs-feedstock/pull/2",
   "id": 5619015120,
-  "labels": [],
-  "last_fetched": "2026-12-03T04:03:48.735685",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-10T05:36:15.649509",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-03T03:02:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T05:36:12Z"
 }

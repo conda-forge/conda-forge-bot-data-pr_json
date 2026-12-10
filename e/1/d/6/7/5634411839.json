@@ -1,13 +1,13 @@
 {
-  "ETag": "\"760699bcbec2662e229bff310576ca58231c0f0f5987873b4f486aa74b53c816\"",
-  "Last-Modified": "Thu, 03 Dec 2026 20:31:56 GMT",
+  "ETag": "\"52e61b8a6e492cfcec2996273a8b09892c7dc3534f1b3ddc04f3cc2ca1094db8\"",
+  "Last-Modified": "Thu, 10 Dec 2026 21:31:59 GMT",
   "base": {
     "repo": {
       "name": "libsdformat-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-10T21:31:59Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-03T20:30:19Z",
   "draft": false,
   "e_tag": "\"2804f8dba0cd6b2958e401646ddc0d4d33d6a7e381228133c1ee91b678a6d3dd\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libsdformat-feedstock/pull/194",
   "id": 5634411839,
-  "labels": [],
-  "last_fetched": "2026-12-03T21:01:42.115435",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-10T21:32:02.546869",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 194,
-  "state": "open",
-  "updated_at": "2026-12-03T20:31:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T21:31:59Z"
 }

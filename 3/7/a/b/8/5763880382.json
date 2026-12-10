@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8dbe864ee81604f13bbf7ee90e823a2c89ff6d4da6747d46f3879e42ec95569e\"",
-  "Last-Modified": "Thu, 10 Dec 2026 22:01:58 GMT",
+  "ETag": "\"e97f8a9b6bfba926e96c2ea187a52122a9a5d6666736e728d29a42b2789cbe43\"",
+  "Last-Modified": "Thu, 10 Dec 2026 23:00:26 GMT",
   "base": {
     "repo": {
       "name": "geant4-vmc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T23:00:23Z",
   "closed_by": null,
   "created_at": "2026-12-10T21:59:15Z",
   "draft": false,
   "e_tag": "\"0139324092013c5d7b4394e6b007e4f980d00cd0a11bfd4e31a938173d81bf59\"",
   "head": {
-    "ref": "rebuild-geant41150-0-1_h435cf8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/geant4-vmc-feedstock/pull/5",
   "id": 5763880382,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/geant4-vmc-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T22:03:12.521879",
+  "last_fetched": "2026-12-10T23:01:50.154166",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T23:00:23Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-10T22:01:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T23:00:26Z"
 }

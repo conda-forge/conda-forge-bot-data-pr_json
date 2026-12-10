@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e70c1bc0b6db53bf36c60c3d4878d487a5d81475d61a2584a21a5b8617c3b7a4\"",
+  "Last-Modified": "Thu, 10 Dec 2026 17:38:07 GMT",
   "base": {
     "repo": {
       "name": "sagemaker-python-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T17:38:03Z",
   "closed_by": null,
   "created_at": "2026-12-10T17:33:54Z",
   "draft": false,
   "e_tag": "\"e72967ed0b4e48ee63681a6fcec244085d6f5095c925e7dd360427adf83b3914\"",
   "head": {
-    "ref": "3.32.0_hdd6832"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sagemaker-python-sdk-feedstock/pull/386",
   "id": 5759675715,
   "labels": [],
-  "last_fetched": "2026-12-10T17:33:55.884380",
+  "last_fetched": "2026-12-10T17:39:44.842957",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T17:38:03Z",
   "number": 386,
-  "state": "open",
-  "updated_at": "2026-12-10T17:33:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T17:38:07Z"
 }

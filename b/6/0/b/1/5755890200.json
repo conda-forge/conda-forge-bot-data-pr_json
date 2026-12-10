@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fd00be33e3747fe206a958955aca156f0dad89f7295466c3229425226bee731e\"",
+  "Last-Modified": "Thu, 10 Dec 2026 14:03:31 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-langchain-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T14:03:26Z",
   "closed_by": null,
   "created_at": "2026-12-10T14:01:17Z",
   "draft": false,
   "e_tag": "\"7c9c5934c9ef8cae18d4e49c697a2ca1560e8e965ac577381ba4343a76ac1a3f\"",
   "head": {
-    "ref": "0.64.0_h298a80"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-langchain-feedstock/pull/94",
   "id": 5755890200,
   "labels": [],
-  "last_fetched": "2026-12-10T14:01:18.178952",
+  "last_fetched": "2026-12-10T14:04:37.359287",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T14:03:26Z",
   "number": 94,
-  "state": "open",
-  "updated_at": "2026-12-10T14:01:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T14:03:31Z"
 }

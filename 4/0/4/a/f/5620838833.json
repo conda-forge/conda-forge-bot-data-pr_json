@@ -1,6 +1,6 @@
 {
-  "ETag": "\"086662f5441ecdb2131d0b6190c7102a0fc316da9eced3df0421715abc5e4442\"",
-  "Last-Modified": "Thu, 10 Dec 2026 09:58:31 GMT",
+  "ETag": "\"4740a490932b60d87a73c4d3b871c5fc878789e843628fd6a0d4cfbcfa33fea1\"",
+  "Last-Modified": "Thu, 10 Dec 2026 09:58:29 GMT",
   "base": {
     "repo": {
       "name": "sz-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sz-feedstock/pull/1",
   "id": 5620838833,
-  "labels": [],
-  "last_fetched": "2026-12-10T09:59:35.606990",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-10T09:58:31.991755",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1,
   "state": "closed",
-  "updated_at": "2026-12-10T09:58:31Z"
+  "updated_at": "2026-12-10T09:58:29Z"
 }

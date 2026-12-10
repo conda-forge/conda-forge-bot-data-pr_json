@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b578bc156e5435aea9435897c20b87fe1153530dce482be4e4bf3ee3000ef6f6\"",
-  "Last-Modified": "Thu, 10 Dec 2026 20:45:27 GMT",
+  "ETag": "\"fe08959c5901e73d83b17de4c0826924a4de3a9a676c1c8032903e3e658f17e1\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:48:03 GMT",
   "base": {
     "repo": {
       "name": "google-cloud-dns-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T20:47:59Z",
   "closed_by": null,
   "created_at": "2026-12-10T20:32:25Z",
   "draft": false,
   "e_tag": "\"16fe0f19b44df8f7ed53929c53edf4b1e02062f8563248ed3a3a4c55381d01ea\"",
   "head": {
-    "ref": "0.37.3_h289c3d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/google-cloud-dns-feedstock/pull/25",
   "id": 5762567103,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/google-cloud-dns-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T20:46:55.346008",
+  "last_fetched": "2026-12-10T20:50:52.543146",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T20:47:58Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-10T20:45:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T20:48:03Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c44ce74252418666470007cd4fc894f0fd723c47e8bc2bb8e4b31203761b1770\"",
+  "Last-Modified": "Thu, 10 Dec 2026 23:01:45 GMT",
   "base": {
     "repo": {
       "name": "r-rocr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T23:01:42Z",
   "closed_by": null,
   "created_at": "2026-12-10T22:52:47Z",
   "draft": false,
   "e_tag": "\"302fed193f9240439a3e9a6d13debe68214cfa6247486fd0bfe7ab17191d2906\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hca0e63"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rocr-feedstock/pull/15",
   "id": 5764640085,
   "labels": [],
-  "last_fetched": "2026-12-10T22:52:47.826139",
+  "last_fetched": "2026-12-10T23:03:08.642088",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T23:01:41Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-10T22:52:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T23:01:45Z"
 }

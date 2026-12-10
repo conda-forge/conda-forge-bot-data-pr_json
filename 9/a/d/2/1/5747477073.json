@@ -1,6 +1,6 @@
 {
-  "ETag": "\"10f12560a88e4e97b96fb1fd54bc327fd927c1b0a515b37a950ef5bda6af1904\"",
-  "Last-Modified": "Thu, 10 Dec 2026 04:26:11 GMT",
+  "ETag": "\"c780494295c644f802e2ba124a6516911b236542c62062cddbafb4d15be4c235\"",
+  "Last-Modified": "Thu, 10 Dec 2026 16:18:53 GMT",
   "base": {
     "repo": {
       "name": "filament-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/filament-feedstock/pull/34",
   "id": 5747477073,
-  "labels": [],
-  "last_fetched": "2026-12-10T04:51:52.100162",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11958631315,
+      "name": "automerge",
+      "node_id": "LA_kwDOUEVoA88AAAACyMo7kw",
+      "url": "https://api.github.com/repos/conda-forge/filament-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T16:20:38.387958",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 34,
   "state": "open",
-  "updated_at": "2026-12-10T04:26:11Z"
+  "updated_at": "2026-12-10T16:18:53Z"
 }

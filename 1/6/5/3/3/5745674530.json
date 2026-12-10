@@ -1,4 +1,6 @@
 {
+  "ETag": "\"0410a4ea7e65281347a2980302b148ce20e7f4f62c598b8da988ae26d7044aaa\"",
+  "Last-Modified": "Thu, 10 Dec 2026 01:45:17 GMT",
   "base": {
     "repo": {
       "name": "rudof-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rudof-feedstock/pull/128",
   "id": 5745674530,
-  "labels": [],
-  "last_fetched": "2026-12-10T01:35:49.726030",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9286569385,
+      "name": "automerge",
+      "node_id": "LA_kwDOPwNG888AAAACKYXNqQ",
+      "url": "https://api.github.com/repos/conda-forge/rudof-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T01:46:33.603111",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 128,
   "state": "open",
-  "updated_at": "2026-12-10T01:35:48Z"
+  "updated_at": "2026-12-10T01:45:17Z"
 }

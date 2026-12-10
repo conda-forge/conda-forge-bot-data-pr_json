@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a5b99c77952fde824e62a5f0de6feb822a86c767d6180bca69d919b9c423f4d7\"",
+  "Last-Modified": "Thu, 10 Dec 2026 23:48:01 GMT",
   "base": {
     "repo": {
       "name": "nvidia-ml-py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T23:47:56Z",
   "closed_by": null,
   "created_at": "2026-12-10T23:42:51Z",
   "draft": false,
   "e_tag": "\"f17cc8936dd73528decafe31bc3ac6f99441af200f298ae5adf71315dd48a98f\"",
   "head": {
-    "ref": "13.620.70_he433b6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nvidia-ml-py-feedstock/pull/36",
   "id": 5765261890,
   "labels": [],
-  "last_fetched": "2026-12-10T23:42:52.899921",
+  "last_fetched": "2026-12-10T23:49:47.953215",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T23:47:56Z",
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-12-10T23:42:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T23:48:01Z"
 }

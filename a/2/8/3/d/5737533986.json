@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a0be83114ea46d6de6391cccaf73715d3c0921388c2442af94b4289475cf8476\"",
-  "Last-Modified": "Wed, 09 Dec 2026 17:13:40 GMT",
+  "ETag": "\"fb37040c63899c1a53d1c7967b5fafff2316299e49f41887040c022593faaaac\"",
+  "Last-Modified": "Thu, 10 Dec 2026 14:34:11 GMT",
   "base": {
     "repo": {
       "name": "krishiv-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/krishiv-feedstock/pull/1",
   "id": 5737533986,
-  "labels": [],
-  "last_fetched": "2026-12-09T19:43:46.867450",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13403196022,
+      "name": "automerge",
+      "node_id": "LA_kwDOWMjgu88AAAADHuSKdg",
+      "url": "https://api.github.com/repos/conda-forge/krishiv-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T14:35:44.534495",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 1,
   "state": "open",
-  "updated_at": "2026-12-09T17:13:40Z"
+  "updated_at": "2026-12-10T14:34:11Z"
 }

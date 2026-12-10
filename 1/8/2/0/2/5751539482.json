@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8dcead28b7d8c03a055b7c8d14260a81ae0f9de2e75e34c10bbca0cc4094aaba\"",
+  "Last-Modified": "Thu, 10 Dec 2026 09:38:56 GMT",
   "base": {
     "repo": {
       "name": "r-cellranger-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T09:38:52Z",
   "closed_by": null,
   "created_at": "2026-12-10T09:35:40Z",
   "draft": false,
   "e_tag": "\"35b0157f541006cd4f4afaed276da8d0bb1369da7f68c796a62d03bac850b7d8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hff8efa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-cellranger-feedstock/pull/12",
   "id": 5751539482,
   "labels": [],
-  "last_fetched": "2026-12-10T09:35:41.280938",
+  "last_fetched": "2026-12-10T09:40:13.591512",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T09:38:52Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-10T09:35:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T09:38:56Z"
 }

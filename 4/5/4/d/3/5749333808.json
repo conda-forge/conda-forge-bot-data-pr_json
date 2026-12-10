@@ -1,29 +1,29 @@
 {
-  "ETag": "\"48da9d385a085ca01de36eb1e5e527ca0e9993effead1de9618b7127a08ca4a4\"",
-  "Last-Modified": "Thu, 10 Dec 2026 07:02:41 GMT",
+  "ETag": "\"3241dfa93ab4bc2409ca00a28b093d57c621c59d022d11b40f061a36db583b2e\"",
+  "Last-Modified": "Thu, 10 Dec 2026 15:29:13 GMT",
   "base": {
     "repo": {
       "name": "tox-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T15:29:13Z",
   "closed_by": null,
   "created_at": "2026-12-10T07:01:11Z",
   "draft": false,
   "e_tag": "\"0a702a0e8b19c22970dbb9e05402ef1da0ff395f4c9b126e2e60810688dbd938\"",
   "head": {
-    "ref": "4.68.3_hdc01db"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tox-feedstock/pull/292",
   "id": 5749333808,
   "labels": [],
-  "last_fetched": "2026-12-10T10:21:03.299149",
+  "last_fetched": "2026-12-10T15:30:50.146529",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T15:29:13Z",
   "number": 292,
-  "state": "open",
-  "updated_at": "2026-12-10T07:02:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T15:29:13Z"
 }

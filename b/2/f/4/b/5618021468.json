@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1bb6f7a467c1d28bb69804fb2d1504837a62ad6101f89a2c0f7385b0f8943a60\"",
-  "Last-Modified": "Thu, 10 Dec 2026 02:31:34 GMT",
+  "ETag": "\"4b5ac4943cd4661b1d6397b282bd8253acd30644a714119417cc5c82e21973f4\"",
+  "Last-Modified": "Thu, 10 Dec 2026 18:49:45 GMT",
   "base": {
     "repo": {
       "name": "nccl4py-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/nccl4py-feedstock/pull/19",
   "id": 5618021468,
-  "labels": [],
-  "last_fetched": "2026-12-10T05:59:56.714553",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10815904711,
+      "name": "automerge",
+      "node_id": "LA_kwDOSPWofM8AAAAChK2bxw",
+      "url": "https://api.github.com/repos/conda-forge/nccl4py-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T18:51:18.598625",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 19,
   "state": "open",
-  "updated_at": "2026-12-10T02:31:34Z"
+  "updated_at": "2026-12-10T18:49:45Z"
 }

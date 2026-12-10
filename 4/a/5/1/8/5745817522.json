@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4f725a5bfc8bd95ae5f11a30ff9fa53e74f5dc1311ecd41999613e6d938524b8\"",
+  "Last-Modified": "Thu, 10 Dec 2026 01:51:22 GMT",
   "base": {
     "repo": {
       "name": "certbot-dns-route53-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T01:51:18Z",
   "closed_by": null,
   "created_at": "2026-12-10T01:49:07Z",
   "draft": false,
   "e_tag": "\"a8422586c0ad12542d9cb48a56a1ffeaf65e130b24cf09d411f4520294f5f484\"",
   "head": {
-    "ref": "5.11.0_h390a1d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/certbot-dns-route53-feedstock/pull/15",
   "id": 5745817522,
   "labels": [],
-  "last_fetched": "2026-12-10T01:49:07.989825",
+  "last_fetched": "2026-12-10T01:53:18.174907",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T01:51:18Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-10T01:49:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T01:51:22Z"
 }

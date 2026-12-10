@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1af4dfad5fd0df7223ded9cb1e0caab130a7514c4f87b283f068c23f7f7f2744\"",
+  "Last-Modified": "Thu, 10 Dec 2026 23:23:32 GMT",
   "base": {
     "repo": {
       "name": "r-lobstr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T23:23:28Z",
   "closed_by": null,
   "created_at": "2026-12-10T23:12:04Z",
   "draft": false,
   "e_tag": "\"be0cab77e923e887272d624d03520405d138135a5f094b3abb0f039ba8ca39b2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4646ee"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lobstr-feedstock/pull/20",
   "id": 5764892740,
   "labels": [],
-  "last_fetched": "2026-12-10T23:12:05.300431",
+  "last_fetched": "2026-12-10T23:24:51.183773",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T23:23:28Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-10T23:12:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T23:23:32Z"
 }

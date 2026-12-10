@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9d3499fef68d73fff79fcd128a1727b81b47a7d0aed97ef17d4a28a4591f5811\"",
-  "Last-Modified": "Thu, 10 Dec 2026 06:22:53 GMT",
+  "ETag": "\"1c558376bc2426d31b9a020f544ef9d721217f77e0acfcfab12f8fa8fb6eb2dd\"",
+  "Last-Modified": "Thu, 10 Dec 2026 07:27:34 GMT",
   "base": {
     "repo": {
       "name": "openmpi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T07:27:34Z",
   "closed_by": null,
   "created_at": "2026-12-06T13:07:10Z",
   "draft": false,
   "e_tag": "\"d4e990c441a6c526779037826988d6a263779cdf4cdf555ea8fe21c337d6c78b\"",
   "head": {
-    "ref": "rebuild-libevent2113-0-1_h586a25"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openmpi-feedstock/pull/231",
   "id": 5675735252,
   "labels": [],
-  "last_fetched": "2026-12-10T06:23:55.435373",
+  "last_fetched": "2026-12-10T07:29:00.747756",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T07:27:34Z",
   "number": 231,
-  "state": "open",
-  "updated_at": "2026-12-10T06:22:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T07:27:34Z"
 }

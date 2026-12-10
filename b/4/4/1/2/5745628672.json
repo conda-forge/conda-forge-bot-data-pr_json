@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d53443c6d8c2cae16c98961d68fb15c4553acd53aa1efe388b4a0f3fe16db7ed\"",
-  "Last-Modified": "Thu, 10 Dec 2026 01:33:16 GMT",
+  "ETag": "\"b6833901f0c947e2ebcbb1116704804bbf6d5c523a8995b0ed39bccd1f68ce76\"",
+  "Last-Modified": "Thu, 10 Dec 2026 11:52:03 GMT",
   "base": {
     "repo": {
       "name": "cherab-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/cherab-feedstock/pull/10",
   "id": 5745628672,
-  "labels": [],
-  "last_fetched": "2026-12-10T02:00:43.921264",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8043885852,
+      "name": "automerge",
+      "node_id": "LA_kwDONuaCgs8AAAAB33P1HA",
+      "url": "https://api.github.com/repos/conda-forge/cherab-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T11:52:20.915036",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 10,
   "state": "open",
-  "updated_at": "2026-12-10T01:56:31Z"
+  "updated_at": "2026-12-10T11:52:03Z"
 }

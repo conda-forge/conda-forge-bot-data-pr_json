@@ -1,4 +1,6 @@
 {
+  "ETag": "\"43fd477ef3b2674df2b483b2efe29ddd110c07b2d7f94a2f144840e922f8794f\"",
+  "Last-Modified": "Thu, 10 Dec 2026 15:50:58 GMT",
   "base": {
     "repo": {
       "name": "azure-storage-files-shares-cpp-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/azure-storage-files-shares-cpp-feedstock/pull/35",
   "id": 5757825902,
-  "labels": [],
-  "last_fetched": "2026-12-10T15:44:56.108514",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5841242216,
+      "name": "automerge",
+      "node_id": "LA_kwDOKGsTwc8AAAABXCpIaA",
+      "url": "https://api.github.com/repos/conda-forge/azure-storage-files-shares-cpp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T15:51:04.575584",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 35,
   "state": "open",
-  "updated_at": "2026-12-10T15:44:55Z"
+  "updated_at": "2026-12-10T15:50:58Z"
 }

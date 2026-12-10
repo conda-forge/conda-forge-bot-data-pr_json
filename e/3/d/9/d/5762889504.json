@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7dc7809d14e1d16d2619037e721bfc8fa88f82ac232883957912881edebbc572\"",
+  "Last-Modified": "Thu, 10 Dec 2026 20:56:26 GMT",
   "base": {
     "repo": {
       "name": "torch-sim-atomistic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T20:56:21Z",
   "closed_by": null,
   "created_at": "2026-12-10T20:53:20Z",
   "draft": false,
   "e_tag": "\"2f0afb506b4fb88414863016cb4ba544f4c3f4e8c15ac823733dde63cefd15c8\"",
   "head": {
-    "ref": "0.7.0_h9b3c4f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torch-sim-atomistic-feedstock/pull/3",
   "id": 5762889504,
   "labels": [],
-  "last_fetched": "2026-12-10T20:53:21.874308",
+  "last_fetched": "2026-12-10T20:57:59.422282",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T20:56:21Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-10T20:53:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T20:56:26Z"
 }

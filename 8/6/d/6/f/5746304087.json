@@ -1,4 +1,6 @@
 {
+  "ETag": "\"9d34c3718f7a20bf1b3f166e0ce30c0386cb5536d1f383f8f19a39cb7e8eda75\"",
+  "Last-Modified": "Thu, 10 Dec 2026 03:06:42 GMT",
   "base": {
     "repo": {
       "name": "libpdal-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/libpdal-feedstock/pull/82",
   "id": 5746304087,
-  "labels": [],
-  "last_fetched": "2026-12-10T02:33:34.837726",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7198829379,
+      "name": "automerge",
+      "node_id": "LA_kwDOMVt4eM8AAAABrRVrQw",
+      "url": "https://api.github.com/repos/conda-forge/libpdal-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T03:08:08.551841",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 82,
   "state": "open",
-  "updated_at": "2026-12-10T02:33:33Z"
+  "updated_at": "2026-12-10T03:06:42Z"
 }

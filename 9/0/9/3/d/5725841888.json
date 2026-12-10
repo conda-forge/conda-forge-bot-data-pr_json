@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b04d0d6a668625e324f1820cc7f4127a6cbd6fdc2edeb7048c8d3207b2336701\"",
-  "Last-Modified": "Wed, 09 Dec 2026 03:21:28 GMT",
+  "ETag": "\"a0cbb93646201affdb062e05ad4474994545ae2f60968a06144f0d8f10434eb8\"",
+  "Last-Modified": "Thu, 10 Dec 2026 19:43:50 GMT",
   "base": {
     "repo": {
       "name": "dart-sass-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/dart-sass-feedstock/pull/47",
   "id": 5725841888,
-  "labels": [],
-  "last_fetched": "2026-12-09T04:01:02.959229",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4392347576,
+      "name": "automerge",
+      "node_id": "LA_kwDOHw7GlM8AAAABBc3nuA",
+      "url": "https://api.github.com/repos/conda-forge/dart-sass-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T19:45:16.806842",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 47,
   "state": "open",
-  "updated_at": "2026-12-09T03:21:28Z"
+  "updated_at": "2026-12-10T19:43:50Z"
 }

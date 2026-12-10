@@ -1,27 +1,29 @@
 {
+  "ETag": "\"248cc57db077fa38e42f72da7760bd389ac09a8305447a3bf9aedb04bb928f8f\"",
+  "Last-Modified": "Thu, 10 Dec 2026 13:50:06 GMT",
   "base": {
     "repo": {
       "name": "balena-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T13:50:06Z",
   "closed_by": null,
   "created_at": "2026-12-10T07:42:20Z",
   "draft": false,
   "e_tag": "\"a10bf21c444f51d94e3bec8b024d58be1a4c518de0c220444a0ace8da7eb04de\"",
   "head": {
-    "ref": "26.0.1_h250beb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/balena-cli-feedstock/pull/3",
   "id": 5749872613,
   "labels": [],
-  "last_fetched": "2026-12-10T07:42:21.145474",
+  "last_fetched": "2026-12-10T13:51:47.598750",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T13:50:06Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-10T07:42:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T13:50:06Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"92fb441e092f74e14b199a97e48837ffc84c45d2296a179c7dfb13d97605ad17\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"accca0707d0299f7d22c8b0e969f87b28cd4e0a9a85d1382737aa85703414f56\"",
+  "Last-Modified": "Thu, 10 Dec 2026 23:42:06 GMT",
   "base": {
     "repo": {
       "name": "libgd-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-10T23:42:06Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-26T21:24:40Z",
   "draft": false,
   "e_tag": "\"47f15b91c9034146ca2f47d16d4391cf6c6e736168011fb36616c02bfcfba776\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/libgd-feedstock/pull/58",
   "id": 5024874734,
-  "labels": [],
-  "last_fetched": "2026-12-07T01:20:33.182834",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1890955671,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkwOTU1Njcx",
+      "url": "https://api.github.com/repos/conda-forge/libgd-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-10T23:42:09.012889",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-10-26T21:26:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T23:42:06Z"
 }

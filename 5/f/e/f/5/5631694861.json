@@ -1,13 +1,13 @@
 {
-  "ETag": "\"64a9e9288671e70d78d179112deb4fa5795bd9e098aace893b36f64f24fa5ca1\"",
-  "Last-Modified": "Thu, 03 Dec 2026 17:57:29 GMT",
+  "ETag": "\"bfa5cc3b1bfd071ea64e188718da621a39104ceabe6349ae5e00c6115efca9c3\"",
+  "Last-Modified": "Thu, 10 Dec 2026 21:58:59 GMT",
   "base": {
     "repo": {
       "name": "r-stringi-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-10T21:58:59Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-03T17:35:31Z",
   "draft": false,
   "e_tag": "\"69b9f3e3cb68e63da5df10a842cc2963200e56de1b6c90933fc0cd2945f9542f\"",
@@ -27,15 +27,18 @@
       "name": "automerge",
       "node_id": "MDU6TGFiZWwxODkxMzE5ODU4",
       "url": "https://api.github.com/repos/conda-forge/r-stringi-feedstock/labels/automerge"
+    },
+    {
+      "name": "bot-rerun"
     }
   ],
-  "last_fetched": "2026-12-03T18:00:27.552088",
+  "last_fetched": "2026-12-10T21:59:02.724098",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 67,
-  "state": "open",
-  "updated_at": "2026-12-03T17:57:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T21:58:59Z"
 }

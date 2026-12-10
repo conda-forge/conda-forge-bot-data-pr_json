@@ -1,6 +1,6 @@
 {
-  "ETag": "\"aa67588d5996dad75e932678fd638d98a79c25d0bc529dacdc438856d542cfae\"",
-  "Last-Modified": "Thu, 10 Dec 2026 16:57:33 GMT",
+  "ETag": "\"1be071330442a3ff9cf7f28242571ca54d145c32ac2cc6eba1e7e03b8fa33ddc\"",
+  "Last-Modified": "Thu, 10 Dec 2026 16:57:30 GMT",
   "base": {
     "repo": {
       "name": "pysz-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pysz-feedstock/pull/1",
   "id": 5628269135,
-  "labels": [],
-  "last_fetched": "2026-12-10T16:58:54.144959",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-10T16:57:34.067893",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1,
   "state": "closed",
-  "updated_at": "2026-12-10T16:57:33Z"
+  "updated_at": "2026-12-10T16:57:30Z"
 }

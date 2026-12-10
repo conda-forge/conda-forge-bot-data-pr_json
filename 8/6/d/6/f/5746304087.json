@@ -1,18 +1,18 @@
 {
-  "ETag": "\"9d34c3718f7a20bf1b3f166e0ce30c0386cb5536d1f383f8f19a39cb7e8eda75\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:06:42 GMT",
+  "ETag": "\"fc1724a3c3e856a8f470041f7832c35deb718a5bfc315459df2c70b7ad3c7fc6\"",
+  "Last-Modified": "Thu, 10 Dec 2026 03:13:11 GMT",
   "base": {
     "repo": {
       "name": "libpdal-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T03:13:05Z",
   "closed_by": null,
   "created_at": "2026-12-10T02:33:33Z",
   "draft": false,
   "e_tag": "\"0eb9a6269b6fe7f4a935da4fdf80f11ee671ba0135230c7a8881d70e8b3955c3\"",
   "head": {
-    "ref": "rebuild-libpq19-0-1_h49e695"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libpdal-feedstock/pull/82",
   "id": 5746304087,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/libpdal-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T03:08:08.551841",
+  "last_fetched": "2026-12-10T03:14:13.005694",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T03:13:05Z",
   "number": 82,
-  "state": "open",
-  "updated_at": "2026-12-10T03:06:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T03:13:11Z"
 }

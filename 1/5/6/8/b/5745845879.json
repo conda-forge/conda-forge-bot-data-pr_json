@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a8d5de2c56499faf1fcafe510c9e06f78578a7c1d2566f1f2be7d57e2a61cacd\"",
+  "Last-Modified": "Thu, 10 Dec 2026 02:33:16 GMT",
   "base": {
     "repo": {
       "name": "rembg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T02:33:16Z",
   "closed_by": null,
   "created_at": "2026-12-10T01:51:48Z",
   "draft": false,
   "e_tag": "\"7e15429219f9e716537eea827933084eadc10736c5252612637976bb9d4e0ee1\"",
   "head": {
-    "ref": "2.0.91_h669403"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rembg-feedstock/pull/40",
   "id": 5745845879,
   "labels": [],
-  "last_fetched": "2026-12-10T01:51:48.857987",
+  "last_fetched": "2026-12-10T02:34:49.538910",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T02:33:16Z",
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-12-10T01:51:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T02:33:16Z"
 }

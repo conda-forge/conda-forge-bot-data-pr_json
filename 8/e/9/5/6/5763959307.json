@@ -1,4 +1,6 @@
 {
+  "ETag": "\"98782e9925e22803fdb84f7be51797336691927f26c2bdf52e13bbfa9a2a61f1\"",
+  "Last-Modified": "Thu, 10 Dec 2026 22:06:23 GMT",
   "base": {
     "repo": {
       "name": "azure-storage-queues-cpp-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/azure-storage-queues-cpp-feedstock/pull/26",
   "id": 5763959307,
-  "labels": [],
-  "last_fetched": "2026-12-10T22:04:49.015962",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5841241765,
+      "name": "automerge",
+      "node_id": "LA_kwDOKGsTjc8AAAABXCpGpQ",
+      "url": "https://api.github.com/repos/conda-forge/azure-storage-queues-cpp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T22:07:38.931999",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 26,
   "state": "open",
-  "updated_at": "2026-12-10T22:04:48Z"
+  "updated_at": "2026-12-10T22:06:23Z"
 }

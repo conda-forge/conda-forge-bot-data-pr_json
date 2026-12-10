@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d70866865ea0d08b7caad4949e7fe8c1124af8021253555c579ed6234af47d51\"",
+  "Last-Modified": "Thu, 10 Dec 2026 11:23:59 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-mistralai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T11:23:54Z",
   "closed_by": null,
   "created_at": "2026-12-10T11:20:18Z",
   "draft": false,
   "e_tag": "\"520e48b3156259f435fab5b6ea8d6a639ce81b0d81e9be4c095c0278561e1f05\"",
   "head": {
-    "ref": "0.64.0_h1c9d29"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-mistralai-feedstock/pull/90",
   "id": 5753238126,
   "labels": [],
-  "last_fetched": "2026-12-10T11:20:20.147474",
+  "last_fetched": "2026-12-10T11:25:33.014635",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T11:23:54Z",
   "number": 90,
-  "state": "open",
-  "updated_at": "2026-12-10T11:20:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T11:23:59Z"
 }

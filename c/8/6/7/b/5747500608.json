@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5f9fe476a7b7e13a0f51a263668a3f83cad323c02ceb195b5cb1560d5f0c678a\"",
+  "Last-Modified": "Thu, 10 Dec 2026 04:51:13 GMT",
   "base": {
     "repo": {
       "name": "sprocket-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T04:50:48Z",
   "closed_by": null,
   "created_at": "2026-12-10T04:23:39Z",
   "draft": false,
   "e_tag": "\"b4dfd8d549d2fa6f1669584ab804a45c9aa99377ed3f034aac90e81d9427a72f\"",
   "head": {
-    "ref": "0.35.0_hc15ec8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sprocket-feedstock/pull/47",
   "id": 5747500608,
   "labels": [],
-  "last_fetched": "2026-12-10T04:23:40.150058",
+  "last_fetched": "2026-12-10T04:51:54.500593",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T04:50:48Z",
   "number": 47,
-  "state": "open",
-  "updated_at": "2026-12-10T04:23:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T04:51:13Z"
 }

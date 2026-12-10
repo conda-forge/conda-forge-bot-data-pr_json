@@ -1,18 +1,18 @@
 {
-  "ETag": "\"29e0bae6482be82b1eab245091b26b6b6e8c94ce1ea44021636586ee01d61f40\"",
-  "Last-Modified": "Thu, 10 Dec 2026 12:59:41 GMT",
+  "ETag": "\"1ec5def7f23cc5b929f84cbd69aa290456998073c431c2739bda433905f1e747\"",
+  "Last-Modified": "Thu, 10 Dec 2026 13:10:46 GMT",
   "base": {
     "repo": {
       "name": "r-spatstat.utils-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T13:10:43Z",
   "closed_by": null,
   "created_at": "2026-12-10T03:13:12Z",
   "draft": false,
   "e_tag": "\"3d817df13cb646d51ce8bdef5c3d97c0ff00a8e3c91ea2bb95e123d2c6141ad2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h78cb04"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-spatstat.utils-feedstock/pull/48",
   "id": 5746727729,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-spatstat.utils-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T13:01:00.383814",
+  "last_fetched": "2026-12-10T13:12:10.670435",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T13:10:42Z",
   "number": 48,
-  "state": "open",
-  "updated_at": "2026-12-10T12:59:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T13:10:46Z"
 }

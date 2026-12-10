@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ca63e0c3135c31898508837f4d7ec66d1f0c54726142da7e4e4b63f6961867c3\"",
+  "Last-Modified": "Thu, 10 Dec 2026 00:35:37 GMT",
   "base": {
     "repo": {
       "name": "reboost-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T00:35:33Z",
   "closed_by": null,
   "created_at": "2026-12-10T00:31:08Z",
   "draft": false,
   "e_tag": "\"55c87d501c1b90e628e446c35b595182e4c25cda2519d51ce5d67f4aaa7203e7\"",
   "head": {
-    "ref": "1.5.0_h27f948"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/reboost-feedstock/pull/53",
   "id": 5744954991,
   "labels": [],
-  "last_fetched": "2026-12-10T00:31:09.158196",
+  "last_fetched": "2026-12-10T00:37:08.107400",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T00:35:33Z",
   "number": 53,
-  "state": "open",
-  "updated_at": "2026-12-10T00:31:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T00:35:37Z"
 }

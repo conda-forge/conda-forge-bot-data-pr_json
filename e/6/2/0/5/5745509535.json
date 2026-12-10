@@ -1,6 +1,6 @@
 {
-  "ETag": "\"211b346493b754243f87469784a220824662eaf766eeda50608d103efb0b34e7\"",
-  "Last-Modified": "Thu, 10 Dec 2026 01:22:06 GMT",
+  "ETag": "\"15c0e0f35df2949a478a4154d3fc0ee9a550505d7e71fff72e3de6c034f02556\"",
+  "Last-Modified": "Thu, 10 Dec 2026 10:59:08 GMT",
   "base": {
     "repo": {
       "name": "pixi-devenv-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pixi-devenv-feedstock/pull/10",
   "id": 5745509535,
-  "labels": [],
-  "last_fetched": "2026-12-10T02:28:34.645030",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9599474051,
+      "name": "automerge",
+      "node_id": "LA_kwDOQQy2z88AAAACPCxZgw",
+      "url": "https://api.github.com/repos/conda-forge/pixi-devenv-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T11:00:17.936280",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 10,
   "state": "open",
-  "updated_at": "2026-12-10T01:22:06Z"
+  "updated_at": "2026-12-10T10:59:08Z"
 }

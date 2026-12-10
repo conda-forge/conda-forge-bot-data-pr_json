@@ -1,18 +1,18 @@
 {
-  "ETag": "\"0410a4ea7e65281347a2980302b148ce20e7f4f62c598b8da988ae26d7044aaa\"",
-  "Last-Modified": "Thu, 10 Dec 2026 01:45:17 GMT",
+  "ETag": "\"663cf6d6599e3a8ff400340a7ca75ce44cda9abe86d38303a5b621ff5e0145af\"",
+  "Last-Modified": "Thu, 10 Dec 2026 02:40:06 GMT",
   "base": {
     "repo": {
       "name": "rudof-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T02:40:01Z",
   "closed_by": null,
   "created_at": "2026-12-10T01:35:48Z",
   "draft": false,
   "e_tag": "\"32575475a9f481597f0985424a1a1908c881d31eb3f15361e51d58c599810d63\"",
   "head": {
-    "ref": "0.3.45_hfe3d52"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rudof-feedstock/pull/128",
   "id": 5745674530,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/rudof-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T01:46:33.603111",
+  "last_fetched": "2026-12-10T02:41:41.218025",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T02:40:01Z",
   "number": 128,
-  "state": "open",
-  "updated_at": "2026-12-10T01:45:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T02:40:06Z"
 }

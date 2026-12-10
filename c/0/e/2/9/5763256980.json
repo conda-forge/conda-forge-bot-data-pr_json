@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b2e00b221d89ccc94d2aa42fccd2478095d9d005ca039b8b07ad99184c8811a8\"",
+  "Last-Modified": "Thu, 10 Dec 2026 21:21:06 GMT",
   "base": {
     "repo": {
       "name": "posthog-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T21:21:01Z",
   "closed_by": null,
   "created_at": "2026-12-10T21:17:27Z",
   "draft": false,
   "e_tag": "\"8314bb055ab145061a16bb5fbb6bf6e3647698cf08980bada1d2b24d62a982ab\"",
   "head": {
-    "ref": "8.16.0_h63ea53"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/posthog-feedstock/pull/294",
   "id": 5763256980,
   "labels": [],
-  "last_fetched": "2026-12-10T21:17:28.305236",
+  "last_fetched": "2026-12-10T21:22:31.428450",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T21:21:01Z",
   "number": 294,
-  "state": "open",
-  "updated_at": "2026-12-10T21:17:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T21:21:06Z"
 }

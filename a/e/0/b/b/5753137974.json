@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e5a99a437566b508f955ed478c2c52dffdb0a76ed8c8cbb8a43505a55200da5e\"",
+  "Last-Modified": "Thu, 10 Dec 2026 11:16:38 GMT",
   "base": {
     "repo": {
       "name": "escape-fel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T11:16:34Z",
   "closed_by": null,
   "created_at": "2026-12-10T11:13:44Z",
   "draft": false,
   "e_tag": "\"4357f9ba79c2fb5af7f3098dd572c57263e1addc887dbded56f41457cf174022\"",
   "head": {
-    "ref": "0.3.11_h793c42"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/escape-fel-feedstock/pull/12",
   "id": 5753137974,
   "labels": [],
-  "last_fetched": "2026-12-10T11:13:45.618365",
+  "last_fetched": "2026-12-10T11:18:15.824169",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T11:16:34Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-10T11:13:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T11:16:38Z"
 }

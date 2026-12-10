@@ -1,4 +1,6 @@
 {
+  "ETag": "\"6fa4e6df461530fae37d42b67a8897f2a8f8e290bc6010603df3d7e1d667489f\"",
+  "Last-Modified": "Thu, 10 Dec 2026 09:21:08 GMT",
   "base": {
     "repo": {
       "name": "scotch-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/scotch-feedstock/pull/121",
   "id": 5749619871,
-  "labels": [],
-  "last_fetched": "2026-12-10T07:23:59.222539",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891337179,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzM3MTc5",
+      "url": "https://api.github.com/repos/conda-forge/scotch-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-10T09:22:36.804696",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 121,
   "state": "open",
-  "updated_at": "2026-12-10T07:23:58Z"
+  "updated_at": "2026-12-10T09:21:08Z"
 }

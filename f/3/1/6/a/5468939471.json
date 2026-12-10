@@ -1,18 +1,18 @@
 {
-  "ETag": "\"ba623f967a733ced34b41f023ea05310da91c159882fb39e51e742b0e76e3bd9\"",
-  "Last-Modified": "Thu, 10 Dec 2026 05:31:06 GMT",
+  "ETag": "\"7db65f6d4cfd09b080c4e243c8b10c649841b7971d10fff7a21b22a7482b417d\"",
+  "Last-Modified": "Thu, 10 Dec 2026 05:41:12 GMT",
   "base": {
     "repo": {
       "name": "commitizen-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T05:41:08Z",
   "closed_by": null,
   "created_at": "2026-11-24T08:47:27Z",
   "draft": false,
   "e_tag": "\"543908ee7b918970eb51a1c475e96d14f6edebedfa4484487f074a299bd10658\"",
   "head": {
-    "ref": "4.20.1_h9d69af"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/commitizen-feedstock/pull/100",
   "id": 5468939471,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/commitizen-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-10T05:32:45.916816",
+  "last_fetched": "2026-12-10T05:42:32.145733",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-10T05:41:08Z",
   "number": 100,
-  "state": "open",
-  "updated_at": "2026-12-10T05:31:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T05:41:12Z"
 }

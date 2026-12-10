@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0d04f239b7da61d4c7fa863775a21c17347a369d38dbe5ae76ac9626dad92bdf\"",
+  "Last-Modified": "Thu, 10 Dec 2026 04:46:12 GMT",
   "base": {
     "repo": {
       "name": "node-gyp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-10T04:46:08Z",
   "closed_by": null,
   "created_at": "2026-12-10T04:41:29Z",
   "draft": false,
   "e_tag": "\"158d471ae7128d4a6e467899f6430fbadc49517c0fc531cd278f1c7544894a9c\"",
   "head": {
-    "ref": "13.2.0_h8e8937"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/node-gyp-feedstock/pull/50",
   "id": 5747693849,
   "labels": [],
-  "last_fetched": "2026-12-10T04:41:30.269447",
+  "last_fetched": "2026-12-10T04:47:12.086297",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-10T04:46:08Z",
   "number": 50,
-  "state": "open",
-  "updated_at": "2026-12-10T04:41:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-10T04:46:12Z"
 }

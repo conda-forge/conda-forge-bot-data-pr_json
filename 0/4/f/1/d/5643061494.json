@@ -1,6 +1,6 @@
 {
-  "ETag": "\"824ee25a98afffa83f1081b2286f9e8581197d5c40992963d923a33c1b1bebe4\"",
-  "Last-Modified": "Fri, 11 Dec 2026 09:36:53 GMT",
+  "ETag": "\"1ff810b94fdd0a11b6541018cb2ad4eac27c176aad1bb19f65769d680058f530\"",
+  "Last-Modified": "Fri, 11 Dec 2026 09:36:50 GMT",
   "base": {
     "repo": {
       "name": "libausaxs-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libausaxs-feedstock/pull/6",
   "id": 5643061494,
-  "labels": [],
-  "last_fetched": "2026-12-11T09:38:22.792011",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-11T09:36:53.912388",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-11T09:36:53Z"
+  "updated_at": "2026-12-11T09:36:50Z"
 }

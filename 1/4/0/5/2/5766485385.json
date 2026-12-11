@@ -1,27 +1,29 @@
 {
+  "ETag": "\"87b561ccc5a0dd651173ae6342ddba026dd679a07cda04c4b92a88649abe89cf\"",
+  "Last-Modified": "Fri, 11 Dec 2026 01:32:49 GMT",
   "base": {
     "repo": {
       "name": "r-prroc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T01:32:45Z",
   "closed_by": null,
   "created_at": "2026-12-11T01:28:58Z",
   "draft": false,
   "e_tag": "\"959f7460d34e766fb82034e37b30d460fd18db614b0918f1770c46731f0822d7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2a8233"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-prroc-feedstock/pull/12",
   "id": 5766485385,
   "labels": [],
-  "last_fetched": "2026-12-11T01:28:59.204230",
+  "last_fetched": "2026-12-11T01:34:21.586806",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T01:32:45Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-11T01:28:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T01:32:49Z"
 }

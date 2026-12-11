@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0a3e5a9a9e5ed4000b1f554b5564e28977106f071988f6c9f493795c1e9f6124\"",
+  "Last-Modified": "Fri, 11 Dec 2026 00:24:54 GMT",
   "base": {
     "repo": {
       "name": "maven-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T00:24:54Z",
   "closed_by": null,
   "created_at": "2026-12-10T23:56:50Z",
   "draft": false,
   "e_tag": "\"4c5973ec1b85fec25d0e9ff1ba47e0c872f39f40a04939ed39d9fb35599c987e\"",
   "head": {
-    "ref": "3.10.3_he2677b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/maven-feedstock/pull/52",
   "id": 5765425550,
   "labels": [],
-  "last_fetched": "2026-12-10T23:56:51.474301",
+  "last_fetched": "2026-12-11T00:26:45.596942",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T00:24:54Z",
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-10T23:56:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T00:24:54Z"
 }

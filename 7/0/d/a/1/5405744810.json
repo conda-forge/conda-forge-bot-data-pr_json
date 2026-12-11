@@ -1,13 +1,13 @@
 {
-  "ETag": "\"51e94342f109f778f542ecb847230edee0c1948e53e71f5c44714f4b0cb5b9b3\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"af1cd5c0e6e6aca1165e410a188378acdc3cd5da7441363f1fbc0bbb6eb4b7a4\"",
+  "Last-Modified": "Fri, 11 Dec 2026 08:14:32 GMT",
   "base": {
     "repo": {
       "name": "zmesh-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-11T08:14:32Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-20T00:56:57Z",
   "draft": false,
   "e_tag": "\"49f751a3a96bf17cf6148a8f6d2c9f232684e894c34fd990e121372fa7eafbbc\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/zmesh-feedstock/pull/57",
   "id": 5405744810,
-  "labels": [],
-  "last_fetched": "2026-12-06T19:42:59.635752",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891502562,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxNTAyNTYy",
+      "url": "https://api.github.com/repos/conda-forge/zmesh-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-11T08:14:35.236369",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 57,
-  "state": "open",
-  "updated_at": "2026-11-20T00:58:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T08:14:32Z"
 }

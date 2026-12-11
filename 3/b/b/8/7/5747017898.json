@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a5ed1a7b39f0d106f593fae0a7ed8ef93964425bffd15215739679f94d2f9b9f\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:42:07 GMT",
+  "ETag": "\"7338d9a8d3fa2a5198f571c6d625efadef5d4f69e0e2bc4bcce18b8ec0aa1410\"",
+  "Last-Modified": "Fri, 11 Dec 2026 19:29:17 GMT",
   "base": {
     "repo": {
       "name": "dasel-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/dasel-feedstock/pull/67",
   "id": 5747017898,
-  "labels": [],
-  "last_fetched": "2026-12-10T06:56:53.215215",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4163449633,
+      "name": "automerge",
+      "node_id": "LA_kwDOHY3C3M74KTMh",
+      "url": "https://api.github.com/repos/conda-forge/dasel-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T19:30:31.280061Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 67,
   "state": "open",
-  "updated_at": "2026-12-10T03:42:07Z"
+  "updated_at": "2026-12-11T19:29:17Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b7ceb984094e55938e13efce79011684d1bfadb6281a6bde16a475815baa7ba8\"",
+  "Last-Modified": "Fri, 11 Dec 2026 17:14:22 GMT",
   "base": {
     "repo": {
       "name": "nicegui-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T17:14:22Z",
   "closed_by": null,
   "created_at": "2026-12-11T17:01:16Z",
   "draft": false,
   "e_tag": "\"1342215442646850446f98dc9a4e3af6c45448e7d00a628ba284ad6f105606b6\"",
   "head": {
-    "ref": "4.2.0_h654c3c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nicegui-feedstock/pull/149",
   "id": 5779363615,
   "labels": [],
-  "last_fetched": "2026-12-11T17:01:16.840803",
+  "last_fetched": "2026-12-11T17:15:55.555891Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T17:14:22Z",
   "number": 149,
-  "state": "open",
-  "updated_at": "2026-12-11T17:01:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T17:14:22Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0494df007013592c95af7fb4ad37f77b36d7956d86f249ed2f89f077785cab03\"",
-  "Last-Modified": "Thu, 10 Dec 2026 18:17:49 GMT",
+  "ETag": "\"4c7056c762e0c9b3d65af247e6b30fb1108b614b4a73935b1f0a5e1ccd2a2c0d\"",
+  "Last-Modified": "Fri, 11 Dec 2026 07:47:32 GMT",
   "base": {
     "repo": {
       "name": "foxes-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/foxes-feedstock/pull/96",
   "id": 5760382286,
-  "labels": [],
-  "last_fetched": "2026-12-11T00:42:54.465486",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4855159733,
+      "name": "automerge",
+      "node_id": "LA_kwDOIhryOs8AAAABIWPbtQ",
+      "url": "https://api.github.com/repos/conda-forge/foxes-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T07:48:41.905214",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 96,
   "state": "open",
-  "updated_at": "2026-12-10T18:22:32Z"
+  "updated_at": "2026-12-11T07:47:32Z"
 }

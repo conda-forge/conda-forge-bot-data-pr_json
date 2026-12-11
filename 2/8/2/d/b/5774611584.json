@@ -1,4 +1,6 @@
 {
+  "ETag": "\"aed638af384373225a620f6503f812ca14a3e66bb33046a1c25bb6d0f03f2660\"",
+  "Last-Modified": "Fri, 11 Dec 2026 12:19:52 GMT",
   "base": {
     "repo": {
       "name": "lalmetaio-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/lalmetaio-feedstock/pull/57",
   "id": 5774611584,
-  "labels": [],
-  "last_fetched": "2026-12-11T12:09:19.829431",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890953122,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTUzMTIy",
+      "url": "https://api.github.com/repos/conda-forge/lalmetaio-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T12:21:17.126356",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 57,
   "state": "open",
-  "updated_at": "2026-12-11T12:09:19Z"
+  "updated_at": "2026-12-11T12:19:52Z"
 }

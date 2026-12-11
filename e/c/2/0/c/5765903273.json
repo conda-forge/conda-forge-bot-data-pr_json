@@ -1,27 +1,29 @@
 {
+  "ETag": "\"34875dad0b63fefaae160c7bdfbfafe206a4ea84249f7fec2e6adc611b738c7e\"",
+  "Last-Modified": "Fri, 11 Dec 2026 00:53:40 GMT",
   "base": {
     "repo": {
       "name": "openlineage-sql-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T00:53:40Z",
   "closed_by": null,
   "created_at": "2026-12-11T00:38:06Z",
   "draft": false,
   "e_tag": "\"ff21220e7cf4333d5c109001ea845d84927e7f52add74fd6b4a0a51e08ecc975\"",
   "head": {
-    "ref": "1.56.0_h79333d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openlineage-sql-feedstock/pull/107",
   "id": 5765903273,
   "labels": [],
-  "last_fetched": "2026-12-11T00:38:07.676684",
+  "last_fetched": "2026-12-11T00:55:09.641383",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T00:53:40Z",
   "number": 107,
-  "state": "open",
-  "updated_at": "2026-12-11T00:38:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T00:53:40Z"
 }

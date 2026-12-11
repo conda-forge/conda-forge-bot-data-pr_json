@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e8287c59ba832f3948338c0b23fab80d7ec6d9b70a83d36d167d2a1405c3f6c4\"",
+  "Last-Modified": "Fri, 11 Dec 2026 20:44:20 GMT",
   "base": {
     "repo": {
       "name": "pytest-xdist-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T20:44:20Z",
   "closed_by": null,
   "created_at": "2026-12-11T20:02:35Z",
   "draft": false,
   "e_tag": "\"e4a833eda693b153213d63ce33f6ef20053bf585ca1e81aaabfc8727be16507b\"",
   "head": {
-    "ref": "3.9.0_hd1dfa1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pytest-xdist-feedstock/pull/60",
   "id": 5782130881,
   "labels": [],
-  "last_fetched": "2026-12-11T20:02:35.897421",
+  "last_fetched": "2026-12-11T20:45:48.882129Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T20:44:20Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-11T20:02:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T20:44:20Z"
 }

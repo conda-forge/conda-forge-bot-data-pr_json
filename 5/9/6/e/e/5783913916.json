@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dd424bf5e52c8204faa268930de13aa5c828e9aa8e280968a26105288b299933\"",
+  "Last-Modified": "Fri, 11 Dec 2026 22:13:18 GMT",
   "base": {
     "repo": {
       "name": "filelock-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T22:13:17Z",
   "closed_by": null,
   "created_at": "2026-12-11T22:08:18Z",
   "draft": false,
   "e_tag": "\"4ccb7f0b0e1cb23dd3e9cc742e9946da46ce81835141e87dd4465ce83ba09818\"",
   "head": {
-    "ref": "4.5.1_hada760"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/filelock-feedstock/pull/142",
   "id": 5783913916,
   "labels": [],
-  "last_fetched": "2026-12-11T22:08:18.898101",
+  "last_fetched": "2026-12-11T22:14:45.127502Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T22:13:17Z",
   "number": 142,
-  "state": "open",
-  "updated_at": "2026-12-11T22:08:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T22:13:22Z"
 }

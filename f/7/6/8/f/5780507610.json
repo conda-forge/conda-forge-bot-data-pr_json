@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3d47e12181260e1fd0dd66d3863746ee489ec8757b12cbdcd578dcd694db2f07\"",
+  "Last-Modified": "Fri, 11 Dec 2026 18:17:37 GMT",
   "base": {
     "repo": {
       "name": "r-nortest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T18:17:34Z",
   "closed_by": null,
   "created_at": "2026-12-11T18:14:01Z",
   "draft": false,
   "e_tag": "\"79c3cddfed14280d1915c5eddf2a6bb6396b88844f3ef3e22a0d511c9a5cb75d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he09cd9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-nortest-feedstock/pull/12",
   "id": 5780507610,
   "labels": [],
-  "last_fetched": "2026-12-11T18:14:02.367246",
+  "last_fetched": "2026-12-11T18:18:56.970823Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T18:17:33Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-11T18:14:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T18:17:37Z"
 }

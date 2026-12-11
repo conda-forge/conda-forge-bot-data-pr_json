@@ -1,4 +1,6 @@
 {
+  "ETag": "\"6d85dd11dbb821998f774b332e6393709a9b2fa8bad68097cdd4a1b24b780070\"",
+  "Last-Modified": "Fri, 11 Dec 2026 12:08:18 GMT",
   "base": {
     "repo": {
       "name": "zed-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/zed-feedstock/pull/209",
   "id": 5774355732,
-  "labels": [],
-  "last_fetched": "2026-12-11T11:52:27.287740",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8931278048,
+      "name": "automerge",
+      "node_id": "LA_kwDOPLOqPM8AAAACFFh84A",
+      "url": "https://api.github.com/repos/conda-forge/zed-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T12:09:41.778588",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 209,
   "state": "open",
-  "updated_at": "2026-12-11T11:52:26Z"
+  "updated_at": "2026-12-11T12:08:18Z"
 }

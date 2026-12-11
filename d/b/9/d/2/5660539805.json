@@ -1,6 +1,6 @@
 {
-  "ETag": "\"123afa73e519a573b8f2298572f835386f211975cfe3442daff1c27940ef7e1b\"",
-  "Last-Modified": "Sun, 06 Dec 2026 07:49:42 GMT",
+  "ETag": "\"9a23c89591077785865d63271f04d16f9aca42bc5518a6e39a27f2d7ce557765\"",
+  "Last-Modified": "Fri, 11 Dec 2026 03:33:40 GMT",
   "base": {
     "repo": {
       "name": "azure-storage-files-datalake-cpp-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/azure-storage-files-datalake-cpp-feedstock/pull/36",
   "id": 5660539805,
-  "labels": [],
-  "last_fetched": "2026-12-06T07:58:46.682670",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5841241353,
+      "name": "automerge",
+      "node_id": "LA_kwDOKGsTYM8AAAABXCpFCQ",
+      "url": "https://api.github.com/repos/conda-forge/azure-storage-files-datalake-cpp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T03:35:06.501463",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 36,
   "state": "open",
-  "updated_at": "2026-12-06T07:49:42Z"
+  "updated_at": "2026-12-11T03:33:40Z"
 }

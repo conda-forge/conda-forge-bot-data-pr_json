@@ -1,13 +1,13 @@
 {
-  "ETag": "\"c3a43f2d0adf7e72d07f9f4f4bd8aee14dfd489f6c07b9532bdffc52ae07c678\"",
-  "Last-Modified": "Fri, 27 Nov 2026 09:51:33 GMT",
+  "ETag": "\"dad0af914e87aadb149f3eae74d1d1aaad9349392b2af80042824355c303c18b\"",
+  "Last-Modified": "Fri, 11 Dec 2026 17:31:05 GMT",
   "base": {
     "repo": {
       "name": "libnvshmem-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-11T17:31:05Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-14T19:47:09Z",
   "draft": false,
   "e_tag": "\"89c62b423ba15695d789aca57d7c39b578cbfc5276a98939d101f0cb395bf20d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libnvshmem-feedstock/pull/46",
   "id": 5315511543,
-  "labels": [],
-  "last_fetched": "2026-12-04T16:31:22.375961",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-11T17:31:08.602736Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-11-27T09:51:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T17:31:05Z"
 }

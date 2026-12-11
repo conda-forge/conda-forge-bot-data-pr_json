@@ -1,12 +1,13 @@
 {
-  "ETag": "\"a244990f092c157b4e77caea652ffedc51ba8aa66ae60825fdeaa213dba39c4f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"059ec2137301a0264658befe9e72ada2469de7a24f0440e3c94383addd700381\"",
+  "Last-Modified": "Fri, 11 Dec 2026 08:50:08 GMT",
   "base": {
     "repo": {
       "name": "octave-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T08:50:08Z",
+  "closed_by": "SylvainCorlay",
   "created_at": "2026-07-28T20:19:33Z",
   "draft": false,
   "e_tag": "\"97ff52de7daae87287b4d6c94191a6eb068dcd86c859b8c8d893757d7fa9969e\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/octave-feedstock/pull/164",
   "id": 4154860938,
   "labels": [],
-  "last_fetched": "2026-12-07T10:59:56.632779",
+  "last_fetched": "2026-12-11T08:51:47.737585",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 164,
-  "state": "open",
-  "updated_at": "2026-07-28T20:21:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T08:50:08Z"
 }

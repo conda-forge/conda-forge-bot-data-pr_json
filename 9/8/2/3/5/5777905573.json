@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8edf53b1a0c4ddd0f2d19c7fcbb83089ed3293d9c10cba3ab56797ca7d83f9fa\"",
+  "Last-Modified": "Fri, 11 Dec 2026 15:35:28 GMT",
   "base": {
     "repo": {
       "name": "r-snow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T15:35:25Z",
   "closed_by": null,
   "created_at": "2026-12-11T15:31:48Z",
   "draft": false,
   "e_tag": "\"1389e43f3fcf9414e5974133d82acfa1071673fe29294815e191d4db3699ff27\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h82c036"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-snow-feedstock/pull/13",
   "id": 5777905573,
   "labels": [],
-  "last_fetched": "2026-12-11T15:31:48.827691",
+  "last_fetched": "2026-12-11T15:36:42.534440Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T15:35:24Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-11T15:31:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T15:35:28Z"
 }

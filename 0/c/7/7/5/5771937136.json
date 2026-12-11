@@ -1,27 +1,29 @@
 {
+  "ETag": "\"babd4b555e7041b9cbfa4b71e36519c25959d8eb710c5bdb10e897866e7deb11\"",
+  "Last-Modified": "Fri, 11 Dec 2026 09:11:05 GMT",
   "base": {
     "repo": {
       "name": "bioio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T09:11:04Z",
   "closed_by": null,
   "created_at": "2026-12-11T09:06:38Z",
   "draft": false,
   "e_tag": "\"36867a7e15f587008f53971736d0583d7e9e4ab044d156aee0de33b0ec29a82b\"",
   "head": {
-    "ref": "4.0.2_h0cb233"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bioio-feedstock/pull/24",
   "id": 5771937136,
   "labels": [],
-  "last_fetched": "2026-12-11T09:06:38.782916",
+  "last_fetched": "2026-12-11T09:12:26.904068",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T09:11:04Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-11T09:06:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T09:11:05Z"
 }

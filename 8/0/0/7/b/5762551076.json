@@ -1,6 +1,6 @@
 {
-  "ETag": "\"703bd8a39ec3b6c49afc32addeaae00f549a9db4c5a5a421f4d3286814df608d\"",
-  "Last-Modified": "Thu, 10 Dec 2026 21:03:23 GMT",
+  "ETag": "\"d385000df8061aacfb2d60f150d891dabb34c3bc3e03a26f4e2237e89642ce7c\"",
+  "Last-Modified": "Fri, 11 Dec 2026 08:10:32 GMT",
   "base": {
     "repo": {
       "name": "openlineage-dbt-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/openlineage-dbt-feedstock/pull/76",
   "id": 5762551076,
-  "labels": [],
-  "last_fetched": "2026-12-11T01:59:02.624492",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5791502486,
+      "name": "automerge",
+      "node_id": "LA_kwDOKBcujs8AAAABWTNQlg",
+      "url": "https://api.github.com/repos/conda-forge/openlineage-dbt-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T08:12:10.069601",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 76,
   "state": "open",
-  "updated_at": "2026-12-10T21:03:23Z"
+  "updated_at": "2026-12-11T08:10:32Z"
 }

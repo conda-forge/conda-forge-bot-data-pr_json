@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5123a72da66b1cd630b6cc8c33fbf86c1fe9cc6b64459bf23d74154800808438\"",
+  "Last-Modified": "Fri, 11 Dec 2026 00:16:01 GMT",
   "base": {
     "repo": {
       "name": "buildifier-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T00:16:01Z",
   "closed_by": null,
   "created_at": "2026-12-11T00:04:06Z",
   "draft": false,
   "e_tag": "\"a87d9e19e192419aa75b5c276a04ff0c0f7ae39809ab5b520d5a10a4af769162\"",
   "head": {
-    "ref": "10.3.0_h620d04"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/buildifier-feedstock/pull/40",
   "id": 5765512222,
   "labels": [],
-  "last_fetched": "2026-12-11T00:04:07.026932",
+  "last_fetched": "2026-12-11T00:17:14.738188",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T00:16:01Z",
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-12-11T00:04:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T00:16:08Z"
 }

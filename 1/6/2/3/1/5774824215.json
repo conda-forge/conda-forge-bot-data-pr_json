@@ -1,27 +1,29 @@
 {
+  "ETag": "\"01ded7991d16fda8d68c0c1a6e2ba9fbfb40a7391af493bd2c51c9ed2efbf97c\"",
+  "Last-Modified": "Fri, 11 Dec 2026 12:27:03 GMT",
   "base": {
     "repo": {
       "name": "r-bigd-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T12:26:59Z",
   "closed_by": null,
   "created_at": "2026-12-11T12:23:06Z",
   "draft": false,
   "e_tag": "\"548d2f7c33e1b515b01d79db39811f7c69b1c32c8c9cb6163a22691bf309c14f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h483759"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bigd-feedstock/pull/6",
   "id": 5774824215,
   "labels": [],
-  "last_fetched": "2026-12-11T12:23:07.194582",
+  "last_fetched": "2026-12-11T12:28:32.194838",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T12:26:59Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-11T12:23:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T12:27:03Z"
 }

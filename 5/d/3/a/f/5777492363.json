@@ -1,27 +1,29 @@
 {
+  "ETag": "\"eb6f2d12a97c742cffe0758be05970cf492476d5a6221db6149cd214d73257d4\"",
+  "Last-Modified": "Fri, 11 Dec 2026 15:35:02 GMT",
   "base": {
     "repo": {
       "name": "r-qap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T15:34:57Z",
   "closed_by": null,
   "created_at": "2026-12-11T15:07:52Z",
   "draft": false,
   "e_tag": "\"bc6549930923fa09abc3d7c7319656dd49fe95dd4e4b030b7363a6191495abd0\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9539fe"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-qap-feedstock/pull/17",
   "id": 5777492363,
   "labels": [],
-  "last_fetched": "2026-12-11T15:07:53.024395",
+  "last_fetched": "2026-12-11T15:36:24.943191Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T15:34:57Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-11T15:07:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T15:35:02Z"
 }

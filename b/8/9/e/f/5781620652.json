@@ -1,27 +1,29 @@
 {
+  "ETag": "\"82071d41702a4146e35807ac345cc57329095b8c485ba19ff5c842fa921edbab\"",
+  "Last-Modified": "Fri, 11 Dec 2026 19:29:42 GMT",
   "base": {
     "repo": {
       "name": "claude-agent-acp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T19:29:38Z",
   "closed_by": null,
   "created_at": "2026-12-11T19:27:17Z",
   "draft": false,
   "e_tag": "\"b2ea43963136130d9b589b7f67adfe09bcf2cab42384a1da44175d64b3a5a1ea\"",
   "head": {
-    "ref": "0.117.1_h001d6f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/claude-agent-acp-feedstock/pull/85",
   "id": 5781620652,
   "labels": [],
-  "last_fetched": "2026-12-11T19:27:18.658874",
+  "last_fetched": "2026-12-11T19:31:18.050805Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-11T19:29:38Z",
   "number": 85,
-  "state": "open",
-  "updated_at": "2026-12-11T19:27:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T19:29:42Z"
 }

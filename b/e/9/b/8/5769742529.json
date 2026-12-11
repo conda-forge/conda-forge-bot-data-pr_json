@@ -1,29 +1,41 @@
 {
-  "ETag": "\"d8c53564b15db8b804252fabe8712fecdab3c230beebe78ed0c2289e79e8ccd8\"",
-  "Last-Modified": "Fri, 11 Dec 2026 06:21:12 GMT",
+  "ETag": "\"b9ae597d721e9aeb40af79d5140cb438d7c4c12b9608faa77f9d4e5873839a9a\"",
+  "Last-Modified": "Fri, 11 Dec 2026 11:40:52 GMT",
   "base": {
     "repo": {
       "name": "chatom-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-11T11:40:49Z",
   "closed_by": null,
   "created_at": "2026-12-11T06:19:32Z",
   "draft": false,
   "e_tag": "\"a517a886c48be20f605331ef95cfb244384d8f87d9abf07325b2cbe4d0a6ec6e\"",
   "head": {
-    "ref": "0.2.15_h7722d7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/chatom-feedstock/pull/20",
   "id": 5769742529,
-  "labels": [],
-  "last_fetched": "2026-12-11T08:25:21.147852",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10168367039,
+      "name": "automerge",
+      "node_id": "LA_kwDORMD1GM8AAAACXhT3vw",
+      "url": "https://api.github.com/repos/conda-forge/chatom-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-11T11:41:38.317485",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-11T11:40:49Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-11T06:21:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-11T11:40:52Z"
 }

@@ -1,27 +1,41 @@
 {
+  "ETag": "\"240c810937ef188c8a1aea693af33621b01ea227c9b222e22bfa2e850f2571e3\"",
+  "Last-Modified": "Sat, 12 Dec 2026 22:23:35 GMT",
   "base": {
     "repo": {
       "name": "airflow-laminar-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T22:23:31Z",
   "closed_by": null,
   "created_at": "2026-12-12T21:55:45Z",
   "draft": false,
   "e_tag": "\"630a38fd0ec3b49d3beb71ee38a0473b072681cde7c0c3c963f8e222a80f645e\"",
   "head": {
-    "ref": "1.20.3_h8bf9c5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-laminar-feedstock/pull/14",
   "id": 5797479201,
-  "labels": [],
-  "last_fetched": "2026-12-12T21:55:46.333806",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9542821520,
+      "name": "automerge",
+      "node_id": "LA_kwDOQK5iXs8AAAACOMvmkA",
+      "url": "https://api.github.com/repos/conda-forge/airflow-laminar-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T22:24:05.989768Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T22:23:31Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-12T21:55:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T22:23:35Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"63a29b79a1869b9d35ac3062c874f3402f8084d69652f40bb168c96e464ea064\"",
+  "Last-Modified": "Sat, 12 Dec 2026 04:05:48 GMT",
   "base": {
     "repo": {
       "name": "boost_mp11-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T04:05:44Z",
   "closed_by": null,
   "created_at": "2026-12-12T04:01:16Z",
   "draft": false,
   "e_tag": "\"b1dedcf52833d103af5f6a39b2efd6c4cf41bce61b6f2db8549f448d19fb96eb\"",
   "head": {
-    "ref": "1.93.0_h6e4919"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/boost_mp11-feedstock/pull/22",
   "id": 5787553984,
   "labels": [],
-  "last_fetched": "2026-12-12T04:01:16.794203",
+  "last_fetched": "2026-12-12T04:07:35.321132Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T04:05:44Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-12T04:01:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T04:05:48Z"
 }

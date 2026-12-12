@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4fa882b842a7c2d1330c618df15bdf3d8bed79a8084abbeeea2d7ca2e4e509ae\"",
+  "Last-Modified": "Sat, 12 Dec 2026 01:01:32 GMT",
   "base": {
     "repo": {
       "name": "rigetti-quax-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T01:01:27Z",
   "closed_by": null,
   "created_at": "2026-12-12T00:58:02Z",
   "draft": false,
   "e_tag": "\"e9c2cb01a63e000a44338c0f3288d68bf34d56cfaf2130bc31c3975f42ced92b\"",
   "head": {
-    "ref": "0.7.13_h185901"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rigetti-quax-feedstock/pull/9",
   "id": 5785844529,
   "labels": [],
-  "last_fetched": "2026-12-12T00:58:03.572328",
+  "last_fetched": "2026-12-12T01:03:00.003464Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T01:01:27Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-12T00:58:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T01:01:32Z"
 }

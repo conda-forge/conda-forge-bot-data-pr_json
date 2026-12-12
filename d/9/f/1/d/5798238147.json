@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9717b2fbde95e09f05c749f9638ab270a3a895b36b5173a5061e72cfd36be8e3\"",
+  "Last-Modified": "Sat, 12 Dec 2026 23:42:16 GMT",
   "base": {
     "repo": {
       "name": "r-bigreadr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T23:42:12Z",
   "closed_by": null,
   "created_at": "2026-12-12T23:16:22Z",
   "draft": false,
   "e_tag": "\"3510f530a1796e5a155ae6a2f69b99113fb2c89c5de08dac6961fd87fc124256\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h39fd0f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bigreadr-feedstock/pull/11",
   "id": 5798238147,
   "labels": [],
-  "last_fetched": "2026-12-12T23:16:23.510242",
+  "last_fetched": "2026-12-12T23:43:27.295648Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T23:42:12Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-12T23:16:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T23:42:16Z"
 }

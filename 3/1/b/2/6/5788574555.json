@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cc774e1495241111c06173edbbfa77f4781c1338196ba11cf7b1a408085bb9c6\"",
+  "Last-Modified": "Sat, 12 Dec 2026 06:03:53 GMT",
   "base": {
     "repo": {
       "name": "r-vipor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T06:03:49Z",
   "closed_by": null,
   "created_at": "2026-12-12T06:00:10Z",
   "draft": false,
   "e_tag": "\"9c1888a943b8062cb6ee5804344a4344d7e8936b113da5417637f1ad687204a6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h700f7c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-vipor-feedstock/pull/13",
   "id": 5788574555,
   "labels": [],
-  "last_fetched": "2026-12-12T06:00:11.338821",
+  "last_fetched": "2026-12-12T06:05:21.548441Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T06:03:49Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-12T06:00:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T06:03:53Z"
 }

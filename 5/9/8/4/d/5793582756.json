@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c959bf621a0a040639069b41e372a41df5d3885918d5099307953d2fd586a20c\"",
+  "Last-Modified": "Sat, 12 Dec 2026 15:51:29 GMT",
   "base": {
     "repo": {
       "name": "r-sm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T15:51:24Z",
   "closed_by": null,
   "created_at": "2026-12-12T15:30:44Z",
   "draft": false,
   "e_tag": "\"d3aabb5d16a130ad200ea11cf025d573e1a6b0fe1add9f5ba34ca7164b2a4c0a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h025975"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sm-feedstock/pull/18",
   "id": 5793582756,
   "labels": [],
-  "last_fetched": "2026-12-12T15:30:44.959620",
+  "last_fetched": "2026-12-12T15:52:31.848376Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T15:51:24Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-12T15:30:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T15:51:29Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fc9478aa240cd2d991faff87e1199c1562c39c5bc2cc35aa18efde4b717339c3\"",
-  "Last-Modified": "Sat, 12 Dec 2026 23:28:40 GMT",
+  "ETag": "\"46c7b5b1f9b11017aa7f3915a4f8f6ab5d492d6f5d87c3a74ef8670fef0ab506\"",
+  "Last-Modified": "Sat, 12 Dec 2026 23:33:07 GMT",
   "base": {
     "repo": {
       "name": "hunter-feedstock"
@@ -15,8 +15,20 @@
   },
   "html_url": "https://github.com/conda-forge/hunter-feedstock/pull/22",
   "id": 4465463086,
-  "labels": [],
-  "last_fetched": "2026-12-12T23:29:25.311040Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3185776697,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTg1Nzc2Njk3",
+      "url": "https://api.github.com/repos/conda-forge/hunter-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T23:34:34.330847Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -24,5 +36,5 @@
   "merged_at": null,
   "number": 22,
   "state": "open",
-  "updated_at": "2026-12-12T23:28:40Z"
+  "updated_at": "2026-12-12T23:33:07Z"
 }

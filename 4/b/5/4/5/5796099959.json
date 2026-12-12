@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0c5d50895dd85d9d3570a7b19ba220ba0b98dacceb65bd13ec271a81b17beb78\"",
+  "Last-Modified": "Sat, 12 Dec 2026 19:40:06 GMT",
   "base": {
     "repo": {
       "name": "r-arg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T19:40:03Z",
   "closed_by": null,
   "created_at": "2026-12-12T19:37:35Z",
   "draft": false,
   "e_tag": "\"c82937e316ec2342e53b953f3fbfca6b540f289a57a7c0632619ea5797a79920\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h147d7c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-arg-feedstock/pull/4",
   "id": 5796099959,
   "labels": [],
-  "last_fetched": "2026-12-12T19:37:36.352401",
+  "last_fetched": "2026-12-12T19:41:18.202113Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T19:40:03Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-12T19:37:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T19:40:06Z"
 }

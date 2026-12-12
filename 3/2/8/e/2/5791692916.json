@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a7ab16a77fc64a5795e6b1a76adb6562eb31eb0e73c49bd500ce825cddd1f6e7\"",
+  "Last-Modified": "Sat, 12 Dec 2026 12:18:45 GMT",
   "base": {
     "repo": {
       "name": "aiorun-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T12:18:41Z",
   "closed_by": null,
   "created_at": "2026-12-12T12:15:02Z",
   "draft": false,
   "e_tag": "\"60b6fe941354669cd3a01279b73ddd37c8bcbe62b9e78abf445075795a551a39\"",
   "head": {
-    "ref": "2026.12.1_h39d96d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aiorun-feedstock/pull/20",
   "id": 5791692916,
   "labels": [],
-  "last_fetched": "2026-12-12T12:15:03.548523",
+  "last_fetched": "2026-12-12T12:20:10.992655Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T12:18:41Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-12T12:15:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T12:18:45Z"
 }

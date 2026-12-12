@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1a0b78ced6fd3c4a579797584f634079a34c946766f08c3e8ed9c052c2d4cfe5\"",
+  "Last-Modified": "Sat, 12 Dec 2026 19:44:24 GMT",
   "base": {
     "repo": {
       "name": "r-som-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T19:42:39Z",
   "closed_by": null,
   "created_at": "2026-12-12T19:27:39Z",
   "draft": false,
   "e_tag": "\"c9b5ea5155da3aa01d6d66c41fa1d954edd20aa34eb7259961f78fd3bae9e207\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_haf3d0e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-som-feedstock/pull/13",
   "id": 5796005573,
   "labels": [],
-  "last_fetched": "2026-12-12T19:27:39.923578",
+  "last_fetched": "2026-12-12T19:44:25.595004Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T19:42:38Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-12T19:27:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T19:44:24Z"
 }

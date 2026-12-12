@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b5de84fe4d0ed5771ac22f1ba18dc692733dfa3bd12984b9337c40ba6fd4d958\"",
+  "Last-Modified": "Sat, 12 Dec 2026 01:04:30 GMT",
   "base": {
     "repo": {
       "name": "virtualenv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T01:04:30Z",
   "closed_by": null,
   "created_at": "2026-12-11T22:53:24Z",
   "draft": false,
   "e_tag": "\"46c80f68d119e0f0933ba2693bef2260aa13a481a25b5a87b17743ef1fb83e36\"",
   "head": {
-    "ref": "21.17.4_ha9f836"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/virtualenv-feedstock/pull/226",
   "id": 5784485500,
   "labels": [],
-  "last_fetched": "2026-12-11T22:53:25.672570",
+  "last_fetched": "2026-12-12T01:06:06.817977Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T01:04:30Z",
   "number": 226,
-  "state": "open",
-  "updated_at": "2026-12-11T22:53:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T01:04:30Z"
 }

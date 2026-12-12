@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a00a2ab7a046961591b2fc0a0b12ec16e0aaae009ed771a839a171edc9fc9c16\"",
+  "Last-Modified": "Sat, 12 Dec 2026 00:29:49 GMT",
   "base": {
     "repo": {
       "name": "r-ash-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T00:29:46Z",
   "closed_by": null,
   "created_at": "2026-12-12T00:12:00Z",
   "draft": false,
   "e_tag": "\"7f9a2ff7fb2adf3cdef15d659e712d7def41b21983c5598b800e5abb15aa1a57\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h804f5e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ash-feedstock/pull/14",
   "id": 5785372287,
   "labels": [],
-  "last_fetched": "2026-12-12T00:12:01.605005",
+  "last_fetched": "2026-12-12T00:31:18.565283Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T00:29:46Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-12T00:12:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T00:29:49Z"
 }

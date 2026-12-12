@@ -1,27 +1,29 @@
 {
+  "ETag": "\"117f02df21c62529a10ef584b0d7385d392a3fc1967511d3dc890d5fae8c562f\"",
+  "Last-Modified": "Sat, 12 Dec 2026 03:03:56 GMT",
   "base": {
     "repo": {
       "name": "r-rnifti-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T03:03:52Z",
   "closed_by": null,
   "created_at": "2026-12-12T02:49:22Z",
   "draft": false,
   "e_tag": "\"b4be9373b72d5ce28ab03ac3eec3a0a2b933edc79b966616f75991f674eab498\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h690220"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rnifti-feedstock/pull/42",
   "id": 5786908385,
   "labels": [],
-  "last_fetched": "2026-12-12T02:49:23.422307",
+  "last_fetched": "2026-12-12T03:05:10.674402Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T03:03:52Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-12T02:49:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T03:03:56Z"
 }

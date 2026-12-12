@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8fd251d0002f44b225cd0b3b79c5698f9bac03533fe7691745c45a05af717c7a\"",
-  "Last-Modified": "Sat, 12 Dec 2026 22:09:37 GMT",
+  "ETag": "\"baa2f4f30b8ec09d621c2d2b4970aaa97fec3a18d55572ad2d78c24cf28eb3d7\"",
+  "Last-Modified": "Sat, 12 Dec 2026 23:14:51 GMT",
   "base": {
     "repo": {
       "name": "rig-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T23:14:49Z",
   "closed_by": null,
   "created_at": "2026-12-12T01:47:40Z",
   "draft": false,
   "e_tag": "\"b598c8fe368831b12a19c0a092e0bd7803fbe29ff7e8b2ce007b8033e1f8c5e4\"",
   "head": {
-    "ref": "0.12.0_h88d255"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rig-feedstock/pull/7",
   "id": 5786333924,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/rig-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-12T22:11:08.300395Z",
+  "last_fetched": "2026-12-12T23:16:34.912966Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T23:14:49Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-12T22:09:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T23:14:51Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"921f84cfefd5dfcc65eebbe958eda025b7d02d5d69dffe018d9f57f9c08295e9\"",
-  "Last-Modified": "Sat, 12 Dec 2026 03:49:47 GMT",
+  "ETag": "\"b7f1aac9c18e8a6a3f4134f1b6b0a2d664909434786a8ced4af8a22224596ed4\"",
+  "Last-Modified": "Sat, 12 Dec 2026 03:51:36 GMT",
   "base": {
     "repo": {
       "name": "deepdiff-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T03:51:32Z",
   "closed_by": null,
   "created_at": "2026-12-12T01:41:30Z",
   "draft": false,
   "e_tag": "\"8a297f1dfdb09680c8d569de51f93e227e2b747ef14ab03442fe67f1e7a3c472\"",
   "head": {
-    "ref": "9.3.0_h897f64"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/deepdiff-feedstock/pull/56",
   "id": 5786273595,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/deepdiff-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-12T03:51:02.302510Z",
+  "last_fetched": "2026-12-12T03:52:34.014604Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T03:51:32Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-12T03:49:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T03:51:36Z"
 }

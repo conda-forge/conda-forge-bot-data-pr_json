@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2c9c1e3add4af4fd26adff415123ab03e9d83e4009598225ffd6df00f884c9cf\"",
-  "Last-Modified": "Sat, 12 Dec 2026 02:01:09 GMT",
+  "ETag": "\"8fd251d0002f44b225cd0b3b79c5698f9bac03533fe7691745c45a05af717c7a\"",
+  "Last-Modified": "Sat, 12 Dec 2026 22:09:37 GMT",
   "base": {
     "repo": {
       "name": "rig-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/rig-feedstock/pull/7",
   "id": 5786333924,
-  "labels": [],
-  "last_fetched": "2026-12-12T04:49:03.833568Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11395127176,
+      "name": "automerge",
+      "node_id": "LA_kwDOTLNfJ88AAAACpzPXiA",
+      "url": "https://api.github.com/repos/conda-forge/rig-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T22:11:08.300395Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-12T02:01:09Z"
+  "updated_at": "2026-12-12T22:09:37Z"
 }

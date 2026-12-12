@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b47757c7adf8dbe979a66395848033ccf9fb47ab023ce2618175f74225ae33b5\"",
+  "Last-Modified": "Sat, 12 Dec 2026 07:15:51 GMT",
   "base": {
     "repo": {
       "name": "claude-agent-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T07:15:47Z",
   "closed_by": null,
   "created_at": "2026-12-12T07:13:52Z",
   "draft": false,
   "e_tag": "\"9235cef3fc88706ad6cf40cbe19362f5dea52fe648d00208264035ed51498713\"",
   "head": {
-    "ref": "0.2.193_he20b23"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/claude-agent-sdk-feedstock/pull/156",
   "id": 5789196267,
   "labels": [],
-  "last_fetched": "2026-12-12T07:13:52.837036",
+  "last_fetched": "2026-12-12T07:17:20.027781Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T07:15:47Z",
   "number": 156,
-  "state": "open",
-  "updated_at": "2026-12-12T07:13:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T07:15:51Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4df4af1e23328a8427751d87ec36b3341e98c23706ffafc065389d04526bb404\"",
-  "Last-Modified": "Sat, 12 Dec 2026 10:02:45 GMT",
+  "ETag": "\"9398124f9d9921c480325433172da45e1eafab9b5a5bf53f9ef7ed671a320026\"",
+  "Last-Modified": "Sat, 12 Dec 2026 17:15:23 GMT",
   "base": {
     "repo": {
       "name": "fetchez-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T17:15:23Z",
   "closed_by": null,
   "created_at": "2026-12-12T10:02:44Z",
   "draft": false,
   "e_tag": "\"e46c112f5c6af99a0d194fc29861c94dfe14f99ba8fc40f46ae95d237b662e45\"",
   "head": {
-    "ref": "0.14.0_h1a8c09"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fetchez-feedstock/pull/53",
   "id": 5790579914,
   "labels": [],
-  "last_fetched": "2026-12-12T10:59:24.507855Z",
+  "last_fetched": "2026-12-12T17:16:54.836340Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T17:15:23Z",
   "number": 53,
-  "state": "open",
-  "updated_at": "2026-12-12T10:04:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T17:15:23Z"
 }

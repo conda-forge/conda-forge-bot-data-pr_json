@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a83b3c6a064869708a7faa6e0c4522cb2c3f2e988332e3e5f712f49ba67c2d48\"",
+  "Last-Modified": "Sat, 12 Dec 2026 03:45:11 GMT",
   "base": {
     "repo": {
       "name": "prefect-kubernetes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T03:45:07Z",
   "closed_by": null,
   "created_at": "2026-12-12T03:41:19Z",
   "draft": false,
   "e_tag": "\"acefa7563de5d8784594ad2d205f6378fd28ba972dcaee5966d34f608349ac8c\"",
   "head": {
-    "ref": "0.8.4_h854e70"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/prefect-kubernetes-feedstock/pull/37",
   "id": 5787383180,
   "labels": [],
-  "last_fetched": "2026-12-12T03:41:19.819857",
+  "last_fetched": "2026-12-12T03:46:48.520152Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T03:45:07Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-12T03:41:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T03:45:11Z"
 }

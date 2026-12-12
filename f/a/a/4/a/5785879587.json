@@ -1,29 +1,41 @@
 {
-  "ETag": "\"60d2bb7135fb821673a64df71e8c4ed25c6f94c47a61c70e2b0df95313cb397c\"",
-  "Last-Modified": "Sat, 12 Dec 2026 01:04:31 GMT",
+  "ETag": "\"857303e378dbacdb66af1e18181f1df06c69c3799c29c93834253f60d74e558d\"",
+  "Last-Modified": "Sat, 12 Dec 2026 17:03:40 GMT",
   "base": {
     "repo": {
       "name": "together-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T17:03:37Z",
   "closed_by": null,
   "created_at": "2026-12-12T01:01:27Z",
   "draft": false,
   "e_tag": "\"227ba4ea44b0f050408dde29ec0e0770bad5ddc487bc1b6f032503982902f84e\"",
   "head": {
-    "ref": "3.7.0_h8bc165"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/together-feedstock/pull/69",
   "id": 5785879587,
-  "labels": [],
-  "last_fetched": "2026-12-12T05:34:21.884713Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8947110744,
+      "name": "automerge",
+      "node_id": "LA_kwDOPM4kNM8AAAACFUoTWA",
+      "url": "https://api.github.com/repos/conda-forge/together-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T17:04:26.709447Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T17:03:37Z",
   "number": 69,
-  "state": "open",
-  "updated_at": "2026-12-12T01:04:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T17:03:40Z"
 }

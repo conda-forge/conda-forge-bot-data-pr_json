@@ -1,27 +1,41 @@
 {
+  "ETag": "\"93d0a6bce0f8c9ed400a8857fc5ae5602aef7c4a54b57b41732bece524ccf4c4\"",
+  "Last-Modified": "Sat, 12 Dec 2026 21:34:20 GMT",
   "base": {
     "repo": {
       "name": "csp-adapter-symphony-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T21:34:16Z",
   "closed_by": null,
   "created_at": "2026-12-12T20:37:11Z",
   "draft": false,
   "e_tag": "\"8f6957e0d198e8e8f692ca7c8e7aec2619444f2e9ee908c055c6343e66b1c2cd\"",
   "head": {
-    "ref": "0.4.1_h787bb2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/csp-adapter-symphony-feedstock/pull/13",
   "id": 5796712147,
-  "labels": [],
-  "last_fetched": "2026-12-12T20:37:11.816818",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7149668893,
+      "name": "automerge",
+      "node_id": "LA_kwDOMQiicc8AAAABqidKHQ",
+      "url": "https://api.github.com/repos/conda-forge/csp-adapter-symphony-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T21:35:00.012364Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T21:34:16Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-12T20:37:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T21:34:20Z"
 }

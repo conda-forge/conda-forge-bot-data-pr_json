@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7674fe34331ee12fd4a01da8ea0cfa893ba7127e2f6cf0b1d4cc2f759a6d8604\"",
+  "Last-Modified": "Sat, 12 Dec 2026 13:52:03 GMT",
   "base": {
     "repo": {
       "name": "r-polycor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T13:52:00Z",
   "closed_by": null,
   "created_at": "2026-12-12T13:48:20Z",
   "draft": false,
   "e_tag": "\"f7528455eaf2b4afd54b393efe44600671b023745f144a1895221edd1a5763c3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h11bc27"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-polycor-feedstock/pull/13",
   "id": 5792544283,
   "labels": [],
-  "last_fetched": "2026-12-12T13:48:21.807324",
+  "last_fetched": "2026-12-12T13:53:17.160610Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T13:52:00Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-12T13:48:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T13:52:03Z"
 }

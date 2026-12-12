@@ -1,18 +1,18 @@
 {
-  "ETag": "\"ca6983639d6d16a46d1516457cd45aa7ef3d903b64e1e429a4ff19766efd412e\"",
-  "Last-Modified": "Sat, 12 Dec 2026 00:50:37 GMT",
+  "ETag": "\"222b232f531e7f3ad86b916e3549967b8b53d320f1253a3e6c65ea4d6496a77c\"",
+  "Last-Modified": "Sat, 12 Dec 2026 00:52:38 GMT",
   "base": {
     "repo": {
       "name": "globus-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T00:52:35Z",
   "closed_by": null,
   "created_at": "2026-12-11T09:24:20Z",
   "draft": false,
   "e_tag": "\"31ca78b679fcc2858d9c6cde29457202929c914138f4d4dc51e5a437934b6dc8\"",
   "head": {
-    "ref": "4.11.0_hd4c904"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/globus-sdk-feedstock/pull/112",
   "id": 5772192803,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/globus-sdk-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-12T00:51:58.173338Z",
+  "last_fetched": "2026-12-12T00:54:07.819868Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T00:52:34Z",
   "number": 112,
-  "state": "open",
-  "updated_at": "2026-12-12T00:50:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T00:52:38Z"
 }

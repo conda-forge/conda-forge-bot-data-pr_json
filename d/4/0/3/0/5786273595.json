@@ -1,4 +1,6 @@
 {
+  "ETag": "\"921f84cfefd5dfcc65eebbe958eda025b7d02d5d69dffe018d9f57f9c08295e9\"",
+  "Last-Modified": "Sat, 12 Dec 2026 03:49:47 GMT",
   "base": {
     "repo": {
       "name": "deepdiff-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/deepdiff-feedstock/pull/56",
   "id": 5786273595,
-  "labels": [],
-  "last_fetched": "2026-12-12T01:41:31.661510",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890866431,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODY2NDMx",
+      "url": "https://api.github.com/repos/conda-forge/deepdiff-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T03:51:02.302510Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 56,
   "state": "open",
-  "updated_at": "2026-12-12T01:41:30Z"
+  "updated_at": "2026-12-12T03:49:47Z"
 }

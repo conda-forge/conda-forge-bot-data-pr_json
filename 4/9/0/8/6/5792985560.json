@@ -1,4 +1,6 @@
 {
+  "ETag": "\"061864071c939b22df0c3addf8451c8251f19994969df18cc6234f6a101f3747\"",
+  "Last-Modified": "Sat, 12 Dec 2026 17:50:24 GMT",
   "base": {
     "repo": {
       "name": "gm2calc-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/gm2calc-feedstock/pull/4",
   "id": 5792985560,
-  "labels": [],
-  "last_fetched": "2026-12-12T14:33:40.492359",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11278717010,
+      "name": "automerge",
+      "node_id": "LA_kwDOS_LRIs8AAAACoEOQUg",
+      "url": "https://api.github.com/repos/conda-forge/gm2calc-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T17:51:48.307709Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "open",
-  "updated_at": "2026-12-12T14:33:39Z"
+  "updated_at": "2026-12-12T17:50:24Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"141b377a5a79e90cad27c6bc1ddd130d787fc330717233e7fe4ae87090cdcef5\"",
+  "Last-Modified": "Sat, 12 Dec 2026 01:17:15 GMT",
   "base": {
     "repo": {
       "name": "cake-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T01:17:10Z",
   "closed_by": null,
   "created_at": "2026-12-12T01:14:43Z",
   "draft": false,
   "e_tag": "\"13367f5d11c1bbb34d37cf0c0b0cd9ffbf4b2fefd7ff5becb8f7ee6d5fdfc645\"",
   "head": {
-    "ref": "7.1.0_h3c3dcc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cake-feedstock/pull/15",
   "id": 5786015851,
   "labels": [],
-  "last_fetched": "2026-12-12T01:14:44.762239",
+  "last_fetched": "2026-12-12T01:18:43.895973Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T01:17:10Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-12T01:14:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T01:17:15Z"
 }

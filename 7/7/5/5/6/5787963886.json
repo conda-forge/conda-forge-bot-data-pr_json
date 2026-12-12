@@ -1,29 +1,29 @@
 {
-  "ETag": "\"35f2f93b06e56a23cea43f772913dd9be3332d1aa9cc83d19547011710f49695\"",
-  "Last-Modified": "Sat, 12 Dec 2026 04:51:01 GMT",
+  "ETag": "\"6109a8ef0ac8933baf1a6de93954f3be5c531050dc59fdffccc04bc158fa0186\"",
+  "Last-Modified": "Sat, 12 Dec 2026 12:47:29 GMT",
   "base": {
     "repo": {
       "name": "gdal-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T12:47:29Z",
   "closed_by": null,
   "created_at": "2026-12-12T04:49:24Z",
   "draft": false,
   "e_tag": "\"77315a37a29fde827ff3bdc2670aaab015bdbe9c07e897da47fd78c4cec78651\"",
   "head": {
-    "ref": "3.13.4_h7821ef"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gdal-feedstock/pull/1278",
   "id": 5787963886,
   "labels": [],
-  "last_fetched": "2026-12-12T05:45:55.346912Z",
+  "last_fetched": "2026-12-12T12:48:56.201194Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T12:47:29Z",
   "number": 1278,
-  "state": "open",
-  "updated_at": "2026-12-12T04:51:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T12:47:29Z"
 }

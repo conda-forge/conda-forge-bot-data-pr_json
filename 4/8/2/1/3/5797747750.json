@@ -1,27 +1,29 @@
 {
+  "ETag": "\"38152dd63033d199f174f95c47e53b6fd5d0aa3329dfa16e2f2175563491af87\"",
+  "Last-Modified": "Sat, 12 Dec 2026 22:23:49 GMT",
   "base": {
     "repo": {
       "name": "r-mlapi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T22:23:45Z",
   "closed_by": null,
   "created_at": "2026-12-12T22:21:46Z",
   "draft": false,
   "e_tag": "\"b46bb18fdca8cfb9a03481d7ea5ccb5beee6e38b24a35a084f8213e8f135673b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hab6566"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mlapi-feedstock/pull/11",
   "id": 5797747750,
   "labels": [],
-  "last_fetched": "2026-12-12T22:21:47.522739",
+  "last_fetched": "2026-12-12T22:25:21.978121Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T22:23:45Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-12T22:21:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T22:23:49Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cd925617f5638587124b47b86c6f849fd51c1924dc143a309756153b98e5bb42\"",
-  "Last-Modified": "Sat, 12 Dec 2026 19:43:35 GMT",
+  "ETag": "\"68c1c58d9230fba34ba85a8d7294bb839f49236ff21a02eb3b091bbec576df30\"",
+  "Last-Modified": "Sat, 12 Dec 2026 19:43:32 GMT",
   "base": {
     "repo": {
       "name": "r-cardx-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-cardx-feedstock/pull/13",
   "id": 5541245847,
-  "labels": [],
-  "last_fetched": "2026-12-12T19:45:07.586785Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-12T19:43:35.787121Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-12T19:43:35Z"
+  "updated_at": "2026-12-12T19:43:32Z"
 }

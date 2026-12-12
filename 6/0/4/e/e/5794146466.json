@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e559c17fd01e5516ea95f81737c1ae0ffdc6417b6a51ae490d53d70b0e0de444\"",
+  "Last-Modified": "Sat, 12 Dec 2026 16:29:02 GMT",
   "base": {
     "repo": {
       "name": "dasel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T16:28:58Z",
   "closed_by": null,
   "created_at": "2026-12-12T16:24:23Z",
   "draft": false,
   "e_tag": "\"b1f0b9e9ff048f65aa4e99786a24cf115505a78a333951146ab45301b9e950ae\"",
   "head": {
-    "ref": "3.12.1_h63d02c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dasel-feedstock/pull/68",
   "id": 5794146466,
   "labels": [],
-  "last_fetched": "2026-12-12T16:24:24.411491",
+  "last_fetched": "2026-12-12T16:30:34.880046Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T16:28:58Z",
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-12T16:24:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T16:29:02Z"
 }

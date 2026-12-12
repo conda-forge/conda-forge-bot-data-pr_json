@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2e76a8495c8b07564b1e5b0b8190ce53c93ca733b1e7cd193a661b3126494124\"",
+  "Last-Modified": "Sat, 12 Dec 2026 05:37:09 GMT",
   "base": {
     "repo": {
       "name": "r-qvcalc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T05:37:04Z",
   "closed_by": null,
   "created_at": "2026-12-12T05:33:30Z",
   "draft": false,
   "e_tag": "\"30659ce4b6fa4ac0a0c8ab1346ba38773729f42272fd5ae4c5dce5a0a4492b69\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h92cade"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-qvcalc-feedstock/pull/15",
   "id": 5788343843,
   "labels": [],
-  "last_fetched": "2026-12-12T05:33:31.632087",
+  "last_fetched": "2026-12-12T05:38:54.439816Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-12T05:37:04Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-12T05:33:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T05:37:09Z"
 }

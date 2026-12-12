@@ -1,29 +1,41 @@
 {
-  "ETag": "\"fc3835afce3171b3d78c4f38f5f5c3f1adba8710128b0ac7d2be1bd6047b5630\"",
-  "Last-Modified": "Sat, 12 Dec 2026 20:47:29 GMT",
+  "ETag": "\"68cdfb7b4a61af10f9fe36053774a6e11440bdc5fdb56fc620645d3813c69e98\"",
+  "Last-Modified": "Sat, 12 Dec 2026 21:37:16 GMT",
   "base": {
     "repo": {
       "name": "airflow-pydantic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T21:37:11Z",
   "closed_by": null,
   "created_at": "2026-12-12T20:45:56Z",
   "draft": false,
   "e_tag": "\"fcc1320c2eb0f4abb2320a0bddfd3a8a8491a76581c4046ba8382ba8e05b2dab\"",
   "head": {
-    "ref": "1.8.0_h7d45c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-pydantic-feedstock/pull/59",
   "id": 5796795621,
-  "labels": [],
-  "last_fetched": "2026-12-12T21:18:46.102371Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8161954202,
+      "name": "automerge",
+      "node_id": "LA_kwDON6zbVs8AAAAB5n2Jmg",
+      "url": "https://api.github.com/repos/conda-forge/airflow-pydantic-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-12T21:38:06.039928Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T21:37:11Z",
   "number": 59,
-  "state": "open",
-  "updated_at": "2026-12-12T20:47:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T21:37:16Z"
 }

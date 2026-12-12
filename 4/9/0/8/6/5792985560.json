@@ -1,18 +1,18 @@
 {
-  "ETag": "\"061864071c939b22df0c3addf8451c8251f19994969df18cc6234f6a101f3747\"",
-  "Last-Modified": "Sat, 12 Dec 2026 17:50:24 GMT",
+  "ETag": "\"ac7c7567ad2d8d55115ed568fe08edacb0fe53f370366cfb549acecc9d835c40\"",
+  "Last-Modified": "Sat, 12 Dec 2026 17:55:44 GMT",
   "base": {
     "repo": {
       "name": "gm2calc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-12T17:55:41Z",
   "closed_by": null,
   "created_at": "2026-12-12T14:33:39Z",
   "draft": false,
   "e_tag": "\"792bf97b48ee97ab64b06c257efe7dbbd3d8de84987b96268b18c046df8c494f\"",
   "head": {
-    "ref": "2.4.1_h1c7602"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gm2calc-feedstock/pull/4",
   "id": 5792985560,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/gm2calc-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-12T17:51:48.307709Z",
+  "last_fetched": "2026-12-12T17:57:12.290034Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-12T17:55:41Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-12T17:50:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-12T17:55:44Z"
 }

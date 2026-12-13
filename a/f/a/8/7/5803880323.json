@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ab37bd23bf340488de535f67b9f8104fe6de5bb110710a07bc9a095f2d1ad1b7\"",
+  "Last-Modified": "Sun, 13 Dec 2026 11:05:07 GMT",
   "base": {
     "repo": {
       "name": "r-b64-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T11:05:03Z",
   "closed_by": null,
   "created_at": "2026-12-13T11:02:49Z",
   "draft": false,
   "e_tag": "\"87ac25c3254ebf8e91d7366f7125fe02bb2fe8f0b4873ef3e768df360aa6b32f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he92e00"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-b64-feedstock/pull/13",
   "id": 5803880323,
   "labels": [],
-  "last_fetched": "2026-12-13T11:02:50.318222",
+  "last_fetched": "2026-12-13T11:06:24.298557Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T11:05:03Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T11:02:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T11:05:07Z"
 }

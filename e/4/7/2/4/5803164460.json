@@ -1,29 +1,29 @@
 {
-  "ETag": "\"509fdb1f4dd11e586285ea559cd2b006aa00d1a2f242fd13f46ce24c5691cd90\"",
-  "Last-Modified": "Sun, 13 Dec 2026 09:37:56 GMT",
+  "ETag": "\"016b32c3e8f155410f1496346c7cb1f740d98944aa6859854fd976a6b2d1e1bc\"",
+  "Last-Modified": "Sun, 13 Dec 2026 12:58:07 GMT",
   "base": {
     "repo": {
       "name": "nexusformat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T12:58:07Z",
   "closed_by": null,
   "created_at": "2026-12-13T09:36:17Z",
   "draft": false,
   "e_tag": "\"6eb993051c4d593bb3295928b42a88907ae0f08df66b76591cda488f1c7e513f\"",
   "head": {
-    "ref": "2.2.1_hd2ae2d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nexusformat-feedstock/pull/37",
   "id": 5803164460,
   "labels": [],
-  "last_fetched": "2026-12-13T12:49:19.452777Z",
+  "last_fetched": "2026-12-13T12:59:47.389174Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T12:58:07Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-13T09:37:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T12:58:07Z"
 }

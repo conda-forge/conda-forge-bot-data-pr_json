@@ -1,27 +1,29 @@
 {
+  "ETag": "\"50af83e16be02f15d59221fd78557a4e11e2ec8a6c0e4352f8dbae2479d46cab\"",
+  "Last-Modified": "Sun, 13 Dec 2026 19:20:55 GMT",
   "base": {
     "repo": {
       "name": "numa-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T19:20:51Z",
   "closed_by": null,
   "created_at": "2026-12-13T19:10:50Z",
   "draft": false,
   "e_tag": "\"bd243150df7ee6b33c722363574810540d8d3c40e3de54ff479b556df15012cf\"",
   "head": {
-    "ref": "0.25.3_ha537a9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/numa-feedstock/pull/13",
   "id": 5808624051,
   "labels": [],
-  "last_fetched": "2026-12-13T19:10:51.083548",
+  "last_fetched": "2026-12-13T19:22:12.026677Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T19:20:51Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T19:10:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T19:20:55Z"
 }

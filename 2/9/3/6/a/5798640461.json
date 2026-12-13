@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3cba2bb66853dbb529237b0b92f159424551ec37a8577522972a98179c28c9c6\"",
+  "Last-Modified": "Sun, 13 Dec 2026 00:05:13 GMT",
   "base": {
     "repo": {
       "name": "opticalglass-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T00:05:09Z",
   "closed_by": null,
   "created_at": "2026-12-13T00:02:52Z",
   "draft": false,
   "e_tag": "\"235025e3045823df6f29367b45b94c7c1e819ca68c02b4d7adb818b0b5cfb75b\"",
   "head": {
-    "ref": "2.0.3_h7359e2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opticalglass-feedstock/pull/35",
   "id": 5798640461,
   "labels": [],
-  "last_fetched": "2026-12-13T00:02:52.900748",
+  "last_fetched": "2026-12-13T00:06:19.734213Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T00:05:09Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-13T00:02:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T00:05:13Z"
 }

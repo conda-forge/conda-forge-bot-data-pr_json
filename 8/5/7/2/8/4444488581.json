@@ -1,12 +1,13 @@
 {
-  "ETag": "\"f38c754db8f92c6652b766a1e82a30d969ba108308cf3d9981090b304ec0f41f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"110b4f85ceaa8576897b1b585dc5c57c5e9153ad9bc34ea563048179c1c54edb\"",
+  "Last-Modified": "Sun, 13 Dec 2026 16:45:26 GMT",
   "base": {
     "repo": {
       "name": "pyicu-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T16:45:26Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-04T16:19:46Z",
   "draft": false,
   "e_tag": "\"8d8b00ce52439492c8de5ba698da83e32e818e45bc2ab9be4d9b2c6ae3e95033\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pyicu-feedstock/pull/75",
   "id": 4444488581,
-  "labels": [],
-  "last_fetched": "2026-12-07T09:50:37.183233",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891104933,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxMTA0OTMz",
+      "url": "https://api.github.com/repos/conda-forge/pyicu-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T16:45:29.145219Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 75,
-  "state": "open",
-  "updated_at": "2026-09-04T16:21:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T16:45:26Z"
 }

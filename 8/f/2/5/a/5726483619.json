@@ -1,29 +1,29 @@
 {
-  "ETag": "\"3aee209d66e37270b192a1512395381c539c405119a1e3ae7f26824e8dd05ae3\"",
-  "Last-Modified": "Wed, 09 Dec 2026 10:13:59 GMT",
+  "ETag": "\"cda86f2366a13bfe6a3f75422a8dd07fc63498916d422dc33ad9411440e77c21\"",
+  "Last-Modified": "Sun, 13 Dec 2026 23:16:15 GMT",
   "base": {
     "repo": {
       "name": "r-boot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T23:16:15Z",
   "closed_by": null,
   "created_at": "2026-12-09T04:13:08Z",
   "draft": false,
   "e_tag": "\"50769d5471f117c544e60d54a03618b76bfe6b171a161691728ca500c6a7d821\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7a9865"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-boot-feedstock/pull/29",
   "id": 5726483619,
   "labels": [],
-  "last_fetched": "2026-12-09T10:57:54.654327",
+  "last_fetched": "2026-12-13T23:17:41.474507Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T23:16:15Z",
   "number": 29,
-  "state": "open",
-  "updated_at": "2026-12-09T10:13:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T23:16:15Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"74ef21582d10aa888540f3c86221de970232814df062b9d71de1f28045ecaa4d\"",
+  "Last-Modified": "Sun, 13 Dec 2026 07:30:44 GMT",
   "base": {
     "repo": {
       "name": "r-functional-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T07:30:40Z",
   "closed_by": null,
   "created_at": "2026-12-13T07:26:51Z",
   "draft": false,
   "e_tag": "\"6e7ca1d6d0eaedbe4f41352f4180ad2846fceee195d2836552243fecf3238e63\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h197147"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-functional-feedstock/pull/11",
   "id": 5802138078,
   "labels": [],
-  "last_fetched": "2026-12-13T07:26:51.858759",
+  "last_fetched": "2026-12-13T07:32:04.747425Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T07:30:40Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-13T07:26:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T07:30:44Z"
 }

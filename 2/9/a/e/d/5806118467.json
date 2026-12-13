@@ -1,18 +1,18 @@
 {
-  "ETag": "\"3f7b3cef61c15eeb7a773dd907d9d2a311922bf762f89d6bd2e84eac25e95d42\"",
-  "Last-Modified": "Sun, 13 Dec 2026 15:03:53 GMT",
+  "ETag": "\"70e0851a9af08a93b55ceea492d095bf959f1bd16e0ab493acba0989ca514932\"",
+  "Last-Modified": "Sun, 13 Dec 2026 15:06:36 GMT",
   "base": {
     "repo": {
       "name": "delaunay32-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T15:06:32Z",
   "closed_by": null,
   "created_at": "2026-12-13T15:02:32Z",
   "draft": false,
   "e_tag": "\"3577a13b0fea9e7eea0e6186f4db084d8cb3f4e8d8ff073079f836141a4f6079\"",
   "head": {
-    "ref": "0.9.1_hfd9d85"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/delaunay32-feedstock/pull/3",
   "id": 5806118467,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/delaunay32-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-13T15:04:37.367283Z",
+  "last_fetched": "2026-12-13T15:08:03.857769Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T15:06:32Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-13T15:03:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T15:06:36Z"
 }

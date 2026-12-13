@@ -1,6 +1,6 @@
 {
-  "ETag": "\"97b47b287cb5952685d8b92d4f52ff71cc77df00f9ebaf3d132331786b736963\"",
-  "Last-Modified": "Sun, 13 Dec 2026 21:30:52 GMT",
+  "ETag": "\"204e57cf8ab17e43d5160045515b73eaa0b54d3c11438e786b1d4e5929edfac6\"",
+  "Last-Modified": "Sun, 13 Dec 2026 21:30:50 GMT",
   "base": {
     "repo": {
       "name": "r-metalite.ae-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-metalite.ae-feedstock/pull/4",
   "id": 4392166468,
-  "labels": [],
-  "last_fetched": "2026-12-13T21:32:04.022524Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T21:30:52.937623Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-13T21:30:52Z"
+  "updated_at": "2026-12-13T21:30:50Z"
 }

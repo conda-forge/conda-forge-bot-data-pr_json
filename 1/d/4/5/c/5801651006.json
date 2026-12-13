@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dc1a1ecd88523cb1e37da472dd273bd87a451a93c79e7d855916b8260655f703\"",
+  "Last-Modified": "Sun, 13 Dec 2026 06:21:38 GMT",
   "base": {
     "repo": {
       "name": "r-stabm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T06:21:35Z",
   "closed_by": null,
   "created_at": "2026-12-13T06:19:27Z",
   "draft": false,
   "e_tag": "\"db1961e68df20b1e23e538a5697d21948b6cd2290f13c9ee11cd7c5ed3656de2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha19782"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-stabm-feedstock/pull/3",
   "id": 5801651006,
   "labels": [],
-  "last_fetched": "2026-12-13T06:19:27.918132",
+  "last_fetched": "2026-12-13T06:23:06.559222Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T06:21:35Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-13T06:19:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T06:21:38Z"
 }

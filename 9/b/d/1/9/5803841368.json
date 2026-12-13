@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2b56b8a300ac7455ab249d19233d59afe4238760b4a80413bb86da97e9dc2a20\"",
+  "Last-Modified": "Sun, 13 Dec 2026 11:03:36 GMT",
   "base": {
     "repo": {
       "name": "r-hiclimr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T11:03:32Z",
   "closed_by": null,
   "created_at": "2026-12-13T10:58:04Z",
   "draft": false,
   "e_tag": "\"2e64e1170c3c29b2fe551f5cb4a2df20d09f11e58254f88f11164d9bf2bacdc7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1776ba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hiclimr-feedstock/pull/17",
   "id": 5803841368,
   "labels": [],
-  "last_fetched": "2026-12-13T10:58:05.022646",
+  "last_fetched": "2026-12-13T11:05:24.352240Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T11:03:32Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-13T10:58:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T11:03:36Z"
 }

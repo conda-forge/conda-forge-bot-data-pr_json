@@ -1,27 +1,29 @@
 {
+  "ETag": "\"22939d0b970c50cbad4a902ba694f72839c9e4fadd2f27cc715c04bb7e91c5c7\"",
+  "Last-Modified": "Sun, 13 Dec 2026 12:10:27 GMT",
   "base": {
     "repo": {
       "name": "r-noncompart-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T12:10:23Z",
   "closed_by": null,
   "created_at": "2026-12-13T12:08:14Z",
   "draft": false,
   "e_tag": "\"ac9f8db49f68971d0b48ae1287a321ebfd3a70acf7e2281ba51db6d68e1ea509\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h8a984d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-noncompart-feedstock/pull/13",
   "id": 5804439866,
   "labels": [],
-  "last_fetched": "2026-12-13T12:08:14.936835",
+  "last_fetched": "2026-12-13T12:11:33.667351Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T12:10:23Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T12:08:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T12:10:27Z"
 }

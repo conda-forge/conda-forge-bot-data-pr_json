@@ -1,27 +1,29 @@
 {
+  "ETag": "\"69c1c6fb547b82e8294f92b92d15620a5c0ab6da2ec7e60db7c0aa2c00b747d1\"",
+  "Last-Modified": "Sun, 13 Dec 2026 18:14:15 GMT",
   "base": {
     "repo": {
       "name": "r-jjb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T18:14:11Z",
   "closed_by": null,
   "created_at": "2026-12-13T18:12:11Z",
   "draft": false,
   "e_tag": "\"bb2fc3ecd537d5a907928c88ff68ce9c807da2fd05d9ca74423dec0e59dd8a65\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h36906e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-jjb-feedstock/pull/6",
   "id": 5808028918,
   "labels": [],
-  "last_fetched": "2026-12-13T18:12:12.140433",
+  "last_fetched": "2026-12-13T18:15:53.615767Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T18:14:11Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-13T18:12:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T18:14:15Z"
 }

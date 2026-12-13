@@ -1,12 +1,13 @@
 {
-  "ETag": "\"e8538348daf4c7e51fb1a1c95b7e142cd117f85738ea6f250cde1c704eea5153\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"d6c2ee308de104b3f703f11787c477b885fb15fceeb473da9f5a000c507c5f26\"",
+  "Last-Modified": "Sun, 13 Dec 2026 01:08:54 GMT",
   "base": {
     "repo": {
       "name": "eliot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T01:08:54Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-06T03:49:39Z",
   "draft": false,
   "e_tag": "\"248a86f56a472fbe5aea990e3d3be5e098f170ed854493138f0181480887c28a\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/eliot-feedstock/pull/27",
   "id": 4454391470,
-  "labels": [],
-  "last_fetched": "2026-12-07T01:01:54.338069",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1372804889,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxMzcyODA0ODg5",
+      "url": "https://api.github.com/repos/conda-forge/eliot-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T01:08:56.787527Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-09-06T03:51:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T01:08:54Z"
 }

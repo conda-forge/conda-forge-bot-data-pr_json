@@ -1,27 +1,29 @@
 {
+  "ETag": "\"498d45482fa79c013dcffd2eba75b86c0e2564442791debb013d6a0e4da13a07\"",
+  "Last-Modified": "Sun, 13 Dec 2026 07:17:29 GMT",
   "base": {
     "repo": {
       "name": "r-gbutils-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T07:17:25Z",
   "closed_by": null,
   "created_at": "2026-12-13T07:15:09Z",
   "draft": false,
   "e_tag": "\"3be631906cc675748d03c389e8366776b0b0a5e93eeedb1eebb31903341c343c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7350ca"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gbutils-feedstock/pull/5",
   "id": 5802048172,
   "labels": [],
-  "last_fetched": "2026-12-13T07:15:10.301796",
+  "last_fetched": "2026-12-13T07:18:59.344355Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T07:17:25Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-13T07:15:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T07:17:29Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6859d320f91ccbb62641bd4a53cf6c187e3ea6d97f5c263d0dcbe098d68910da\"",
+  "Last-Modified": "Sun, 13 Dec 2026 13:06:38 GMT",
   "base": {
     "repo": {
       "name": "r-ncmeta-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T13:06:34Z",
   "closed_by": null,
   "created_at": "2026-12-13T13:04:27Z",
   "draft": false,
   "e_tag": "\"c19fc5a372865228dc4e7420c12d31cd45d84dc48810c1ff2b6678c36f829c8c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5dd307"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ncmeta-feedstock/pull/16",
   "id": 5804955271,
   "labels": [],
-  "last_fetched": "2026-12-13T13:04:27.765746",
+  "last_fetched": "2026-12-13T13:09:46.085880Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T13:06:34Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-13T13:04:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T13:06:38Z"
 }

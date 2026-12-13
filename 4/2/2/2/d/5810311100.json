@@ -1,18 +1,18 @@
 {
-  "ETag": "\"0aaf3ba4da1180d7190fd96757993f3c8edc7bd011bd393b99b206c927d311f4\"",
-  "Last-Modified": "Sun, 13 Dec 2026 23:03:31 GMT",
+  "ETag": "\"64e99de41d1dd42938b7235592024bd1122f647a143c98e3340af7c4ff9f2fdb\"",
+  "Last-Modified": "Sun, 13 Dec 2026 23:09:52 GMT",
   "base": {
     "repo": {
       "name": "ast-grep-py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T23:09:48Z",
   "closed_by": null,
   "created_at": "2026-12-13T21:57:39Z",
   "draft": false,
   "e_tag": "\"0a137db9b0f00c2344dd9b2f28ccfbea303bd11303f496c8a8e4d85d6ab460a4\"",
   "head": {
-    "ref": "0.51.4_h11340c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ast-grep-py-feedstock/pull/23",
   "id": 5810311100,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/ast-grep-py-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-13T23:04:52.889070Z",
+  "last_fetched": "2026-12-13T23:11:04.937374Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T23:09:48Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-13T23:03:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T23:09:52Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9b3f9ebf08db5fb500fec6b6941bae671d9ec86d5608a7fbaba48aee60191512\"",
-  "Last-Modified": "Sat, 12 Dec 2026 09:37:00 GMT",
+  "ETag": "\"e53c047d5d10037028fa0c8819fb4c0d5c87a29b7f834286e59eeec92a23a468\"",
+  "Last-Modified": "Sun, 13 Dec 2026 21:15:33 GMT",
   "base": {
     "repo": {
       "name": "rectangle-packer-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/rectangle-packer-feedstock/pull/32",
   "id": 5790356843,
-  "labels": [],
-  "last_fetched": "2026-12-12T10:18:51.142132Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3508645494,
+      "name": "automerge",
+      "node_id": "LA_kwDOGT81JM7RIa52",
+      "url": "https://api.github.com/repos/conda-forge/rectangle-packer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T21:16:43.110287Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 32,
   "state": "open",
-  "updated_at": "2026-12-12T09:37:00Z"
+  "updated_at": "2026-12-13T21:15:33Z"
 }

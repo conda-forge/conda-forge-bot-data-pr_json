@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fd9e6939dd7ee953058bbe48847a7d98b24607e4e5f55f9a2a5d2aceb172405d\"",
-  "Last-Modified": "Sun, 13 Dec 2026 06:28:55 GMT",
+  "ETag": "\"ded4ac20d21d9cc42315bba8d6336a78eee742e6442e893b88db96bb4ac0afee\"",
+  "Last-Modified": "Sun, 13 Dec 2026 06:28:52 GMT",
   "base": {
     "repo": {
       "name": "texlive-core-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/texlive-core-feedstock/pull/117",
   "id": 5671158617,
-  "labels": [],
-  "last_fetched": "2026-12-13T06:30:17.148866Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T06:28:55.551961Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 117,
   "state": "closed",
-  "updated_at": "2026-12-13T06:28:55Z"
+  "updated_at": "2026-12-13T06:28:52Z"
 }

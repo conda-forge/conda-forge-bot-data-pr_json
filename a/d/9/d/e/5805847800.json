@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5225f2cda46f043b05657785346cc1dc51533c2830521ce0c5ddb47fe7673f7e\"",
+  "Last-Modified": "Sun, 13 Dec 2026 14:37:31 GMT",
   "base": {
     "repo": {
       "name": "r-hrw-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T14:37:27Z",
   "closed_by": null,
   "created_at": "2026-12-13T14:35:17Z",
   "draft": false,
   "e_tag": "\"12b7777d7d9bc603965d2fda3422f03639d7a3cc6f6fb83e0cf02b9136ba7118\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7cf6a7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hrw-feedstock/pull/5",
   "id": 5805847800,
   "labels": [],
-  "last_fetched": "2026-12-13T14:35:18.597231",
+  "last_fetched": "2026-12-13T14:39:03.544332Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T14:37:27Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-13T14:35:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T14:37:31Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6db283772fdb62649599e2cf0842ff2894c00e39c8c9b60c87dc9e35af1eaf3f\"",
+  "Last-Modified": "Sun, 13 Dec 2026 12:57:23 GMT",
   "base": {
     "repo": {
       "name": "r-frab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T12:57:18Z",
   "closed_by": null,
   "created_at": "2026-12-13T12:51:00Z",
   "draft": false,
   "e_tag": "\"c80fb6deb95ce1603918aeaa34dea7de182eec28653ddeeb9f6cd391313d1261\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h866efa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-frab-feedstock/pull/4",
   "id": 5804815691,
   "labels": [],
-  "last_fetched": "2026-12-13T12:51:01.267440",
+  "last_fetched": "2026-12-13T12:58:34.008640Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T12:57:18Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-13T12:51:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T12:57:23Z"
 }

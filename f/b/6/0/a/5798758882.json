@@ -1,27 +1,29 @@
 {
+  "ETag": "\"37b8c53985642be8c7ca422249e4f69d5ebe709e28057dcfd182cc51a1033e81\"",
+  "Last-Modified": "Sun, 13 Dec 2026 00:22:43 GMT",
   "base": {
     "repo": {
       "name": "r-twosamples-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T00:22:39Z",
   "closed_by": null,
   "created_at": "2026-12-13T00:16:33Z",
   "draft": false,
   "e_tag": "\"6e1806a670fc95acc1a281f781116eb571b89d891551582ce125d903ee8cc0dd\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0001f7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-twosamples-feedstock/pull/5",
   "id": 5798758882,
   "labels": [],
-  "last_fetched": "2026-12-13T00:16:34.277311",
+  "last_fetched": "2026-12-13T00:24:19.393161Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T00:22:39Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-13T00:16:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T00:22:43Z"
 }

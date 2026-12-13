@@ -1,27 +1,29 @@
 {
+  "ETag": "\"95cefe7d9909f05107ed7827ace82b1acead73b01f1c981bb6cb72a6bc47695e\"",
+  "Last-Modified": "Sun, 13 Dec 2026 03:30:24 GMT",
   "base": {
     "repo": {
       "name": "r-kpeaks-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T03:30:20Z",
   "closed_by": null,
   "created_at": "2026-12-13T03:26:28Z",
   "draft": false,
   "e_tag": "\"cc8f371920e14c3bfb97437eebb231145d6c59292b10e2df8e6bcff12e525d5a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd54a9a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-kpeaks-feedstock/pull/10",
   "id": 5800303694,
   "labels": [],
-  "last_fetched": "2026-12-13T03:26:29.558767",
+  "last_fetched": "2026-12-13T03:31:35.792885Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T03:30:20Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-13T03:26:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T03:30:24Z"
 }

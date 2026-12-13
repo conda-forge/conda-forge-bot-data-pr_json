@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d83e534bcc3d0da653e720ebfe7f36d48ea2cb04447f8dba782e7216cd383650\"",
-  "Last-Modified": "Sun, 13 Dec 2026 04:09:57 GMT",
+  "ETag": "\"72c0261c950733ac509bf17a94fb21c0fa2b7fbfe3b19b7db476330f9e20deb8\"",
+  "Last-Modified": "Sun, 13 Dec 2026 14:21:50 GMT",
   "base": {
     "repo": {
       "name": "jsonschema-rs-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/jsonschema-rs-feedstock/pull/90",
   "id": 5800625393,
-  "labels": [],
-  "last_fetched": "2026-12-13T05:19:51.212839Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8495933220,
+      "name": "automerge",
+      "node_id": "LA_kwDOOds1W88AAAAB-mWnJA",
+      "url": "https://api.github.com/repos/conda-forge/jsonschema-rs-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T14:23:16.013280Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 90,
   "state": "open",
-  "updated_at": "2026-12-13T04:09:57Z"
+  "updated_at": "2026-12-13T14:21:50Z"
 }

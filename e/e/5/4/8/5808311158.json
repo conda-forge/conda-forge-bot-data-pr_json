@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a721c8e8209155d85f47f99a41477272be0848f737411611f37c945b9f2abf89\"",
-  "Last-Modified": "Sun, 13 Dec 2026 19:49:56 GMT",
+  "ETag": "\"a2d56df8769bd9d1a86293b7e854e65902027f0c0da26a6b28e52e513309a319\"",
+  "Last-Modified": "Sun, 13 Dec 2026 20:24:51 GMT",
   "base": {
     "repo": {
       "name": "inplace-abn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T20:24:48Z",
   "closed_by": null,
   "created_at": "2026-12-13T18:39:45Z",
   "draft": false,
   "e_tag": "\"7982ddc541dcd27fc5766b25a6ef4c7e39c115e23ca0e460faa486ac01f5063f\"",
   "head": {
-    "ref": "rebuild-python315-0-1_hbf8025"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/inplace-abn-feedstock/pull/34",
   "id": 5808311158,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/inplace-abn-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-13T19:51:15.490302Z",
+  "last_fetched": "2026-12-13T20:26:24.437207Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T20:24:48Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-13T19:49:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T20:24:51Z"
 }

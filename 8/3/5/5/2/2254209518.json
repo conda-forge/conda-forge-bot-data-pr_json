@@ -1,12 +1,13 @@
 {
-  "ETag": "\"13372d518a53199c1d4b96d0f91f55e7c034a1de0911f8ea9e11e9c2435f3662\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"e1a97e99e5edeec79243ad239e4f4d81e7e2d0ee14b85f637ba31eebc7a53d5f\"",
+  "Last-Modified": "Sun, 13 Dec 2026 18:29:41 GMT",
   "base": {
     "repo": {
       "name": "kedro-light-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T18:29:41Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-12-28T16:57:18Z",
   "draft": false,
   "e_tag": "\"ec3b38b54ab4217b20482b3560effa664fa04c3f0b4c8cfda90bece07b606192\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/kedro-light-feedstock/pull/1",
   "id": 2254209518,
-  "labels": [],
-  "last_fetched": "2026-12-07T08:25:23.734836",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 5851776533,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOKHzS8c8AAAABXMsGFQ",
+      "url": "https://api.github.com/repos/conda-forge/kedro-light-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T18:29:44.695789Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 1,
-  "state": "open",
-  "updated_at": "2024-12-29T14:41:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T18:29:41Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b00d50edf4d220268c751aa0d7b439ec20f5a88e63fe5f4b1ecbd31dd4712920\"",
-  "Last-Modified": "Sun, 13 Dec 2026 13:51:29 GMT",
+  "ETag": "\"b472df96dc25e56a3b335d22a6dd1b1a95993203847217647a6b899045dc97c1\"",
+  "Last-Modified": "Sun, 13 Dec 2026 20:13:56 GMT",
   "base": {
     "repo": {
       "name": "fluidsynth-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/fluidsynth-feedstock/pull/71",
   "id": 5805395375,
-  "labels": [],
-  "last_fetched": "2026-12-13T14:19:26.560994Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890879757,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc5NzU3",
+      "url": "https://api.github.com/repos/conda-forge/fluidsynth-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T20:14:16.149684Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 71,
   "state": "open",
-  "updated_at": "2026-12-13T13:51:29Z"
+  "updated_at": "2026-12-13T20:13:56Z"
 }

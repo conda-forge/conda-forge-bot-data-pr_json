@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d1b6515844a6d30c3c037b98252d6d50712e775ea307c09eda91e3196ae4d21b\"",
-  "Last-Modified": "Sun, 13 Dec 2026 05:21:02 GMT",
+  "ETag": "\"72ffbcec338094c215196d8e34e83b92f00c387cbd30b46bc983ce286634e6f8\"",
+  "Last-Modified": "Sun, 13 Dec 2026 05:21:00 GMT",
   "base": {
     "repo": {
       "name": "llama.cpp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/llama.cpp-feedstock/pull/159",
   "id": 5667765641,
-  "labels": [],
-  "last_fetched": "2026-12-13T05:22:24.933594Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T05:21:03.217171Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 159,
   "state": "closed",
-  "updated_at": "2026-12-13T05:21:02Z"
+  "updated_at": "2026-12-13T05:21:00Z"
 }

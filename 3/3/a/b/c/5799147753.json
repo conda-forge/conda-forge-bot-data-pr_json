@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d0c50268942ac5312f5eec0304d3fa2604647702a7e1b6efbecd61d02e417210\"",
+  "Last-Modified": "Sun, 13 Dec 2026 01:02:56 GMT",
   "base": {
     "repo": {
       "name": "soupsieve-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T01:02:53Z",
   "closed_by": null,
   "created_at": "2026-12-13T01:00:49Z",
   "draft": false,
   "e_tag": "\"b1e2a4d669ecc90b66a06129e03b75173e26da0e36d32a65d33486facf5d2883\"",
   "head": {
-    "ref": "4.1.5_h61cc93"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/soupsieve-feedstock/pull/67",
   "id": 5799147753,
   "labels": [],
-  "last_fetched": "2026-12-13T01:00:50.132140",
+  "last_fetched": "2026-12-13T01:04:20.248417Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T01:02:53Z",
   "number": 67,
-  "state": "open",
-  "updated_at": "2026-12-13T01:00:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T01:02:56Z"
 }

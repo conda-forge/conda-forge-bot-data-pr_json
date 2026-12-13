@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4af70bb9126dc1a59aff4ba94c5e26f68f93e34e9cdebe5099d5bba643ef6def\"",
-  "Last-Modified": "Sun, 13 Dec 2026 04:10:29 GMT",
+  "ETag": "\"9c91488914538f0bf566b4b983e9d9e0ae944b9029f642f5d00f1893c2fdb775\"",
+  "Last-Modified": "Sun, 13 Dec 2026 15:56:51 GMT",
   "base": {
     "repo": {
       "name": "airflow-nomad-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T15:56:48Z",
   "closed_by": null,
   "created_at": "2026-12-13T04:10:29Z",
   "draft": false,
   "e_tag": "\"3fda78ebc2e1c92ef41679fd7aa9c00f04a58d6e98e65bb3affc70a091740f3e\"",
   "head": {
-    "ref": "0.2.3_h4c9c18"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-nomad-feedstock/pull/1",
   "id": 5800643775,
-  "labels": [],
-  "last_fetched": "2026-12-13T07:44:45.642262Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12767790678,
+      "name": "automerge",
+      "node_id": "LA_kwDOVRBfls8AAAAC-QUGVg",
+      "url": "https://api.github.com/repos/conda-forge/airflow-nomad-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T15:58:10.761114Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T15:56:48Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-13T04:12:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T15:56:51Z"
 }

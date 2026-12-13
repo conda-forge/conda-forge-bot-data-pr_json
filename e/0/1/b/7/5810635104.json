@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e7c0d5194833eeed73c9970a8c43c7d1da08744b72d6ae1ff3e30e38f9f804a7\"",
+  "Last-Modified": "Sun, 13 Dec 2026 22:32:53 GMT",
   "base": {
     "repo": {
       "name": "r-santoku-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T22:32:49Z",
   "closed_by": null,
   "created_at": "2026-12-13T22:26:53Z",
   "draft": false,
   "e_tag": "\"89cb63ded8fd6d7dad861191b28fa32e5ac386779ce739f36f94ffbc7dfcfcd0\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4e0103"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-santoku-feedstock/pull/12",
   "id": 5810635104,
   "labels": [],
-  "last_fetched": "2026-12-13T22:26:54.717991",
+  "last_fetched": "2026-12-13T22:33:57.549524Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T22:32:49Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-13T22:26:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T22:32:53Z"
 }

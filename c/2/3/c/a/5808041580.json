@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d1b68432236419c19da3577c8ef8593fd4e1305030592deff6891ade913de39f\"",
+  "Last-Modified": "Sun, 13 Dec 2026 18:15:30 GMT",
   "base": {
     "repo": {
       "name": "r-r.huge-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T18:15:26Z",
   "closed_by": null,
   "created_at": "2026-12-13T18:13:21Z",
   "draft": false,
   "e_tag": "\"0e87b5f9b1204bfdcaa059fa3f446f0f52bc2890fb5759e41e921a9b409851f7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h91fefd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-r.huge-feedstock/pull/13",
   "id": 5808041580,
   "labels": [],
-  "last_fetched": "2026-12-13T18:13:22.572925",
+  "last_fetched": "2026-12-13T18:17:09.380360Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T18:15:26Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T18:13:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T18:15:30Z"
 }

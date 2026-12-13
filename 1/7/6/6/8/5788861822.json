@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2b9bb9ecfe46e149c5c57ce2238663a454a6d4b422caf2b6bf3e54c3217745c9\"",
-  "Last-Modified": "Sat, 12 Dec 2026 06:36:17 GMT",
+  "ETag": "\"9526c1256564a6a61e713a2d2952d85026a2a27b16c32494198542a28aeb5229\"",
+  "Last-Modified": "Sun, 13 Dec 2026 13:12:22 GMT",
   "base": {
     "repo": {
       "name": "gwpy-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/gwpy-feedstock/pull/55",
   "id": 5788861822,
-  "labels": [],
-  "last_fetched": "2026-12-12T08:48:08.394780Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890940673,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTQwNjcz",
+      "url": "https://api.github.com/repos/conda-forge/gwpy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T13:14:02.207943Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 55,
   "state": "open",
-  "updated_at": "2026-12-12T06:36:17Z"
+  "updated_at": "2026-12-13T13:12:22Z"
 }

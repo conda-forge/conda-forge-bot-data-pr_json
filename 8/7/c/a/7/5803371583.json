@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dd734978e34ff376aba3dcf1137d6dc614a5581959c40dea30d424b17ccdad6e\"",
+  "Last-Modified": "Sun, 13 Dec 2026 10:09:02 GMT",
   "base": {
     "repo": {
       "name": "r-survc1-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T10:09:02Z",
   "closed_by": null,
   "created_at": "2026-12-13T10:02:01Z",
   "draft": false,
   "e_tag": "\"6b205901082a9f0473c48ddb97ef53e1e54dc0c01b0140e3c60bd40573892c3a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h993d65"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-survc1-feedstock/pull/4",
   "id": 5803371583,
   "labels": [],
-  "last_fetched": "2026-12-13T10:02:02.652098",
+  "last_fetched": "2026-12-13T10:10:28.291543Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T10:09:02Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-13T10:02:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T10:09:06Z"
 }

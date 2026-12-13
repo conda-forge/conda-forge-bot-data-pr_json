@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e7ec1f4c23a56746f32ce5f7368cf9b5fa6e92cb6aff63c8d4f13c2906b7edbe\"",
+  "Last-Modified": "Sun, 13 Dec 2026 23:44:31 GMT",
   "base": {
     "repo": {
       "name": "r-histdat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T23:44:27Z",
   "closed_by": null,
   "created_at": "2026-12-13T23:42:18Z",
   "draft": false,
   "e_tag": "\"f16ae5e692ff201c9e51516693c7a232be5f79203e0ce8723a05a722c5888773\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9e088e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-histdat-feedstock/pull/5",
   "id": 5811426954,
   "labels": [],
-  "last_fetched": "2026-12-13T23:42:18.984204",
+  "last_fetched": "2026-12-13T23:46:10.186264Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T23:44:27Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-13T23:42:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T23:44:31Z"
 }

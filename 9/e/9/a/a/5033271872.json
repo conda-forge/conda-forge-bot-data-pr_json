@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1a183aca16ac09fed412d1da518a7cbd919e2f2dbae1008f0b92fc916b8873c3\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"3ff781c1af21a98d33b310d912ec2b9b0ee6c9acc959edaf99891dd69c5d0b81\"",
+  "Last-Modified": "Sun, 13 Dec 2026 11:16:02 GMT",
   "base": {
     "repo": {
       "name": "spacy-alignments-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/spacy-alignments-feedstock/pull/22",
   "id": 5033271872,
-  "labels": [],
-  "last_fetched": "2026-12-07T14:44:21.062136",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3548421823,
+      "name": "automerge",
+      "node_id": "LA_kwDOGYJQUs7TgJ6_",
+      "url": "https://api.github.com/repos/conda-forge/spacy-alignments-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-13T11:17:49.313198Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 22,
   "state": "open",
-  "updated_at": "2026-10-27T11:40:46Z"
+  "updated_at": "2026-12-13T11:16:02Z"
 }

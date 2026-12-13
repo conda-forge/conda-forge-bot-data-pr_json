@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7af2d375029177f7928dc40b86669383648863ee7abb5f19cb71d7b4f0e70c12\"",
+  "Last-Modified": "Sun, 13 Dec 2026 05:26:09 GMT",
   "base": {
     "repo": {
       "name": "r-fixest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T05:26:05Z",
   "closed_by": null,
   "created_at": "2026-12-13T05:17:37Z",
   "draft": false,
   "e_tag": "\"bbaeeff7fefe825a7818b66bb8cb17cf50894739247fac1cba0532b8035fe8dd\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h94c597"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fixest-feedstock/pull/25",
   "id": 5801210712,
   "labels": [],
-  "last_fetched": "2026-12-13T05:17:38.184765",
+  "last_fetched": "2026-12-13T05:27:11.721737Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T05:26:05Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-13T05:17:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T05:26:09Z"
 }

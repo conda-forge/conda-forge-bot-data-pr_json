@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4de02e334f5444fb74887ba2614c62fa640be96272aa8ad6948ef894be7a0dc7\"",
+  "Last-Modified": "Sun, 13 Dec 2026 01:22:56 GMT",
   "base": {
     "repo": {
       "name": "r-pdc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T01:22:53Z",
   "closed_by": null,
   "created_at": "2026-12-13T01:16:24Z",
   "draft": false,
   "e_tag": "\"790782a81c5876e907f67d5566dd4812ff3599406303b4fdfcdcd2d818ac5c50\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hab1d9e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pdc-feedstock/pull/8",
   "id": 5799280826,
   "labels": [],
-  "last_fetched": "2026-12-13T01:16:25.618648",
+  "last_fetched": "2026-12-13T01:24:28.783275Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T01:22:53Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-13T01:16:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T01:22:56Z"
 }

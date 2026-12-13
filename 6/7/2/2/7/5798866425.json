@@ -1,27 +1,29 @@
 {
+  "ETag": "\"422eed004c4c038bab842a8350423c58928d09d54d9b71f6595129a04de70863\"",
+  "Last-Modified": "Sun, 13 Dec 2026 00:30:53 GMT",
   "base": {
     "repo": {
       "name": "r-english-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T00:30:49Z",
   "closed_by": null,
   "created_at": "2026-12-13T00:28:33Z",
   "draft": false,
   "e_tag": "\"045b6799d5d8e5e01365f1087b44c6b8b5f3b2fa8c12d40930fb34faeab539d8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7208de"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-english-feedstock/pull/16",
   "id": 5798866425,
   "labels": [],
-  "last_fetched": "2026-12-13T00:28:33.837655",
+  "last_fetched": "2026-12-13T01:50:06.469934Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T00:30:49Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-13T00:28:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T00:30:53Z"
 }

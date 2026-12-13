@@ -1,29 +1,29 @@
 {
-  "ETag": "\"8f9677daa380126332d8e02f365fa1d5f2adfcd12ff0e86bf49c41696376877e\"",
-  "Last-Modified": "Sun, 13 Dec 2026 03:03:32 GMT",
+  "ETag": "\"3cd328c9d8540e079848819fdfc2589eb7b55b0c75a5c4544d68234f7946abd7\"",
+  "Last-Modified": "Sun, 13 Dec 2026 14:22:36 GMT",
   "base": {
     "repo": {
       "name": "pyproject-api-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T14:22:36Z",
   "closed_by": null,
   "created_at": "2026-12-13T03:02:03Z",
   "draft": false,
   "e_tag": "\"190fbddccd5634bffd0375d874cf964dccf1a821f5020e275d1678cfed3b1538\"",
   "head": {
-    "ref": "1.14.0_h2955bc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyproject-api-feedstock/pull/33",
   "id": 5800112739,
   "labels": [],
-  "last_fetched": "2026-12-13T03:40:55.628994Z",
+  "last_fetched": "2026-12-13T14:23:46.066942Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-13T14:22:36Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-13T03:03:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T14:22:36Z"
 }

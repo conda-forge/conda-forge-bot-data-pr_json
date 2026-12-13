@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5d99d18a681eb61be5210dc90da1dd19fdd9b13c11e77faa790ad0b166d69144\"",
+  "Last-Modified": "Sun, 13 Dec 2026 01:15:09 GMT",
   "base": {
     "repo": {
       "name": "r-hdinterval-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T01:15:05Z",
   "closed_by": null,
   "created_at": "2026-12-13T01:12:55Z",
   "draft": false,
   "e_tag": "\"d34a0d372f60fa01c46cf918ba4f55745ea7239a6512430e1f15391ac06d0142\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0bee25"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hdinterval-feedstock/pull/13",
   "id": 5799250222,
   "labels": [],
-  "last_fetched": "2026-12-13T01:12:56.084113",
+  "last_fetched": "2026-12-13T01:16:34.597480Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T01:15:05Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T01:12:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T01:15:09Z"
 }

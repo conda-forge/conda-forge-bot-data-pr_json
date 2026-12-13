@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4f7fac78b446d806493366448633b143af3f92ffdc73f94126690b84724c16a9\"",
+  "Last-Modified": "Sun, 13 Dec 2026 00:25:10 GMT",
   "base": {
     "repo": {
       "name": "r-calibrate-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T00:25:07Z",
   "closed_by": null,
   "created_at": "2026-12-13T00:23:05Z",
   "draft": false,
   "e_tag": "\"9333d87a25aedcd6bce4a9da47eb2726fa34ab38c23c975c3843763426f90c89\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h876bde"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-calibrate-feedstock/pull/14",
   "id": 5798818048,
   "labels": [],
-  "last_fetched": "2026-12-13T00:23:06.099320",
+  "last_fetched": "2026-12-13T00:26:59.242873Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T00:25:07Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-13T00:23:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T00:25:10Z"
 }

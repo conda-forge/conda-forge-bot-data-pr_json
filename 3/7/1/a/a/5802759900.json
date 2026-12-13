@@ -1,11 +1,13 @@
 {
+  "ETag": "\"5a53aae31aeecf54f17e503febc15c3efb26b6d715901502fdc44dc974aa7459\"",
+  "Last-Modified": "Sun, 13 Dec 2026 09:30:17 GMT",
   "base": {
     "repo": {
       "name": "tifffile-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-13T09:30:17Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-13T08:45:26Z",
   "draft": false,
   "e_tag": "\"e220d8781a70c0a6cca85ae2705d07029147b12db7d9fcf483c567f8f24607ff\"",
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tifffile-feedstock/pull/184",
   "id": 5802759900,
-  "labels": [],
-  "last_fetched": "2026-12-13T08:45:27.681101",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1720943713,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxNzIwOTQzNzEz",
+      "url": "https://api.github.com/repos/conda-forge/tifffile-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T09:30:20.129672Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 184,
-  "state": "open",
-  "updated_at": "2026-12-13T08:45:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T09:30:17Z"
 }

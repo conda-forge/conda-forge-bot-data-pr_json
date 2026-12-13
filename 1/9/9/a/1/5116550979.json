@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3b65fdea601bc08a106b6a9ff9c9d281fe1bd2f644052dfb3f9928ad2edaa7fd\"",
-  "Last-Modified": "Sun, 13 Dec 2026 23:31:21 GMT",
+  "ETag": "\"17d89d448eb0668f0baa44181376191acdec87754bde8d05e0fd28ecc9bab7a4\"",
+  "Last-Modified": "Sun, 13 Dec 2026 23:31:19 GMT",
   "base": {
     "repo": {
       "name": "robocorp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/robocorp-feedstock/pull/43",
   "id": 5116550979,
-  "labels": [],
-  "last_fetched": "2026-12-13T23:32:37.978297Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-13T23:31:22.205688Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 43,
   "state": "closed",
-  "updated_at": "2026-12-13T23:31:21Z"
+  "updated_at": "2026-12-13T23:31:19Z"
 }

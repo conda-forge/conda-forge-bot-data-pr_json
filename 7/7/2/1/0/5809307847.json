@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c582eed2bba9ea1e1fd18263b398c509e6106c24c4cf52b7975999deed718da8\"",
+  "Last-Modified": "Sun, 13 Dec 2026 20:21:18 GMT",
   "base": {
     "repo": {
       "name": "copilotkit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T20:21:18Z",
   "closed_by": null,
   "created_at": "2026-12-13T20:19:20Z",
   "draft": false,
   "e_tag": "\"862f5b1d5b2017231dd0ae19228fcf45ca21a1f48c2a10665fd4d5fb4662c282\"",
   "head": {
-    "ref": "1.92.1_hcc8fe4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/copilotkit-feedstock/pull/80",
   "id": 5809307847,
   "labels": [],
-  "last_fetched": "2026-12-13T20:19:20.927715",
+  "last_fetched": "2026-12-13T20:22:49.585792Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T20:21:18Z",
   "number": 80,
-  "state": "open",
-  "updated_at": "2026-12-13T20:19:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T20:21:22Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"075e02eabaf8a905bbc735fb6f5cffa6da8605e4b9b091e6da5cd44be0438a2f\"",
+  "Last-Modified": "Sun, 13 Dec 2026 07:20:05 GMT",
   "base": {
     "repo": {
       "name": "r-yaimpute-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-13T07:20:01Z",
   "closed_by": null,
   "created_at": "2026-12-13T07:14:01Z",
   "draft": false,
   "e_tag": "\"e423884d60f678d3fe3c8e3fb7aa48b8d625e9f162e3d483d7cafaf3ac1417c6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h486227"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-yaimpute-feedstock/pull/17",
   "id": 5802040060,
   "labels": [],
-  "last_fetched": "2026-12-13T07:14:02.487532",
+  "last_fetched": "2026-12-13T07:21:48.790494Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-13T07:20:01Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-13T07:14:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-13T07:20:05Z"
 }

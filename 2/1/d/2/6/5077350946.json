@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a1381441dd7f8011c820da75b0546f53efa129080a5298151b8a2128c348b1f1\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:00:21 GMT",
+  "ETag": "\"6314df5d773b25dca77985c58aa7d32ee8320e467babe13b826b55123efa40f3\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:02:08 GMT",
   "base": {
     "repo": {
       "name": "pyshortcuts-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T03:02:05Z",
   "closed_by": null,
   "created_at": "2026-10-30T00:04:08Z",
   "draft": false,
   "e_tag": "\"36b6250efdae70d180177228f129cee07726832a960dd6ea09b6527d2d212857\"",
   "head": {
-    "ref": "1.9.12_h239d22"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyshortcuts-feedstock/pull/32",
   "id": 5077350946,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pyshortcuts-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-14T03:01:39.395054Z",
+  "last_fetched": "2026-12-14T03:03:32.619894Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T03:02:05Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-14T03:00:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T03:02:08Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"569e3e59992651f94c05a4dfbcf999d640aedb01f554d30012648337dfae256f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:42:50 GMT",
+  "ETag": "\"62f8c6cc19b6d0ea9afea980e0c0e770138721d98b946f15f99ef9527786bdc6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:40:22 GMT",
   "base": {
     "repo": {
       "name": "spaday-dagre-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T12:40:18Z",
   "closed_by": null,
   "created_at": "2026-12-14T09:41:14Z",
   "draft": false,
   "e_tag": "\"4422e167b20753f0bbc8bac5e95991234265cc67761801f14dd89b757fe22d67\"",
   "head": {
-    "ref": "0.3.2_hb9da52"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spaday-dagre-feedstock/pull/5",
   "id": 5818570826,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:49:07.348532Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12019412423,
+      "name": "automerge",
+      "node_id": "LA_kwDOUKHBzM8AAAACzGmtxw",
+      "url": "https://api.github.com/repos/conda-forge/spaday-dagre-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:40:46.764098Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T12:40:18Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-14T09:42:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T12:40:22Z"
 }

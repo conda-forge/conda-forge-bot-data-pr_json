@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7a59d6bdbd927092afa47f7d7cdb07d1e80e263ae26b63bb4db7c0aa880b2e24\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:01:05 GMT",
+  "ETag": "\"9867f8d765df17610eae0cc1aa38df717ef797027c920c6c2f99aa0f0c2602c2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:01:02 GMT",
   "base": {
     "repo": {
       "name": "r-boruta-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-boruta-feedstock/pull/14",
   "id": 3694161806,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:02:25.207632Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:01:05.475805Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-14T08:01:05Z"
+  "updated_at": "2026-12-14T08:01:02Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6b5ca5742bf83cd0bd91e1fed8b74204849ab15283616dd1d31fa98dc889b62b\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:06:06 GMT",
+  "ETag": "\"e7568ae1e952350ee15f44d7a5aa9e989be7013020416446f1042a68198c82eb\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:06:03 GMT",
   "base": {
     "repo": {
       "name": "django-robots-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/django-robots-feedstock/pull/8",
   "id": 5109125722,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:07:39.099852Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:06:06.778549Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-14T11:06:06Z"
+  "updated_at": "2026-12-14T11:06:03Z"
 }

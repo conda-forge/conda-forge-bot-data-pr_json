@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e9cde7671e6032fad4334a8b7eee31a4e14d74a1ecac84c4a6660f1ba1b291c1\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:53:20 GMT",
+  "ETag": "\"2193107087258d1d67e9db52761835107cb9b7f03092646cfd0cf5abf3e10659\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:53:16 GMT",
   "base": {
     "repo": {
       "name": "r-rann-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rann-feedstock/pull/17",
   "id": 4348543383,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:54:42.511401Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:53:20.636072Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 17,
   "state": "closed",
-  "updated_at": "2026-12-14T13:53:20Z"
+  "updated_at": "2026-12-14T13:53:16Z"
 }

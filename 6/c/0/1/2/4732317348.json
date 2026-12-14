@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ded7d3778abb248b713a7fe0e2bafc1d4a0f9cf30be29db21161c9490fa70b96\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:39:17 GMT",
+  "ETag": "\"925bba6cac9b08fe4cc48c758c5f6459748802f94405ebc61da14ff4ee155891\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:39:14 GMT",
   "base": {
     "repo": {
       "name": "xorjson-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/xorjson-feedstock/pull/7",
   "id": 4732317348,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:40:30.944304Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:39:17.624226Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-14T13:39:17Z"
+  "updated_at": "2026-12-14T13:39:14Z"
 }

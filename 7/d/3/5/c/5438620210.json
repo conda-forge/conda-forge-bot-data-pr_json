@@ -1,6 +1,6 @@
 {
-  "ETag": "\"34cba145bdfb7db4b849619d17912c48ce13190db47c0835054b883ea0dbb01d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:53:18 GMT",
+  "ETag": "\"e8fcee5ab2a558ebbe6da34fbe6815b9dfbc5ad362d38e7b98e142287cba2829\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:52:36 GMT",
   "base": {
     "repo": {
       "name": "r-admisc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-admisc-feedstock/pull/43",
   "id": 5438620210,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:53:50.871606Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:52:39.500720Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 43,
   "state": "closed",
-  "updated_at": "2026-12-14T12:53:18Z"
+  "updated_at": "2026-12-14T12:52:36Z"
 }

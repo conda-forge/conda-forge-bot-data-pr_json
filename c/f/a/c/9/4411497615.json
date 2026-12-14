@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bfd9c8461ae928371d064f5348c9debbcae93f7c8442d95e2b5c71ed0d7c353d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 14:50:55 GMT",
+  "ETag": "\"3d5e0765ee05825d715c9bd95747bb88e4a59b4497d05f6eaa8a6e86280ca474\"",
+  "Last-Modified": "Mon, 14 Dec 2026 14:50:52 GMT",
   "base": {
     "repo": {
       "name": "r-pbapply-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-pbapply-feedstock/pull/18",
   "id": 4411497615,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:52:22.795796Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T14:50:55.583346Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-14T14:50:55Z"
+  "updated_at": "2026-12-14T14:50:52Z"
 }

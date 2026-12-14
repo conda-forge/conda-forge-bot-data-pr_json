@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2e0098ae14996907bf6f9020f1843790545dacff32576732d46062e8802f23b7\"",
-  "Last-Modified": "Mon, 14 Dec 2026 06:42:40 GMT",
+  "ETag": "\"3b99d879fe89c8b8bbe8778774eb8acdb1ba556d037a95a12dc9b1b305a48250\"",
+  "Last-Modified": "Mon, 14 Dec 2026 06:42:02 GMT",
   "base": {
     "repo": {
       "name": "r-pcapp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-pcapp-feedstock/pull/22",
   "id": 4776802490,
-  "labels": [],
-  "last_fetched": "2026-12-14T06:43:11.835370Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T06:42:05.255765Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 22,
   "state": "closed",
-  "updated_at": "2026-12-14T06:42:40Z"
+  "updated_at": "2026-12-14T06:42:02Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7a3a523467663f91da2afd7fd18dbe9d5398bdf11273fd7e6af99248b842327d\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"f690cd37dbb425741089738b1aa07b33ed73c2ff0a0ea788b2ac93ba75598d27\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:52:44 GMT",
   "base": {
     "repo": {
       "name": "rabbitmq-server-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-14T17:52:44Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-17T04:51:36Z",
   "draft": false,
   "e_tag": "\"5209224ba36732be87b9ea7ab6f5ebff2a91fbdf37cdfb823abf14f6783ea639\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rabbitmq-server-feedstock/pull/157",
   "id": 5350950615,
-  "labels": [],
-  "last_fetched": "2026-12-14T04:06:27.286375Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891324891,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxMzI0ODkx",
+      "url": "https://api.github.com/repos/conda-forge/rabbitmq-server-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:52:47.687616Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 157,
-  "state": "open",
-  "updated_at": "2026-11-17T04:53:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:52:44Z"
 }

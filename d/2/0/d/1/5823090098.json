@@ -1,4 +1,6 @@
 {
+  "ETag": "\"48cbce73e67195a28fe46c4028c6fb640dcea52c5d4a46d41429bd2745a464e1\"",
+  "Last-Modified": "Mon, 14 Dec 2026 14:21:56 GMT",
   "base": {
     "repo": {
       "name": "nim-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/nim-feedstock/pull/36",
   "id": 5823090098,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:06:33.454459",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891025179,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI1MTc5",
+      "url": "https://api.github.com/repos/conda-forge/nim-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T14:23:51.235230Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 36,
   "state": "open",
-  "updated_at": "2026-12-14T14:06:32Z"
+  "updated_at": "2026-12-14T14:21:56Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a187f275f4df07386a5edd28868fe0e7d7fdf47d4980dda11a1ad99eb6209ccf\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:36:52 GMT",
+  "ETag": "\"9a49d1d9c90448421b08bb1b4b98aaa9345ac3796df4454ab7d35a97871b1159\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:36:49 GMT",
   "base": {
     "repo": {
       "name": "sf-hamilton-ui-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sf-hamilton-ui-feedstock/pull/3",
   "id": 4190979701,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:37:57.648143Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:36:52.363683Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-12-14T10:36:52Z"
+  "updated_at": "2026-12-14T10:36:49Z"
 }

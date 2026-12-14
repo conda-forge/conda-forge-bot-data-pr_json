@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9818f73a2901bd9f025758a6d11987e90919f326f6ef97b978e6200694b4e376\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:49:15 GMT",
+  "ETag": "\"4806a5890579f308894929dcd6fe3ab1461748044282f13ccf651f78976479a2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:49:13 GMT",
   "base": {
     "repo": {
       "name": "nanoeigenpy-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/nanoeigenpy-feedstock/pull/29",
   "id": 5355702850,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:50:47.710125Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:49:15.885076Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-14T09:49:15Z"
+  "updated_at": "2026-12-14T09:49:13Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"f84cbf12de6e2fb0c20414581e0fe61708baa4c3d5c0fb484efed2305a59cdf1\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"ca83d397b1a9dfb95004ccb5007670ab3c2f993afbf30ac87c2b04fda55660d6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 01:55:41 GMT",
   "base": {
     "repo": {
       "name": "xorjson-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T01:55:41Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-09-08T00:42:12Z",
   "draft": false,
   "e_tag": "\"9f7cab8f4458ec025be8c7bc0b54f8d5302dc30ed332ec35e5b8f8e2748725a5\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/xorjson-feedstock/pull/4",
   "id": 2806491747,
-  "labels": [],
-  "last_fetched": "2026-12-06T23:16:22.562853",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T01:55:44.878592Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
-  "state": "open",
-  "updated_at": "2025-09-08T00:43:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T01:55:41Z"
 }

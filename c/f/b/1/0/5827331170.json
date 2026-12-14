@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c97c477d4c93adb4f9af28c3aea8ee80ad536e418689f141c2870fe9360f9042\"",
+  "Last-Modified": "Mon, 14 Dec 2026 18:09:25 GMT",
   "base": {
     "repo": {
       "name": "ydb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T18:09:25Z",
   "closed_by": null,
   "created_at": "2026-12-14T17:49:54Z",
   "draft": false,
   "e_tag": "\"76a97d8a0425adefdebc33762fa87cf902d77f084798fae36d1523cf4a15cfe0\"",
   "head": {
-    "ref": "3.39.1_h232b68"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ydb-feedstock/pull/66",
   "id": 5827331170,
   "labels": [],
-  "last_fetched": "2026-12-14T17:49:55.227023",
+  "last_fetched": "2026-12-14T18:11:15.335920Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T18:09:25Z",
   "number": 66,
-  "state": "open",
-  "updated_at": "2026-12-14T17:49:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T18:09:25Z"
 }

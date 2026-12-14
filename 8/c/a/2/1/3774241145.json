@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7bcd4b911346ad7aa2452c09dfeb241d46921f66321a244d350992afc0273b5a\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:13:39 GMT",
+  "ETag": "\"7fcfb7d760eb33546a2cfd126976429787026b744f11623701bc5ec3152a5afb\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:13:36 GMT",
   "base": {
     "repo": {
       "name": "opencl-headers-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/opencl-headers-feedstock/pull/8",
   "id": 3774241145,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:14:46.345066Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:13:39.419006Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-14T07:13:39Z"
+  "updated_at": "2026-12-14T07:13:36Z"
 }

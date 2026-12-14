@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4932d7e1734a1ef654620d9acc4fe220df5b54b33b4da6c48e5180872a0c2d3e\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:04:13 GMT",
+  "ETag": "\"11506768e5b71639901ba58cd1f4d423c0533543a2f6159daaa2319d8cbee329\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:04:10 GMT",
   "base": {
     "repo": {
       "name": "vmd-python-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/vmd-python-feedstock/pull/46",
   "id": 2786788899,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:05:46.161035Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:04:13.669629Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 46,
   "state": "closed",
-  "updated_at": "2026-12-14T10:04:13Z"
+  "updated_at": "2026-12-14T10:04:10Z"
 }

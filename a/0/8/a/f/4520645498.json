@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b9286787ddd478dacba49a3c7b4de14fd49c00540ebea79771e76f3269cc0a43\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:52:49 GMT",
+  "ETag": "\"c7b27c6b993b9c2563f39ee52f4a5905ca469ee9c098348f4d2ad8aee1752a6f\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:52:46 GMT",
   "base": {
     "repo": {
       "name": "wagtail-periodic-review-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wagtail-periodic-review-feedstock/pull/6",
   "id": 4520645498,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:54:10.971423Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:52:49.650433Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-14T11:52:49Z"
+  "updated_at": "2026-12-14T11:52:46Z"
 }

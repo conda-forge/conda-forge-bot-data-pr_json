@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0ca844ff892575b59338eca0196125286e9914e3676bdd8d41004a053d94ebdd\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:27:45 GMT",
+  "ETag": "\"0b462930e02247a6cfed3b58210f9c63f998c4a583d5653bf6c911e3386e47b6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:27:42 GMT",
   "base": {
     "repo": {
       "name": "vape4d-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/vape4d-feedstock/pull/4",
   "id": 4636582566,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:29:12.729917Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:27:45.986882Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-14T09:27:45Z"
+  "updated_at": "2026-12-14T09:27:42Z"
 }

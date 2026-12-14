@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f952aeec29faf4f5bdaf16a0cfddcea3ee986da686fb8e063805f625c852d896\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:00:11 GMT",
+  "ETag": "\"b98e933a9d8b43f2ade0c48dc2a03f7bea089699ecb7e442f954ea56d2094fe3\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:00:08 GMT",
   "base": {
     "repo": {
       "name": "r-highs-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-highs-feedstock/pull/2",
   "id": 4981416144,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:01:44.373184Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:00:11.173861Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-14T08:00:11Z"
+  "updated_at": "2026-12-14T08:00:08Z"
 }

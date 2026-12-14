@@ -1,6 +1,6 @@
 {
-  "ETag": "\"22a91742c6ecc0fa43d65c0626363b780e71b3d81efbf3b7ee5dff40bc400d54\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:08:13 GMT",
+  "ETag": "\"12f82a90b94eb4277161b6618388b229071150fa1103fcbf1b65b54f923b22b2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:08:11 GMT",
   "base": {
     "repo": {
       "name": "r-gsl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-gsl-feedstock/pull/27",
   "id": 4253762554,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:09:21.260665Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:08:14.446436Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-14T11:08:13Z"
+  "updated_at": "2026-12-14T11:08:11Z"
 }

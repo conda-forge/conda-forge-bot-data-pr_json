@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2cab775a87c2624244c0e22c27571642dd9cf630d5b42fdd4b0dceb73e9a5f2c\"",
-  "Last-Modified": "Mon, 14 Dec 2026 17:16:18 GMT",
+  "ETag": "\"24eddcc2ca05e403a2114b2f1bafbe4b26857a1fe5024ac102e8a26643271712\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:23:41 GMT",
   "base": {
     "repo": {
       "name": "fast_float-feedstock"
@@ -15,8 +15,20 @@
   },
   "html_url": "https://github.com/conda-forge/fast_float-feedstock/pull/26",
   "id": 3242737199,
-  "labels": [],
-  "last_fetched": "2026-12-14T17:19:34.048816Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5454649781,
+      "name": "automerge",
+      "node_id": "LA_kwDOJdsE_s8AAAABRR9ZtQ",
+      "url": "https://api.github.com/repos/conda-forge/fast_float-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:24:59.583263Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -24,5 +36,5 @@
   "merged_at": null,
   "number": 26,
   "state": "open",
-  "updated_at": "2026-12-14T17:16:18Z"
+  "updated_at": "2026-12-14T17:23:41Z"
 }

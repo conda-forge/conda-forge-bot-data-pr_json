@@ -1,6 +1,6 @@
 {
-  "ETag": "\"61435cc6e4dbe33a264bd8efbb97f39890dfe265097d9e30f942aaee569bbae7\"",
-  "Last-Modified": "Mon, 14 Dec 2026 14:06:10 GMT",
+  "ETag": "\"63efe4d9378e085e8bca7ac78ca6f7b7205f4f01e087885fcaa2a5015aeb9d7c\"",
+  "Last-Modified": "Mon, 14 Dec 2026 14:06:06 GMT",
   "base": {
     "repo": {
       "name": "r-bbotk-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-bbotk-feedstock/pull/40",
   "id": 3944656680,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:07:33.326668Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T14:06:10.861410Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-14T14:06:10Z"
+  "updated_at": "2026-12-14T14:06:06Z"
 }

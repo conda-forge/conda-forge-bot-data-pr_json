@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5b3c32710fa1cee258652b830f4753dede0f955d33eb22eddda4d8ef21fb1d19\"",
+  "Last-Modified": "Mon, 14 Dec 2026 22:31:26 GMT",
   "base": {
     "repo": {
       "name": "abicheck-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T22:31:25Z",
   "closed_by": null,
   "created_at": "2026-12-14T17:52:36Z",
   "draft": false,
   "e_tag": "\"a8934aa4c286336b45d17647db0ddf62106d69806e552ac274c43d9ddcbf8086\"",
   "head": {
-    "ref": "0.10.0_h4a049a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/abicheck-feedstock/pull/14",
   "id": 5827376253,
   "labels": [],
-  "last_fetched": "2026-12-14T17:52:37.359353",
+  "last_fetched": "2026-12-14T22:33:09.130228Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T22:31:25Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-14T17:52:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T22:31:26Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fa4c972dd372a09b66376357475acacb446b6e6e28b867689d40bd74571d609b\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:49:39 GMT",
+  "ETag": "\"90476fa13b7515e7056eb96af2057721d8e0506dfb5998dda279448a00418685\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:49:37 GMT",
   "base": {
     "repo": {
       "name": "r-callr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-callr-feedstock/pull/37",
   "id": 3810310224,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:50:57.873255Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:49:40.047431Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 37,
   "state": "closed",
-  "updated_at": "2026-12-14T08:49:39Z"
+  "updated_at": "2026-12-14T08:49:37Z"
 }

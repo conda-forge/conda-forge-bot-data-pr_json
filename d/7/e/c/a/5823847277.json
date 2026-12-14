@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ad089c1f7b0e0aea2be7c5b477c1cfd7a10f44e190cd647c506f045dc4e6858a\"",
-  "Last-Modified": "Mon, 14 Dec 2026 14:47:06 GMT",
+  "ETag": "\"66ec1dd2154b009c6639b1dc4acb6558025f6fd41d703788474bee52f89cdf25\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:21:13 GMT",
   "base": {
     "repo": {
       "name": "hipblaslt-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/hipblaslt-feedstock/pull/4",
   "id": 5823847277,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:50:51.090926Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13406550546,
+      "name": "automerge",
+      "node_id": "LA_kwDOWM3ld88AAAADHxe6Eg",
+      "url": "https://api.github.com/repos/conda-forge/hipblaslt-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T15:23:30.841811Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 4,
   "state": "open",
-  "updated_at": "2026-12-14T14:47:06Z"
+  "updated_at": "2026-12-14T15:21:13Z"
 }

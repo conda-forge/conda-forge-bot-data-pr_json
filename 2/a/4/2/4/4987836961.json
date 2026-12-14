@@ -1,6 +1,6 @@
 {
-  "ETag": "\"be5cc48cb502be4f2f145c228585fab16ee4633a81a44e8d9342d8aa4f8a3753\"",
-  "Last-Modified": "Mon, 14 Dec 2026 18:00:15 GMT",
+  "ETag": "\"6c93459baa1e5c87a99c1334876e6e2f94a577b2cf5f2b7e3c94ccf5b9f2a726\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:59:26 GMT",
   "base": {
     "repo": {
       "name": "r-maps-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-maps-feedstock/pull/26",
   "id": 4987836961,
-  "labels": [],
-  "last_fetched": "2026-12-14T18:01:30.079784Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:59:29.361561Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 26,
   "state": "closed",
-  "updated_at": "2026-12-14T18:00:15Z"
+  "updated_at": "2026-12-14T17:59:26Z"
 }

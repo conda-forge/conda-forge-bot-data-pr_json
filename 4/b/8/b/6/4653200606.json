@@ -1,6 +1,6 @@
 {
-  "ETag": "\"69af327358c0b4ab2eb7f83647b1307d23f14936dd3f9559fe7c961be8c917e2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 01:37:58 GMT",
+  "ETag": "\"af55d2cd17e9b24349f8c6750fccc8be893a2d09b2bd4a413a29e89d63df5c73\"",
+  "Last-Modified": "Mon, 14 Dec 2026 01:37:21 GMT",
   "base": {
     "repo": {
       "name": "r-selectr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-selectr-feedstock/pull/15",
   "id": 4653200606,
-  "labels": [],
-  "last_fetched": "2026-12-14T01:38:52.985654Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T01:37:23.797552Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-14T01:37:58Z"
+  "updated_at": "2026-12-14T01:37:21Z"
 }

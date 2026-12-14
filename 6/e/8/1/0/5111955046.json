@@ -1,6 +1,6 @@
 {
-  "ETag": "\"45a9fc6133ed9643a886351bced93012b343270621ef70026047bcf4665997d5\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:44:09 GMT",
+  "ETag": "\"0aeb1b0e4fa0d4ba57e65b52f2e8d40ae7089e78a395ef6f7709c24f51103378\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:44:06 GMT",
   "base": {
     "repo": {
       "name": "robocorp-excel-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/robocorp-excel-feedstock/pull/13",
   "id": 5111955046,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:45:33.349990Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:44:09.743424Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-14T07:44:09Z"
+  "updated_at": "2026-12-14T07:44:06Z"
 }

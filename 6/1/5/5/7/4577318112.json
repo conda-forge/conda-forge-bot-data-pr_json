@@ -1,12 +1,13 @@
 {
-  "ETag": "\"717335c0dfe8fab03b1a693747d5b53dea2547d99bf932c57976c0a2a8a9448f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"896ac56a505de68d80c163f407d148cbf89e81a7c8e180ef93b700903ab2d746\"",
+  "Last-Modified": "Mon, 14 Dec 2026 18:40:29 GMT",
   "base": {
     "repo": {
       "name": "ihist-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T18:40:29Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-19T11:16:24Z",
   "draft": false,
   "e_tag": "\"301aeb4e3c2bc538b05c890937d90f3e4a81a07b52974cbc34b1d1d25710a2c8\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/ihist-feedstock/pull/6",
   "id": 4577318112,
-  "labels": [],
-  "last_fetched": "2026-12-07T12:50:29.552091",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T18:40:32.790232Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-09-19T11:18:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T18:40:29Z"
 }

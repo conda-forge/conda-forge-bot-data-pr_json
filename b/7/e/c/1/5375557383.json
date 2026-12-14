@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dff7300d4d21e4c6f22d526bc518ece5b7ff9c4b25393764ff2137c0e4b62687\"",
-  "Last-Modified": "Mon, 14 Dec 2026 23:30:54 GMT",
+  "ETag": "\"b1c1837a3e68d97cc1b26392abe6d7b7a2b7d3e83da16289e468539cf2cd92c9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 23:30:51 GMT",
   "base": {
     "repo": {
       "name": "qh3-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/qh3-feedstock/pull/39",
   "id": 5375557383,
-  "labels": [],
-  "last_fetched": "2026-12-14T23:32:20.929850Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T23:30:56.509615Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-14T23:30:54Z"
+  "updated_at": "2026-12-14T23:30:51Z"
 }

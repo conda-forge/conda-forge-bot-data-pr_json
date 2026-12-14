@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ddd34d2d11af4555ca073c3da39658180bcd7125e2d4cd57e5584967f2e723c6\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:27:53 GMT",
+  "ETag": "\"3e4680c435b43f7bf0a6162fc7cd9b6ba4d3554d7cfbba0478bea902268fad61\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:27:50 GMT",
   "base": {
     "repo": {
       "name": "r-rlas-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rlas-feedstock/pull/41",
   "id": 3655407168,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:28:59.076732Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:27:53.384662Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 41,
   "state": "closed",
-  "updated_at": "2026-12-14T08:27:53Z"
+  "updated_at": "2026-12-14T08:27:50Z"
 }

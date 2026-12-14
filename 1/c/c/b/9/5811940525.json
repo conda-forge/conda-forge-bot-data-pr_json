@@ -1,29 +1,41 @@
 {
-  "ETag": "\"30b31cc6f94aeccf80b07ec4bd97262ac51fb973c7515eb2326db395023ebb20\"",
-  "Last-Modified": "Mon, 14 Dec 2026 00:31:35 GMT",
+  "ETag": "\"0a45fb267191519d90700b5628e4007cfa1b065b643f5fce539e868a80c60eba\"",
+  "Last-Modified": "Mon, 14 Dec 2026 20:36:38 GMT",
   "base": {
     "repo": {
       "name": "puccinialin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T20:36:38Z",
   "closed_by": null,
   "created_at": "2026-12-14T00:29:16Z",
   "draft": false,
   "e_tag": "\"d981877248b9b700ab85a609ad24445dd85e2df7a45e89d387a50c2e4b1bf35f\"",
   "head": {
-    "ref": "0.1.15_h8a346c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/puccinialin-feedstock/pull/12",
   "id": 5811940525,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:39:40.638374Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9003423842,
+      "name": "automerge",
+      "node_id": "LA_kwDOPSwjNM8AAAACGKVYYg",
+      "url": "https://api.github.com/repos/conda-forge/puccinialin-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T20:37:48.817040Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T20:36:38Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-14T00:31:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T20:36:38Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2bc7a8175543a769862ff1918251e615d3c71d43e96560788ff34cf339e3bb21\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:07:45 GMT",
+  "ETag": "\"abc01bf7282a8aef297af7e04b6f94d4fb2b2f824421a073da7770c437cfad94\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:07:43 GMT",
   "base": {
     "repo": {
       "name": "r-twdtw-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-twdtw-feedstock/pull/3",
   "id": 5421869218,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:09:17.453941Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:07:46.540104Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-12-14T11:07:45Z"
+  "updated_at": "2026-12-14T11:07:43Z"
 }

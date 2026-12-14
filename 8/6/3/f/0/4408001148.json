@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3da4d1bc8e5fa5e122bb542813792fd46e2289e7f327fa8970da606e349fa384\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:52:07 GMT",
+  "ETag": "\"d193db5fb06aeed0f3040c7650e301708a4ce6cd4a3a4037635e28e47db4d8ea\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:52:05 GMT",
   "base": {
     "repo": {
       "name": "r-mitools-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mitools-feedstock/pull/12",
   "id": 4408001148,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:53:24.703370Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:52:07.837992Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-14T03:52:07Z"
+  "updated_at": "2026-12-14T03:52:05Z"
 }

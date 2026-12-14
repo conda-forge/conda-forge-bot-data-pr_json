@@ -1,6 +1,6 @@
 {
-  "ETag": "\"22d6f56a770afe182764e576112f56e13bac0277a98c6005b8fd0d9e223e8d14\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:27:27 GMT",
+  "ETag": "\"f79580130065f5b4c10bccf651be663baadc1602c6b903d137aa5ebd18627df8\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:27:24 GMT",
   "base": {
     "repo": {
       "name": "r-rcppgsl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rcppgsl-feedstock/pull/27",
   "id": 4253772485,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:28:36.740152Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:27:27.277999Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-14T08:27:27Z"
+  "updated_at": "2026-12-14T08:27:24Z"
 }

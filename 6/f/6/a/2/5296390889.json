@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0cb6b66562504281f7b829a8b1e60b4e1508083bcd1e816594c36e1e3b75c1cc\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:29:37 GMT",
+  "ETag": "\"fd9efb56da7dc4ba80b0a23b3b9174094f7672a366c0e355996947e2a872cf2a\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:29:34 GMT",
   "base": {
     "repo": {
       "name": "mumps-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/mumps-feedstock/pull/151",
   "id": 5296390889,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:31:01.881329Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:29:37.873358Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 151,
   "state": "closed",
-  "updated_at": "2026-12-14T12:29:37Z"
+  "updated_at": "2026-12-14T12:29:34Z"
 }

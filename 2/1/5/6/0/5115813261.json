@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bd2d1834f3ac5f71c34c6fdef292ef4131761400874fd69b0aba1d91a5ab120d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:53:09 GMT",
+  "ETag": "\"91183dbb6113639090f0928cd335e0984828cb994d61ad1a48d671143298e9a4\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:53:06 GMT",
   "base": {
     "repo": {
       "name": "r-litedown-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-litedown-feedstock/pull/7",
   "id": 5115813261,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:54:30.512616Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:53:10.646772Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-14T12:53:09Z"
+  "updated_at": "2026-12-14T12:53:06Z"
 }

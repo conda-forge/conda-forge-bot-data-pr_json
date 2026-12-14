@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9a6f1c0758c8b8f03862b743747f4ae6a8b30a88b964d95f71b8ae10f43a3ccd\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:52:10 GMT",
+  "ETag": "\"61c7288ce6a41e5174a1216ae15f5738564e02e55958df83c8527429908b5d9a\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:52:08 GMT",
   "base": {
     "repo": {
       "name": "r-duckplyr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-duckplyr-feedstock/pull/12",
   "id": 4970949032,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:53:33.629389Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:52:11.236304Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-14T13:52:10Z"
+  "updated_at": "2026-12-14T13:52:08Z"
 }

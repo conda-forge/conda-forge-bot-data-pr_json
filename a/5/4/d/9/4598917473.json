@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cdbcf1ca99b726f131ea10b421ca762b57b8abc0457b155d7ed2483afe2d175f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:54:13 GMT",
+  "ETag": "\"72b5fd8f40d8993455ae524a41fc29be9d8c4b1314bb3230ec23d55ba6a65513\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:53:33 GMT",
   "base": {
     "repo": {
       "name": "r-tinytex-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-tinytex-feedstock/pull/70",
   "id": 4598917473,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:55:07.898428Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:53:36.239538Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 70,
   "state": "closed",
-  "updated_at": "2026-12-14T03:54:13Z"
+  "updated_at": "2026-12-14T03:53:33Z"
 }

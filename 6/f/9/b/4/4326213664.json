@@ -1,17 +1,17 @@
 {
-  "ETag": "\"060635faa2d57c91661e2fd1bbd78672749be97292573bea32561b161ac2511f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 17:11:12 GMT",
+  "ETag": "\"e12698ef9d72037823762f10f12259fbbcc2cfd130fae94e77166400b0d806b6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:13:19 GMT",
   "base": {
     "repo": {
       "name": "fast_float-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T17:13:15Z",
   "created_at": "2026-08-20T20:07:03Z",
   "draft": false,
   "e_tag": "\"fe6519107a94bcd36f09dea8fe4a81a2de5d1c7505fbb4e86a71ccab83670415\"",
   "head": {
-    "ref": "bot-pr_riscv64_h6c046e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fast_float-feedstock/pull/27",
   "id": 4326213664,
@@ -28,13 +28,13 @@
       "url": "https://api.github.com/repos/conda-forge/fast_float-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-14T17:12:27.037886Z",
+  "last_fetched": "2026-12-14T17:14:44.346352Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T17:13:14Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-14T17:11:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:13:19Z"
 }

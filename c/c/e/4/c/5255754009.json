@@ -1,13 +1,13 @@
 {
-  "ETag": "\"197ae9d8176abadc62d2a53462d9835f71c6709492a340f7802de0613f2b62b8\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"27ac587e8257735b7693a1f12157b82e29f881fd38d2f4106687028c88bb278a\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:44:42 GMT",
   "base": {
     "repo": {
       "name": "soapysdr-module-audio-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-14T07:44:42Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-11T07:45:36Z",
   "draft": false,
   "e_tag": "\"bb0ca4d034681bf616b68c5ff2860abbbc2287efbe3c941c3a10d97e0733d5f1\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/soapysdr-module-audio-feedstock/pull/6",
   "id": 5255754009,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:01:29.711538",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:44:44.968598Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-11-11T07:47:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T07:44:42Z"
 }

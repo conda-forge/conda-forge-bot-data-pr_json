@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9f0d3889c56818080ff2a6171b20d5d177d0048aaaa7b910e489c0d4e1e96fc3\"",
-  "Last-Modified": "Mon, 14 Dec 2026 14:22:29 GMT",
+  "ETag": "\"6bdb49bf6d1c9c43ca779e1d81240e30ba4abcda217041672f1c8bc15b741085\"",
+  "Last-Modified": "Mon, 14 Dec 2026 14:22:26 GMT",
   "base": {
     "repo": {
       "name": "multidict-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/multidict-feedstock/pull/88",
   "id": 5353228760,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:24:38.432116Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T14:22:29.813246Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 88,
   "state": "closed",
-  "updated_at": "2026-12-14T14:22:29Z"
+  "updated_at": "2026-12-14T14:22:26Z"
 }

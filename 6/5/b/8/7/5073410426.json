@@ -1,13 +1,13 @@
 {
-  "ETag": "\"e18e1fddaac7c01324e0d551dd0c401d8175462d947952bd2e7673abebafda1f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"93af2c33e836e1046645c24ccfb2b1425dfb56c7cfe3e1f3841e65f5793563e6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:33:50 GMT",
   "base": {
     "repo": {
       "name": "r-msm-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-14T17:33:50Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-29T18:25:02Z",
   "draft": false,
   "e_tag": "\"99f54f3b6cddef4a0e9680e8babb90c8331544c10bedb848540476acc047af7a\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-msm-feedstock/pull/17",
   "id": 5073410426,
-  "labels": [],
-  "last_fetched": "2026-12-07T15:43:54.256244",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:33:53.174073Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-10-29T18:38:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:33:50Z"
 }

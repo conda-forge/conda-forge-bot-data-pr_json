@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6c7416752dd3548b95f1e6fef0ffde5d966f3c10868a5530f4675c72861c2f0f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:16:38 GMT",
+  "ETag": "\"77c209677d0c4f6dbfe7b42e02288a6c1163440561bab0a895c60173dbe1274c\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:15:58 GMT",
   "base": {
     "repo": {
       "name": "r-multicool-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-multicool-feedstock/pull/18",
   "id": 4961161712,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:17:28.186678Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:16:01.337817Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-14T07:16:38Z"
+  "updated_at": "2026-12-14T07:15:58Z"
 }

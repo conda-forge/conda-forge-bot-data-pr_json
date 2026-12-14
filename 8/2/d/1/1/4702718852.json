@@ -1,6 +1,6 @@
 {
-  "ETag": "\"706f44467c07f496d3a2929aa80c20b7297515f3a55b1de9530efea77ab49f48\"",
-  "Last-Modified": "Mon, 14 Dec 2026 06:07:34 GMT",
+  "ETag": "\"1bd59edb4196666bb4194ab14cb9cb62cb0666d372c1dd5db259bc20dac698d2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 06:06:58 GMT",
   "base": {
     "repo": {
       "name": "r-maxlik-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-maxlik-feedstock/pull/20",
   "id": 4702718852,
-  "labels": [],
-  "last_fetched": "2026-12-14T06:08:23.035386Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T06:06:59.705040Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 20,
   "state": "closed",
-  "updated_at": "2026-12-14T06:07:34Z"
+  "updated_at": "2026-12-14T06:06:58Z"
 }

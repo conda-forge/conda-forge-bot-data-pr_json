@@ -1,13 +1,13 @@
 {
-  "ETag": "\"d5892980d922e4abc29051bfaa36a326904c2fa07b5087775a37e1a8b808186d\"",
-  "Last-Modified": "Mon, 30 Nov 2026 01:15:00 GMT",
+  "ETag": "\"1eb91794c64b9a01d296d7ad3424293e6257c9a069a4d71235ecb64466e3de82\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:45:48 GMT",
   "base": {
     "repo": {
       "name": "apbs-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-14T21:45:48Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-30T01:13:18Z",
   "draft": false,
   "e_tag": "\"2cc851a28b6e13d8a0946e2d1950b41159b7c585ad05d2ea39c97fa6ae380a1d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/apbs-feedstock/pull/15",
   "id": 5557223722,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:44:22.765048Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T21:45:51.282663Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-11-30T01:15:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T21:45:48Z"
 }

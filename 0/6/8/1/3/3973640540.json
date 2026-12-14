@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0ea5d741aff25ccf648a1fb8d3e6930c0f8bf1626cce10c508dd1b2f0df5fade\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:27:35 GMT",
+  "ETag": "\"44cfb3147e3882691c10ce1c8e4f1ad53f3b1057babd0960e912b6a366c914c6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:27:32 GMT",
   "base": {
     "repo": {
       "name": "khiops-driver-s3-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/khiops-driver-s3-feedstock/pull/19",
   "id": 3973640540,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:28:47.346184Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:27:35.735865Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-14T09:27:35Z"
+  "updated_at": "2026-12-14T09:27:32Z"
 }

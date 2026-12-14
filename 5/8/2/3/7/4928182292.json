@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e6870dae95dc1caddc6aa45d6f402e36bb8643e51d8fa5259f35a159735fdb30\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:51:30 GMT",
+  "ETag": "\"f28fe82691c438a98a3faa28043dc8cd7cc288033c5b56e5084d415b393feab9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:51:27 GMT",
   "base": {
     "repo": {
       "name": "wagtail-sb-admin-interface-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wagtail-sb-admin-interface-feedstock/pull/2",
   "id": 4928182292,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:52:57.327522Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:51:30.789425Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-14T10:51:30Z"
+  "updated_at": "2026-12-14T10:51:27Z"
 }

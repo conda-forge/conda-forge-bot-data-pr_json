@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c16935d77daf5f2016fff3e8c95088a27551592d859cca54310ee849db3272b1\"",
-  "Last-Modified": "Mon, 14 Dec 2026 21:11:15 GMT",
+  "ETag": "\"06b85003b4b5739a4a882b7c42190b6471903f83d74b2948fe81eed77bc4540a\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:20:57 GMT",
   "base": {
     "repo": {
       "name": "apbs-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/apbs-feedstock/pull/14",
   "id": 5557163384,
-  "labels": [],
-  "last_fetched": "2026-12-14T21:17:58.600044Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890793347,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzkzMzQ3",
+      "url": "https://api.github.com/repos/conda-forge/apbs-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T21:22:28.773003Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 14,
   "state": "open",
-  "updated_at": "2026-12-14T21:11:15Z"
+  "updated_at": "2026-12-14T21:20:57Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"1582b46d01dbc56ca62dcf4d90bda722dcb77cc4099ce28b311141093dd7c647\"",
+  "Last-Modified": "Mon, 14 Dec 2026 19:53:41 GMT",
   "base": {
     "repo": {
       "name": "r-oce-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/r-oce-feedstock/pull/34",
   "id": 5828395696,
-  "labels": [],
-  "last_fetched": "2026-12-14T18:51:59.185965",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891253698,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjUzNjk4",
+      "url": "https://api.github.com/repos/conda-forge/r-oce-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T19:53:59.124402Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 34,
   "state": "open",
-  "updated_at": "2026-12-14T18:51:57Z"
+  "updated_at": "2026-12-14T19:53:41Z"
 }

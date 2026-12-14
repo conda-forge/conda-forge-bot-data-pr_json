@@ -1,6 +1,6 @@
 {
-  "ETag": "\"331d560f1b7a6ef33cdaf22ed1d697e9879c18b018f3e2d7b895177bc863561a\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:36:03 GMT",
+  "ETag": "\"b2ac0d56719857e7a6a44490a97158a1201c92f69ebba8b2e1d503ff085e02b6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:35:20 GMT",
   "base": {
     "repo": {
       "name": "r-jmvcore-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-jmvcore-feedstock/pull/30",
   "id": 4629397958,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:36:51.852362Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:35:24.016858Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 30,
   "state": "closed",
-  "updated_at": "2026-12-14T10:36:03Z"
+  "updated_at": "2026-12-14T10:35:20Z"
 }

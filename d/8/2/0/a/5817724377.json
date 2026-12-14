@@ -1,27 +1,29 @@
 {
+  "ETag": "\"172d256543731f2b559106ccc775cd32bd0047ae7c355ef3637ea92417341496\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:50:41 GMT",
   "base": {
     "repo": {
       "name": "r-ggridges-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T08:50:37Z",
   "closed_by": null,
   "created_at": "2026-12-14T08:48:24Z",
   "draft": false,
   "e_tag": "\"5d0b3d73b3567792a8526d85b8da0ff7ee1fe7a8965983af21861f67dfda69a7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h92f05c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ggridges-feedstock/pull/20",
   "id": 5817724377,
   "labels": [],
-  "last_fetched": "2026-12-14T08:48:25.154273",
+  "last_fetched": "2026-12-14T08:52:00.408715Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T08:50:37Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-14T08:48:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T08:50:41Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0ca7b5cd7a68583ff9529861cf128e91cb15544e5e736d231e0d63ed51813093\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:11:13 GMT",
   "base": {
     "repo": {
       "name": "r-dosnow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T07:11:08Z",
   "closed_by": null,
   "created_at": "2026-12-14T07:08:54Z",
   "draft": false,
   "e_tag": "\"a64649378990bf3a48838fb0c73bc7c4f09c35b7ff3fdb4b323d326ecb806386\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4bc9cc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dosnow-feedstock/pull/16",
   "id": 5816317024,
   "labels": [],
-  "last_fetched": "2026-12-14T07:08:55.215577",
+  "last_fetched": "2026-12-14T07:12:39.285421Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T07:11:08Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-14T07:08:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T07:11:13Z"
 }

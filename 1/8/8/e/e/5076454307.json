@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8244f208e986d2f8843c2eec6355dfa636bf00ced817a8fd0a82fa18489d2b15\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:02:49 GMT",
+  "ETag": "\"d97ee0b6837439b5717aa96d32a77e58814af57dba5238a141f4619d968db54b\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:02:47 GMT",
   "base": {
     "repo": {
       "name": "pytest-deadfixtures-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pytest-deadfixtures-feedstock/pull/4",
   "id": 5076454307,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:04:17.908382Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:02:49.945462Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-14T10:02:49Z"
+  "updated_at": "2026-12-14T10:02:47Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a50378683acd74ee49d2da3c70b2469c66e9c575829f17ede243432231500583\"",
-  "Last-Modified": "Mon, 14 Dec 2026 16:47:57 GMT",
+  "ETag": "\"e3f2814ce451a43d049d57bbaab374d4e0ae18b84d0b82c67511094a17d0f182\"",
+  "Last-Modified": "Mon, 14 Dec 2026 16:47:18 GMT",
   "base": {
     "repo": {
       "name": "r-glmnet-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-glmnet-feedstock/pull/38",
   "id": 5050989628,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:48:44.443819Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T16:47:22.049922Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 38,
   "state": "closed",
-  "updated_at": "2026-12-14T16:47:57Z"
+  "updated_at": "2026-12-14T16:47:18Z"
 }

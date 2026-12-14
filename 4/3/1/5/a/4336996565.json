@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9c1592034bad44f5fa1d11bf213338e50f15e074f21ab71545a4e8177f47a4f8\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:14:44 GMT",
+  "ETag": "\"b65c9fb1bcabc11b97ba29018deb2a7ca0910d9a5c3b9b801827658fe91fb1e3\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:14:41 GMT",
   "base": {
     "repo": {
       "name": "r-rcurl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rcurl-feedstock/pull/39",
   "id": 4336996565,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:16:00.258659Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:14:44.713582Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-14T07:14:44Z"
+  "updated_at": "2026-12-14T07:14:41Z"
 }

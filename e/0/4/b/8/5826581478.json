@@ -1,27 +1,29 @@
 {
+  "ETag": "\"38a26559bbbbf31d9f19738f9043e8d7fd24d160659ec42e9ada20e31100656a\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:11:16 GMT",
   "base": {
     "repo": {
       "name": "zodb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T17:11:13Z",
   "closed_by": null,
   "created_at": "2026-12-14T17:09:05Z",
   "draft": false,
   "e_tag": "\"67b97563e3de8120dc4329486f0dfaf2860022bca205abfe30949b351fe89472\"",
   "head": {
-    "ref": "6.5_hd07210"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/zodb-feedstock/pull/21",
   "id": 5826581478,
   "labels": [],
-  "last_fetched": "2026-12-14T17:09:05.916507",
+  "last_fetched": "2026-12-14T17:12:55.270357Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T17:11:13Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-14T17:09:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:11:16Z"
 }

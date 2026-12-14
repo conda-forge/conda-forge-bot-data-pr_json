@@ -1,6 +1,6 @@
 {
-  "ETag": "\"68f846940cf67fad06a5a430628aed5b3179c5a8fa344f9748eb0a46dab10511\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:24:27 GMT",
+  "ETag": "\"9575104d88b1454c56e74c8a1e79c48dc5968923bc787c87611f50c8e1823dc8\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:23:47 GMT",
   "base": {
     "repo": {
       "name": "r-contfrac-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-contfrac-feedstock/pull/12",
   "id": 4846629673,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:25:36.559987Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:23:50.567233Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-14T10:24:27Z"
+  "updated_at": "2026-12-14T10:23:47Z"
 }

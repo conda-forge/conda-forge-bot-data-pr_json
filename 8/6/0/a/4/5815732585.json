@@ -1,29 +1,41 @@
 {
-  "ETag": "\"26100e4eaff9e7ce65908837275a1879dcdff608f6a05b59de752b4a2963cc4e\"",
-  "Last-Modified": "Mon, 14 Dec 2026 06:25:04 GMT",
+  "ETag": "\"85f914553ed9d8cfa47d3fecc6b3115b5b9cfcc0d022afda74c9680bb6bbfb46\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:52:17 GMT",
   "base": {
     "repo": {
       "name": "spaday-regular-layout-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T12:52:13Z",
   "closed_by": null,
   "created_at": "2026-12-14T06:23:22Z",
   "draft": false,
   "e_tag": "\"5b6420b4f52b003711a411b7d04804b6426ad36bb317b30e00ad53737e2c276b\"",
   "head": {
-    "ref": "0.3.4_he83473"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spaday-regular-layout-feedstock/pull/13",
   "id": 5815732585,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:14:16.168676Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11912423744,
+      "name": "automerge",
+      "node_id": "LA_kwDOT_81C88AAAACxgkpQA",
+      "url": "https://api.github.com/repos/conda-forge/spaday-regular-layout-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:53:05.392015Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T12:52:13Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-14T06:25:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T12:52:17Z"
 }

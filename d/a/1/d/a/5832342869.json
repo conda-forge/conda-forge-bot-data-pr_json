@@ -1,27 +1,29 @@
 {
+  "ETag": "\"15d071d42b043069a1762910df093d23b95c0cc8b79b6d8d090d97811a917304\"",
+  "Last-Modified": "Mon, 14 Dec 2026 23:06:32 GMT",
   "base": {
     "repo": {
       "name": "fzf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T23:06:28Z",
   "closed_by": null,
   "created_at": "2026-12-14T23:01:01Z",
   "draft": false,
   "e_tag": "\"57c2fc45b6e76cfecf21bc66021f40004d9193081e23026459be80268d0ef335\"",
   "head": {
-    "ref": "0.76.0_h85510c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fzf-feedstock/pull/109",
   "id": 5832342869,
   "labels": [],
-  "last_fetched": "2026-12-14T23:01:02.297032",
+  "last_fetched": "2026-12-14T23:08:00.801007Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T23:06:28Z",
   "number": 109,
-  "state": "open",
-  "updated_at": "2026-12-14T23:01:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T23:06:32Z"
 }

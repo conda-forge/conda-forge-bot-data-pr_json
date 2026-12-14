@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b0fcac317a32c0e9fc767b3e82ca4baf6124a25c658f678ef121b8be7784b0fb\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:37:18 GMT",
+  "ETag": "\"6517252a1a285a9dcf867c0dde27e137ea8b0172dbd0c558591adb6abb073059\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:37:16 GMT",
   "base": {
     "repo": {
       "name": "xorg-libxscrnsaver-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/xorg-libxscrnsaver-feedstock/pull/7",
   "id": 2806889302,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:38:52.689853Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:37:19.321965Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-14T11:37:18Z"
+  "updated_at": "2026-12-14T11:37:16Z"
 }

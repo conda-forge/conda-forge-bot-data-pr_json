@@ -1,6 +1,6 @@
 {
-  "ETag": "\"28f598346faadb995a2931866abfd450221a2a4f1ab351ab128cce7f4be65a15\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:04:11 GMT",
+  "ETag": "\"d8f6dc16a74625c16e06c9a0cc13e56b3bf17f4aeac6845e6d648975771c177e\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:04:09 GMT",
   "base": {
     "repo": {
       "name": "r-disordr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-disordr-feedstock/pull/17",
   "id": 4584695574,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:05:42.302390Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:04:12.361959Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 17,
   "state": "closed",
-  "updated_at": "2026-12-14T10:04:11Z"
+  "updated_at": "2026-12-14T10:04:09Z"
 }

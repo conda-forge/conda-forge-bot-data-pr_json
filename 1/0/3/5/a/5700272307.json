@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a2a523104fd4ec1826a86bd420b4f00683eeb483d572f4defaa11e99c0014a6f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 23:31:01 GMT",
+  "ETag": "\"d646dbca1f2a19017515259c21f797cef225070ad82b089a5c0342cf886f7b62\"",
+  "Last-Modified": "Mon, 14 Dec 2026 23:30:23 GMT",
   "base": {
     "repo": {
       "name": "r-matrix-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-matrix-feedstock/pull/58",
   "id": 5700272307,
-  "labels": [],
-  "last_fetched": "2026-12-14T23:31:46.717387Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T23:30:25.757974Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 58,
   "state": "closed",
-  "updated_at": "2026-12-14T23:31:01Z"
+  "updated_at": "2026-12-14T23:30:23Z"
 }

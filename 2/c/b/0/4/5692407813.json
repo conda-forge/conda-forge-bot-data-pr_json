@@ -1,6 +1,6 @@
 {
-  "ETag": "\"693771ffb75e106f55eb35ac5d48e4da84407b64228d46a07c2aa639508a2e48\"",
-  "Last-Modified": "Mon, 14 Dec 2026 19:00:46 GMT",
+  "ETag": "\"26660578390a3c1cd4c04a245b8ce3761dc421e7aaf5b66da56ab300f030ccb2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 19:00:43 GMT",
   "base": {
     "repo": {
       "name": "snowflake-snowpark-python-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/snowflake-snowpark-python-feedstock/pull/169",
   "id": 5692407813,
-  "labels": [],
-  "last_fetched": "2026-12-14T19:02:17.804189Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T19:00:47.275546Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 169,
   "state": "closed",
-  "updated_at": "2026-12-14T19:00:46Z"
+  "updated_at": "2026-12-14T19:00:43Z"
 }

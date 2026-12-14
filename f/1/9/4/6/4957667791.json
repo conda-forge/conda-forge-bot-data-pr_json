@@ -1,6 +1,6 @@
 {
-  "ETag": "\"06da4bd6e4fea8457122d940b3b3ad75101db4698a01af6fb10d70db276647bf\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:16:11 GMT",
+  "ETag": "\"721ddfece06ee2a856f84976ea29bf6059da1fd316affb65b6d7eac888fa5670\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:15:30 GMT",
   "base": {
     "repo": {
       "name": "r-deriv-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-deriv-feedstock/pull/27",
   "id": 4957667791,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:16:55.858815Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:15:34.050630Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-14T07:16:11Z"
+  "updated_at": "2026-12-14T07:15:30Z"
 }

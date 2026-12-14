@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2d530923a207692aef3d2afecd81d0b1b236fff330f1eda90f21440cd7ecdb8b\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:27:28 GMT",
+  "ETag": "\"a144c4645936b5ac0237df5ccfd201aa416ddcc88e88d869f325f6eba37dac4b\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:27:25 GMT",
   "base": {
     "repo": {
       "name": "r-tester-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-tester-feedstock/pull/11",
   "id": 5228193539,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:28:32.017025Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:27:29.427365Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-14T09:27:28Z"
+  "updated_at": "2026-12-14T09:27:25Z"
 }

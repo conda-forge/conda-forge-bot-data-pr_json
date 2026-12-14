@@ -1,6 +1,6 @@
 {
-  "ETag": "\"27e50ad0767de94a8f7e11f46b8ed3c785eb47695344a7c704f66aea568ec9f6\"",
-  "Last-Modified": "Mon, 14 Dec 2026 04:25:18 GMT",
+  "ETag": "\"2eed71c22ae67a647cad02fdf6966216bbf9ce2889527cbedde9674a950a8b44\"",
+  "Last-Modified": "Mon, 14 Dec 2026 04:25:16 GMT",
   "base": {
     "repo": {
       "name": "plotpy-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/plotpy-feedstock/pull/29",
   "id": 5181892521,
-  "labels": [],
-  "last_fetched": "2026-12-14T04:26:33.094307Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T04:25:19.117093Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-14T04:25:18Z"
+  "updated_at": "2026-12-14T04:25:16Z"
 }

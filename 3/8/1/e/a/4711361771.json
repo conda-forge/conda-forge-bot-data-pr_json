@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7720084c792e4e024b936fac7a446b7bb0f5b161cad5003fe79936197731ac66\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:53:18 GMT",
+  "ETag": "\"b576089fdbdb797aa4b265c55e752ff15f47922f262f00faf27081ec522678ac\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:53:15 GMT",
   "base": {
     "repo": {
       "name": "researchpy-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/researchpy-feedstock/pull/5",
   "id": 4711361771,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:54:46.574301Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:53:18.575662Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-14T12:53:18Z"
+  "updated_at": "2026-12-14T12:53:15Z"
 }

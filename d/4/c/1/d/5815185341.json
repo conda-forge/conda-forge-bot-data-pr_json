@@ -1,27 +1,29 @@
 {
+  "ETag": "\"894fc7cb96e948501a1bea2057150eac0afeb10e318095dffe32c43e92c784f0\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:41:41 GMT",
   "base": {
     "repo": {
       "name": "r-lahman-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T05:41:37Z",
   "closed_by": null,
   "created_at": "2026-12-14T05:39:07Z",
   "draft": false,
   "e_tag": "\"254e0adac2cc836da63a1f17182366c78cd4ec7c6d3b98170331c4c911138de5\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h53d286"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lahman-feedstock/pull/19",
   "id": 5815185341,
   "labels": [],
-  "last_fetched": "2026-12-14T05:39:07.734855",
+  "last_fetched": "2026-12-14T05:42:48.201886Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T05:41:37Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-14T05:39:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T05:41:41Z"
 }

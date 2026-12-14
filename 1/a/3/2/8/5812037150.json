@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a23bfd1ed423a52256c74fb30ad8ff4084a5c431af2dd22bfe0796f6386e97fe\"",
+  "Last-Modified": "Mon, 14 Dec 2026 00:41:37 GMT",
   "base": {
     "repo": {
       "name": "cyclopts-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T00:41:37Z",
   "closed_by": null,
   "created_at": "2026-12-14T00:38:47Z",
   "draft": false,
   "e_tag": "\"67abeb2d436e4a99bc80d434c637b3138c4ded8ca2e8a3532ff0eb30fd88c14c\"",
   "head": {
-    "ref": "5.7.6_hef9391"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cyclopts-feedstock/pull/167",
   "id": 5812037150,
   "labels": [],
-  "last_fetched": "2026-12-14T00:38:48.448250",
+  "last_fetched": "2026-12-14T00:43:35.325799Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T00:41:37Z",
   "number": 167,
-  "state": "open",
-  "updated_at": "2026-12-14T00:38:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T00:41:37Z"
 }

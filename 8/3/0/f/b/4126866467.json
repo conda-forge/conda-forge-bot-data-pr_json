@@ -1,6 +1,6 @@
 {
-  "ETag": "\"751ff79a97570dd239b7bddafe53390a48fa246baede42ffc121a7a59742f13f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:59:58 GMT",
+  "ETag": "\"6960a6c0fe7108bcaef883e7b05b1113e4d4c98d0371f8c91795b011a557f5ea\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:59:55 GMT",
   "base": {
     "repo": {
       "name": "love2d-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/love2d-feedstock/pull/4",
   "id": 4126866467,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:02:25.552430Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T15:59:58.722953Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-14T15:59:58Z"
+  "updated_at": "2026-12-14T15:59:55Z"
 }

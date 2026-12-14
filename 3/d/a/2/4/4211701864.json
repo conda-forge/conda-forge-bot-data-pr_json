@@ -1,6 +1,6 @@
 {
-  "ETag": "\"70cd853732f18eee4eee86d584ee8fa4a35c4fd0216051f742732e182b295cad\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:53:07 GMT",
+  "ETag": "\"fc8fa1b23335a1162750bde173ddb8478defd1313c3dcf07d43ae5da704e9b63\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:53:05 GMT",
   "base": {
     "repo": {
       "name": "r-nanoarrow-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-nanoarrow-feedstock/pull/19",
   "id": 4211701864,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:54:11.646753Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:53:07.908707Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-14T11:53:07Z"
+  "updated_at": "2026-12-14T11:53:05Z"
 }

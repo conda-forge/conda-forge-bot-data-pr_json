@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3b29da2da2851c1f9c1448e25dcb54dfa85f6421e9f645254d598ecfb79c467c\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:28:00 GMT",
+  "ETag": "\"2957cd633dc00f20c4d5f73fa540af2d3f1ff65b82f447405ca63f34834eea57\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:27:24 GMT",
   "base": {
     "repo": {
       "name": "r-qap-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-qap-feedstock/pull/16",
   "id": 5302319898,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:29:01.395563Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:27:27.657923Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 16,
   "state": "closed",
-  "updated_at": "2026-12-14T03:28:00Z"
+  "updated_at": "2026-12-14T03:27:24Z"
 }

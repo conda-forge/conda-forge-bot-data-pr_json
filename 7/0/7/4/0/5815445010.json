@@ -1,4 +1,6 @@
 {
+  "ETag": "\"516a9e27deba5a6ed33d9d0898a4463fa2bfcb41a1299f0bcd5b1fe68b543868\"",
+  "Last-Modified": "Mon, 14 Dec 2026 06:08:35 GMT",
   "base": {
     "repo": {
       "name": "selectolax-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/selectolax-feedstock/pull/42",
   "id": 5815445010,
-  "labels": [],
-  "last_fetched": "2026-12-14T06:00:13.232184",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6577035126,
+      "name": "automerge",
+      "node_id": "LA_kwDOLUP0cc8AAAABiAWXdg",
+      "url": "https://api.github.com/repos/conda-forge/selectolax-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T06:10:08.127040Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 42,
   "state": "open",
-  "updated_at": "2026-12-14T06:00:12Z"
+  "updated_at": "2026-12-14T06:08:35Z"
 }

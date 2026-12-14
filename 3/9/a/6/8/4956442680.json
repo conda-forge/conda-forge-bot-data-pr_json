@@ -1,6 +1,6 @@
 {
-  "ETag": "\"75edc68dcb9f92a52dafd096b18c90d7e8a51b2d033ecbf6fe971f87604a8ac2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:40:25 GMT",
+  "ETag": "\"743c25352c1029de62a63ef512c07f9a0e2b02637a90cad3060e1cc91b2042f8\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:40:23 GMT",
   "base": {
     "repo": {
       "name": "r-fabricatr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-fabricatr-feedstock/pull/16",
   "id": 4956442680,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:41:53.927255Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:40:26.407007Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 16,
   "state": "closed",
-  "updated_at": "2026-12-14T13:40:25Z"
+  "updated_at": "2026-12-14T13:40:23Z"
 }

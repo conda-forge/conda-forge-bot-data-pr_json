@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a96f14a2c841e574013adc6eacfa79a18a36bfdef4d02ca741360d3a4c11d2f2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:03:12 GMT",
+  "ETag": "\"f5e7efa993400ba8678e03c140f88a52f94ceb9da041548c4a25ce28c41a3e55\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:03:10 GMT",
   "base": {
     "repo": {
       "name": "r-iswr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-iswr-feedstock/pull/14",
   "id": 3722523812,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:04:33.468215Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:03:13.264722Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-14T10:03:12Z"
+  "updated_at": "2026-12-14T10:03:10Z"
 }

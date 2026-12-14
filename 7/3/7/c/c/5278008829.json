@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5ed1386369e130ebd7449aa661d1b7eefc2d7b6b995111e22b003aa8e84001fe\"",
-  "Last-Modified": "Mon, 14 Dec 2026 11:21:26 GMT",
+  "ETag": "\"edfab47426104195ced5ea5425d42c72b2dbb5f76959bf4bf6bb628f433a68c1\"",
+  "Last-Modified": "Mon, 14 Dec 2026 11:20:50 GMT",
   "base": {
     "repo": {
       "name": "r-kedd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-kedd-feedstock/pull/13",
   "id": 5278008829,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:22:01.018998Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T11:20:53.955711Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-14T11:21:26Z"
+  "updated_at": "2026-12-14T11:20:50Z"
 }

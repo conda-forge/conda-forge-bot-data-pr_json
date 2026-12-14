@@ -1,6 +1,6 @@
 {
-  "ETag": "\"729915d150b7670b38d28d7b8f5d9fff1483fa67d9b05f51071e5cf0c4309b4d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:50:44 GMT",
+  "ETag": "\"9b1922936dc867a7c97ccc5327b4573b9a7a7fd9246695c755c33e8a47bcd28e\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:50:42 GMT",
   "base": {
     "repo": {
       "name": "rave-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rave-feedstock/pull/9",
   "id": 4712876066,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:51:51.226907Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:50:45.577012Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 9,
   "state": "closed",
-  "updated_at": "2026-12-14T10:50:44Z"
+  "updated_at": "2026-12-14T10:50:42Z"
 }

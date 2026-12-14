@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2b582f7bb976a2d9bfac471d5eab3901f63998f75d497966d291b528d3db4f39\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:52:32 GMT",
+  "ETag": "\"67387c3c776d07c3a9c27bb67f25997135f4eeddea6870e63d9cbf2750c815ee\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:52:30 GMT",
   "base": {
     "repo": {
       "name": "deepmd-kit-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/deepmd-kit-feedstock/pull/145",
   "id": 4947387611,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:54:05.490834Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:52:32.716794Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 145,
   "state": "closed",
-  "updated_at": "2026-12-14T12:52:32Z"
+  "updated_at": "2026-12-14T12:52:30Z"
 }

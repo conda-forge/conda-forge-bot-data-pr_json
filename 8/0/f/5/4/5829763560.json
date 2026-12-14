@@ -1,27 +1,29 @@
 {
+  "ETag": "\"23abfa44814c2e22901ee71f97786f15de5af786985776a97e03d6492837c791\"",
+  "Last-Modified": "Mon, 14 Dec 2026 20:15:59 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-litellm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T20:15:55Z",
   "closed_by": null,
   "created_at": "2026-12-14T20:13:59Z",
   "draft": false,
   "e_tag": "\"f24f6ba05339a8c3fd7b78cff81051d64a66a0ed5cc639b31725a6d143a3c53b\"",
   "head": {
-    "ref": "0.64.1_ha275a9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-litellm-feedstock/pull/14",
   "id": 5829763560,
   "labels": [],
-  "last_fetched": "2026-12-14T20:14:00.551076",
+  "last_fetched": "2026-12-14T20:17:30.533839Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T20:15:54Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-14T20:13:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T20:15:59Z"
 }

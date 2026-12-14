@@ -1,6 +1,6 @@
 {
-  "ETag": "\"63381b2242025ad05758315619dd1957592b5cd173d522cbbda64b1ec8304b41\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:29:33 GMT",
+  "ETag": "\"64671f391ae34c5980e48212a42151f65a0a6e1a125ad1507b8fce7ae3ca5630\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:28:51 GMT",
   "base": {
     "repo": {
       "name": "r-float-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-float-feedstock/pull/17",
   "id": 4718969064,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:30:04.758933Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:28:54.433721Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 17,
   "state": "closed",
-  "updated_at": "2026-12-14T12:29:33Z"
+  "updated_at": "2026-12-14T12:28:51Z"
 }

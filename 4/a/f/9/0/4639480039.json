@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8aac06482a7fcdcf0656c2a0a5cfdd37747c2a82cc644127aaf1f4e6bed83c1e\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:54:26 GMT",
+  "ETag": "\"c1e81b601f5f3d7b3b904b8d54f04b918e8de9b319f30c86361d82959fcdfa36\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:52:55 GMT",
   "base": {
     "repo": {
       "name": "r-zoo-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-zoo-feedstock/pull/29",
   "id": 4639480039,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:54:31.682027Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:52:58.265920Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-14T13:54:26Z"
+  "updated_at": "2026-12-14T13:52:55Z"
 }

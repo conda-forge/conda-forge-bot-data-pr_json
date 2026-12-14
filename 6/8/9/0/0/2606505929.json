@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1d7217f937d71ebbdb28e70556ad61970f5c01abdf07625546ca04c43854dfc0\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:23:21 GMT",
+  "ETag": "\"deeb2615854e7f87cf25cc6630966e4cec46c0d1ba6adc4780099a526c84d6a3\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:23:18 GMT",
   "base": {
     "repo": {
       "name": "xcb-util-wm-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/xcb-util-wm-feedstock/pull/4",
   "id": 2606505929,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:24:58.961728Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:23:21.575341Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-14T13:23:21Z"
+  "updated_at": "2026-12-14T13:23:18Z"
 }

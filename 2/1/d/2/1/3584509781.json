@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b31a98239ab2d32beefb62d12938faf8df6c5a10c7cb26d2b014ee0d8a5b745f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:27:10 GMT",
+  "ETag": "\"41ebd3f6e5cbedd0899a44d1afc610bc8a1ffa6efb9633e945e2d51b80393da1\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:27:07 GMT",
   "base": {
     "repo": {
       "name": "at-spi2-core-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/at-spi2-core-feedstock/pull/51",
   "id": 3584509781,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:28:38.583203Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:27:10.755495Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-12-14T03:27:10Z"
+  "updated_at": "2026-12-14T03:27:07Z"
 }

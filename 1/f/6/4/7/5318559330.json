@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9dd8ef35acc71e690659da9ffe6118c76f31ac9143d20ee6abda330061b89c4b\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:45:40 GMT",
+  "ETag": "\"5daf1cdc5efa97eeee802599b1755b4f72e12df6b99d08979b23093dab5e1b41\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:45:37 GMT",
   "base": {
     "repo": {
       "name": "torchcodec-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/torchcodec-feedstock/pull/91",
   "id": 5318559330,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:47:03.829930Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:45:40.822515Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 91,
   "state": "closed",
-  "updated_at": "2026-12-14T07:45:40Z"
+  "updated_at": "2026-12-14T07:45:37Z"
 }

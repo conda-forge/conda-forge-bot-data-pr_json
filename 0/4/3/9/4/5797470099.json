@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d0d442e3ff6ba8f871fa37723996dfe19209e226b7158ff3368e3b49c3470c91\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:44:36 GMT",
+  "ETag": "\"27fe10d16566e6b9d1d1040efd176592efb7b466d8c602fc903f632c13b140e2\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:14:36 GMT",
   "base": {
     "repo": {
       "name": "cadwyn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/cadwyn-feedstock/pull/34",
   "id": 5797470099,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:37:16.584644Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8530789334,
+      "name": "automerge",
+      "node_id": "LA_kwDOOhWR9M8AAAAB_HmD1g",
+      "url": "https://api.github.com/repos/conda-forge/cadwyn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:16:16.963224Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 34,
   "state": "open",
-  "updated_at": "2026-12-14T15:44:36Z"
+  "updated_at": "2026-12-14T17:14:36Z"
 }

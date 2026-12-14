@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b9c2fb82f9ee57eb8870d5f94eb70ef499e0bd4da4ddec672e33aec5f414a2c2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:04:50 GMT",
+  "ETag": "\"7d1aa7811bbd0759073a7a54f1021b0ebd69bdd465efd87af9e07748989fc571\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:04:48 GMT",
   "base": {
     "repo": {
       "name": "wagtail-treemodeladmin-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wagtail-treemodeladmin-feedstock/pull/9",
   "id": 4687834218,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:06:26.894308Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:04:51.192562Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 9,
   "state": "closed",
-  "updated_at": "2026-12-14T09:04:50Z"
+  "updated_at": "2026-12-14T09:04:48Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ace31502cf3baa64abe129e09c2fdcd18b9f8b9832e87b18069b8a44e29aa3e5\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:55:34 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-ollama-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T17:55:30Z",
   "closed_by": null,
   "created_at": "2026-12-14T17:53:36Z",
   "draft": false,
   "e_tag": "\"4a5b4fcdd44d40e03084de8537de7eaa147375c7b4bb97bb0eda484189a07b7c\"",
   "head": {
-    "ref": "0.64.1_h9154ab"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-ollama-feedstock/pull/91",
   "id": 5827393382,
   "labels": [],
-  "last_fetched": "2026-12-14T17:53:37.605380",
+  "last_fetched": "2026-12-14T17:57:06.276471Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T17:55:30Z",
   "number": 91,
-  "state": "open",
-  "updated_at": "2026-12-14T17:53:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:55:34Z"
 }

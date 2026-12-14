@@ -1,27 +1,29 @@
 {
+  "ETag": "\"85eb2d4333b1d402f5bba4e4307ba3a52319c5e04022b56a846bb6093fd31e00\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:47:24 GMT",
   "base": {
     "repo": {
       "name": "r-viridis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T08:47:21Z",
   "closed_by": null,
   "created_at": "2026-12-14T08:45:10Z",
   "draft": false,
   "e_tag": "\"40361d842d0f64bf07601aad67c4198acb909002f9e57d995d11a11445ebd4ac\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb3b29d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-viridis-feedstock/pull/20",
   "id": 5817672083,
   "labels": [],
-  "last_fetched": "2026-12-14T08:45:11.153984",
+  "last_fetched": "2026-12-14T08:48:42.948002Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T08:47:21Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-14T08:45:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T08:47:24Z"
 }

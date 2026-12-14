@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2b23cbcc63105a8c7452c217b2693dbd0ee5a0983c33b23bb3b4d6d564e25dd3\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:50:04 GMT",
   "base": {
     "repo": {
       "name": "r-vpc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T21:50:00Z",
   "closed_by": null,
   "created_at": "2026-12-14T21:47:46Z",
   "draft": false,
   "e_tag": "\"73ebfbbc003bef28ce7a2de7628c846135d926df4cf43814bb22ce4e62a81f37\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h958325"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-vpc-feedstock/pull/12",
   "id": 5831272358,
   "labels": [],
-  "last_fetched": "2026-12-14T21:47:47.129368",
+  "last_fetched": "2026-12-14T21:51:26.445594Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T21:50:00Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-14T21:47:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T21:50:04Z"
 }

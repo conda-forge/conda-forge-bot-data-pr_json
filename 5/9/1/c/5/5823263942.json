@@ -1,29 +1,29 @@
 {
-  "ETag": "\"b42b6a1b0a419fcfc1efe3b55f5ac9a9954a1bb9300e47526971d46751fd55fe\"",
-  "Last-Modified": "Mon, 14 Dec 2026 14:17:03 GMT",
+  "ETag": "\"7c0c1d396da58b70e137b359ff0270e6dfca2e440f95b95f447c1da9841b06c9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 16:30:52 GMT",
   "base": {
     "repo": {
       "name": "caio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T16:30:52Z",
   "closed_by": null,
   "created_at": "2026-12-14T14:15:12Z",
   "draft": false,
   "e_tag": "\"2721acc2d3c16d9d4af5b904f22d850f30e6da2945c493827ae88863e6f71b91\"",
   "head": {
-    "ref": "1.0.0_h752d5e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/caio-feedstock/pull/42",
   "id": 5823263942,
   "labels": [],
-  "last_fetched": "2026-12-14T14:38:52.508830Z",
+  "last_fetched": "2026-12-14T16:32:48.365217Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T16:30:52Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-14T14:17:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T16:30:52Z"
 }

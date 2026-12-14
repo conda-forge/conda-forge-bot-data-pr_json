@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ee43117a141926f1dff2386e353390be135ed7c37b79987414c8fc8167cca0ef\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:53:41 GMT",
+  "ETag": "\"ad8ac7e6a93214eba9cec75ec3430946c446acc6bcaba95b3d74b0d06c54cd3d\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:53:38 GMT",
   "base": {
     "repo": {
       "name": "sigtool-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sigtool-feedstock/pull/14",
   "id": 4609928681,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:54:45.447928Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:53:41.282547Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-14T03:53:41Z"
+  "updated_at": "2026-12-14T03:53:38Z"
 }

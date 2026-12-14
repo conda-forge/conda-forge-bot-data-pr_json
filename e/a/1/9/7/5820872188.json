@@ -1,27 +1,41 @@
 {
+  "ETag": "\"e7beb5568ef3927601c9ecace622b88fc16e134051fafd286efd31969be6ca01\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:50:28 GMT",
   "base": {
     "repo": {
       "name": "spaday-fluent-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T12:50:24Z",
   "closed_by": null,
   "created_at": "2026-12-14T12:00:15Z",
   "draft": false,
   "e_tag": "\"539c37e31251066907f57aa721e254a846424562718e119f1cf0e416bcd1cfde\"",
   "head": {
-    "ref": "0.4.0_hf85419"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spaday-fluent-feedstock/pull/3",
   "id": 5820872188,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:00:15.936267",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12264233602,
+      "name": "automerge",
+      "node_id": "LA_kwDOUhYbgc8AAAAC2wFagg",
+      "url": "https://api.github.com/repos/conda-forge/spaday-fluent-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:51:27.549373Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T12:50:24Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-14T12:00:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T12:50:28Z"
 }

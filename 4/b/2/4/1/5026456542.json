@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f9030a0c32e469788741b4e27f8ac7e0187d3c28a6b58e080376125c385d06c4\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:50:33 GMT",
+  "ETag": "\"9786f385683b046820ea145efade64164889a3aef438589b0ddbda08fde74d28\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:50:30 GMT",
   "base": {
     "repo": {
       "name": "kaldi-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/kaldi-feedstock/pull/68",
   "id": 5026456542,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:52:03.175071Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:50:33.514701Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 68,
   "state": "closed",
-  "updated_at": "2026-12-14T09:50:33Z"
+  "updated_at": "2026-12-14T09:50:30Z"
 }

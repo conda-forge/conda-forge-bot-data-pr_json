@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ace762a50a2e76fbf257b513cd372f34d174882c6beff32913f11e4edfc5fbe5\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:01:26 GMT",
+  "ETag": "\"48ae6b63c9a5c46c844996d8f7f744b8e48a5c31803142f353a967e8a1365ef9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:01:23 GMT",
   "base": {
     "repo": {
       "name": "r-expm-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-expm-feedstock/pull/24",
   "id": 4341438837,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:02:29.291447Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:01:26.447303Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-14T03:01:26Z"
+  "updated_at": "2026-12-14T03:01:23Z"
 }

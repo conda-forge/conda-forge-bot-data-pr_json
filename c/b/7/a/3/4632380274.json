@@ -1,6 +1,6 @@
 {
-  "ETag": "\"84d5c3f7af8662209b5a503da77224284f60889818ab534292b3f4bead2e0c4c\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:59:06 GMT",
+  "ETag": "\"20d37090f58abc6a0904e1e5ac761270cb012e19829c94ee1e5ea383255069be\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:58:28 GMT",
   "base": {
     "repo": {
       "name": "r-liblinear-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-liblinear-feedstock/pull/18",
   "id": 4632380274,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:00:03.461422Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T15:58:31.515563Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-14T15:59:06Z"
+  "updated_at": "2026-12-14T15:58:28Z"
 }

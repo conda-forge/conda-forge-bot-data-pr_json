@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ed93787a0a1385e5bd9b7377b699486f82ac8ce688a063fad951900ae94b659c\"",
-  "Last-Modified": "Mon, 14 Dec 2026 05:05:18 GMT",
+  "ETag": "\"9baa8881053772e3ff0a84eaba42027f1f9969c8e6992e2d6ac4a2a371dee999\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:05:16 GMT",
   "base": {
     "repo": {
       "name": "r-rjava-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rjava-feedstock/pull/57",
   "id": 5313203713,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:06:33.519770Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T05:05:19.235548Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 57,
   "state": "closed",
-  "updated_at": "2026-12-14T05:05:18Z"
+  "updated_at": "2026-12-14T05:05:16Z"
 }

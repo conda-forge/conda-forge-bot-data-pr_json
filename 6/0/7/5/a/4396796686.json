@@ -1,12 +1,13 @@
 {
-  "ETag": "\"38d8785f64056db327955cb6fa4196634815a71bb64df552668eec11a3711e06\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0790275123534efff80b4efdedbea8055b09e4478a56a799093c7a8260bd7cb5\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:44:51 GMT",
   "base": {
     "repo": {
       "name": "sigtool-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T07:44:51Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-08-30T17:19:18Z",
   "draft": false,
   "e_tag": "\"1456b20111eaff6bcfae7cabf962f1ed132613511952703b59a54ff35d743b7d\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/sigtool-feedstock/pull/12",
   "id": 4396796686,
-  "labels": [],
-  "last_fetched": "2026-12-07T05:34:01.107660",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:44:53.891149Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-08-30T17:21:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T07:44:51Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d087442a1e8e44e05ccae5c31f17f2b244c16c9ec7efd3aa528acf9b2124a938\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:51:53 GMT",
+  "ETag": "\"8b0f98994275ad461348fbf7d5e6628114b75749ac64afd817185a5c27e893f5\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:51:51 GMT",
   "base": {
     "repo": {
       "name": "r-s2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-s2-feedstock/pull/29",
   "id": 4433078431,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:53:12.244354Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:51:53.799366Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-14T13:51:53Z"
+  "updated_at": "2026-12-14T13:51:51Z"
 }

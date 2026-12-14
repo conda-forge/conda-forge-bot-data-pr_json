@@ -1,27 +1,29 @@
 {
+  "ETag": "\"846301d0949c15d7104903e577afa8794bab705efce965580e26ca584026b9c5\"",
+  "Last-Modified": "Mon, 14 Dec 2026 01:25:28 GMT",
   "base": {
     "repo": {
       "name": "r-gifti-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T01:25:23Z",
   "closed_by": null,
   "created_at": "2026-12-14T01:23:22Z",
   "draft": false,
   "e_tag": "\"bf41bf53ff71ebfd99669583598fd5d74afced9946b1d140f0e95a5370cc0f93\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hfd1815"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gifti-feedstock/pull/5",
   "id": 5812489699,
   "labels": [],
-  "last_fetched": "2026-12-14T01:23:23.440123",
+  "last_fetched": "2026-12-14T01:26:50.908796Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T01:25:23Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-14T01:23:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T01:25:28Z"
 }

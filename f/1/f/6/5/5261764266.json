@@ -1,6 +1,6 @@
 {
-  "ETag": "\"199012108a269292f31e30f5e2a577159582bb0815d0a1fc648ec49062df2289\"",
-  "Last-Modified": "Mon, 14 Dec 2026 05:04:32 GMT",
+  "ETag": "\"e1167d8fde52dc67bb2e68207fc9aaea61e210138fae7df7dc30f896ec7077b9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:04:29 GMT",
   "base": {
     "repo": {
       "name": "r-fstcore-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-fstcore-feedstock/pull/15",
   "id": 5261764266,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:05:53.945732Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T05:04:32.303517Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-14T05:04:32Z"
+  "updated_at": "2026-12-14T05:04:29Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a9fcf56acc49ed29e928b41e03f9c4859f39a4461dc52621cf63d59ad03fd3c9\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:04:46 GMT",
+  "ETag": "\"056cfeb84ad106de8ebb2b67d3ecf2bebe28f0ded3d61fd8c101df96b9f0ed48\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:04:42 GMT",
   "base": {
     "repo": {
       "name": "r-glmmadaptive-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-glmmadaptive-feedstock/pull/5",
   "id": 5363851292,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:06:03.617363Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:04:46.644043Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-14T09:04:46Z"
+  "updated_at": "2026-12-14T09:04:42Z"
 }

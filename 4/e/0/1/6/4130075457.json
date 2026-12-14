@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0199b89dd6fd49b243ef46d861aec2f494bdf14b5f9e990eb6be172b0c9585b9\"",
-  "Last-Modified": "Mon, 14 Dec 2026 07:45:32 GMT",
+  "ETag": "\"11e674eff5cdc18bd9d62eaf2ffc5a8d4193d09a4f4d8ca6b577ea0375621750\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:45:30 GMT",
   "base": {
     "repo": {
       "name": "ihist-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ihist-feedstock/pull/5",
   "id": 4130075457,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:46:52.817564Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T07:45:33.094217Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-14T07:45:32Z"
+  "updated_at": "2026-12-14T07:45:30Z"
 }

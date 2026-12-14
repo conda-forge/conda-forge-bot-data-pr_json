@@ -1,27 +1,29 @@
 {
+  "ETag": "\"074de7e4a7e78b8b4783e1cacfbcaa532060348be99b5340ecfe1c733a2e6875\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:48:29 GMT",
   "base": {
     "repo": {
       "name": "r-lsa-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T05:48:24Z",
   "closed_by": null,
   "created_at": "2026-12-14T05:46:13Z",
   "draft": false,
   "e_tag": "\"49ba9ed5aa9eb1ae17366fd208797bab95920e79d062eab4a820c7e80c60d796\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0ebfe5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lsa-feedstock/pull/13",
   "id": 5815276613,
   "labels": [],
-  "last_fetched": "2026-12-14T05:46:14.282984",
+  "last_fetched": "2026-12-14T05:50:01.928402Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T05:48:24Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-14T05:46:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T05:48:29Z"
 }

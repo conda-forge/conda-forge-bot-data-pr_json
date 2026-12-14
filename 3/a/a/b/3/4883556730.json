@@ -1,6 +1,6 @@
 {
-  "ETag": "\"89201878c1aeb5bf361bc12d4ad9edeffb0adf202f51a7106b97ab6aeda5feee\"",
-  "Last-Modified": "Mon, 14 Dec 2026 08:50:03 GMT",
+  "ETag": "\"b637bcb2c3151678afcdae6b8e9f4da7875192ff298bb84da9cfac36f7069305\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:49:25 GMT",
   "base": {
     "repo": {
       "name": "r-xfun-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-xfun-feedstock/pull/80",
   "id": 4883556730,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:50:40.528936Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T08:49:28.816740Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 80,
   "state": "closed",
-  "updated_at": "2026-12-14T08:50:03Z"
+  "updated_at": "2026-12-14T08:49:25Z"
 }

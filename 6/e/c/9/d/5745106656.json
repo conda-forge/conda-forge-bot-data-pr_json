@@ -1,29 +1,41 @@
 {
-  "ETag": "\"78e36541d9727f554b41aeb0e5e75481f020fdcbd2fb79430e5536bff9f54c71\"",
-  "Last-Modified": "Thu, 10 Dec 2026 00:46:15 GMT",
+  "ETag": "\"bf1bb4e8309ae0f00e4dbe1d43c63c9c65314d8172b589cb03b6a29cdbf9efc0\"",
+  "Last-Modified": "Mon, 14 Dec 2026 16:54:00 GMT",
   "base": {
     "repo": {
       "name": "mammos-parser-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T16:54:00Z",
   "closed_by": null,
   "created_at": "2026-12-10T00:44:38Z",
   "draft": false,
   "e_tag": "\"adf280d0eecfaf73adb4cd2f766079a5cda8be568f97168b70e916f2ff71cca5\"",
   "head": {
-    "ref": "0.2.0_h02b3da"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mammos-parser-feedstock/pull/1",
   "id": 5745106656,
-  "labels": [],
-  "last_fetched": "2026-12-10T02:28:40.305714",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10800998444,
+      "name": "automerge",
+      "node_id": "LA_kwDOSN0E7M8AAAACg8ooLA",
+      "url": "https://api.github.com/repos/conda-forge/mammos-parser-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T16:54:00.837204Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T16:53:59Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-10T00:46:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T16:54:00Z"
 }

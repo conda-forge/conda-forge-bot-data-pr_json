@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1bc9796a7ae101f819242bd1c931cfa4460066cbe79fb6a59f9e46bd03845f17\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:13:52 GMT",
+  "ETag": "\"c03752e20b255f3c6228c1eef9e0f00586c0a293829cf7814d09c13afc95af03\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:43:56 GMT",
   "base": {
     "repo": {
       "name": "pytest-env-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T17:43:56Z",
   "closed_by": null,
   "created_at": "2026-12-14T12:12:16Z",
   "draft": false,
   "e_tag": "\"bbabaca31467fe60b43ecd8369f64ae32119eefae5421f2de05d94a9aff37285\"",
   "head": {
-    "ref": "1.11.0_hb8804f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pytest-env-feedstock/pull/34",
   "id": 5821072749,
   "labels": [],
-  "last_fetched": "2026-12-14T14:06:26.211560Z",
+  "last_fetched": "2026-12-14T17:45:08.580279Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T17:43:56Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-14T12:13:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T17:43:56Z"
 }

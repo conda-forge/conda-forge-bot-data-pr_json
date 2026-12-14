@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1e45a81042801f43d0d28f6d6700f3d8ebd392d1b74efd3890d7598b66c8c0ba\"",
-  "Last-Modified": "Mon, 14 Dec 2026 12:07:58 GMT",
+  "ETag": "\"97125d47a1fb1905307ccad80b9e14eb026d2bc67a294d45eec22e20574314b1\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:07:56 GMT",
   "base": {
     "repo": {
       "name": "r-pharmaverseadam-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-pharmaverseadam-feedstock/pull/4",
   "id": 4855356251,
-  "labels": [],
-  "last_fetched": "2026-12-14T12:09:30.105249Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:07:59.414581Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-14T12:07:58Z"
+  "updated_at": "2026-12-14T12:07:56Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b02a2f895844e83ba675dbf50808290120771f455f9e6652b2f784f63cf4ccf3\"",
-  "Last-Modified": "Mon, 14 Dec 2026 05:23:55 GMT",
+  "ETag": "\"face82f31175019a45089b659fa5423d87e5fe99b7b484c1b509dc266a6d58e6\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:23:53 GMT",
   "base": {
     "repo": {
       "name": "p4p-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/p4p-feedstock/pull/74",
   "id": 4570625793,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:25:32.491705Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T05:23:56.416555Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 74,
   "state": "closed",
-  "updated_at": "2026-12-14T05:23:55Z"
+  "updated_at": "2026-12-14T05:23:53Z"
 }

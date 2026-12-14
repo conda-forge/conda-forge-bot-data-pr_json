@@ -1,6 +1,6 @@
 {
-  "ETag": "\"28aa498556ffe9ea10c8d3bfa423c6ab36a969272276dc511bad48de458eaf26\"",
-  "Last-Modified": "Mon, 14 Dec 2026 05:05:03 GMT",
+  "ETag": "\"c85ae5fd44d9a43d3a4d491ccc1176587eaedbc10487cff1323f5acd5416b88f\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:05:01 GMT",
   "base": {
     "repo": {
       "name": "kubeseal-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/kubeseal-feedstock/pull/2",
   "id": 4266913682,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:06:23.087082Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T05:05:04.189536Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-14T05:05:03Z"
+  "updated_at": "2026-12-14T05:05:01Z"
 }

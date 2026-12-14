@@ -1,6 +1,6 @@
 {
-  "ETag": "\"701f4bcf53970e04c88e46987998f8878ffc26f86de020a2cfed3cc255db1b62\"",
-  "Last-Modified": "Mon, 14 Dec 2026 16:58:00 GMT",
+  "ETag": "\"f95e63a20624a51e9e9d8f6862fc27ba6559e492159d5f2a8c5682567927fb2b\"",
+  "Last-Modified": "Mon, 14 Dec 2026 16:57:58 GMT",
   "base": {
     "repo": {
       "name": "scinumtools3-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/scinumtools3-feedstock/pull/43",
   "id": 5687413073,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:59:12.870783Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T16:58:01.303284Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 43,
   "state": "closed",
-  "updated_at": "2026-12-14T16:58:00Z"
+  "updated_at": "2026-12-14T16:57:58Z"
 }

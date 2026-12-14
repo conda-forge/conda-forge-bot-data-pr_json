@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cae25448331a2f8ecc9911ef6fb077fc2e8f07fd268dba68c8c78be16de18b9d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 00:48:22 GMT",
+  "ETag": "\"f8a2ab2e2ee92b9b815091a7ec65c9b94f3cb18aeea2d3f6cda8be397cb12eb4\"",
+  "Last-Modified": "Mon, 14 Dec 2026 00:48:19 GMT",
   "base": {
     "repo": {
       "name": "thinc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/thinc-feedstock/pull/134",
   "id": 5010705626,
-  "labels": [],
-  "last_fetched": "2026-12-14T00:49:34.759174Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T00:48:22.741588Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 134,
   "state": "closed",
-  "updated_at": "2026-12-14T00:48:22Z"
+  "updated_at": "2026-12-14T00:48:19Z"
 }

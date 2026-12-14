@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6e488d519d349f482733fbb3e1e1d9d56edfc8d4fba3ba948075af3f623f89d2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:59:02 GMT",
+  "ETag": "\"ed932628418c4653562c0a7cc8ea6a51d6fa2ee55891c72678570530c53f1352\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:58:22 GMT",
   "base": {
     "repo": {
       "name": "r-deoptimr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-deoptimr-feedstock/pull/24",
   "id": 4645914804,
-  "labels": [],
-  "last_fetched": "2026-12-14T15:59:34.426043Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T15:58:25.486307Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-14T15:59:02Z"
+  "updated_at": "2026-12-14T15:58:22Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"33a7f035c220fdc18693b2dd8de5441d3cfe04915e109fcf15468badfaee4b7f\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:23:53 GMT",
+  "ETag": "\"34bd7ab045c336f79c8a3f32fde900a706c21210e4479dfa326d8fe26cc09c55\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:23:50 GMT",
   "base": {
     "repo": {
       "name": "wagtail-sharing-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wagtail-sharing-feedstock/pull/6",
   "id": 4684764547,
-  "labels": [],
-  "last_fetched": "2026-12-14T15:25:52.381059Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T15:23:53.660554Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-14T15:23:53Z"
+  "updated_at": "2026-12-14T15:23:50Z"
 }

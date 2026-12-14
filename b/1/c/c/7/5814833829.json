@@ -1,27 +1,41 @@
 {
+  "ETag": "\"e12648d0f24f6978e602a2251f5a58e38ba3a8e66cc6470c61d99279367353fb\"",
+  "Last-Modified": "Mon, 14 Dec 2026 05:23:50 GMT",
   "base": {
     "repo": {
       "name": "caio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T05:23:46Z",
   "closed_by": null,
   "created_at": "2026-12-14T05:07:58Z",
   "draft": false,
   "e_tag": "\"5a70ae81c53e9251a8d95656180be31f21b47331b3850841c1825e77bbd9c917\"",
   "head": {
-    "ref": "0.13.0_h0db940"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/caio-feedstock/pull/39",
   "id": 5814833829,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:07:59.332452",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3536886068,
+      "name": "automerge",
+      "node_id": "LA_kwDOGW7W087S0Jk0",
+      "url": "https://api.github.com/repos/conda-forge/caio-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T05:24:10.232246Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T05:23:46Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2026-12-14T05:07:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T05:23:50Z"
 }

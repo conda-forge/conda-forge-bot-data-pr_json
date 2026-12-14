@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f933a660b65fbb0d4ee761a3e1292aa908c737651f692b2bd48bb57e7bae95e8\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:48:46 GMT",
+  "ETag": "\"35a0c7b8ed0df94818be11a4076103bc808ae3dca61de1159769360de3aa7efc\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:48:43 GMT",
   "base": {
     "repo": {
       "name": "mvapich-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/mvapich-feedstock/pull/65",
   "id": 5315398271,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:50:08.114939Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:48:46.551892Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 65,
   "state": "closed",
-  "updated_at": "2026-12-14T09:48:46Z"
+  "updated_at": "2026-12-14T09:48:43Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"58c3cb05cb84a0afdc335568d2a4ef5721e4c06e64181d07282b8536be43e37d\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:23:55 GMT",
+  "ETag": "\"449207a8c9a906860da87832224fd1b43db87feb3be28102fb0abfd4618c5179\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:23:53 GMT",
   "base": {
     "repo": {
       "name": "grass-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/grass-feedstock/pull/18",
   "id": 4740076924,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:25:25.905455Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:23:55.841328Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-14T10:23:55Z"
+  "updated_at": "2026-12-14T10:23:53Z"
 }

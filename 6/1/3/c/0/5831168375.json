@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a18488b94853f3380b8de229fd004535cffca0327a9fffe28b6f88b1ed670011\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:43:34 GMT",
   "base": {
     "repo": {
       "name": "r-dalex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T21:43:30Z",
   "closed_by": null,
   "created_at": "2026-12-14T21:41:18Z",
   "draft": false,
   "e_tag": "\"733039296f8324eab4b62c6b64b2a82c693913213a2da70a17d323e7ca6b985a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h074019"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dalex-feedstock/pull/30",
   "id": 5831168375,
   "labels": [],
-  "last_fetched": "2026-12-14T21:41:18.882915",
+  "last_fetched": "2026-12-14T21:45:08.262306Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T21:43:30Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-14T21:41:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T21:43:34Z"
 }

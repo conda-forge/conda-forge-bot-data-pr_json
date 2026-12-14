@@ -1,12 +1,13 @@
 {
-  "ETag": "\"e0c311521587467769c00b3abdf7094215f20767d90045190fefed001a68e919\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"8c45d250780c9783d12d74b2d21ae33a1de521db28c0a4c7d4546b3c36ea9983\"",
+  "Last-Modified": "Mon, 14 Dec 2026 07:15:57 GMT",
   "base": {
     "repo": {
       "name": "r-qap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T07:15:20Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-01T18:16:11Z",
   "draft": false,
   "e_tag": "\"1bab2661dcb9d5d184da28663e465c23139d10bc539149798818518cef9888d0\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/r-qap-feedstock/pull/15",
   "id": 4707725737,
   "labels": [],
-  "last_fetched": "2026-12-07T05:33:55.958071",
+  "last_fetched": "2026-12-14T07:16:52.601389Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-10-01T18:44:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T07:15:57Z"
 }

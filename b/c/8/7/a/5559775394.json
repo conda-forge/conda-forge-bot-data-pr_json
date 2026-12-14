@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dc120c858ec6694307953ed39ae3f39937c89d4399655716f734824c85536880\"",
-  "Last-Modified": "Mon, 14 Dec 2026 13:08:06 GMT",
+  "ETag": "\"3fe04c69f3ba2cd2ddcaaa8381b82fe00dcb927ba231a18dcfc5ec768b4939e9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 13:08:03 GMT",
   "base": {
     "repo": {
       "name": "r-r2jags-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-r2jags-feedstock/pull/13",
   "id": 5559775394,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:09:33.389734Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T13:08:06.488372Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-14T13:08:06Z"
+  "updated_at": "2026-12-14T13:08:03Z"
 }

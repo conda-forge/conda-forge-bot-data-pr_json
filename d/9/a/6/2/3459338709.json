@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dbb4f790e9a553e25325593fecd9e354c98e54d8fe47d42c8fff3b1c439bede2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:20:57 GMT",
+  "ETag": "\"f8047b7f69e1e43246b47386680b6d1804e0bb99fc285c6baa6be9f0f2cfde86\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:20:54 GMT",
   "base": {
     "repo": {
       "name": "ncas-amof-netcdf-template-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/ncas-amof-netcdf-template-feedstock/pull/23",
   "id": 3459338709,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:22:28.845706Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:20:57.691830Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 23,
   "state": "closed",
-  "updated_at": "2026-12-14T10:20:57Z"
+  "updated_at": "2026-12-14T10:20:54Z"
 }

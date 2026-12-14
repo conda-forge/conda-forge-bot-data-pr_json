@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8a9aa061ef8c6e9e4ef6f46de362d3dc01dfdb36ccbdfa19d7dcc27eacab6367\"",
-  "Last-Modified": "Mon, 14 Dec 2026 21:58:32 GMT",
+  "ETag": "\"9688486a7c6fd4fff1a7c62298f9f280acb14930ba30f6f098e316e50be2bd94\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:58:30 GMT",
   "base": {
     "repo": {
       "name": "detectron2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/detectron2-feedstock/pull/60",
   "id": 4186039256,
-  "labels": [],
-  "last_fetched": "2026-12-14T21:59:52.054433Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T21:58:33.097590Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 60,
   "state": "closed",
-  "updated_at": "2026-12-14T21:58:32Z"
+  "updated_at": "2026-12-14T21:58:30Z"
 }

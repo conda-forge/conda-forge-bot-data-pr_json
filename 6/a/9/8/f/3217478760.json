@@ -1,6 +1,6 @@
 {
-  "ETag": "\"56e8dc95163b91fbc8ab5545f77df1494149ebec88c8195adbc0c79a6dc5b9c2\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:26:35 GMT",
+  "ETag": "\"ce2471f6d333732cee38517fa761582d3772253e1ff9c08bade113cae091a504\"",
+  "Last-Modified": "Mon, 14 Dec 2026 09:26:32 GMT",
   "base": {
     "repo": {
       "name": "xorg-libxdamage-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/xorg-libxdamage-feedstock/pull/7",
   "id": 3217478760,
-  "labels": [],
-  "last_fetched": "2026-12-14T09:27:53.605002Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T09:26:35.938022Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-14T09:26:35Z"
+  "updated_at": "2026-12-14T09:26:32Z"
 }

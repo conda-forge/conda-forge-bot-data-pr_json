@@ -1,27 +1,29 @@
 {
+  "ETag": "\"06bd89ab2d12c7bb132be8f1bc9a191b1555943bf6009611047305692679fb71\"",
+  "Last-Modified": "Mon, 14 Dec 2026 15:16:15 GMT",
   "base": {
     "repo": {
       "name": "cpnest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T15:16:15Z",
   "closed_by": null,
   "created_at": "2026-12-14T15:02:14Z",
   "draft": false,
   "e_tag": "\"fbd6f8059522e9a3d178a953c32c9ee8ac6354500345b0afe60c0089a085ce78\"",
   "head": {
-    "ref": "rebuild-python315t-0-1_ha56c89"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cpnest-feedstock/pull/34",
   "id": 5824165750,
   "labels": [],
-  "last_fetched": "2026-12-14T15:02:15.117164",
+  "last_fetched": "2026-12-14T15:18:27.404120Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-14T15:16:15Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-14T15:02:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T15:16:15Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"96224c1ab49bb5d77bdeff29be0ed0a44a220d30950e7a0a13bdfca347c62e99\"",
-  "Last-Modified": "Mon, 14 Dec 2026 16:58:10 GMT",
+  "ETag": "\"a19616464f4fce1b1c88d2f48bff378a3fb1cda0d68c823a115c74e8ad641d04\"",
+  "Last-Modified": "Mon, 14 Dec 2026 16:58:07 GMT",
   "base": {
     "repo": {
       "name": "r-maditr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-maditr-feedstock/pull/9",
   "id": 3189187032,
-  "labels": [],
-  "last_fetched": "2026-12-14T16:59:41.452587Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T16:58:10.854979Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 9,
   "state": "closed",
-  "updated_at": "2026-12-14T16:58:10Z"
+  "updated_at": "2026-12-14T16:58:07Z"
 }

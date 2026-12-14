@@ -1,6 +1,6 @@
 {
-  "ETag": "\"03a74414b7a73f2486cf07210e91421fdf13917a7af1976ec64798424e339d65\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:50:47 GMT",
+  "ETag": "\"ac61109e8498c732f8a652903564952a0ca9548e0c1532a1c1ed08db3bf74d77\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:50:45 GMT",
   "base": {
     "repo": {
       "name": "r-terra-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-terra-feedstock/pull/149",
   "id": 5227515492,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:51:56.622290Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:50:48.313134Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 149,
   "state": "closed",
-  "updated_at": "2026-12-14T10:50:47Z"
+  "updated_at": "2026-12-14T10:50:45Z"
 }

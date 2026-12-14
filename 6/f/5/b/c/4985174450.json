@@ -1,6 +1,6 @@
 {
-  "ETag": "\"73d93fb872ca907018ed7c0e829387502a7b16037683884c6f65bc7d6ff0eeb9\"",
-  "Last-Modified": "Mon, 14 Dec 2026 10:21:03 GMT",
+  "ETag": "\"5b62821e83969253bd1e3ae539cb1beb43bf0b0e9a89a38183c0df7b0f8495d9\"",
+  "Last-Modified": "Mon, 14 Dec 2026 10:20:25 GMT",
   "base": {
     "repo": {
       "name": "r-duckdb-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-duckdb-feedstock/pull/88",
   "id": 4985174450,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:21:48.590359Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T10:20:27.940487Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 88,
   "state": "closed",
-  "updated_at": "2026-12-14T10:21:03Z"
+  "updated_at": "2026-12-14T10:20:25Z"
 }

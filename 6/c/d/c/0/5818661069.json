@@ -1,29 +1,41 @@
 {
-  "ETag": "\"a9a39def4cb308498b3160c7ea6f0be8092c3458f5334a7e62ea2aaf4c584fc7\"",
-  "Last-Modified": "Mon, 14 Dec 2026 09:48:13 GMT",
+  "ETag": "\"1090283c3404b09c5eacac29b06bf0c51dbe3b23ed37f05e5d2f7831cec4e54e\"",
+  "Last-Modified": "Mon, 14 Dec 2026 12:39:58 GMT",
   "base": {
     "repo": {
       "name": "spaday-vega-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T12:39:58Z",
   "closed_by": null,
   "created_at": "2026-12-14T09:46:36Z",
   "draft": false,
   "e_tag": "\"0ab1d83b1360626ec663664e72a26935905bcb31d83dd5c12d203216f72b16c2\"",
   "head": {
-    "ref": "0.2.2_h2993c0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spaday-vega-feedstock/pull/4",
   "id": 5818661069,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:05:58.019923Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12264239215,
+      "name": "automerge",
+      "node_id": "LA_kwDOUhYdtM8AAAAC2wFwbw",
+      "url": "https://api.github.com/repos/conda-forge/spaday-vega-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-14T12:40:43.782935Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T12:39:58Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-14T09:48:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T12:40:03Z"
 }

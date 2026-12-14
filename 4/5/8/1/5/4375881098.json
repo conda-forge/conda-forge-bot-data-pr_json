@@ -1,12 +1,13 @@
 {
-  "ETag": "\"226e2b4cd591ac7c7ba0c20105ba087a79932f1c7b160ec5b5cd3c0687c1ff78\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0abb310f536664b4d8d59f1731a4255a1f7d1585f05d93bd3d16dbb5c9e50ca4\"",
+  "Last-Modified": "Mon, 14 Dec 2026 21:31:09 GMT",
   "base": {
     "repo": {
       "name": "r-randomizr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T21:31:09Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-08-27T12:44:31Z",
   "draft": false,
   "e_tag": "\"f9c4b60dcd04807119fc6d3f0b724e57e4fc099ad495e980b59311eb390d6408\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-randomizr-feedstock/pull/15",
   "id": 4375881098,
-  "labels": [],
-  "last_fetched": "2026-12-07T19:40:24.367150",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T21:31:12.719372Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-08-27T13:01:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T21:31:09Z"
 }

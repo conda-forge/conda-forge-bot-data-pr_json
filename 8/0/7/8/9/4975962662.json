@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0429b65af2baa10fc996e6f52aebbe070214fff27ec2fc4083b177316b6263b5\"",
-  "Last-Modified": "Mon, 14 Dec 2026 17:01:26 GMT",
+  "ETag": "\"f6693bff7c567429bdbc9ae7fbf7450422cad98b6ac31b04c00b5c2eae3092e7\"",
+  "Last-Modified": "Mon, 14 Dec 2026 17:00:15 GMT",
   "base": {
     "repo": {
       "name": "r-partykit-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-partykit-feedstock/pull/41",
   "id": 4975962662,
-  "labels": [],
-  "last_fetched": "2026-12-14T17:02:10.463499Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T17:00:18.033476Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 41,
   "state": "closed",
-  "updated_at": "2026-12-14T17:01:26Z"
+  "updated_at": "2026-12-14T17:00:15Z"
 }

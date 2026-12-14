@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8fe858f231856d86f47d1b8fa858bbecea7c29e2ad71df4d7d65ee9ec40e1652\"",
-  "Last-Modified": "Mon, 14 Dec 2026 03:51:57 GMT",
+  "ETag": "\"babb77630ce5347a204382c81db89c943a8f0cc4605e76d10a095ebe8e2a4a4b\"",
+  "Last-Modified": "Mon, 14 Dec 2026 03:51:54 GMT",
   "base": {
     "repo": {
       "name": "horovod-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/horovod-feedstock/pull/58",
   "id": 5552283070,
-  "labels": [],
-  "last_fetched": "2026-12-14T03:53:08.022713Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-14T03:51:57.469441Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 58,
   "state": "closed",
-  "updated_at": "2026-12-14T03:51:57Z"
+  "updated_at": "2026-12-14T03:51:54Z"
 }

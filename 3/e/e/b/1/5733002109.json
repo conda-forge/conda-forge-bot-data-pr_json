@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4ed48f61c48ebfcf4c877d11784e0cd4476543068dbba578b0747553704d2723\"",
-  "Last-Modified": "Wed, 09 Dec 2026 21:26:41 GMT",
+  "ETag": "\"3ce1becd7ec5af884a40e001c3be1213c874250fb4154b6149d7eb26446f1f80\"",
+  "Last-Modified": "Mon, 14 Dec 2026 08:59:32 GMT",
   "base": {
     "repo": {
       "name": "r-uuid-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-14T08:59:32Z",
   "closed_by": null,
   "created_at": "2026-12-09T12:11:51Z",
   "draft": false,
   "e_tag": "\"044c1c6345d90e3681ae9773213892a6ebabe476ce42e29df11f8659bf32766f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1b5886"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-uuid-feedstock/pull/25",
   "id": 5733002109,
   "labels": [],
-  "last_fetched": "2026-12-10T05:59:27.440246",
+  "last_fetched": "2026-12-14T09:01:04.580652Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-14T08:59:32Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-09T21:26:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-14T08:59:32Z"
 }

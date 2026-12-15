@@ -1,29 +1,29 @@
 {
-  "ETag": "\"62de919a54261b3e793e0963aac874b334f6dd9a09f7cac6f346c4a7e5d5fa13\"",
-  "Last-Modified": "Tue, 15 Dec 2026 02:45:02 GMT",
+  "ETag": "\"4b3bec1f7b864942e325b6157739bd0069788d16c83a2544788c5f861bcd22b7\"",
+  "Last-Modified": "Tue, 15 Dec 2026 18:13:09 GMT",
   "base": {
     "repo": {
       "name": "devpi-common-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T18:13:09Z",
   "closed_by": null,
   "created_at": "2026-12-15T02:43:36Z",
   "draft": false,
   "e_tag": "\"663c9e0bab6f89e52776bbb0759723fe01cb2cc97b69cb9236336fb8ef14d1e1\"",
   "head": {
-    "ref": "4.2.0_h89b2d1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/devpi-common-feedstock/pull/14",
   "id": 5835013882,
   "labels": [],
-  "last_fetched": "2026-12-15T07:48:41.360637Z",
+  "last_fetched": "2026-12-15T18:14:25.434308Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T18:13:09Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-15T02:45:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T18:13:09Z"
 }

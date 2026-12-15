@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5679044295274fe44a018932e2cca8067cfa655e1ff9a27b0cdbbdd1a6ea540d\"",
+  "Last-Modified": "Tue, 15 Dec 2026 05:25:28 GMT",
   "base": {
     "repo": {
       "name": "nokap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T05:25:28Z",
   "closed_by": null,
   "created_at": "2026-12-15T05:07:23Z",
   "draft": false,
   "e_tag": "\"911cccce2684a7d616a2b45016d5a4919cf5094c732496526e36a7b77f3f41bb\"",
   "head": {
-    "ref": "0.3.0_hb3babc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nokap-feedstock/pull/3",
   "id": 5836680242,
   "labels": [],
-  "last_fetched": "2026-12-15T05:07:24.642965",
+  "last_fetched": "2026-12-15T05:26:41.335411Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T05:25:28Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-15T05:07:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T05:25:28Z"
 }

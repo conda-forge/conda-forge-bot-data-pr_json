@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d09e196b6795cd8c1e3510c818cd0258c6e71a27063d9985b581c7132875117f\"",
+  "Last-Modified": "Tue, 15 Dec 2026 19:57:24 GMT",
   "base": {
     "repo": {
       "name": "cohere-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T19:56:16Z",
   "closed_by": null,
   "created_at": "2026-12-15T19:54:07Z",
   "draft": false,
   "e_tag": "\"350c2e1f262496b05944523d6a787a7200a3e81e9a9ae378e5d8a4f2ef7be0a3\"",
   "head": {
-    "ref": "7.4.0_hf5faa5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cohere-feedstock/pull/34",
   "id": 5851212442,
   "labels": [],
-  "last_fetched": "2026-12-15T19:54:08.465883",
+  "last_fetched": "2026-12-15T19:57:41.279628Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T19:56:16Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-15T19:54:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T19:57:24Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"626e5dfee997cf55424856bc12014adbc801cbe51961be15963d061e237073c7\"",
-  "Last-Modified": "Tue, 15 Dec 2026 15:41:15 GMT",
+  "ETag": "\"d23498619b6496f68538e6ac29b62dbcfdb313659778693a97e43b1600000a88\"",
+  "Last-Modified": "Tue, 15 Dec 2026 21:57:06 GMT",
   "base": {
     "repo": {
       "name": "turbohtml-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/turbohtml-feedstock/pull/8",
   "id": 5838969903,
-  "labels": [],
-  "last_fetched": "2026-12-15T18:25:39.642813Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13422960514,
+      "name": "automerge",
+      "node_id": "LA_kwDOWOZv-88AAAADIBIfgg",
+      "url": "https://api.github.com/repos/conda-forge/turbohtml-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T21:58:37.097988Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 8,
   "state": "open",
-  "updated_at": "2026-12-15T15:41:15Z"
+  "updated_at": "2026-12-15T21:57:06Z"
 }

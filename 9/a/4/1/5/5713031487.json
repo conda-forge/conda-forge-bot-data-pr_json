@@ -1,6 +1,6 @@
 {
-  "ETag": "\"45baee76967c11423f4e462b4388b93025d32c858b09a2d1e3337874237af8b7\"",
-  "Last-Modified": "Tue, 15 Dec 2026 14:36:59 GMT",
+  "ETag": "\"f363add60b1d04c584753906e10cbff987231b2fdf965eb0721c1769ff8025ba\"",
+  "Last-Modified": "Tue, 15 Dec 2026 14:36:57 GMT",
   "base": {
     "repo": {
       "name": "rsl-rl-lib-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rsl-rl-lib-feedstock/pull/34",
   "id": 5713031487,
-  "labels": [],
-  "last_fetched": "2026-12-15T14:38:35.533280Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T14:37:00.677339Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 34,
   "state": "closed",
-  "updated_at": "2026-12-15T14:36:59Z"
+  "updated_at": "2026-12-15T14:36:57Z"
 }

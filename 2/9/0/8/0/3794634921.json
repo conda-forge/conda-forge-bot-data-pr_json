@@ -1,12 +1,13 @@
 {
-  "ETag": "\"a2ad20a9ae76de7ad960f7c69716cfb16a6929e3aed1eb46d9b42f8b016b900b\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"5582b8986dbba5c35d646198933e12e85318bcd9158551c61e29dd5b0fccd8e5\"",
+  "Last-Modified": "Tue, 15 Dec 2026 04:24:19 GMT",
   "base": {
     "repo": {
       "name": "r-qs2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T04:24:19Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-06-03T10:38:41Z",
   "draft": false,
   "e_tag": "\"8648956c35f01624fb724e9b09789b88a67c959fe237fb2e624788800dde71a5\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-qs2-feedstock/pull/9",
   "id": 3794634921,
-  "labels": [],
-  "last_fetched": "2026-12-07T18:32:59.375443",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T04:24:21.390451Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-06-03T10:41:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T04:24:19Z"
 }

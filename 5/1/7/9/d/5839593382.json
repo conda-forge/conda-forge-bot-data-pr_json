@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ae4a859b78bc2343d3ac81cd40ff0028d34c584112326664732e6df0b9b8b6e9\"",
+  "Last-Modified": "Tue, 15 Dec 2026 08:59:41 GMT",
   "base": {
     "repo": {
       "name": "r-kmer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T08:59:37Z",
   "closed_by": null,
   "created_at": "2026-12-15T08:47:50Z",
   "draft": false,
   "e_tag": "\"392d3a2efb8889574bdcb2ee0f5f79486ccca43b70dc3b9bf71f7b0368c1852c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf58029"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-kmer-feedstock/pull/9",
   "id": 5839593382,
   "labels": [],
-  "last_fetched": "2026-12-15T08:47:51.601729",
+  "last_fetched": "2026-12-15T09:01:01.365737Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T08:59:37Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-15T08:47:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T08:59:41Z"
 }

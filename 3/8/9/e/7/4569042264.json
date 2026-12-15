@@ -1,6 +1,6 @@
 {
-  "ETag": "\"59ee771827caef38d62f056db554dc31a086e56122736e706334a28c11c76bce\"",
-  "Last-Modified": "Tue, 15 Dec 2026 10:36:50 GMT",
+  "ETag": "\"73e31aa42ac34fa857100d65e0429e5abf3c01c2c5ab082645bf88a0da834150\"",
+  "Last-Modified": "Tue, 15 Dec 2026 10:36:14 GMT",
   "base": {
     "repo": {
       "name": "r-brobdingnag-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-brobdingnag-feedstock/pull/13",
   "id": 4569042264,
-  "labels": [],
-  "last_fetched": "2026-12-15T10:37:27.312453Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T10:36:17.670656Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-15T10:36:50Z"
+  "updated_at": "2026-12-15T10:36:14Z"
 }

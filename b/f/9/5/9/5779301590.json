@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f541413214221ea82e02828365c6c12255ac96cdfa46e1747b40ff8c1504564a\"",
-  "Last-Modified": "Mon, 14 Dec 2026 21:44:10 GMT",
+  "ETag": "\"ae96946297765a8ef471be3f1ae00ec702da042427782fffe82dc06c65e5dcab\"",
+  "Last-Modified": "Tue, 15 Dec 2026 04:27:27 GMT",
   "base": {
     "repo": {
       "name": "airflow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T04:27:27Z",
   "closed_by": null,
   "created_at": "2026-12-11T16:57:14Z",
   "draft": false,
   "e_tag": "\"5c64db6c74ae71594242ea18e6fd20ce8d8c155dbc1603eb8d0d8f1330ee70cb\"",
   "head": {
-    "ref": "3.4.1_h8cf76c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/airflow-feedstock/pull/189",
   "id": 5779301590,
   "labels": [],
-  "last_fetched": "2026-12-14T22:57:56.021541Z",
+  "last_fetched": "2026-12-15T04:28:54.321857Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T04:27:27Z",
   "number": 189,
-  "state": "open",
-  "updated_at": "2026-12-14T21:44:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T04:27:27Z"
 }

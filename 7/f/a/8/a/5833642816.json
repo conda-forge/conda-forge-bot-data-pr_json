@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b7f5cd8896962916890b1441624ed1f38492d76c4f50ed259bd46d57d8459fe7\"",
+  "Last-Modified": "Tue, 15 Dec 2026 00:48:05 GMT",
   "base": {
     "repo": {
       "name": "r-servr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T00:48:00Z",
   "closed_by": null,
   "created_at": "2026-12-15T00:44:20Z",
   "draft": false,
   "e_tag": "\"807dcd3d99c91b8266cf2bd208160bfd2520448263f0a14f5e3e6b947733bcdc\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4ad3d4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-servr-feedstock/pull/30",
   "id": 5833642816,
   "labels": [],
-  "last_fetched": "2026-12-15T00:44:21.693437",
+  "last_fetched": "2026-12-15T00:49:33.519653Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T00:48:00Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-15T00:44:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T00:48:05Z"
 }

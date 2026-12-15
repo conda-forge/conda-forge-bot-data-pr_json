@@ -1,27 +1,29 @@
 {
+  "ETag": "\"60513327d40a0e04ea0aefe74a0a44e74843ec4e96308b3cef2f3b2f83f34974\"",
+  "Last-Modified": "Tue, 15 Dec 2026 13:30:24 GMT",
   "base": {
     "repo": {
       "name": "r-rebird-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T13:30:19Z",
   "closed_by": null,
   "created_at": "2026-12-15T13:27:59Z",
   "draft": false,
   "e_tag": "\"370ca38a6000422d366dd2a082d52a434d5b0f2d79da3e60897a71d13d71adbf\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9bee11"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rebird-feedstock/pull/12",
   "id": 5844271496,
   "labels": [],
-  "last_fetched": "2026-12-15T13:28:00.769824",
+  "last_fetched": "2026-12-15T13:32:09.894204Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T13:30:19Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-15T13:27:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T13:30:24Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f75ebf34ea42acb1bf47a7aeb7a861161a2299f9d3232952c62c4e75cb27c52\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:17:13 GMT",
   "base": {
     "repo": {
       "name": "argocd-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T22:17:09Z",
   "closed_by": null,
   "created_at": "2026-12-15T21:52:01Z",
   "draft": false,
   "e_tag": "\"cc53ec1b2fea80e9e7ab45917f68d0a0d25bf3f7877d188ca46111e6b5488143\"",
   "head": {
-    "ref": "3.6.7_h874365"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/argocd-cli-feedstock/pull/82",
   "id": 5853097183,
   "labels": [],
-  "last_fetched": "2026-12-15T21:52:02.502810",
+  "last_fetched": "2026-12-15T22:18:13.741846Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T22:17:09Z",
   "number": 82,
-  "state": "open",
-  "updated_at": "2026-12-15T21:52:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T22:17:13Z"
 }

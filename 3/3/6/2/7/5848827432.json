@@ -1,4 +1,6 @@
 {
+  "ETag": "\"a32d59d7f7459ecba0215011872d3c2cd7d3ec6f3a6da741a261009537e9ecb3\"",
+  "Last-Modified": "Tue, 15 Dec 2026 18:25:44 GMT",
   "base": {
     "repo": {
       "name": "python-fasthtml-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/python-fasthtml-feedstock/pull/109",
   "id": 5848827432,
-  "labels": [],
-  "last_fetched": "2026-12-15T17:31:43.328387",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7267527576,
+      "name": "automerge",
+      "node_id": "LA_kwDOMc8ADM8AAAABsS2rmA",
+      "url": "https://api.github.com/repos/conda-forge/python-fasthtml-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T18:27:24.460063Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 109,
   "state": "open",
-  "updated_at": "2026-12-15T17:31:42Z"
+  "updated_at": "2026-12-15T18:25:44Z"
 }

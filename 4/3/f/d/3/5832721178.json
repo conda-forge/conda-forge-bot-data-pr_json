@@ -1,18 +1,18 @@
 {
-  "ETag": "\"84db3d30e8a9b2a96dc146729ac1e583fa9d8e790c50ac52e5c7b1738e66b73f\"",
-  "Last-Modified": "Tue, 15 Dec 2026 00:05:03 GMT",
+  "ETag": "\"f6ee1db6d7aa2073818f434a5acdba7684994940a5880c72f726eb2f98ee60ad\"",
+  "Last-Modified": "Tue, 15 Dec 2026 01:30:56 GMT",
   "base": {
     "repo": {
       "name": "jsonschema-rs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T01:30:51Z",
   "closed_by": null,
   "created_at": "2026-12-14T23:29:53Z",
   "draft": false,
   "e_tag": "\"fa4ff7f86e1a42dc51c33792f34184dac58f50e5ff275ac4e0180a07c31571dc\"",
   "head": {
-    "ref": "0.66.1_hf3bf89"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/jsonschema-rs-feedstock/pull/91",
   "id": 5832721178,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/jsonschema-rs-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T00:06:42.748775Z",
+  "last_fetched": "2026-12-15T01:32:25.251325Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T01:30:51Z",
   "number": 91,
-  "state": "open",
-  "updated_at": "2026-12-15T00:05:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T01:30:56Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a114b40e112a9ac9b2c0a31501bc6feddfdeb97322cd8318ac3939a750f78586\"",
-  "Last-Modified": "Tue, 15 Dec 2026 21:57:02 GMT",
+  "ETag": "\"887a19611624a15294bf1a22cb97d9973980f2ea6bc54389a476474788dd846b\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:00:26 GMT",
   "base": {
     "repo": {
       "name": "pyproject-fmt-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T22:00:22Z",
   "closed_by": null,
   "created_at": "2026-12-15T11:56:41Z",
   "draft": false,
   "e_tag": "\"e49bb90b5b41780cb4ce5182c1f15e75de9a0d7c8c1a3402e9796d00018197b2\"",
   "head": {
-    "ref": "2.31.6_h03ef36"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyproject-fmt-feedstock/pull/107",
   "id": 5842691340,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pyproject-fmt-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T21:58:08.370505Z",
+  "last_fetched": "2026-12-15T22:02:06.481005Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T22:00:22Z",
   "number": 107,
-  "state": "open",
-  "updated_at": "2026-12-15T21:57:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T22:00:26Z"
 }

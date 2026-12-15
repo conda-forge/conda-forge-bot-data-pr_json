@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e93b67d45dc793c9483f764fc1e1e8cde7113e58f753309449720b8e6f68a3d6\"",
+  "Last-Modified": "Tue, 15 Dec 2026 14:29:23 GMT",
   "base": {
     "repo": {
       "name": "pitchfork-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T14:29:19Z",
   "closed_by": null,
   "created_at": "2026-12-15T13:59:59Z",
   "draft": false,
   "e_tag": "\"ad7ebc9814bc428dc290227a74581a6f4874fc6897ab4a845b6df3292ab8018e\"",
   "head": {
-    "ref": "2.39.0_h2ea7b1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pitchfork-feedstock/pull/37",
   "id": 5844843148,
   "labels": [],
-  "last_fetched": "2026-12-15T14:00:00.300806",
+  "last_fetched": "2026-12-15T14:30:50.390079Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T14:29:19Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-15T13:59:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T14:29:23Z"
 }

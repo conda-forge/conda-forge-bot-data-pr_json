@@ -1,18 +1,18 @@
 {
-  "ETag": "\"cee59c639d093217273f92513246d73ca0ee12e99203b51a94407d626dcef627\"",
-  "Last-Modified": "Tue, 15 Dec 2026 22:01:06 GMT",
+  "ETag": "\"b4677ac4b0e7848f5d0b976e72a4d954d33590199fd60339011f60a09784b792\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:03:43 GMT",
   "base": {
     "repo": {
       "name": "platformdirs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T22:03:40Z",
   "closed_by": null,
   "created_at": "2026-12-15T04:50:01Z",
   "draft": false,
   "e_tag": "\"86931bb84f4058e42690e53323623307a5839fe356a1dc0e5be6af6fd9e90a70\"",
   "head": {
-    "ref": "4.15.1_hdbf0c8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/platformdirs-feedstock/pull/94",
   "id": 5836481161,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/platformdirs-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T22:02:56.359239Z",
+  "last_fetched": "2026-12-15T22:05:26.476934Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T22:03:40Z",
   "number": 94,
-  "state": "open",
-  "updated_at": "2026-12-15T22:01:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T22:03:43Z"
 }

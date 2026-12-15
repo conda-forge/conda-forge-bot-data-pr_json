@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e93363b94c06f99a5154cf3fc91e2d2aa3e90970c244361c6d78c6358c305698\"",
+  "Last-Modified": "Tue, 15 Dec 2026 05:26:15 GMT",
   "base": {
     "repo": {
       "name": "terrio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T05:26:10Z",
   "closed_by": null,
   "created_at": "2026-12-15T04:52:03Z",
   "draft": false,
   "e_tag": "\"d54c5849cf0196da673660f4600c2d760adcc938a014113f0d5c368528ef774b\"",
   "head": {
-    "ref": "0.14.0_h549fc6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terrio-feedstock/pull/19",
   "id": 5836503790,
   "labels": [],
-  "last_fetched": "2026-12-15T04:52:04.057054",
+  "last_fetched": "2026-12-15T05:27:40.668275Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T05:26:10Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-15T04:52:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T05:26:15Z"
 }

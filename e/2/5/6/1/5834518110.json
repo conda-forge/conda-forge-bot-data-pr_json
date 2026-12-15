@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2c81beaa26ece5b6252611dc7b397bfc30efc43ba298cf627445ff5662caf6e4\"",
-  "Last-Modified": "Tue, 15 Dec 2026 02:02:21 GMT",
+  "ETag": "\"0298dfbd72f7958f27ba22c6ef45397c91a958b97413f1074384e4a9e08c6c3e\"",
+  "Last-Modified": "Tue, 15 Dec 2026 13:51:57 GMT",
   "base": {
     "repo": {
       "name": "grpcio-status-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/grpcio-status-feedstock/pull/91",
   "id": 5834518110,
-  "labels": [],
-  "last_fetched": "2026-12-15T03:01:06.905805Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3538110762,
+      "name": "automerge",
+      "node_id": "LA_kwDOGXDoMM7S40kq",
+      "url": "https://api.github.com/repos/conda-forge/grpcio-status-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T13:53:05.802879Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 91,
   "state": "open",
-  "updated_at": "2026-12-15T02:02:21Z"
+  "updated_at": "2026-12-15T13:51:57Z"
 }

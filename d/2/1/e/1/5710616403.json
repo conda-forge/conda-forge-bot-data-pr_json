@@ -1,6 +1,6 @@
 {
-  "ETag": "\"34e3058bea0afa1f80e4495f4a0d5f7d6e16e60bd69538ad3e723983c0389ffe\"",
-  "Last-Modified": "Tue, 15 Dec 2026 12:51:17 GMT",
+  "ETag": "\"0052643061e6479698ad4689025807c0a721c22d0bef40dc77288ad5eb04588c\"",
+  "Last-Modified": "Tue, 15 Dec 2026 12:51:14 GMT",
   "base": {
     "repo": {
       "name": "rubinenv-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rubinenv-feedstock/pull/515",
   "id": 5710616403,
-  "labels": [],
-  "last_fetched": "2026-12-15T12:52:33.922692Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T12:51:17.717288Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 515,
   "state": "closed",
-  "updated_at": "2026-12-15T12:51:17Z"
+  "updated_at": "2026-12-15T12:51:14Z"
 }

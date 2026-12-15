@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9a73b41415125753c060587b3afb5d21ef79bc937826cf9e4d7f2cb564930c61\"",
-  "Last-Modified": "Tue, 15 Dec 2026 02:41:04 GMT",
+  "ETag": "\"6f4787de2749bfb715983ac12504473b91bd78a7cb50a9a7efc57a17853b184a\"",
+  "Last-Modified": "Tue, 15 Dec 2026 08:17:26 GMT",
   "base": {
     "repo": {
       "name": "jsonyx-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/jsonyx-feedstock/pull/14",
   "id": 5834968420,
-  "labels": [],
-  "last_fetched": "2026-12-15T02:59:32.145780Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7387826282,
+      "name": "automerge",
+      "node_id": "LA_kwDOMplj_88AAAABuFlIag",
+      "url": "https://api.github.com/repos/conda-forge/jsonyx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T08:18:57.005147Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 14,
   "state": "open",
-  "updated_at": "2026-12-15T02:41:04Z"
+  "updated_at": "2026-12-15T08:17:26Z"
 }

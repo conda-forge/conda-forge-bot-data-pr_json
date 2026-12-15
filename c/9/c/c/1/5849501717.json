@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c3bbf92a8b176396f22361d4412e61fd6fde63bcffc54930de303390eb3c4b69\"",
+  "Last-Modified": "Tue, 15 Dec 2026 18:13:15 GMT",
   "base": {
     "repo": {
       "name": "r-rgbif-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T18:13:10Z",
   "closed_by": null,
   "created_at": "2026-12-15T18:10:46Z",
   "draft": false,
   "e_tag": "\"342270e31ac4114a97ff9a18ae07a3a287dc9f017d4eb43b7593f3290af4b3c3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h28f288"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rgbif-feedstock/pull/38",
   "id": 5849501717,
   "labels": [],
-  "last_fetched": "2026-12-15T18:10:47.384923",
+  "last_fetched": "2026-12-15T18:14:43.926888Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T18:13:10Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-12-15T18:10:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T18:13:15Z"
 }

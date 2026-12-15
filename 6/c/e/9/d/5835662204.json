@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c550673d0505d87e8454a9ebe3d49a5457f2c6ba86b85d9d11b04b0fe251196d\"",
+  "Last-Modified": "Tue, 15 Dec 2026 04:01:02 GMT",
   "base": {
     "repo": {
       "name": "r-ttr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T04:01:02Z",
   "closed_by": null,
   "created_at": "2026-12-15T03:37:48Z",
   "draft": false,
   "e_tag": "\"0b15fad31360cd0ed69fcf7da3b92495c0674483262091d747b73e052ec1acfd\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h39d92d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ttr-feedstock/pull/22",
   "id": 5835662204,
   "labels": [],
-  "last_fetched": "2026-12-15T03:37:49.427468",
+  "last_fetched": "2026-12-15T04:02:35.613192Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T04:01:02Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-15T03:37:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T04:01:07Z"
 }

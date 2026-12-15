@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dffd33429fd8cd76a8c8c346cd33ee9c7c5c9f82c5b6313f90b1cce025b61012\"",
+  "Last-Modified": "Tue, 15 Dec 2026 07:42:03 GMT",
   "base": {
     "repo": {
       "name": "terraform-provider-restapi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T07:41:58Z",
   "closed_by": null,
   "created_at": "2026-12-15T07:33:13Z",
   "draft": false,
   "e_tag": "\"c68e85c95735b178964eb6ee01713cf426629b43f9d7c5eaa95e7f6861a1100f\"",
   "head": {
-    "ref": "3.0.1_hbe961e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terraform-provider-restapi-feedstock/pull/11",
   "id": 5838545449,
   "labels": [],
-  "last_fetched": "2026-12-15T07:33:14.320402",
+  "last_fetched": "2026-12-15T07:43:29.385668Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T07:41:58Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-15T07:33:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T07:42:03Z"
 }

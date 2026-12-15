@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9051e860cec0c2526ab6f593839c64e042f7a70c98c1bfb214d0875d7586576d\"",
-  "Last-Modified": "Mon, 07 Dec 2026 20:52:32 GMT",
+  "ETag": "\"18ca2648725963405bedd32b9edf3c23e1093951495345bf0321479aa0bbaf36\"",
+  "Last-Modified": "Tue, 15 Dec 2026 06:22:17 GMT",
   "base": {
     "repo": {
       "name": "transformers-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-15T06:22:17Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-07T20:50:21Z",
   "draft": false,
   "e_tag": "\"72dce9b2a714bee4d8c31e7c80d8f6642548910c37dbb16820c209ef71bd86c8\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/transformers-feedstock/pull/280",
   "id": 5699858384,
-  "labels": [],
-  "last_fetched": "2026-12-15T02:00:18.273677Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891419947,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxNDE5OTQ3",
+      "url": "https://api.github.com/repos/conda-forge/transformers-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T06:22:20.958534Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 280,
-  "state": "open",
-  "updated_at": "2026-12-07T20:52:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T06:22:17Z"
 }

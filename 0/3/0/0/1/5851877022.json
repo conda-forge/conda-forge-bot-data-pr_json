@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ce6ffd5712b64e7ae8dcddaf6b3b23fe201864bc7e8cd22c868613f7a890195e\"",
+  "Last-Modified": "Tue, 15 Dec 2026 20:36:55 GMT",
   "base": {
     "repo": {
       "name": "r-azurermr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T20:36:50Z",
   "closed_by": null,
   "created_at": "2026-12-15T20:34:31Z",
   "draft": false,
   "e_tag": "\"f2ff5ff186f99c1b1a9729f6050ddb33ac80961341510f5ef474c5b732771e87\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2ca688"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-azurermr-feedstock/pull/6",
   "id": 5851877022,
   "labels": [],
-  "last_fetched": "2026-12-15T20:34:31.923916",
+  "last_fetched": "2026-12-15T20:38:05.387340Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T20:36:50Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-15T20:34:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T20:36:55Z"
 }

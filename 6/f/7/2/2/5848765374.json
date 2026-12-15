@@ -1,4 +1,6 @@
 {
+  "ETag": "\"2ed6b2a0d61d53c3058f2a256ae63d45acf160b488683bc329053503952290c8\"",
+  "Last-Modified": "Tue, 15 Dec 2026 17:29:56 GMT",
   "base": {
     "repo": {
       "name": "nanoflann-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/nanoflann-feedstock/pull/41",
   "id": 5848765374,
-  "labels": [],
-  "last_fetched": "2026-12-15T17:28:16.845251",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891022555,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDIyNTU1",
+      "url": "https://api.github.com/repos/conda-forge/nanoflann-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T17:31:00.971989Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 41,
   "state": "open",
-  "updated_at": "2026-12-15T17:28:16Z"
+  "updated_at": "2026-12-15T17:29:56Z"
 }

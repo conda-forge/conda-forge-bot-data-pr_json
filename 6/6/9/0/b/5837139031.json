@@ -1,18 +1,18 @@
 {
-  "ETag": "\"25d2741d41a849cca08ae71e96b9d8cd486c8e6bb85ef4218cdea28940ac5a13\"",
-  "Last-Modified": "Tue, 15 Dec 2026 21:56:53 GMT",
+  "ETag": "\"d1bb077e901c196ad071b0e24c998d8c6e30ec31204796afe0ba8b8373af1652\"",
+  "Last-Modified": "Tue, 15 Dec 2026 21:58:48 GMT",
   "base": {
     "repo": {
       "name": "devpi-process-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T21:58:44Z",
   "closed_by": null,
   "created_at": "2026-12-15T05:45:19Z",
   "draft": false,
   "e_tag": "\"52ce84d7ba3d8e2d370a23eef166eba3603093c439854efae8435f59dade10f1\"",
   "head": {
-    "ref": "1.4.1_ha38a15"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/devpi-process-feedstock/pull/17",
   "id": 5837139031,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/devpi-process-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T21:58:25.159767Z",
+  "last_fetched": "2026-12-15T22:00:15.713830Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T21:58:44Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-15T21:56:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T21:58:48Z"
 }

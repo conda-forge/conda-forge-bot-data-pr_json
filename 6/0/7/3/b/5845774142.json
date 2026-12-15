@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4a448b487cd6e725799bd599bb9322714df49ca16eb63d0116164cca6e627fe9\"",
+  "Last-Modified": "Tue, 15 Dec 2026 14:50:38 GMT",
   "base": {
     "repo": {
       "name": "infinity-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T14:50:34Z",
   "closed_by": null,
   "created_at": "2026-12-15T14:48:37Z",
   "draft": false,
   "e_tag": "\"3be8499b2911d858f015a3639f0de42ed343423edb4893b4e53c758c07fcde71\"",
   "head": {
-    "ref": "2.0_hd3b2a9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/infinity-feedstock/pull/5",
   "id": 5845774142,
   "labels": [],
-  "last_fetched": "2026-12-15T14:48:38.553332",
+  "last_fetched": "2026-12-15T14:52:09.112406Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T14:50:34Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-15T14:48:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T14:50:38Z"
 }

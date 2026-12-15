@@ -1,18 +1,18 @@
 {
-  "ETag": "\"0bccb97816e4d2eca1b77ddeb1e6f97c311ec8b024b3ce4aa9fa771e3bcdeaf4\"",
-  "Last-Modified": "Tue, 15 Dec 2026 02:38:26 GMT",
+  "ETag": "\"accb1752e7b353518d6b2201aada6cf2e1d15d157a453bba948b3e64242159cb\"",
+  "Last-Modified": "Tue, 15 Dec 2026 03:10:09 GMT",
   "base": {
     "repo": {
       "name": "dawn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T03:10:06Z",
   "closed_by": null,
   "created_at": "2026-12-11T11:38:27Z",
   "draft": false,
   "e_tag": "\"c7ceaf2a02d260036f8f0855621d4f0692fcaca90365b308cd305c2f4b6b5a48\"",
   "head": {
-    "ref": "20261210.185708_h921545"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dawn-feedstock/pull/24",
   "id": 5774149001,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/dawn-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T02:40:01.679092Z",
+  "last_fetched": "2026-12-15T03:11:45.749841Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T03:10:06Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-15T02:38:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T03:10:09Z"
 }

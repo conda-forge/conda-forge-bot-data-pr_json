@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f7ae6ca9643fdab44d612d4d829a5a3f2429f08515e9572b1c6d6c806f0a2d1a\"",
-  "Last-Modified": "Mon, 23 Nov 2026 18:36:04 GMT",
+  "ETag": "\"0d0713f93ea8a936aa5d68020964079f4b582f5959d342e9a451a6707defaaac\"",
+  "Last-Modified": "Tue, 15 Dec 2026 09:37:52 GMT",
   "base": {
     "repo": {
       "name": "r-duckdb-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-15T09:37:52Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-23T17:25:28Z",
   "draft": false,
   "e_tag": "\"af43326f2974bd5df12f110f0e99d3fb9bc71c9aceec975934e8a8848d483eca\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-duckdb-feedstock/pull/89",
   "id": 5457899877,
-  "labels": [],
-  "last_fetched": "2026-12-08T07:57:25.338160",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T09:37:55.275654Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 89,
-  "state": "open",
-  "updated_at": "2026-11-23T18:36:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T09:37:52Z"
 }

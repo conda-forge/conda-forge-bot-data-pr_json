@@ -1,13 +1,13 @@
 {
-  "ETag": "\"0474e0a15baff8c22551bba9356e25cf3cb434a720901c72b7e26795a5543d58\"",
-  "Last-Modified": "Mon, 14 Dec 2026 06:34:34 GMT",
+  "ETag": "\"6e3b7b9071fe997f7109a2e55ae137e32827869d06b07ac25d2fb7a6024b0e95\"",
+  "Last-Modified": "Tue, 15 Dec 2026 03:20:10 GMT",
   "base": {
     "repo": {
       "name": "pyisemail-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-15T03:20:10Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-14T06:32:37Z",
   "draft": false,
   "e_tag": "\"4e9c78b8395b49f66b1c107e3d6fa52abcf116b71585fd6610fb1e1b4528622f\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pyisemail-feedstock/pull/7",
   "id": 5815847256,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:46:19.993500Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891105357,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxMTA1MzU3",
+      "url": "https://api.github.com/repos/conda-forge/pyisemail-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T03:20:13.168444Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-14T06:34:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T03:20:10Z"
 }

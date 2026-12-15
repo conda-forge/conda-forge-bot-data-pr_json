@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6bd0734f420ba2e936a297e196e1ce8a5c3328a09a416dff8d5c3c5ad275f105\"",
+  "Last-Modified": "Tue, 15 Dec 2026 12:10:26 GMT",
   "base": {
     "repo": {
       "name": "diskcache-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T12:10:23Z",
   "closed_by": null,
   "created_at": "2026-12-15T12:08:10Z",
   "draft": false,
   "e_tag": "\"64e07a1eb28cb18c08f2d0e7aaa7644405e561ef828b53782da984985e85dbbb\"",
   "head": {
-    "ref": "5.6.4_h696e10"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/diskcache-feedstock/pull/37",
   "id": 5842889285,
   "labels": [],
-  "last_fetched": "2026-12-15T12:08:10.883713",
+  "last_fetched": "2026-12-15T12:11:51.214429Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T12:10:23Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-15T12:08:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T12:10:26Z"
 }

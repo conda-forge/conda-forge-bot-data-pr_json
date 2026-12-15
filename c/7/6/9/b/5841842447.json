@@ -1,27 +1,29 @@
 {
+  "ETag": "\"97a84161e2156a22736c6e9aeaa869d76d3743cd2a9cc2b358a7146a662afdd1\"",
+  "Last-Modified": "Tue, 15 Dec 2026 11:07:25 GMT",
   "base": {
     "repo": {
       "name": "r-assertive-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T11:07:21Z",
   "closed_by": null,
   "created_at": "2026-12-15T11:04:48Z",
   "draft": false,
   "e_tag": "\"2c370b45afaa62a84510324f0b4e621099ac0ae6eff2bfbba6b516c1b9b6ee89\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd9b98e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-assertive-feedstock/pull/16",
   "id": 5841842447,
   "labels": [],
-  "last_fetched": "2026-12-15T11:04:48.987962",
+  "last_fetched": "2026-12-15T11:08:54.924054Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T11:07:21Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-15T11:04:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T11:07:25Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"333d7ce8595182ff8bb1a4736326394aa31c8be2895871103cecab3541d1a377\"",
+  "Last-Modified": "Tue, 15 Dec 2026 19:21:43 GMT",
   "base": {
     "repo": {
       "name": "py-rattler-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/py-rattler-feedstock/pull/122",
   "id": 5850649747,
-  "labels": [],
-  "last_fetched": "2026-12-15T19:20:19.521825",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6065014002,
+      "name": "automerge",
+      "node_id": "LA_kwDOKeTuLM8AAAABaYDE8g",
+      "url": "https://api.github.com/repos/conda-forge/py-rattler-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T19:22:56.653904Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 122,
   "state": "open",
-  "updated_at": "2026-12-15T19:20:18Z"
+  "updated_at": "2026-12-15T19:21:43Z"
 }

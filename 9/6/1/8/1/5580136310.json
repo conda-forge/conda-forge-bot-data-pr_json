@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7d8d3b7e84e90837e20812b26f503359247c81892980ade2f054a79aca7dd3b4\"",
-  "Last-Modified": "Tue, 15 Dec 2026 15:45:20 GMT",
+  "ETag": "\"0bd7fe4ed7eaedf0ac755acafb06a8548a93a406efc31bf2476c1501d41f327f\"",
+  "Last-Modified": "Tue, 15 Dec 2026 15:45:17 GMT",
   "base": {
     "repo": {
       "name": "aws-sdk-cpp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/aws-sdk-cpp-feedstock/pull/1025",
   "id": 5580136310,
-  "labels": [],
-  "last_fetched": "2026-12-15T15:46:32.964089Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T15:45:20.335142Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1025,
   "state": "closed",
-  "updated_at": "2026-12-15T15:45:20Z"
+  "updated_at": "2026-12-15T15:45:17Z"
 }

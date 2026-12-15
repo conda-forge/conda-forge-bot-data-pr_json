@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b1f207ee70c1fe344ad613fe662af3b3e319b7e811538b0ab57e450314e2d500\"",
+  "Last-Modified": "Tue, 15 Dec 2026 13:22:23 GMT",
   "base": {
     "repo": {
       "name": "r-oai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T13:22:19Z",
   "closed_by": null,
   "created_at": "2026-12-15T13:20:09Z",
   "draft": false,
   "e_tag": "\"295b74bea87f96bee0e9954011165509a34bdbadca8ba4da237f5118b11863eb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5e5ec2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-oai-feedstock/pull/9",
   "id": 5844132100,
   "labels": [],
-  "last_fetched": "2026-12-15T13:20:10.079123",
+  "last_fetched": "2026-12-15T13:23:48.829694Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T13:22:19Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-15T13:20:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T13:22:23Z"
 }

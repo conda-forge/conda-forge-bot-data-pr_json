@@ -1,27 +1,29 @@
 {
+  "ETag": "\"872f9d7566852cc530bb315e351ed2012d5660f0c5ebb43b1cc1f8415d4e8cc3\"",
+  "Last-Modified": "Tue, 15 Dec 2026 19:18:41 GMT",
   "base": {
     "repo": {
       "name": "envstack-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T19:18:37Z",
   "closed_by": null,
   "created_at": "2026-12-15T19:16:26Z",
   "draft": false,
   "e_tag": "\"62257446a813619d61a3318a4002d928dbd82c40a108359ae9bde0f1a39b0866\"",
   "head": {
-    "ref": "1.1.0_hb6414e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/envstack-feedstock/pull/8",
   "id": 5850587110,
   "labels": [],
-  "last_fetched": "2026-12-15T19:16:26.877927",
+  "last_fetched": "2026-12-15T19:19:56.715705Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T19:18:37Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-15T19:16:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T19:18:41Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2a0cd1bf2f83d9a7b228bb539457feab68f4beee5d013331f6230c04f6fb9ec0\"",
-  "Last-Modified": "Tue, 15 Dec 2026 05:45:50 GMT",
+  "ETag": "\"417b60f3df8cacbc1ed80c8c4bc336c5f7aef4c9dd2ae739c9d9ea48be4be5a1\"",
+  "Last-Modified": "Tue, 15 Dec 2026 15:33:41 GMT",
   "base": {
     "repo": {
       "name": "rstr-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rstr-feedstock/pull/9",
   "id": 5837126148,
-  "labels": [],
-  "last_fetched": "2026-12-15T10:59:54.695800Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891334156,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzM0MTU2",
+      "url": "https://api.github.com/repos/conda-forge/rstr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T15:35:25.533260Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 9,
   "state": "open",
-  "updated_at": "2026-12-15T05:45:50Z"
+  "updated_at": "2026-12-15T15:33:41Z"
 }

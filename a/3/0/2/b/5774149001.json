@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b29bd5d43b3053f5a5f7eba65772984f3b8b623253362c4de7ef84c242a79c05\"",
-  "Last-Modified": "Fri, 11 Dec 2026 12:11:53 GMT",
+  "ETag": "\"0bccb97816e4d2eca1b77ddeb1e6f97c311ec8b024b3ce4aa9fa771e3bcdeaf4\"",
+  "Last-Modified": "Tue, 15 Dec 2026 02:38:26 GMT",
   "base": {
     "repo": {
       "name": "dawn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/dawn-feedstock/pull/24",
   "id": 5774149001,
-  "labels": [],
-  "last_fetched": "2026-12-11T15:20:25.669796Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12730819215,
+      "name": "automerge",
+      "node_id": "LA_kwDOVNjsF88AAAAC9tDijw",
+      "url": "https://api.github.com/repos/conda-forge/dawn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T02:40:01.679092Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 24,
   "state": "open",
-  "updated_at": "2026-12-11T12:11:53Z"
+  "updated_at": "2026-12-15T02:38:26Z"
 }

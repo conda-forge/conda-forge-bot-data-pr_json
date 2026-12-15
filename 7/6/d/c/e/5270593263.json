@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e1d265a5bf3dee124b22d8870df4f0ee8d023ad73dc9a007a5178323af9e48f4\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"a58274947987ad7a2f2946932d431a01efa98b3e2ee2ed062b3c7d54bd16e689\"",
+  "Last-Modified": "Tue, 15 Dec 2026 09:16:30 GMT",
   "base": {
     "repo": {
       "name": "lean-ctx-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/lean-ctx-feedstock/pull/18",
   "id": 5270593263,
-  "labels": [],
-  "last_fetched": "2026-12-14T08:28:54.744436Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11810128591,
+      "name": "automerge",
+      "node_id": "LA_kwDOT2KT5s8AAAACv_BCzw",
+      "url": "https://api.github.com/repos/conda-forge/lean-ctx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T09:18:18.229574Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-11-12T03:06:45Z"
+  "updated_at": "2026-12-15T09:16:30Z"
 }

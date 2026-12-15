@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0042a1dd2cfe19011f7b82ea63d5441e3aaa9ad05360840cd5bb00ff05cc26db\"",
+  "Last-Modified": "Tue, 15 Dec 2026 09:52:34 GMT",
   "base": {
     "repo": {
       "name": "sumy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T09:52:30Z",
   "closed_by": null,
   "created_at": "2026-12-15T09:50:34Z",
   "draft": false,
   "e_tag": "\"9df84a5bc5e10c5025210f9304cfcf4d396fdf6bdca0405e401b50a7718bc81b\"",
   "head": {
-    "ref": "0.15.0_h7d41aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sumy-feedstock/pull/11",
   "id": 5840602464,
   "labels": [],
-  "last_fetched": "2026-12-15T09:50:35.629071",
+  "last_fetched": "2026-12-15T09:53:51.836840Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T09:52:30Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-15T09:50:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T09:52:34Z"
 }

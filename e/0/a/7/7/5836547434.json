@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f75c677c4da814d66c528140cb8a1c67b4e0380f289455f2ab6184786d9727f7\"",
-  "Last-Modified": "Tue, 15 Dec 2026 15:41:58 GMT",
+  "ETag": "\"fb02188ac58521b97192e2fbf6c7cab1bf219d0a007093734a3b75d56454ec1c\"",
+  "Last-Modified": "Tue, 15 Dec 2026 21:59:46 GMT",
   "base": {
     "repo": {
       "name": "tox-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/tox-feedstock/pull/295",
   "id": 5836547434,
-  "labels": [],
-  "last_fetched": "2026-12-15T15:59:30.723168Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891419592,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDE5NTky",
+      "url": "https://api.github.com/repos/conda-forge/tox-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T22:01:25.438732Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 295,
   "state": "open",
-  "updated_at": "2026-12-15T15:41:58Z"
+  "updated_at": "2026-12-15T21:59:46Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3d2611e6c9f0509eaf0fa4cb5bb224ede0167677d2b971e5e22acadb7c6bdb67\"",
+  "Last-Modified": "Tue, 15 Dec 2026 12:38:31 GMT",
   "base": {
     "repo": {
       "name": "terraform-provider-grafana-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T12:38:28Z",
   "closed_by": null,
   "created_at": "2026-12-15T12:22:20Z",
   "draft": false,
   "e_tag": "\"b30449095e1f86852b7ba785418d00c5e231121fb0754812dd5cae65600c983f\"",
   "head": {
-    "ref": "5.3.0_h209d2b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terraform-provider-grafana-feedstock/pull/128",
   "id": 5843135166,
   "labels": [],
-  "last_fetched": "2026-12-15T12:22:21.190915",
+  "last_fetched": "2026-12-15T12:39:36.555223Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T12:38:28Z",
   "number": 128,
-  "state": "open",
-  "updated_at": "2026-12-15T12:22:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T12:38:31Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"50d67bd31f75c311d55d48808d1f25d2712f86e649f170dad189eaf7ee58f4a8\"",
+  "Last-Modified": "Tue, 15 Dec 2026 20:13:03 GMT",
   "base": {
     "repo": {
       "name": "langchain-pinecone-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/langchain-pinecone-feedstock/pull/1",
   "id": 5851358863,
-  "labels": [],
-  "last_fetched": "2026-12-15T20:02:59.707486",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12265029975,
+      "name": "automerge",
+      "node_id": "LA_kwDOUhdRMM8AAAAC2w2BVw",
+      "url": "https://api.github.com/repos/conda-forge/langchain-pinecone-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T20:14:41.730767Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 1,
   "state": "open",
-  "updated_at": "2026-12-15T20:02:58Z"
+  "updated_at": "2026-12-15T20:13:03Z"
 }

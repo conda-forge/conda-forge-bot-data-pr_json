@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c5018c7738e466182eb514cfb6ecdfcb093bbda3a173c421ef4a984a78d0b736\"",
-  "Last-Modified": "Tue, 15 Dec 2026 15:42:10 GMT",
+  "ETag": "\"cee59c639d093217273f92513246d73ca0ee12e99203b51a94407d626dcef627\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:01:06 GMT",
   "base": {
     "repo": {
       "name": "platformdirs-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/platformdirs-feedstock/pull/94",
   "id": 5836481161,
-  "labels": [],
-  "last_fetched": "2026-12-15T19:44:03.593782Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3270903586,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMjcwOTAzNTg2",
+      "url": "https://api.github.com/repos/conda-forge/platformdirs-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T22:02:56.359239Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 94,
   "state": "open",
-  "updated_at": "2026-12-15T15:42:10Z"
+  "updated_at": "2026-12-15T22:01:06Z"
 }

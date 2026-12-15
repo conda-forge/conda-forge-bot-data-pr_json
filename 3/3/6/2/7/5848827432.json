@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a32d59d7f7459ecba0215011872d3c2cd7d3ec6f3a6da741a261009537e9ecb3\"",
-  "Last-Modified": "Tue, 15 Dec 2026 18:25:44 GMT",
+  "ETag": "\"c74a7934976c814d7072066e2301653f7a3e009dec337766f11a186c3a4fa98d\"",
+  "Last-Modified": "Tue, 15 Dec 2026 18:27:30 GMT",
   "base": {
     "repo": {
       "name": "python-fasthtml-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T18:27:27Z",
   "closed_by": null,
   "created_at": "2026-12-15T17:31:42Z",
   "draft": false,
   "e_tag": "\"68665ab448d73cc21edb91729d4e5434f022c6808bd513622445adfc9979e3cf\"",
   "head": {
-    "ref": "0.15.4_he8d91a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/python-fasthtml-feedstock/pull/109",
   "id": 5848827432,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/python-fasthtml-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-15T18:27:24.460063Z",
+  "last_fetched": "2026-12-15T18:28:40.118403Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T18:27:26Z",
   "number": 109,
-  "state": "open",
-  "updated_at": "2026-12-15T18:25:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T18:27:30Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6b0eda44a5942ee254b2f0285e29df1f60f36ff2bc2f965eec67f697e28d0055\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:44:51 GMT",
   "base": {
     "repo": {
       "name": "r-bde-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T22:44:47Z",
   "closed_by": null,
   "created_at": "2026-12-15T22:42:35Z",
   "draft": false,
   "e_tag": "\"3a0673de47bea3d732bdce5dd0187466a5a1c7b2d7c4cccce45c8c51591b9c6e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb90942"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bde-feedstock/pull/4",
   "id": 5853831232,
   "labels": [],
-  "last_fetched": "2026-12-15T22:42:36.259039",
+  "last_fetched": "2026-12-15T22:46:16.365382Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T22:44:47Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-15T22:42:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T22:44:51Z"
 }

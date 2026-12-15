@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a5bebbd33f77f8a7b6f66189c439e94837da3752f53447acbb433030d0e7ff4d\"",
-  "Last-Modified": "Tue, 15 Dec 2026 05:22:41 GMT",
+  "ETag": "\"b78e28dea6f75a8c76ed50bd80dd2299e7ab11ce0f9cd8ee46ed8d64f1f94c6c\"",
+  "Last-Modified": "Tue, 15 Dec 2026 05:22:38 GMT",
   "base": {
     "repo": {
       "name": "opencosmo-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/opencosmo-feedstock/pull/49",
   "id": 5094754362,
-  "labels": [],
-  "last_fetched": "2026-12-15T05:24:10.354892Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T05:22:41.568647Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 49,
   "state": "closed",
-  "updated_at": "2026-12-15T05:22:41Z"
+  "updated_at": "2026-12-15T05:22:38Z"
 }

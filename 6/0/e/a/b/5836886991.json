@@ -1,41 +1,29 @@
 {
-  "ETag": "\"4f4fcf833e96cf2422f00775dda45113ab4a56fd09c2743917997c9d05dc10d4\"",
-  "Last-Modified": "Tue, 15 Dec 2026 15:39:51 GMT",
+  "ETag": "\"f5fa1b88434ee6e47eb52a394d8d64eb2b6aa16aefc369a7e13ff6f2ebd4f60b\"",
+  "Last-Modified": "Tue, 15 Dec 2026 17:21:28 GMT",
   "base": {
     "repo": {
       "name": "hypothesis-jsonschema-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T17:21:28Z",
   "closed_by": null,
   "created_at": "2026-12-15T05:23:45Z",
   "draft": false,
   "e_tag": "\"b13594f094d70f3014ce34d991121545f626a6997442c42e93a61ade1bd81d7e\"",
   "head": {
-    "ref": "0.23.3_h2593e8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hypothesis-jsonschema-feedstock/pull/41",
   "id": 5836886991,
-  "labels": [
-    {
-      "archived_at": null,
-      "archived_by": null,
-      "color": "0e8a16",
-      "default": false,
-      "description": "Merge the PR when CI passes",
-      "id": 1890943683,
-      "name": "automerge",
-      "node_id": "MDU6TGFiZWwxODkwOTQzNjgz",
-      "url": "https://api.github.com/repos/conda-forge/hypothesis-jsonschema-feedstock/labels/automerge"
-    }
-  ],
-  "last_fetched": "2026-12-15T15:41:29.804489Z",
+  "labels": [],
+  "last_fetched": "2026-12-15T17:23:02.056167Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T17:21:28Z",
   "number": 41,
-  "state": "open",
-  "updated_at": "2026-12-15T15:39:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T17:21:28Z"
 }

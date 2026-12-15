@@ -1,27 +1,29 @@
 {
+  "ETag": "\"479a29e78d3d2419b78b10da1683234c5b40bd9c41ca819c4bd32f4c938cac6d\"",
+  "Last-Modified": "Tue, 15 Dec 2026 19:32:14 GMT",
   "base": {
     "repo": {
       "name": "proj-data-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T19:32:14Z",
   "closed_by": null,
   "created_at": "2026-12-15T19:23:54Z",
   "draft": false,
   "e_tag": "\"42f0ac80166262da98ee79efb01cdfea8f2ff19209ee33046774f04f6b27527f\"",
   "head": {
-    "ref": "1.26_h9579f7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/proj-data-feedstock/pull/34",
   "id": 5850710541,
   "labels": [],
-  "last_fetched": "2026-12-15T19:23:55.172746",
+  "last_fetched": "2026-12-15T19:33:34.099774Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T19:32:14Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-15T19:23:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T19:32:14Z"
 }

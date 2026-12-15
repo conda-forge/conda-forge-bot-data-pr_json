@@ -1,4 +1,6 @@
 {
+  "ETag": "\"650d567c92fb3e776ba8879186678e1e2481ae7acb63cfbee5847a9124834e7a\"",
+  "Last-Modified": "Tue, 15 Dec 2026 00:52:43 GMT",
   "base": {
     "repo": {
       "name": "tiny-cuda-nn-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tiny-cuda-nn-feedstock/pull/26",
   "id": 5833574109,
-  "labels": [],
-  "last_fetched": "2026-12-15T00:38:50.191749",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8421798288,
+      "name": "automerge",
+      "node_id": "LA_kwDOOV7wrM8AAAAB9fpxkA",
+      "url": "https://api.github.com/repos/conda-forge/tiny-cuda-nn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T00:54:51.490521Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 26,
   "state": "open",
-  "updated_at": "2026-12-15T00:38:49Z"
+  "updated_at": "2026-12-15T00:52:43Z"
 }

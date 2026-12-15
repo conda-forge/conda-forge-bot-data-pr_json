@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b9c64519b3e55290c326c4c10e28db092fbb88000bfd4007aca07220117f6971\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"550168b6dd5015ef0b6be03f11c9588abe2d819766fac5150b007fb8ae99ecf1\"",
+  "Last-Modified": "Tue, 15 Dec 2026 22:37:05 GMT",
   "base": {
     "repo": {
       "name": "python-symengine-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/python-symengine-feedstock/pull/68",
   "id": 5436271446,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:36:19.753078Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891175414,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTc1NDE0",
+      "url": "https://api.github.com/repos/conda-forge/python-symengine-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T22:38:14.719290Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 68,
   "state": "open",
-  "updated_at": "2026-11-22T05:57:55Z"
+  "updated_at": "2026-12-15T22:37:05Z"
 }

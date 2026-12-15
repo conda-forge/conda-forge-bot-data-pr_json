@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b38e014169acbe48334a5362c8328f536338aaf7bb7f6b2cf6c4e795193ad636\"",
+  "Last-Modified": "Tue, 15 Dec 2026 01:00:44 GMT",
   "base": {
     "repo": {
       "name": "lance-csr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T01:00:40Z",
   "closed_by": null,
   "created_at": "2026-12-14T23:32:22Z",
   "draft": false,
   "e_tag": "\"abfd22cbdb8bdc946af299bf2b4424b3a8446139f3ff004cb9c7b4bd9d835265\"",
   "head": {
-    "ref": "0.19.2_h3641f5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/lance-csr-feedstock/pull/7",
   "id": 5832752072,
   "labels": [],
-  "last_fetched": "2026-12-14T23:32:23.535446",
+  "last_fetched": "2026-12-15T01:02:02.290075Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T01:00:40Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-14T23:32:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T01:00:44Z"
 }

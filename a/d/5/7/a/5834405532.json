@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7117b31e57b07f5e805873f5bf0029d8f06a10129dcee1891b58e880c63a671e\"",
-  "Last-Modified": "Tue, 15 Dec 2026 01:52:40 GMT",
+  "ETag": "\"841cff9b4d0e4e687aa9838acd5d56fce81d0a8085e6e681332cd682e945db68\"",
+  "Last-Modified": "Tue, 15 Dec 2026 16:51:35 GMT",
   "base": {
     "repo": {
       "name": "tox-gh-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-15T16:51:35Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T01:51:11Z",
   "draft": false,
   "e_tag": "\"9357de68096558fa040d896c3191299ffa864d2d204f9a63b1bf31c907e7a80a\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tox-gh-feedstock/pull/19",
   "id": 5834405532,
-  "labels": [],
-  "last_fetched": "2026-12-15T02:27:10.159683Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 7471608315,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOMyZM2s8AAAABvVex-w",
+      "url": "https://api.github.com/repos/conda-forge/tox-gh-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T16:51:38.389688Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-15T01:52:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T16:51:35Z"
 }

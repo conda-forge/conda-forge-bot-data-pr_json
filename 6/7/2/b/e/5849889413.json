@@ -1,27 +1,29 @@
 {
+  "ETag": "\"75faff683a843c92907e84405b09e04313f540715f716eca261af8824e7b1e7a\"",
+  "Last-Modified": "Tue, 15 Dec 2026 19:00:33 GMT",
   "base": {
     "repo": {
       "name": "r-scam-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T19:00:29Z",
   "closed_by": null,
   "created_at": "2026-12-15T18:34:02Z",
   "draft": false,
   "e_tag": "\"983d75bf3826edd38c9ff6bd259cfc1dc8d2842d511e524bb365f53d2417b1a1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h21ea27"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-scam-feedstock/pull/16",
   "id": 5849889413,
   "labels": [],
-  "last_fetched": "2026-12-15T18:34:02.782042",
+  "last_fetched": "2026-12-15T19:02:04.674533Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T19:00:29Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-15T18:34:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T19:00:33Z"
 }

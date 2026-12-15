@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6a46b6037cb0d2ce27fab0a249741e8bff0d3b902a7820d22ca4668465970457\"",
+  "Last-Modified": "Tue, 15 Dec 2026 03:28:49 GMT",
   "base": {
     "repo": {
       "name": "deepagents-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T03:28:49Z",
   "closed_by": null,
   "created_at": "2026-12-15T02:34:59Z",
   "draft": false,
   "e_tag": "\"f38c04bc1cec23395cbad90320ea6ffc02848f05c35085c78498e96334698311\"",
   "head": {
-    "ref": "0.7.52_h720f0d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/deepagents-feedstock/pull/62",
   "id": 5834917206,
   "labels": [],
-  "last_fetched": "2026-12-15T02:34:59.972846",
+  "last_fetched": "2026-12-15T03:30:24.301675Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T03:28:48Z",
   "number": 62,
-  "state": "open",
-  "updated_at": "2026-12-15T02:34:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T03:28:49Z"
 }

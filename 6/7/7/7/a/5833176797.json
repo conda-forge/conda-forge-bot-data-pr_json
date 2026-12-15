@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a03bbe8b2d5a06b387843415e58aec697c84c8fddda3f6d16ed730e4d0d7dc2a\"",
+  "Last-Modified": "Tue, 15 Dec 2026 00:08:06 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-bedrock-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T00:08:03Z",
   "closed_by": null,
   "created_at": "2026-12-15T00:05:59Z",
   "draft": false,
   "e_tag": "\"72271d6eedc4dc8737b49079c8c31e88d3cb477cbacc2d11eed3ad526ecd0d63\"",
   "head": {
-    "ref": "0.64.1_hbe86ee"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-bedrock-feedstock/pull/103",
   "id": 5833176797,
   "labels": [],
-  "last_fetched": "2026-12-15T00:06:00.490743",
+  "last_fetched": "2026-12-15T00:09:14.957066Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T00:08:03Z",
   "number": 103,
-  "state": "open",
-  "updated_at": "2026-12-15T00:05:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T00:08:06Z"
 }

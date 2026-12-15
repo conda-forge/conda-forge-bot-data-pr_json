@@ -1,29 +1,41 @@
 {
-  "ETag": "\"0b977e2bd15624a103a7662013a0b8c752d9e8d215e8f58529c5607d75ebe9ea\"",
-  "Last-Modified": "Tue, 15 Dec 2026 07:49:58 GMT",
+  "ETag": "\"4a40ef88518b57f0e5e5692a584f9c53e4e0b0106b819a220da4261fcef92e6f\"",
+  "Last-Modified": "Tue, 15 Dec 2026 14:01:22 GMT",
   "base": {
     "repo": {
       "name": "uhdm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T14:01:18Z",
   "closed_by": null,
   "created_at": "2026-12-15T07:48:22Z",
   "draft": false,
   "e_tag": "\"c4a2d53b2ff0daa26c654b247c948230c2ae6e5abf861e33fc65f03d8db0b1a7\"",
   "head": {
-    "ref": "2.2_h568af0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/uhdm-feedstock/pull/49",
   "id": 5838749130,
-  "labels": [],
-  "last_fetched": "2026-12-15T08:25:29.888706Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5952619508,
+      "name": "automerge",
+      "node_id": "LA_kwDOKSehfM8AAAABYs3D9A",
+      "url": "https://api.github.com/repos/conda-forge/uhdm-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T14:02:04.748828Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-15T14:01:18Z",
   "number": 49,
-  "state": "open",
-  "updated_at": "2026-12-15T07:49:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T14:01:22Z"
 }

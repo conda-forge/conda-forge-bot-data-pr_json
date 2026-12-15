@@ -1,27 +1,29 @@
 {
+  "ETag": "\"897c91aecce71c5d65be2d1a29337a158ffb476f47d1021eba693bfdc7c6a48f\"",
+  "Last-Modified": "Tue, 15 Dec 2026 08:27:09 GMT",
   "base": {
     "repo": {
       "name": "r-httr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-15T08:27:05Z",
   "closed_by": null,
   "created_at": "2026-12-15T08:25:00Z",
   "draft": false,
   "e_tag": "\"0ff30b181407aecc187f658303abb568cd0d32486e1ebd5e128f2fe490ac3607\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha64bc2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-httr-feedstock/pull/23",
   "id": 5839258584,
   "labels": [],
-  "last_fetched": "2026-12-15T08:25:01.215687",
+  "last_fetched": "2026-12-15T08:28:31.238430Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-15T08:27:05Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-15T08:25:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-15T08:27:09Z"
 }

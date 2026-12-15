@@ -1,6 +1,6 @@
 {
-  "ETag": "\"11f66371ee97b773655c94b636b591a408826ba0b2423df65be0d5ce63a9c7ae\"",
-  "Last-Modified": "Tue, 15 Dec 2026 07:37:36 GMT",
+  "ETag": "\"57c908172d71e1c16577a76647dd10274d169a87f3f1df9aff3d39873e1a8392\"",
+  "Last-Modified": "Tue, 15 Dec 2026 07:37:34 GMT",
   "base": {
     "repo": {
       "name": "aihwkit-gpu-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/aihwkit-gpu-feedstock/pull/42",
   "id": 5579184798,
-  "labels": [],
-  "last_fetched": "2026-12-15T07:38:42.034493Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-15T07:37:37.124785Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 42,
   "state": "closed",
-  "updated_at": "2026-12-15T07:37:36Z"
+  "updated_at": "2026-12-15T07:37:34Z"
 }

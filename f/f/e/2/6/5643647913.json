@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ffa4bc815f64c40e097a229a7446583b6da668dfd52e45d364878f7aa984586d\"",
-  "Last-Modified": "Fri, 04 Dec 2026 09:12:39 GMT",
+  "ETag": "\"5cf39c6458addbc5227f9db1d75fdef0706b255a2784a16f269d85f58eac99f4\"",
+  "Last-Modified": "Tue, 15 Dec 2026 06:19:27 GMT",
   "base": {
     "repo": {
       "name": "transformers-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/transformers-feedstock/pull/279",
   "id": 5643647913,
-  "labels": [],
-  "last_fetched": "2026-12-11T11:31:05.004361",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891419949,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDE5OTQ5",
+      "url": "https://api.github.com/repos/conda-forge/transformers-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-15T06:19:31.836342Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 279,
   "state": "open",
-  "updated_at": "2026-12-04T09:12:39Z"
+  "updated_at": "2026-12-15T06:19:27Z"
 }

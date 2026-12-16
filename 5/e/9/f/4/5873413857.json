@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e57c25a483feb7e1b38310221154dd43d0f30c84409f15dd743cf986bf8f6665\"",
-  "Last-Modified": "Wed, 16 Dec 2026 20:19:50 GMT",
+  "ETag": "\"6d56339b518e71921628a6d926b6ca4e12d693cfd8a9d0b8a66b5e8b05e5cc1d\"",
+  "Last-Modified": "Wed, 16 Dec 2026 21:54:29 GMT",
   "base": {
     "repo": {
       "name": "html5-parser-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/html5-parser-feedstock/pull/7",
   "id": 5873413857,
-  "labels": [],
-  "last_fetched": "2026-12-16T20:59:37.469001Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6982345811,
+      "name": "automerge",
+      "node_id": "LA_kwDOL-69fc8AAAABoC4kUw",
+      "url": "https://api.github.com/repos/conda-forge/html5-parser-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T21:55:50.770979Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-16T20:21:38Z"
+  "updated_at": "2026-12-16T21:54:29Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"73bbbc792fd30db77592fc01d7c0beb978eb55a612ec56142baf0e4d40edb410\"",
+  "Last-Modified": "Wed, 16 Dec 2026 18:03:29 GMT",
   "base": {
     "repo": {
       "name": "r-bas-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T18:03:24Z",
   "closed_by": null,
   "created_at": "2026-12-16T17:53:38Z",
   "draft": false,
   "e_tag": "\"7efbd1373b4d1793501114acb45ccf0454a67a10ef1578452ff0df8936a08d4f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9e2a9e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bas-feedstock/pull/17",
   "id": 5870885846,
   "labels": [],
-  "last_fetched": "2026-12-16T17:53:38.938522",
+  "last_fetched": "2026-12-16T18:05:04.736982Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T18:03:24Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-16T17:53:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T18:03:29Z"
 }

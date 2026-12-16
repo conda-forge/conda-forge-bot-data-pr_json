@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b0c62cf7e407cc1fa4b99480c5fd5564c2df467c46c595086257c60cb242fe61\"",
+  "Last-Modified": "Wed, 16 Dec 2026 07:12:00 GMT",
   "base": {
     "repo": {
       "name": "ultralytics-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T07:11:55Z",
   "closed_by": null,
   "created_at": "2026-12-16T07:07:11Z",
   "draft": false,
   "e_tag": "\"5c112b1b56104fdaa5b8dcf2ea6cc47c9127d5c97048ca37d6265931c6d6c1ca\"",
   "head": {
-    "ref": "8.4.240_h5217df"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ultralytics-feedstock/pull/728",
   "id": 5859796742,
   "labels": [],
-  "last_fetched": "2026-12-16T07:07:11.964036",
+  "last_fetched": "2026-12-16T07:13:19.346692Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T07:11:55Z",
   "number": 728,
-  "state": "open",
-  "updated_at": "2026-12-16T07:07:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T07:12:00Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"45b603a7113703dbc3b057caf6fd51d345059fb66f5d993315f71fb6b5ae58aa\"",
+  "Last-Modified": "Wed, 16 Dec 2026 12:33:18 GMT",
   "base": {
     "repo": {
       "name": "langflow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T12:33:18Z",
   "closed_by": null,
   "created_at": "2026-12-16T11:11:03Z",
   "draft": false,
   "e_tag": "\"fcdff687d777de69688c084cc9b58fe4ce23e07af56c595984ea545d779ed0a8\"",
   "head": {
-    "ref": "1.14.1_h343862"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/langflow-feedstock/pull/35",
   "id": 5863596331,
   "labels": [],
-  "last_fetched": "2026-12-16T11:11:04.317998",
+  "last_fetched": "2026-12-16T12:35:01.255775Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T12:33:18Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-16T11:11:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T12:33:18Z"
 }

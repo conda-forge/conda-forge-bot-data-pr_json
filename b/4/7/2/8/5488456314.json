@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9480cac6e0b066a7811497c1753baf3f816d8ecc3b91293caefd253cf5252e5b\"",
-  "Last-Modified": "Wed, 25 Nov 2026 09:19:24 GMT",
+  "ETag": "\"94282e9a996535b35f7cda3b77724640f8bd507591256fa8f523a8c3d66ca6de\"",
+  "Last-Modified": "Wed, 16 Dec 2026 16:44:03 GMT",
   "base": {
     "repo": {
       "name": "r-segmented-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-16T16:44:03Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-25T09:15:37Z",
   "draft": false,
   "e_tag": "\"e0b26ae3ed0d41f390d87abc8e5efa35cdefe035d9ab145c348c5e50826e5e90\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-segmented-feedstock/pull/40",
   "id": 5488456314,
-  "labels": [],
-  "last_fetched": "2026-12-09T14:59:58.743248",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T16:44:06.411055Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-11-25T09:19:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T16:44:03Z"
 }

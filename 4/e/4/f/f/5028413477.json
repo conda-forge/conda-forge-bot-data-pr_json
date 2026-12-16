@@ -1,13 +1,13 @@
 {
-  "ETag": "\"3d013f7bf63275d9ebac0b3c66114b02c623c101490a61ee3550d772f1fff280\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"3d685ba396f922550ffaf1ab3c9c9c15f9f31c83b8006803b294030e72a73093\"",
+  "Last-Modified": "Wed, 16 Dec 2026 01:40:13 GMT",
   "base": {
     "repo": {
       "name": "knem-headers-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-16T01:40:13Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-27T04:07:07Z",
   "draft": false,
   "e_tag": "\"a5b2110f2a7c3af5d1c81c52f501d64e08286044e430a8a0e51e8d01d3478b19\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/knem-headers-feedstock/pull/2",
   "id": 5028413477,
-  "labels": [],
-  "last_fetched": "2026-12-14T19:00:37.930291Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 7791860963,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDONT93w88AAAAB0G5c4w",
+      "url": "https://api.github.com/repos/conda-forge/knem-headers-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T01:40:16.253442Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-10-27T04:08:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T01:40:13Z"
 }

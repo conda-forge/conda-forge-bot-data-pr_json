@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ab65451621ca768b0182530f86e4edb369a70fd82d6996ec769cc29493b6d83b\"",
-  "Last-Modified": "Wed, 16 Dec 2026 07:12:55 GMT",
+  "ETag": "\"1a028c8fa32ca2ef40e66d7fba228ffecd00f2b047463c8edacb3e8e2feee15f\"",
+  "Last-Modified": "Wed, 16 Dec 2026 17:28:55 GMT",
   "base": {
     "repo": {
       "name": "strif-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T17:28:55Z",
   "closed_by": null,
   "created_at": "2026-12-16T07:11:22Z",
   "draft": false,
   "e_tag": "\"15b9e780f17f1a3c9568625d869a835d532a7fda7513d9e759863f92dad63c75\"",
   "head": {
-    "ref": "3.2.0_ha6a712"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/strif-feedstock/pull/3",
   "id": 5859850114,
   "labels": [],
-  "last_fetched": "2026-12-16T13:18:09.389763Z",
+  "last_fetched": "2026-12-16T17:30:31.825682Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T17:28:55Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-16T07:12:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T17:28:55Z"
 }

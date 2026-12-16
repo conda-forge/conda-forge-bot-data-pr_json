@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9c23b6a814f8ca687bd1ed41e90b65ccdc7c766eed014febc8dc48510ee897b0\"",
+  "Last-Modified": "Wed, 16 Dec 2026 16:15:08 GMT",
   "base": {
     "repo": {
       "name": "types-psutil-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T16:15:04Z",
   "closed_by": null,
   "created_at": "2026-12-16T16:12:54Z",
   "draft": false,
   "e_tag": "\"41aaf0238f7810d620eb1af8d1922e9a6ab8c660f11dcf7c08cc2e3aba0724b0\"",
   "head": {
-    "ref": "7.2.2.20261216_h90f317"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-psutil-feedstock/pull/80",
   "id": 5869094503,
   "labels": [],
-  "last_fetched": "2026-12-16T16:12:55.209769",
+  "last_fetched": "2026-12-16T16:16:19.537197Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T16:15:04Z",
   "number": 80,
-  "state": "open",
-  "updated_at": "2026-12-16T16:12:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T16:15:08Z"
 }

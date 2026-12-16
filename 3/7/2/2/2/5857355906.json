@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6bc1232d9a009a4f67dc112be5dd088cd3db0f8f261a3d2083c612d761da9ddb\"",
+  "Last-Modified": "Wed, 16 Dec 2026 03:40:59 GMT",
   "base": {
     "repo": {
       "name": "sqlframe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T03:40:55Z",
   "closed_by": null,
   "created_at": "2026-12-16T03:39:05Z",
   "draft": false,
   "e_tag": "\"8bd693c6f5db4bc182d9c9761a7e42187f4e9bfe34e95cfcbb7d09cdfd04fbd4\"",
   "head": {
-    "ref": "4.12.0_h134246"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlframe-feedstock/pull/76",
   "id": 5857355906,
   "labels": [],
-  "last_fetched": "2026-12-16T03:39:05.820620",
+  "last_fetched": "2026-12-16T03:42:06.293034Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T03:40:55Z",
   "number": 76,
-  "state": "open",
-  "updated_at": "2026-12-16T03:39:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T03:40:59Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b255242d297b29e38e99b90a6182334c61f343c45c4b9b3804a396fe9f7d3eaf\"",
+  "Last-Modified": "Wed, 16 Dec 2026 15:30:49 GMT",
   "base": {
     "repo": {
       "name": "r-batch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T15:30:49Z",
   "closed_by": null,
   "created_at": "2026-12-16T15:28:34Z",
   "draft": false,
   "e_tag": "\"f726a0b18e28ae703ef8d3238154392ad43c9e88c422a54b00495e5525bb4ea8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h543b42"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-batch-feedstock/pull/12",
   "id": 5868252254,
   "labels": [],
-  "last_fetched": "2026-12-16T15:28:35.367342",
+  "last_fetched": "2026-12-16T15:32:27.093576Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T15:30:49Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-16T15:28:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T15:30:53Z"
 }

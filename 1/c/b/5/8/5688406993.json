@@ -1,18 +1,18 @@
 {
-  "ETag": "\"c3145aac283ad01d31e76dbc7fa1f6b7d5d452241246c8347bc462370d5c4a06\"",
-  "Last-Modified": "Wed, 16 Dec 2026 00:09:24 GMT",
+  "ETag": "\"031e8e726735f2081e75f5ce95d3ec8b979711ffbc8b0e64b88769dc29844b21\"",
+  "Last-Modified": "Wed, 16 Dec 2026 00:28:54 GMT",
   "base": {
     "repo": {
       "name": "hdf5-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T00:28:54Z",
   "closed_by": null,
   "created_at": "2026-12-07T09:18:53Z",
   "draft": false,
   "e_tag": "\"e179d9c4008612b1fcb566fbd5f06470794f4ddf33157091f136a1a5d00f180c\"",
   "head": {
-    "ref": "rebuild-impi_devel2021_19-0-1_h407357"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hdf5-feedstock/pull/336",
   "id": 5688406993,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/hdf5-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T00:10:59.600605Z",
+  "last_fetched": "2026-12-16T00:30:22.277636Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T00:28:54Z",
   "number": 336,
-  "state": "open",
-  "updated_at": "2026-12-16T00:09:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T00:28:54Z"
 }

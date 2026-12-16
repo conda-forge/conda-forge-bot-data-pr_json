@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f44d3bb8b4bed0160472a49b1166dc12eb2e02d65619f9054c0ba974bd79f2e6\"",
-  "Last-Modified": "Wed, 16 Dec 2026 15:16:29 GMT",
+  "ETag": "\"c733d238104c53dbdc1139d4f3dc1c398f3040dafbfbfb29cc1bbfe1231ce903\"",
+  "Last-Modified": "Wed, 16 Dec 2026 16:21:21 GMT",
   "base": {
     "repo": {
       "name": "r-eicu.demo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T16:21:21Z",
   "closed_by": null,
   "created_at": "2026-12-16T15:14:23Z",
   "draft": false,
   "e_tag": "\"216b57799f657d0bfd40c9ce71f32f18b6d4e542da1a7c7a2e1d6ff2f7fb0da5\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6c4c3f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-eicu.demo-feedstock/pull/3",
   "id": 5867972880,
   "labels": [],
-  "last_fetched": "2026-12-16T15:29:19.747316Z",
+  "last_fetched": "2026-12-16T16:23:05.174917Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T16:21:21Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-16T15:16:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T16:21:21Z"
 }

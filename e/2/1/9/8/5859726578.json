@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a1b650b6d1dee9894ba66f75aa40e42f11396611b14099561e33dd6602f0a1e5\"",
+  "Last-Modified": "Wed, 16 Dec 2026 07:03:53 GMT",
   "base": {
     "repo": {
       "name": "topo-tools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T07:03:49Z",
   "closed_by": null,
   "created_at": "2026-12-16T07:01:40Z",
   "draft": false,
   "e_tag": "\"9a00226933f9fbc7ee9fb3ba635c92a51899ae8e84f9e909f6656b63d2f9842a\"",
   "head": {
-    "ref": "0.29.0_hfc05a0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/topo-tools-feedstock/pull/35",
   "id": 5859726578,
   "labels": [],
-  "last_fetched": "2026-12-16T07:01:41.769574",
+  "last_fetched": "2026-12-16T07:05:18.369568Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T07:03:49Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-16T07:01:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T07:03:53Z"
 }

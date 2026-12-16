@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f00567352749d1a94811ac3b9ca0c7c8fd5eab064dac34df751ed7fe652d9a67\"",
+  "Last-Modified": "Wed, 16 Dec 2026 13:14:35 GMT",
   "base": {
     "repo": {
       "name": "r-scrm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T13:14:32Z",
   "closed_by": null,
   "created_at": "2026-12-16T13:01:27Z",
   "draft": false,
   "e_tag": "\"3c63bc9bd8549b0bf6b5bd76329aa293e643485ff7244e2ba499b40ae6ae4c4f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf47a62"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-scrm-feedstock/pull/14",
   "id": 5865490837,
   "labels": [],
-  "last_fetched": "2026-12-16T13:01:28.346377",
+  "last_fetched": "2026-12-16T13:16:04.024215Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T13:14:32Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-16T13:01:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T13:14:35Z"
 }

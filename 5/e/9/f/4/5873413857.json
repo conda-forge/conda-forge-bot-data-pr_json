@@ -1,18 +1,18 @@
 {
-  "ETag": "\"6d56339b518e71921628a6d926b6ca4e12d693cfd8a9d0b8a66b5e8b05e5cc1d\"",
-  "Last-Modified": "Wed, 16 Dec 2026 21:54:29 GMT",
+  "ETag": "\"f5ae3a6451e13d2898b4853856bd543e83ee9b266b75ca363bdfc32056aa52a5\"",
+  "Last-Modified": "Wed, 16 Dec 2026 22:09:11 GMT",
   "base": {
     "repo": {
       "name": "html5-parser-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T22:09:07Z",
   "closed_by": null,
   "created_at": "2026-12-16T20:19:49Z",
   "draft": false,
   "e_tag": "\"4ebf69a971331efc400b97bf02cc30fa54e5394eb4aa1600abf5a58b7096ab25\"",
   "head": {
-    "ref": "0.5.1_h74b58c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/html5-parser-feedstock/pull/7",
   "id": 5873413857,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/html5-parser-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T21:55:50.770979Z",
+  "last_fetched": "2026-12-16T22:10:28.669729Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T22:09:07Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-16T21:54:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T22:09:11Z"
 }

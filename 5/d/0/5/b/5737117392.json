@@ -1,6 +1,6 @@
 {
-  "ETag": "\"78c3e01df1ba79ede93123bc5c277463476c1990511a8b987ff6843c47ab72ea\"",
-  "Last-Modified": "Wed, 16 Dec 2026 17:28:27 GMT",
+  "ETag": "\"3e7ad2642645f4dba3def1512337a38521e3fc8bfffd53ab513341d8ffae414a\"",
+  "Last-Modified": "Wed, 16 Dec 2026 17:27:48 GMT",
   "base": {
     "repo": {
       "name": "r-audio-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-audio-feedstock/pull/9",
   "id": 5737117392,
-  "labels": [],
-  "last_fetched": "2026-12-16T17:29:09.976195Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T17:27:51.709910Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 9,
   "state": "closed",
-  "updated_at": "2026-12-16T17:28:27Z"
+  "updated_at": "2026-12-16T17:27:48Z"
 }

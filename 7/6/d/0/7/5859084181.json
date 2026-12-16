@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b30770358017c4927d705fb55d92341003f3408d59772c485ab12837607e3346\"",
+  "Last-Modified": "Wed, 16 Dec 2026 06:14:23 GMT",
   "base": {
     "repo": {
       "name": "r-gpfit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T06:14:19Z",
   "closed_by": null,
   "created_at": "2026-12-16T06:12:14Z",
   "draft": false,
   "e_tag": "\"b522040744b879542877a0e7ec9da051c2dba8218f88dd1e15a6ddabd77077e9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h80cdd9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gpfit-feedstock/pull/8",
   "id": 5859084181,
   "labels": [],
-  "last_fetched": "2026-12-16T06:12:15.306196",
+  "last_fetched": "2026-12-16T06:16:00.296475Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T06:14:19Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-16T06:12:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T06:14:23Z"
 }

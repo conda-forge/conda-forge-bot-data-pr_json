@@ -1,27 +1,29 @@
 {
+  "ETag": "\"521c7aaed90574abce7a861f2fbb5b6c0acd5f4f450a708153b22c8358bdac98\"",
+  "Last-Modified": "Wed, 16 Dec 2026 09:03:23 GMT",
   "base": {
     "repo": {
       "name": "r-rinside-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T09:03:18Z",
   "closed_by": null,
   "created_at": "2026-12-16T08:52:52Z",
   "draft": false,
   "e_tag": "\"e1f44cfc63b78043fdd2dfddb5acb99e44bf36af17f8e5a891b498255c214e7a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb2230a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rinside-feedstock/pull/15",
   "id": 5861255267,
   "labels": [],
-  "last_fetched": "2026-12-16T08:52:53.161224",
+  "last_fetched": "2026-12-16T09:04:44.162279Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T09:03:18Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-16T08:52:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T09:03:23Z"
 }

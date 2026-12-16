@@ -1,27 +1,29 @@
 {
+  "ETag": "\"88af6b9be1a8cf10259c75acb20d9e782748dbff10ed0fe9c98e2723c6412f93\"",
+  "Last-Modified": "Wed, 16 Dec 2026 14:10:28 GMT",
   "base": {
     "repo": {
       "name": "tftest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T14:10:28Z",
   "closed_by": null,
   "created_at": "2026-12-16T13:44:07Z",
   "draft": false,
   "e_tag": "\"5534c07c8a6fa46736a23dbe9488ded08f16dd041aa5adb22fac7b939fec566b\"",
   "head": {
-    "ref": "2.1.0_h8e7f7b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tftest-feedstock/pull/8",
   "id": 5866244921,
   "labels": [],
-  "last_fetched": "2026-12-16T13:44:08.529503",
+  "last_fetched": "2026-12-16T14:12:07.295362Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T14:10:28Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-16T13:44:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T14:10:28Z"
 }

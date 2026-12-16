@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bd45b3ea86e458c802157ab1dcedea590861d4fa81eb1af6f4afec9cc7ff9b26\"",
+  "Last-Modified": "Wed, 16 Dec 2026 06:45:05 GMT",
   "base": {
     "repo": {
       "name": "dingo-gw-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T06:45:05Z",
   "closed_by": null,
   "created_at": "2026-12-16T05:26:35Z",
   "draft": false,
   "e_tag": "\"7f6dead7f7f872973446b5e95bf0131274dc67caf1ace5508a01a740567b59f8\"",
   "head": {
-    "ref": "0.10.7_hcbed48"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dingo-gw-feedstock/pull/51",
   "id": 5858552972,
   "labels": [],
-  "last_fetched": "2026-12-16T05:26:36.697486",
+  "last_fetched": "2026-12-16T06:46:42.926517Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T06:45:05Z",
   "number": 51,
-  "state": "open",
-  "updated_at": "2026-12-16T05:26:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T06:45:05Z"
 }

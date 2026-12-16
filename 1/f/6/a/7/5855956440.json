@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9c39d0401147265825fbf91f64b2462ed5fa087b17cf876670bf2d82fd4ff842\"",
-  "Last-Modified": "Wed, 16 Dec 2026 01:36:39 GMT",
+  "ETag": "\"d25d3b4d968f8cf2a3daf4f63d9b6be473f430315a2aaffe2beaddda39be5a10\"",
+  "Last-Modified": "Wed, 16 Dec 2026 16:00:09 GMT",
   "base": {
     "repo": {
       "name": "sesh-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T16:00:09Z",
   "closed_by": null,
   "created_at": "2026-12-16T01:35:01Z",
   "draft": false,
   "e_tag": "\"e302e6fc57d9232d2ab388a6844d78e201b75d560af1add3456eaa4e4fae6830\"",
   "head": {
-    "ref": "2.38.0_h873ece"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sesh-feedstock/pull/28",
   "id": 5855956440,
   "labels": [],
-  "last_fetched": "2026-12-16T03:18:48.939651Z",
+  "last_fetched": "2026-12-16T16:02:25.672911Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T16:00:09Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-16T01:36:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T16:00:09Z"
 }

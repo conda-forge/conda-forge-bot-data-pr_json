@@ -1,27 +1,29 @@
 {
+  "ETag": "\"03633324adaa5a926374546287ad49b7cce229634b00a03e228ff6b7e4c2610b\"",
+  "Last-Modified": "Wed, 16 Dec 2026 17:53:25 GMT",
   "base": {
     "repo": {
       "name": "r-orcme-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T17:53:21Z",
   "closed_by": null,
   "created_at": "2026-12-16T17:51:13Z",
   "draft": false,
   "e_tag": "\"5b066502f106358379daf256a765750579ac1ad87a5821fe2fc688a45612ec79\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hbfef0b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-orcme-feedstock/pull/10",
   "id": 5870843290,
   "labels": [],
-  "last_fetched": "2026-12-16T17:51:14.031120",
+  "last_fetched": "2026-12-16T17:54:31.960697Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T17:53:21Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-16T17:51:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T17:53:25Z"
 }

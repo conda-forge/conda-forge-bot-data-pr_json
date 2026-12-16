@@ -1,29 +1,41 @@
 {
-  "ETag": "\"66e4fd75dc6b4444d7d2da355161d1ee0192fd2ef5f6e7f2d9a32f5cb5bf45e7\"",
-  "Last-Modified": "Tue, 15 Dec 2026 08:02:04 GMT",
+  "ETag": "\"a4cf5aab10be0fb4e6a744ee5acf5418eba21497d80a0977ac7b9f8116339e50\"",
+  "Last-Modified": "Wed, 16 Dec 2026 12:36:50 GMT",
   "base": {
     "repo": {
       "name": "pre-commit-uv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T12:36:48Z",
   "closed_by": null,
   "created_at": "2026-12-15T07:59:58Z",
   "draft": false,
   "e_tag": "\"5a185a44723c3cfa434cd2ec624fe3ffa19e0ac159a7c825da303c858913e100\"",
   "head": {
-    "ref": "4.4.7_h09e7f0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pre-commit-uv-feedstock/pull/16",
   "id": 5838905912,
-  "labels": [],
-  "last_fetched": "2026-12-15T09:59:17.965897Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8904782407,
+      "name": "automerge",
+      "node_id": "LA_kwDOPIeBIM8AAAACEsQyRw",
+      "url": "https://api.github.com/repos/conda-forge/pre-commit-uv-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T12:38:06.140660Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T12:36:48Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-15T08:02:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T12:36:50Z"
 }

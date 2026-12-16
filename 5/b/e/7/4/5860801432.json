@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b7274eca62f424f9dde270cc93ddea5d8654d4c670809a636c079cae2abcacc0\"",
+  "Last-Modified": "Wed, 16 Dec 2026 08:23:43 GMT",
   "base": {
     "repo": {
       "name": "djlint-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T08:23:40Z",
   "closed_by": null,
   "created_at": "2026-12-16T08:21:30Z",
   "draft": false,
   "e_tag": "\"9a9c10ba609e30a66319a07d8f6b79212e7141ac28e8777c1537d5f5fd1ca292\"",
   "head": {
-    "ref": "1.54.9_h3e22a2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/djlint-feedstock/pull/86",
   "id": 5860801432,
   "labels": [],
-  "last_fetched": "2026-12-16T08:21:31.183542",
+  "last_fetched": "2026-12-16T08:25:00.453727Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T08:23:40Z",
   "number": 86,
-  "state": "open",
-  "updated_at": "2026-12-16T08:21:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T08:23:43Z"
 }

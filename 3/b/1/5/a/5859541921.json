@@ -1,29 +1,41 @@
 {
-  "ETag": "\"f4a1e0c1bb97ac93298cdccf764fa0b121f2cf77baa1c2fa6dad40e2c8f602f4\"",
-  "Last-Modified": "Wed, 16 Dec 2026 06:48:33 GMT",
+  "ETag": "\"7624f710464ed45dc63047c48c43330518d4230762d74843b871f07c8e75cebd\"",
+  "Last-Modified": "Wed, 16 Dec 2026 15:22:28 GMT",
   "base": {
     "repo": {
       "name": "python-pam-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T15:22:24Z",
   "closed_by": null,
   "created_at": "2026-12-16T06:46:51Z",
   "draft": false,
   "e_tag": "\"92122f7ad82ef11a118b202c3cdb7e5ff259d6619f343c0caab375269a2eae71\"",
   "head": {
-    "ref": "2.1.2_h54685e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/python-pam-feedstock/pull/5",
   "id": 5859541921,
-  "labels": [],
-  "last_fetched": "2026-12-16T08:01:01.422039Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10287710796,
+      "name": "automerge",
+      "node_id": "LA_kwDORYfQXM8AAAACZTICTA",
+      "url": "https://api.github.com/repos/conda-forge/python-pam-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T15:23:17.840828Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T15:22:24Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-16T06:48:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T15:22:28Z"
 }

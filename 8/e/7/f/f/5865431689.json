@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4aef11beb950679632af7a5062661a472e67937c50716bac4d110f248e887887\"",
+  "Last-Modified": "Wed, 16 Dec 2026 13:00:36 GMT",
   "base": {
     "repo": {
       "name": "r-msos-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T13:00:36Z",
   "closed_by": null,
   "created_at": "2026-12-16T12:58:04Z",
   "draft": false,
   "e_tag": "\"2f993ce6a03df0314f258a029e8a4a5932abc7838811bdeb3b9c85f15b8a2344\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6ccc69"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-msos-feedstock/pull/6",
   "id": 5865431689,
   "labels": [],
-  "last_fetched": "2026-12-16T12:58:05.086424",
+  "last_fetched": "2026-12-16T13:02:37.195590Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T13:00:36Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-16T12:58:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T13:00:41Z"
 }

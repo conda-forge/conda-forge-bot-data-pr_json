@@ -1,18 +1,18 @@
 {
-  "ETag": "\"0e747f95372561c3d6deaf148ed4fa219891aa72e21f4cc4410cbd38535cf65e\"",
-  "Last-Modified": "Wed, 16 Dec 2026 01:25:01 GMT",
+  "ETag": "\"fe443ef2d8c1f845377f5133287afff5b966c8f50515c91c0a506f1f7390b8f3\"",
+  "Last-Modified": "Wed, 16 Dec 2026 01:26:23 GMT",
   "base": {
     "repo": {
       "name": "pysnmp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T01:26:23Z",
   "closed_by": null,
   "created_at": "2026-12-16T01:24:25Z",
   "draft": false,
   "e_tag": "\"5bca7824b64706ba8cfad186dba3f01bbf5e8ceeaa5591036417b21998437c2f\"",
   "head": {
-    "ref": "7.1.37_h42d617"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pysnmp-feedstock/pull/54",
   "id": 5855836176,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pysnmp-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T01:26:23.644657Z",
+  "last_fetched": "2026-12-16T01:27:37.243132Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T01:26:23Z",
   "number": 54,
-  "state": "open",
-  "updated_at": "2026-12-16T01:26:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T01:26:28Z"
 }

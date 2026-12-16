@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5d70e5991850c63b6423e24fecf8aa9cc8e33abd45fca030b1785a7a7872c1e1\"",
+  "Last-Modified": "Wed, 16 Dec 2026 12:58:13 GMT",
   "base": {
     "repo": {
       "name": "r-assertable-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T12:58:13Z",
   "closed_by": null,
   "created_at": "2026-12-16T12:55:49Z",
   "draft": false,
   "e_tag": "\"b39351a1ae44d3721b7e01502389c3243613fb5407a1eed30d6c4bf0460d4002\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5a4968"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-assertable-feedstock/pull/5",
   "id": 5865390984,
   "labels": [],
-  "last_fetched": "2026-12-16T12:55:50.396409",
+  "last_fetched": "2026-12-16T12:59:42.322487Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T12:58:12Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-16T12:55:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T12:58:17Z"
 }

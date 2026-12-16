@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8f42f19191fbafaa22be320e7a08c7d12f717c0716b6053c6b5302e98c0d6a91\"",
+  "Last-Modified": "Wed, 16 Dec 2026 00:33:44 GMT",
   "base": {
     "repo": {
       "name": "fastcore-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T00:33:44Z",
   "closed_by": null,
   "created_at": "2026-12-16T00:08:40Z",
   "draft": false,
   "e_tag": "\"e1c783002e00a69ece04def2e4b5e27b49e31c0cc3d2aff33461bdab0ee67323\"",
   "head": {
-    "ref": "2.3.23_hf9b87c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fastcore-feedstock/pull/248",
   "id": 5854945487,
   "labels": [],
-  "last_fetched": "2026-12-16T00:08:41.502720",
+  "last_fetched": "2026-12-16T00:35:15.001540Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T00:33:44Z",
   "number": 248,
-  "state": "open",
-  "updated_at": "2026-12-16T00:08:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T00:33:44Z"
 }

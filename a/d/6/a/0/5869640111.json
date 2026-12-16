@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5101d93e17db1f1e57ecebd311f18654afeed9423395591f969ca63cca6fda9f\"",
+  "Last-Modified": "Wed, 16 Dec 2026 16:50:01 GMT",
   "base": {
     "repo": {
       "name": "r-loe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T16:49:57Z",
   "closed_by": null,
   "created_at": "2026-12-16T16:42:38Z",
   "draft": false,
   "e_tag": "\"6c3cbaa3bc2f2e9c1a476b493f82444bc37fa541797803cc613e08ebd86ea00e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h46093e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-loe-feedstock/pull/10",
   "id": 5869640111,
   "labels": [],
-  "last_fetched": "2026-12-16T16:42:39.116819",
+  "last_fetched": "2026-12-16T16:51:46.597502Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T16:49:57Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-16T16:42:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T16:50:01Z"
 }

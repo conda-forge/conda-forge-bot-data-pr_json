@@ -1,12 +1,13 @@
 {
-  "ETag": "\"b217e471efd6c583499edb661727e5eae39aaec8fdd4509ee94ace63475af742\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"11a79ee42cb8ada7324cca7bb7f172b90dc45570e8c97013323cf7c452fa3aad\"",
+  "Last-Modified": "Wed, 16 Dec 2026 17:15:36 GMT",
   "base": {
     "repo": {
       "name": "easyocr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T17:15:36Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-05-26T10:56:02Z",
   "draft": false,
   "e_tag": "\"12dea896e8ec6375b629d30264c1d7deff7252d77d78bb3aa1851bba0d49c36b\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/easyocr-feedstock/pull/14",
   "id": 2543717866,
-  "labels": [],
-  "last_fetched": "2026-12-14T18:51:49.108159Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 4689587081,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOIQOV888AAAABF4VriQ",
+      "url": "https://api.github.com/repos/conda-forge/easyocr-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T17:15:39.344236Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 14,
-  "state": "open",
-  "updated_at": "2025-05-26T10:57:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T17:15:36Z"
 }

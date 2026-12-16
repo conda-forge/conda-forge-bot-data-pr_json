@@ -1,4 +1,6 @@
 {
+  "ETag": "\"11da8c3774c074ad5fbb84a3952a9f1433caf677c2c617c489c1884fb3ebf2c1\"",
+  "Last-Modified": "Wed, 16 Dec 2026 13:11:39 GMT",
   "base": {
     "repo": {
       "name": "lalinference-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/lalinference-feedstock/pull/81",
   "id": 5865295922,
-  "labels": [],
-  "last_fetched": "2026-12-16T12:50:30.331156",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890953075,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTUzMDc1",
+      "url": "https://api.github.com/repos/conda-forge/lalinference-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T13:13:01.794980Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 81,
   "state": "open",
-  "updated_at": "2026-12-16T12:50:29Z"
+  "updated_at": "2026-12-16T13:11:39Z"
 }

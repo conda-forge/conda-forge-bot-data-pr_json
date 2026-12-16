@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8a4e68771d8342a84900d7444c3c53648465189844522824d29b7d7d18db4e1d\"",
+  "Last-Modified": "Wed, 16 Dec 2026 04:20:50 GMT",
   "base": {
     "repo": {
       "name": "r-dagwood-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T04:20:46Z",
   "closed_by": null,
   "created_at": "2026-12-16T04:18:32Z",
   "draft": false,
   "e_tag": "\"4e83639fceb57fca88ad03145f05887180d2ebfad86d272c04917d345c968c64\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc64749"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dagwood-feedstock/pull/5",
   "id": 5857792295,
   "labels": [],
-  "last_fetched": "2026-12-16T04:18:32.734487",
+  "last_fetched": "2026-12-16T04:22:14.175149Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T04:20:46Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-16T04:18:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T04:20:50Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"01d426a305c5662031f7d458519c943e1fd2599d50b537cf6a2115c9fd8809f1\"",
+  "Last-Modified": "Wed, 16 Dec 2026 19:35:41 GMT",
   "base": {
     "repo": {
       "name": "r-rebus-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T19:35:37Z",
   "closed_by": null,
   "created_at": "2026-12-16T19:33:20Z",
   "draft": false,
   "e_tag": "\"2edc21445194429e0b49b1be8d165e8ac9e412a41af271f64acd5c4f70e4a5c0\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h83de89"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rebus-feedstock/pull/11",
   "id": 5872608240,
   "labels": [],
-  "last_fetched": "2026-12-16T19:33:20.831858",
+  "last_fetched": "2026-12-16T19:37:48.956324Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T19:35:36Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-16T19:33:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T19:35:41Z"
 }

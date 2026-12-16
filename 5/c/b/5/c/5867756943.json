@@ -1,18 +1,18 @@
 {
-  "ETag": "\"1e63690161a2a1fbb7deed450ed36647937257cf1e7f90c4c1834ff428e5ace4\"",
-  "Last-Modified": "Wed, 16 Dec 2026 15:05:25 GMT",
+  "ETag": "\"69fee9dcbda3e4d610dd77188ef01a6f9113a09fb0b372bab9b4fd86ef399d16\"",
+  "Last-Modified": "Wed, 16 Dec 2026 15:19:24 GMT",
   "base": {
     "repo": {
       "name": "pixi-pfx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T15:19:19Z",
   "closed_by": null,
   "created_at": "2026-12-16T15:03:33Z",
   "draft": false,
   "e_tag": "\"b3cf32c02c2a6d581a53b675a4afc7847c15e5a73a91f7663473f5045eeb9161\"",
   "head": {
-    "ref": "0.4.0_ha0f2e8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pixi-pfx-feedstock/pull/2",
   "id": 5867756943,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pixi-pfx-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T15:06:08.929232Z",
+  "last_fetched": "2026-12-16T15:20:58.908549Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T15:19:19Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-16T15:05:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T15:19:24Z"
 }

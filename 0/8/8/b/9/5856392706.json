@@ -1,27 +1,29 @@
 {
+  "ETag": "\"426e528a02bcd6e871662d7b4d1652381e5127817d722a9f9f364b1ecdfb9154\"",
+  "Last-Modified": "Wed, 16 Dec 2026 02:15:45 GMT",
   "base": {
     "repo": {
       "name": "r-unireg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T02:15:45Z",
   "closed_by": null,
   "created_at": "2026-12-16T02:13:37Z",
   "draft": false,
   "e_tag": "\"433846ecd7fa060dee435bf5cd313810d0b9a4e72d247a20ac71a330d5484bef\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hcab2a9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-unireg-feedstock/pull/11",
   "id": 5856392706,
   "labels": [],
-  "last_fetched": "2026-12-16T02:13:38.400795",
+  "last_fetched": "2026-12-16T02:17:02.659649Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T02:15:45Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-16T02:13:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T02:15:50Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"3aeb5dd5d719ce5cbd2aa235859778c10266eda25251b9ee98b99ab35489fd8d\"",
-  "Last-Modified": "Tue, 15 Dec 2026 22:03:33 GMT",
+  "ETag": "\"a30ff24ae720e618608e25512a666ea3adc8d1791204108d043d631da60307b0\"",
+  "Last-Modified": "Wed, 16 Dec 2026 05:03:00 GMT",
   "base": {
     "repo": {
       "name": "ffmpeg-normalize-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T05:03:00Z",
   "closed_by": null,
   "created_at": "2026-12-15T22:01:56Z",
   "draft": false,
   "e_tag": "\"ff0d9080d7db9fedead793355b84fd5165fa18fca0d950a73c68254f1a579599\"",
   "head": {
-    "ref": "1.46.5_hb4125c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ffmpeg-normalize-feedstock/pull/85",
   "id": 5853244066,
   "labels": [],
-  "last_fetched": "2026-12-15T22:33:02.824969Z",
+  "last_fetched": "2026-12-16T05:04:05.583236Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T05:03:00Z",
   "number": 85,
-  "state": "open",
-  "updated_at": "2026-12-15T22:03:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T05:03:00Z"
 }

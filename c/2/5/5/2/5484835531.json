@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ed91b32f0d985bec9e3052ae5d79b1d51ade551ecf4354826b4c96a64caca9f3\"",
-  "Last-Modified": "Wed, 16 Dec 2026 08:42:45 GMT",
+  "ETag": "\"b27c110ec500500903ba05cc66b6e9c82517049d1018881568900af82138ebaf\"",
+  "Last-Modified": "Wed, 16 Dec 2026 08:42:42 GMT",
   "base": {
     "repo": {
       "name": "r-liver-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-liver-feedstock/pull/5",
   "id": 5484835531,
-  "labels": [],
-  "last_fetched": "2026-12-16T08:44:14.178996Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T08:42:45.795468Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-16T08:42:45Z"
+  "updated_at": "2026-12-16T08:42:42Z"
 }

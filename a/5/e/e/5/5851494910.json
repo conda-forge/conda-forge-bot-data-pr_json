@@ -1,13 +1,13 @@
 {
-  "ETag": "\"fb8a19a2cb6e87ba20b190dc5fd52d5a6dc21b0d0423de0c81ee052f86b8587c\"",
-  "Last-Modified": "Tue, 15 Dec 2026 20:12:52 GMT",
+  "ETag": "\"de121835183fa36c2e1349f8d8196b237aff7b7a15e8d0f1ca407d2a81cb3566\"",
+  "Last-Modified": "Wed, 16 Dec 2026 09:16:21 GMT",
   "base": {
     "repo": {
       "name": "labmaze-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-16T09:16:21Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T20:11:22Z",
   "draft": false,
   "e_tag": "\"0874a4fc065fd1d566716d424f13926ca5e8d973380ddd5618f36ee675e030ca\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/labmaze-feedstock/pull/27",
   "id": 5851494910,
-  "labels": [],
-  "last_fetched": "2026-12-16T01:58:17.582331Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 4937698879,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOIqaP4c8AAAABJk9OPw",
+      "url": "https://api.github.com/repos/conda-forge/labmaze-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T09:16:24.525238Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-15T20:12:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T09:16:21Z"
 }

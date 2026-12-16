@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bd8da7c2f29da9379e8b6b6e6d41bb217306f0e3d5f7c0a6e292f4f391f35fa0\"",
+  "Last-Modified": "Wed, 16 Dec 2026 11:55:57 GMT",
   "base": {
     "repo": {
       "name": "r-cosinor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T11:55:53Z",
   "closed_by": null,
   "created_at": "2026-12-16T11:53:37Z",
   "draft": false,
   "e_tag": "\"0a75e48356e5270cb57632e657c305596dd9180e7bedb8c61ff13083d77e7812\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf763a6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-cosinor-feedstock/pull/8",
   "id": 5864291077,
   "labels": [],
-  "last_fetched": "2026-12-16T11:53:38.610831",
+  "last_fetched": "2026-12-16T11:57:20.308035Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T11:55:53Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-16T11:53:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T11:55:57Z"
 }

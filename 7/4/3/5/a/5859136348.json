@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5aed8ff29798f1d830efe9283402d8904fabfc616de78954f8c937c7a7e2c4ce\"",
+  "Last-Modified": "Wed, 16 Dec 2026 06:18:48 GMT",
   "base": {
     "repo": {
       "name": "r-bioset-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T06:18:44Z",
   "closed_by": null,
   "created_at": "2026-12-16T06:16:24Z",
   "draft": false,
   "e_tag": "\"b360ebd4047eabd8125306bdb233baf6df02984e8b36a286e316842d1cf2a5b8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hec618a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bioset-feedstock/pull/10",
   "id": 5859136348,
   "labels": [],
-  "last_fetched": "2026-12-16T06:16:25.435088",
+  "last_fetched": "2026-12-16T06:20:27.771511Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T06:18:44Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-16T06:16:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T06:18:48Z"
 }

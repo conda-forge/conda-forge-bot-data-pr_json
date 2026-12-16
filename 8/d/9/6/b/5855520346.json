@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aa099f39dd0b11cc5cc603b2d62f5149a42ed8af544c13383ab2f59e27046b64\"",
+  "Last-Modified": "Wed, 16 Dec 2026 00:58:48 GMT",
   "base": {
     "repo": {
       "name": "r-sizer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T00:58:44Z",
   "closed_by": null,
   "created_at": "2026-12-16T00:56:35Z",
   "draft": false,
   "e_tag": "\"4000dd0d0e0c820d9cf8ff1dfbeb9d54e2052a20cbe95ae34874d90af4342fd8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2fefe6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sizer-feedstock/pull/11",
   "id": 5855520346,
   "labels": [],
-  "last_fetched": "2026-12-16T00:56:36.174044",
+  "last_fetched": "2026-12-16T01:00:12.822118Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T00:58:44Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-16T00:56:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T00:58:48Z"
 }

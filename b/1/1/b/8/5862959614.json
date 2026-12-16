@@ -1,27 +1,29 @@
 {
+  "ETag": "\"73ace502136dcc37e39c1b353dff9a36385c663bf72fd6f47e1029931e4d8fee\"",
+  "Last-Modified": "Wed, 16 Dec 2026 10:35:20 GMT",
   "base": {
     "repo": {
       "name": "r-neonos-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T10:35:16Z",
   "closed_by": null,
   "created_at": "2026-12-16T10:32:47Z",
   "draft": false,
   "e_tag": "\"37e2f671927425fa783f23af04a87915946271d505409496e3cca7f65b9ae68f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hec1e3a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-neonos-feedstock/pull/1",
   "id": 5862959614,
   "labels": [],
-  "last_fetched": "2026-12-16T10:32:48.499719",
+  "last_fetched": "2026-12-16T10:36:26.824538Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T10:35:16Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-16T10:32:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T10:35:20Z"
 }

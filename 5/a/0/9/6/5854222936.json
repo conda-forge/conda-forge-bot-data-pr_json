@@ -1,13 +1,13 @@
 {
-  "ETag": "\"fe2c692ef561a84c53b0516dc6f19c0276c96a701fc50df4a42e73b8fbc1f320\"",
-  "Last-Modified": "Tue, 15 Dec 2026 23:13:06 GMT",
+  "ETag": "\"d241dcb557dff3397af1358ff4c1f2997cd56914d3b3e9574695558d3462b2ea\"",
+  "Last-Modified": "Wed, 16 Dec 2026 00:58:42 GMT",
   "base": {
     "repo": {
       "name": "r-greta-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-16T00:58:42Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T23:10:49Z",
   "draft": false,
   "e_tag": "\"b32d105da781ee0e2561a5cd9fb031372aaef8ec1f6c7fe7e838d16b62bd9bb1\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/r-greta-feedstock/pull/7",
   "id": 5854222936,
-  "labels": [],
-  "last_fetched": "2026-12-15T23:19:09.056339Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 5851999584,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOKH0yc88AAAABXM5tYA",
+      "url": "https://api.github.com/repos/conda-forge/r-greta-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T00:58:45.321252Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-15T23:13:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T00:58:42Z"
 }

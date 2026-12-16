@@ -1,13 +1,13 @@
 {
-  "ETag": "\"416dc0a35327b282dc025fdf14e7f75aa01d3926a1d7110ecb893cb1e4124a87\"",
-  "Last-Modified": "Tue, 24 Nov 2026 13:54:05 GMT",
+  "ETag": "\"088eb4d16711c85c2926c185949ba38e4594bb4e032a4aad72757555dad86fec\"",
+  "Last-Modified": "Wed, 16 Dec 2026 19:44:16 GMT",
   "base": {
     "repo": {
       "name": "r-gam-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-16T19:44:16Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-24T13:37:35Z",
   "draft": false,
   "e_tag": "\"340f7ff8f160443d9605496a4e32b493ce000a764e533b7d5f9abe9bc7633342\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-gam-feedstock/pull/28",
   "id": 5473209206,
-  "labels": [],
-  "last_fetched": "2026-12-09T11:57:29.631059",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-16T19:44:19.090745Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-11-24T13:54:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T19:44:16Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"565d031912e6221d9422abc1ec58fcf36c4786329117b5363501915c2ac86de7\"",
+  "Last-Modified": "Wed, 16 Dec 2026 21:56:25 GMT",
   "base": {
     "repo": {
       "name": "rerun-sdk-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rerun-sdk-feedstock/pull/169",
   "id": 5874945734,
-  "labels": [],
-  "last_fetched": "2026-12-16T21:54:40.553465",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5785044521,
+      "name": "automerge",
+      "node_id": "LA_kwDOKAw87c8AAAABWNDGKQ",
+      "url": "https://api.github.com/repos/conda-forge/rerun-sdk-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T21:57:26.281892Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 169,
   "state": "open",
-  "updated_at": "2026-12-16T21:54:39Z"
+  "updated_at": "2026-12-16T21:56:25Z"
 }

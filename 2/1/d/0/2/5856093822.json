@@ -1,29 +1,41 @@
 {
-  "ETag": "\"dde624941a62abcac409126e35b3086c7eaf63658d15ad91c7415052faf7941b\"",
-  "Last-Modified": "Wed, 16 Dec 2026 01:48:41 GMT",
+  "ETag": "\"3a08854ceb9b01bdf237ccb59ebcdc90dd7d2bc38ac9b76d20ffc6695249b021\"",
+  "Last-Modified": "Wed, 16 Dec 2026 03:03:37 GMT",
   "base": {
     "repo": {
       "name": "csp-bot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T03:03:37Z",
   "closed_by": null,
   "created_at": "2026-12-16T01:47:01Z",
   "draft": false,
   "e_tag": "\"81533de63b5c576e18e80bae3fc2b74a7462b50a50b97b0d859196080ede44d2\"",
   "head": {
-    "ref": "2.2.1_h1cc5a2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/csp-bot-feedstock/pull/28",
   "id": 5856093822,
-  "labels": [],
-  "last_fetched": "2026-12-16T02:58:35.445647Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8417375341,
+      "name": "automerge",
+      "node_id": "LA_kwDOOVeHyM8AAAAB9bb0bQ",
+      "url": "https://api.github.com/repos/conda-forge/csp-bot-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T03:04:34.584226Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T03:03:37Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-16T01:48:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T03:03:42Z"
 }

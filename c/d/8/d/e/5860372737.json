@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b2e2949ff2ffac79a891fb34cf8fe089ba5883958318fc4dc550d3932ae6fe79\"",
+  "Last-Modified": "Wed, 16 Dec 2026 07:53:10 GMT",
   "base": {
     "repo": {
       "name": "r-mockthat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T07:53:06Z",
   "closed_by": null,
   "created_at": "2026-12-16T07:50:51Z",
   "draft": false,
   "e_tag": "\"6a0dc58d24fb76702dc2a0e6d730dfbd1e7e162b95d026eb12f7c9bd0fc0eb9a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he58dae"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mockthat-feedstock/pull/3",
   "id": 5860372737,
   "labels": [],
-  "last_fetched": "2026-12-16T07:50:52.342223",
+  "last_fetched": "2026-12-16T07:54:57.515901Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T07:53:06Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-16T07:50:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T07:53:10Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e043bbffa499d7ff39a30aea91c452ee4f19edd31c6bcafd4171dbd2c4f0eee1\"",
+  "Last-Modified": "Wed, 16 Dec 2026 22:44:52 GMT",
   "base": {
     "repo": {
       "name": "r-tgp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T22:44:48Z",
   "closed_by": null,
   "created_at": "2026-12-16T22:32:36Z",
   "draft": false,
   "e_tag": "\"a366523093d30dba1d02cff15cd75865f4f143f848b96bfcc95f382888de76f6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5c9afa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tgp-feedstock/pull/7",
   "id": 5875495437,
   "labels": [],
-  "last_fetched": "2026-12-16T22:32:36.955202",
+  "last_fetched": "2026-12-16T22:46:03.319002Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T22:44:48Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-16T22:32:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T22:44:52Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"06fe1c2820fc759d20abc1e4e8f6df07404f25c5c5f18c15fb7ca044ac4aaac3\"",
+  "Last-Modified": "Wed, 16 Dec 2026 00:41:55 GMT",
   "base": {
     "repo": {
       "name": "r-benchmarkme-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T00:41:51Z",
   "closed_by": null,
   "created_at": "2026-12-16T00:38:01Z",
   "draft": false,
   "e_tag": "\"f5fe6c3e9404e87f1031edc631022372ede05e56435a2b62157cc05ca143ad26\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h017a4c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-benchmarkme-feedstock/pull/15",
   "id": 5855304737,
   "labels": [],
-  "last_fetched": "2026-12-16T00:38:01.791004",
+  "last_fetched": "2026-12-16T00:43:27.097534Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T00:41:51Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-16T00:38:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T00:41:55Z"
 }

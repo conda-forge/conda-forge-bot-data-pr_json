@@ -1,27 +1,29 @@
 {
+  "ETag": "\"29be482b81d6449f42dd20ca2c826303440c45a6a448347ceabb9a28b8ec2030\"",
+  "Last-Modified": "Wed, 16 Dec 2026 10:17:03 GMT",
   "base": {
     "repo": {
       "name": "xpmem-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T10:17:03Z",
   "closed_by": null,
   "created_at": "2026-12-16T05:34:18Z",
   "draft": false,
   "e_tag": "\"ea9c6bd3241fa0c8fe3b7cbfd0ded9a50d100a6e2afac649d4d3595d580fda9e\"",
   "head": {
-    "ref": "bot-pr_riscv64_hdc5822"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/xpmem-feedstock/pull/5",
   "id": 5858639553,
   "labels": [],
-  "last_fetched": "2026-12-16T05:34:18.999580",
+  "last_fetched": "2026-12-16T10:18:40.635489Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T10:17:03Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-16T05:34:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T10:17:03Z"
 }

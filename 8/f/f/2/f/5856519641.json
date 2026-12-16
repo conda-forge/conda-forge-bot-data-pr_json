@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d56999712a1f33bea3c686e3b00fd41577133eedd8993b60d09e7b99b6c247fe\"",
+  "Last-Modified": "Wed, 16 Dec 2026 02:27:02 GMT",
   "base": {
     "repo": {
       "name": "r-osfr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T02:26:58Z",
   "closed_by": null,
   "created_at": "2026-12-16T02:24:51Z",
   "draft": false,
   "e_tag": "\"d4181d738357c639bcd21994dba104077d896948346503fd4c108f578449a014\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hdd0223"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-osfr-feedstock/pull/8",
   "id": 5856519641,
   "labels": [],
-  "last_fetched": "2026-12-16T02:24:52.550342",
+  "last_fetched": "2026-12-16T02:28:31.501825Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T02:26:58Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-16T02:24:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T02:27:02Z"
 }

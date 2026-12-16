@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4d32a3988bac1e29aeddb9e7ea8adefd8266a5b987f69306a6684ab27f56e826\"",
+  "Last-Modified": "Wed, 16 Dec 2026 09:51:09 GMT",
   "base": {
     "repo": {
       "name": "mypy-boto3-glue-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T09:51:09Z",
   "closed_by": null,
   "created_at": "2026-12-16T09:48:59Z",
   "draft": false,
   "e_tag": "\"94f7805293b32e018304ca0d2b519e5e61e910a59ac66db2a22300d9ddeaa1e1\"",
   "head": {
-    "ref": "1.45.1_h03b5fe"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mypy-boto3-glue-feedstock/pull/99",
   "id": 5862177397,
   "labels": [],
-  "last_fetched": "2026-12-16T09:49:00.312064",
+  "last_fetched": "2026-12-16T09:52:55.330872Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T09:51:09Z",
   "number": 99,
-  "state": "open",
-  "updated_at": "2026-12-16T09:48:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T09:51:13Z"
 }

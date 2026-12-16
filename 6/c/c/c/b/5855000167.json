@@ -1,27 +1,29 @@
 {
+  "ETag": "\"28a77ac127a12b47f6792dd9d490d0d760d68415d5f366ba9c2591af235c284e\"",
+  "Last-Modified": "Wed, 16 Dec 2026 01:22:19 GMT",
   "base": {
     "repo": {
       "name": "pika-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T01:22:19Z",
   "closed_by": null,
   "created_at": "2026-12-16T00:12:57Z",
   "draft": false,
   "e_tag": "\"dbd2ce3a150061316ca619aa2bd682f6c6d52cad6c60dc19a278246592d2355c\"",
   "head": {
-    "ref": "1.5.2_h622994"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pika-feedstock/pull/33",
   "id": 5855000167,
   "labels": [],
-  "last_fetched": "2026-12-16T00:12:58.333220",
+  "last_fetched": "2026-12-16T01:23:24.824800Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T01:22:19Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-16T00:12:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T01:22:19Z"
 }

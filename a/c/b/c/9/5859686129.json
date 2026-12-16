@@ -1,29 +1,29 @@
 {
-  "ETag": "\"fb4878a3e4c2fb1a255cf37aba6e6bd6edbee5e0b1e1d2eb709930544e406d03\"",
-  "Last-Modified": "Wed, 16 Dec 2026 07:00:11 GMT",
+  "ETag": "\"42ce403c4fd8fadccfdfb6fea91008609377040d64a8e003d804125fa1cb759c\"",
+  "Last-Modified": "Wed, 16 Dec 2026 10:30:15 GMT",
   "base": {
     "repo": {
       "name": "prometheus_client-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T10:30:15Z",
   "closed_by": null,
   "created_at": "2026-12-16T06:58:18Z",
   "draft": false,
   "e_tag": "\"cfea7acae5912e0e3a0eef34a4f0722f2d49e8eaf1fd95f603534e90e240d5e1\"",
   "head": {
-    "ref": "0.27.0_h51ab23"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/prometheus_client-feedstock/pull/52",
   "id": 5859686129,
   "labels": [],
-  "last_fetched": "2026-12-16T07:28:00.413201Z",
+  "last_fetched": "2026-12-16T10:32:05.311790Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T10:30:15Z",
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-16T07:00:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T10:30:15Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"1e63690161a2a1fbb7deed450ed36647937257cf1e7f90c4c1834ff428e5ace4\"",
+  "Last-Modified": "Wed, 16 Dec 2026 15:05:25 GMT",
   "base": {
     "repo": {
       "name": "pixi-pfx-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pixi-pfx-feedstock/pull/2",
   "id": 5867756943,
-  "labels": [],
-  "last_fetched": "2026-12-16T15:03:34.585645",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 12027976297,
+      "name": "automerge",
+      "node_id": "LA_kwDOUK7C5M8AAAACzOxaaQ",
+      "url": "https://api.github.com/repos/conda-forge/pixi-pfx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-16T15:06:08.929232Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "open",
-  "updated_at": "2026-12-16T15:03:33Z"
+  "updated_at": "2026-12-16T15:05:25Z"
 }

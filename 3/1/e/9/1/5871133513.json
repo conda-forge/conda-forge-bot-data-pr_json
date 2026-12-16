@@ -1,27 +1,29 @@
 {
+  "ETag": "\"02cd2e69c2e4ef74774c8a7223ed9fdc034a668d21db7a2aba8376c6ebe4a49b\"",
+  "Last-Modified": "Wed, 16 Dec 2026 18:10:33 GMT",
   "base": {
     "repo": {
       "name": "r-reutils-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T18:10:29Z",
   "closed_by": null,
   "created_at": "2026-12-16T18:07:49Z",
   "draft": false,
   "e_tag": "\"4b5de63b670e0c7c4f9d84dbe19080f3e1f99ff45f8e61da822a1433386e7134\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he96e49"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-reutils-feedstock/pull/7",
   "id": 5871133513,
   "labels": [],
-  "last_fetched": "2026-12-16T18:07:50.471103",
+  "last_fetched": "2026-12-16T18:12:04.801560Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-16T18:10:29Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-16T18:07:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T18:10:33Z"
 }

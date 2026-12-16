@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8ca6bab83d6156b9d8bd3e4be2a90851958647def3b1cf8710fdd7493203b5ed\"",
-  "Last-Modified": "Wed, 16 Dec 2026 02:57:01 GMT",
+  "ETag": "\"341da263e5d601b9c4b204cc453e8afd5074f9785a95c3b0b1f2d65b9c299446\"",
+  "Last-Modified": "Wed, 16 Dec 2026 03:00:50 GMT",
   "base": {
     "repo": {
       "name": "pyxdameraulevenshtein-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-16T03:00:46Z",
   "closed_by": null,
   "created_at": "2026-11-02T05:35:38Z",
   "draft": false,
   "e_tag": "\"34637fe02ad4a8463b0e63d934ddc02f38367533a0bc681dd3d38b2e9c17d441\"",
   "head": {
-    "ref": "rebuild-python315-0-1_ha8fc44"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyxdameraulevenshtein-feedstock/pull/48",
   "id": 5115524675,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pyxdameraulevenshtein-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T02:58:28.889528Z",
+  "last_fetched": "2026-12-16T03:02:08.762967Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-16T03:00:46Z",
   "number": 48,
-  "state": "open",
-  "updated_at": "2026-12-16T02:57:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-16T03:00:50Z"
 }

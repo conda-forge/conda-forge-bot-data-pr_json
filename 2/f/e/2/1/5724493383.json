@@ -1,18 +1,18 @@
 {
-  "ETag": "\"2f67f41dffa9efec67a8b55f43c7026ad52767d33c3d3ed6ab532c926f4dacae\"",
-  "Last-Modified": "Thu, 17 Dec 2026 16:14:27 GMT",
+  "ETag": "\"b07aaf1e45cf410f4db3d90fe53c7039a5c0943324f9500212295c84771d5944\"",
+  "Last-Modified": "Thu, 17 Dec 2026 16:41:18 GMT",
   "base": {
     "repo": {
       "name": "r-rcpparmadillo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T16:41:16Z",
   "closed_by": null,
   "created_at": "2026-12-09T01:08:39Z",
   "draft": false,
   "e_tag": "\"bc54bd5fda6d58bdec369bf89cfac17bcbc46acde20eac1dc2a01d023f75b0bc\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hfc52bb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rcpparmadillo-feedstock/pull/103",
   "id": 5724493383,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-rcpparmadillo-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-17T16:15:37.298883Z",
+  "last_fetched": "2026-12-17T16:42:46.941353Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T16:41:16Z",
   "number": 103,
-  "state": "open",
-  "updated_at": "2026-12-17T16:14:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T16:41:18Z"
 }

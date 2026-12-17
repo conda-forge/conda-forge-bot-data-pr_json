@@ -1,27 +1,29 @@
 {
+  "ETag": "\"68fe406e1df103303aabcd7112274645c88ceb6bb49962cebe8fc68d8761a862\"",
+  "Last-Modified": "Thu, 17 Dec 2026 07:59:28 GMT",
   "base": {
     "repo": {
       "name": "viu-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T07:59:24Z",
   "closed_by": null,
   "created_at": "2026-12-17T07:50:52Z",
   "draft": false,
   "e_tag": "\"0ece05265cff7f5e2392dd31932ce297aeec71e53ff60c8614b582d92d8219c4\"",
   "head": {
-    "ref": "1.7.0_h49f3c0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/viu-feedstock/pull/7",
   "id": 5882193113,
   "labels": [],
-  "last_fetched": "2026-12-17T07:50:53.593024",
+  "last_fetched": "2026-12-17T08:01:02.214505Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T07:59:24Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-17T07:50:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T07:59:28Z"
 }

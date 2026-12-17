@@ -1,27 +1,29 @@
 {
+  "ETag": "\"def0aaefd2362d516091c5d17cab77fe690d23c317918b200c942502740ee606\"",
+  "Last-Modified": "Thu, 17 Dec 2026 04:52:24 GMT",
   "base": {
     "repo": {
       "name": "r-secret-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T04:52:24Z",
   "closed_by": null,
   "created_at": "2026-12-17T04:50:12Z",
   "draft": false,
   "e_tag": "\"8bf5298957cf813534352bc50349658ac034c8934aefe5fe8c0936838afb4566\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5d1e8a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-secret-feedstock/pull/5",
   "id": 5880008029,
   "labels": [],
-  "last_fetched": "2026-12-17T04:50:13.796223",
+  "last_fetched": "2026-12-17T04:53:48.870921Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T04:52:24Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-17T04:50:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T04:52:28Z"
 }

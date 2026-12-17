@@ -1,27 +1,29 @@
 {
+  "ETag": "\"06fd06cde7a080a853517b4e47616359636d201ee722a2725240f61ac838d9da\"",
+  "Last-Modified": "Thu, 17 Dec 2026 00:11:19 GMT",
   "base": {
     "repo": {
       "name": "r-ggdistribute-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T00:11:15Z",
   "closed_by": null,
   "created_at": "2026-12-17T00:08:26Z",
   "draft": false,
   "e_tag": "\"45c19f60f1d57efcb5157e54b9062e837fcba4ff89df7642bd6559fec3122cb3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h657914"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ggdistribute-feedstock/pull/10",
   "id": 5876739369,
   "labels": [],
-  "last_fetched": "2026-12-17T00:08:27.363048",
+  "last_fetched": "2026-12-17T00:12:50.784947Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T00:11:15Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-17T00:08:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T00:11:19Z"
 }

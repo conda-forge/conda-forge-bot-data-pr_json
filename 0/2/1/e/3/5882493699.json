@@ -1,27 +1,29 @@
 {
+  "ETag": "\"abc6b493cb341b7b86ff7dd98d60d404094f5ffe000212c8b8d30a3b94df1d65\"",
+  "Last-Modified": "Thu, 17 Dec 2026 08:13:20 GMT",
   "base": {
     "repo": {
       "name": "r-shadowtext-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T08:13:16Z",
   "closed_by": null,
   "created_at": "2026-12-17T08:10:58Z",
   "draft": false,
   "e_tag": "\"c5603281276493ade135ffc26744a6b47384a75700fffc9b129fad3d7b82d394\"",
   "head": {
-    "ref": "0.2.0_hdb13aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-shadowtext-feedstock/pull/20",
   "id": 5882493699,
   "labels": [],
-  "last_fetched": "2026-12-17T08:10:59.097673",
+  "last_fetched": "2026-12-17T08:14:51.957943Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T08:13:16Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-17T08:10:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T08:13:20Z"
 }

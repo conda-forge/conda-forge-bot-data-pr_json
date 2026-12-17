@@ -1,29 +1,41 @@
 {
-  "ETag": "\"682b83ccb57d192f30208e9afd127f2f110129667bacf96ec55377d18c93508b\"",
-  "Last-Modified": "Thu, 17 Dec 2026 13:16:47 GMT",
+  "ETag": "\"c0ae373969d5142a3c64d5cf95dc3b6387b5cdf9f6fdbbf25b47fa3c257fea65\"",
+  "Last-Modified": "Thu, 17 Dec 2026 16:30:48 GMT",
   "base": {
     "repo": {
       "name": "quantlib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T16:30:44Z",
   "closed_by": null,
   "created_at": "2026-12-17T13:15:23Z",
   "draft": false,
   "e_tag": "\"eb817a2a6be554f605c2ffc27df00a1b089f92d0f38d9aa85b3d9088005edae7\"",
   "head": {
-    "ref": "1.44.1_hd5dcb7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/quantlib-feedstock/pull/42",
   "id": 5887268439,
-  "labels": [],
-  "last_fetched": "2026-12-17T16:00:18.728484Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4069442349,
+      "name": "automerge",
+      "node_id": "LA_kwDOHO89pM7yjsMt",
+      "url": "https://api.github.com/repos/conda-forge/quantlib-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T16:31:14.461557Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T16:30:44Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-17T13:16:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T16:30:48Z"
 }

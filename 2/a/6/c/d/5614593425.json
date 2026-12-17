@@ -1,13 +1,13 @@
 {
-  "ETag": "\"96d30fa9fd9927ba265d3d0696f4a3c6b7fa2fb46c581304e2deb92169e95d39\"",
-  "Last-Modified": "Wed, 02 Dec 2026 21:08:29 GMT",
+  "ETag": "\"6747de0bd1ed574ee17793d7972b1bd45617594d94b9e7e4b1869529ee54b136\"",
+  "Last-Modified": "Thu, 17 Dec 2026 02:32:38 GMT",
   "base": {
     "repo": {
       "name": "r-haven-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T02:32:38Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-02T20:58:26Z",
   "draft": false,
   "e_tag": "\"a5959ffc5a5159d3efade32c1673fc9883f1a524c440c3bce27da8c0a30d9301\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-haven-feedstock/pull/36",
   "id": 5614593425,
-  "labels": [],
-  "last_fetched": "2026-12-10T01:27:16.014550",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T02:32:42.091891Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-12-02T21:08:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T02:32:38Z"
 }

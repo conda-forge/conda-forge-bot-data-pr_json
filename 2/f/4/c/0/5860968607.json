@@ -1,18 +1,18 @@
 {
-  "ETag": "\"d633ce569814652f32d18758f000e93dbe56cda0e35c4b29668d16ba6f1ab9e2\"",
-  "Last-Modified": "Thu, 17 Dec 2026 02:58:11 GMT",
+  "ETag": "\"5da6002106c5544fb5253409167ea32d2d6c578a7c8d38c44f31236484b7fcda\"",
+  "Last-Modified": "Thu, 17 Dec 2026 03:00:29 GMT",
   "base": {
     "repo": {
       "name": "gcloud-aio-storage-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T03:00:26Z",
   "closed_by": null,
   "created_at": "2026-12-16T08:33:18Z",
   "draft": false,
   "e_tag": "\"b39cfac331ffba956ecfbf31300f4986cc1e7545d5a9a26d53dc92fb54639e37\"",
   "head": {
-    "ref": "9.6.6_hebc26d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gcloud-aio-storage-feedstock/pull/18",
   "id": 5860968607,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/gcloud-aio-storage-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-17T02:59:40.021465Z",
+  "last_fetched": "2026-12-17T03:01:50.479944Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T03:00:26Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-17T02:58:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T03:00:29Z"
 }

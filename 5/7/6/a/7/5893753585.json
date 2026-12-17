@@ -1,4 +1,6 @@
 {
+  "ETag": "\"3baf452590cf45dbd97eccf7f1c6b2cfa315f2167d4f8d85b83eada71bce5bb5\"",
+  "Last-Modified": "Thu, 17 Dec 2026 19:22:52 GMT",
   "base": {
     "repo": {
       "name": "nano-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/nano-feedstock/pull/28",
   "id": 5893753585,
-  "labels": [],
-  "last_fetched": "2026-12-17T19:16:36.081259",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891022552,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDIyNTUy",
+      "url": "https://api.github.com/repos/conda-forge/nano-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T19:24:06.687936Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 28,
   "state": "open",
-  "updated_at": "2026-12-17T19:16:35Z"
+  "updated_at": "2026-12-17T19:22:52Z"
 }

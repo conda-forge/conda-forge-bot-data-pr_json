@@ -1,27 +1,29 @@
 {
+  "ETag": "\"caa54036d6a62d4c06a2ac0750fcc29e394e77930e50fca5657921128c6387cd\"",
+  "Last-Modified": "Thu, 17 Dec 2026 07:00:26 GMT",
   "base": {
     "repo": {
       "name": "r-baseset-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T07:00:22Z",
   "closed_by": null,
   "created_at": "2026-12-17T06:58:12Z",
   "draft": false,
   "e_tag": "\"bcd831decc76dac2214b2a8db2b7fd5c9e5d193ed9c59000e9e53ec78facf3e1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5836cb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-baseset-feedstock/pull/5",
   "id": 5881500200,
   "labels": [],
-  "last_fetched": "2026-12-17T06:58:13.110036",
+  "last_fetched": "2026-12-17T07:01:40.017950Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T07:00:22Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-17T06:58:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T07:00:26Z"
 }

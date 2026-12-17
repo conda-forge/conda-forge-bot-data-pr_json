@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cede63b623df9271bf302fbbcbb1c66ca67d455b8a58186f3a9cec27298aa610\"",
+  "Last-Modified": "Thu, 17 Dec 2026 01:11:17 GMT",
   "base": {
     "repo": {
       "name": "vercel-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T01:11:13Z",
   "closed_by": null,
   "created_at": "2026-12-17T01:08:42Z",
   "draft": false,
   "e_tag": "\"87d6ed9f90bd7f7760d26344607a414b27d4c5bdce4c7853a72822ac84690f00\"",
   "head": {
-    "ref": "69.4.0_h544961"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/vercel-cli-feedstock/pull/249",
   "id": 5877459558,
   "labels": [],
-  "last_fetched": "2026-12-17T01:08:42.935636",
+  "last_fetched": "2026-12-17T01:12:34.595875Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T01:11:13Z",
   "number": 249,
-  "state": "open",
-  "updated_at": "2026-12-17T01:08:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T01:11:17Z"
 }

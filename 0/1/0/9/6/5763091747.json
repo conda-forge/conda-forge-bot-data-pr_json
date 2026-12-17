@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9fa563e4500f66dd3c2408d7d26cad94d4b071ab954c52444a164e7b155acc57\"",
-  "Last-Modified": "Thu, 10 Dec 2026 21:15:38 GMT",
+  "ETag": "\"563593b13ddec3929e51f915c6a2fadb87eabd122d2e0e377aeafec4fcd07eb5\"",
+  "Last-Modified": "Thu, 17 Dec 2026 21:58:23 GMT",
   "base": {
     "repo": {
       "name": "r-svglite-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T21:58:23Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-10T21:06:40Z",
   "draft": false,
   "e_tag": "\"0bc82b34328ef32086f5cd3b347d75391642feeebed88623a89ef56dfa510b7c\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-svglite-feedstock/pull/26",
   "id": 5763091747,
-  "labels": [],
-  "last_fetched": "2026-12-10T21:32:07.548578",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T21:58:25.923209Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-10T21:15:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T21:58:23Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f526b15da96fcb6175d50348bccee3af0b0bee6f1b9d904e754bf67e357fe522\"",
-  "Last-Modified": "Thu, 10 Dec 2026 04:42:16 GMT",
+  "ETag": "\"4c4ba76442cf76aaf1f858e88a503e331b70fa53b2732243916add0efaf1b43d\"",
+  "Last-Modified": "Thu, 17 Dec 2026 06:25:40 GMT",
   "base": {
     "repo": {
       "name": "awscli2-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T06:25:40Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-10T04:40:42Z",
   "draft": false,
   "e_tag": "\"9f50de69e5323b91703ac25301abbff8ea814c2f384ce0249f504d0e7aecf63d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/awscli2-feedstock/pull/766",
   "id": 5747685398,
-  "labels": [],
-  "last_fetched": "2026-12-10T05:36:12.377653",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T06:25:42.935492Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 766,
-  "state": "open",
-  "updated_at": "2026-12-10T04:42:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T06:25:40Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7b048c43c584c5bed8854662b0266b99a9b1bddb1f521eedae72905795d356fa\"",
+  "Last-Modified": "Thu, 17 Dec 2026 00:59:29 GMT",
   "base": {
     "repo": {
       "name": "croc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T00:59:25Z",
   "closed_by": null,
   "created_at": "2026-12-17T00:50:30Z",
   "draft": false,
   "e_tag": "\"6665bd9cee265577a9424e399222cb9eef53db20eabcf36f871a9e026d0675e7\"",
   "head": {
-    "ref": "11.7.4_h0c4c8d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/croc-feedstock/pull/63",
   "id": 5877249853,
   "labels": [],
-  "last_fetched": "2026-12-17T00:50:31.621727",
+  "last_fetched": "2026-12-17T01:01:01.682156Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T00:59:24Z",
   "number": 63,
-  "state": "open",
-  "updated_at": "2026-12-17T00:50:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T00:59:29Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"fac81115357197e27a49927bcc70640672a9c557b154166d3c1908f0616f8bc3\"",
-  "Last-Modified": "Thu, 17 Dec 2026 17:06:16 GMT",
+  "ETag": "\"ec9f0aa1c89c6487d9c2864f55a0b37af0be90f08bca6db37e444f78cafd757a\"",
+  "Last-Modified": "Thu, 17 Dec 2026 17:08:12 GMT",
   "base": {
     "repo": {
       "name": "fastapi-mail-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T17:08:08Z",
   "closed_by": null,
   "created_at": "2026-12-17T15:03:54Z",
   "draft": false,
   "e_tag": "\"7a1a43d945a74b0f1d119813b3fcf4d7450fde67f8ce37c061d096d0c45132f0\"",
   "head": {
-    "ref": "1.6.9_h58ac5d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fastapi-mail-feedstock/pull/16",
   "id": 5889280807,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/fastapi-mail-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-17T17:07:49.170101Z",
+  "last_fetched": "2026-12-17T17:09:44.605857Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T17:08:08Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-17T17:06:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T17:08:12Z"
 }

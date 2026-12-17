@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a129d3641b731374e2abf3534caa21cd90b9c313ae2f9f3a9a78993f74821c97\"",
+  "Last-Modified": "Thu, 17 Dec 2026 18:04:47 GMT",
   "base": {
     "repo": {
       "name": "skforecast-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T18:04:47Z",
   "closed_by": null,
   "created_at": "2026-12-17T17:48:24Z",
   "draft": false,
   "e_tag": "\"ba5e73aa4190571fe641bb4c03ce957c507449f2003b03eba995bbb25d743952\"",
   "head": {
-    "ref": "0.28.0_hd6dd0c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/skforecast-feedstock/pull/16",
   "id": 5892293514,
   "labels": [],
-  "last_fetched": "2026-12-17T17:48:25.227617",
+  "last_fetched": "2026-12-17T18:06:05.873472Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T18:04:47Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-17T17:48:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T18:04:47Z"
 }

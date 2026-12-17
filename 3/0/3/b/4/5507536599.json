@@ -1,13 +1,13 @@
 {
-  "ETag": "\"a77e5eb008d7c0800391a7fe1aefd68ce56019891d338e22d2343ee20c890993\"",
-  "Last-Modified": "Thu, 26 Nov 2026 09:38:00 GMT",
+  "ETag": "\"efe83c4bb03f443a97470635ad3feedd428377887fcdeda2f1739a2a94bdc068\"",
+  "Last-Modified": "Thu, 17 Dec 2026 16:59:07 GMT",
   "base": {
     "repo": {
       "name": "responsibleai-text-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T16:59:07Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-26T09:36:29Z",
   "draft": false,
   "e_tag": "\"3a87bc5eec0df555a2ba5fff4bb20682090492f06a8fc1accee9d2c2787bcb7a\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/responsibleai-text-feedstock/pull/5",
   "id": 5507536599,
-  "labels": [],
-  "last_fetched": "2026-12-10T14:22:46.172428",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T16:59:10.893211Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-11-26T09:40:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T16:59:07Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"202cdb10bd766a0ac5e0fde8e1ef123aeff4631abc83f575797b40cd94990507\"",
+  "Last-Modified": "Thu, 17 Dec 2026 08:37:29 GMT",
   "base": {
     "repo": {
       "name": "r-optm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T08:37:25Z",
   "closed_by": null,
   "created_at": "2026-12-17T08:35:11Z",
   "draft": false,
   "e_tag": "\"fc313e1015cf456fc308480d30a2081885b9ec70be3b22e98182c404a1089035\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h28b422"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-optm-feedstock/pull/6",
   "id": 5882837124,
   "labels": [],
-  "last_fetched": "2026-12-17T08:35:12.106531",
+  "last_fetched": "2026-12-17T08:38:58.060944Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T08:37:25Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-17T08:35:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T08:37:29Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"fac81115357197e27a49927bcc70640672a9c557b154166d3c1908f0616f8bc3\"",
+  "Last-Modified": "Thu, 17 Dec 2026 17:06:16 GMT",
   "base": {
     "repo": {
       "name": "fastapi-mail-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/fastapi-mail-feedstock/pull/16",
   "id": 5889280807,
-  "labels": [],
-  "last_fetched": "2026-12-17T15:03:54.924037",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4613531816,
+      "name": "automerge",
+      "node_id": "LA_kwDOIINCkM8AAAABEvzoqA",
+      "url": "https://api.github.com/repos/conda-forge/fastapi-mail-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T17:07:49.170101Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 16,
   "state": "open",
-  "updated_at": "2026-12-17T15:03:54Z"
+  "updated_at": "2026-12-17T17:06:16Z"
 }

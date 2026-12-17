@@ -1,27 +1,29 @@
 {
+  "ETag": "\"537406366fe381d4b3937597a423ff3c85c03d891fcdb7436ba78aea8a79ada6\"",
+  "Last-Modified": "Thu, 17 Dec 2026 08:52:48 GMT",
   "base": {
     "repo": {
       "name": "r-dbarts-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T08:52:43Z",
   "closed_by": null,
   "created_at": "2026-12-17T08:42:13Z",
   "draft": false,
   "e_tag": "\"e59db7e86688c2b7ed49ba00d7e464a7ec759fc5b891e908e19b1d00b24d90ab\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he7aeb3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dbarts-feedstock/pull/26",
   "id": 5882937156,
   "labels": [],
-  "last_fetched": "2026-12-17T08:42:14.359763",
+  "last_fetched": "2026-12-17T08:54:00.039632Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T08:52:43Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-17T08:42:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T08:52:48Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"03fcf6f69a93b2d458ca88b42af754c66db0bf36b6ddab06101ebe5b219c7823\"",
+  "Last-Modified": "Thu, 17 Dec 2026 16:42:39 GMT",
   "base": {
     "repo": {
       "name": "r-wiesbaden-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T16:42:39Z",
   "closed_by": null,
   "created_at": "2026-12-17T16:40:24Z",
   "draft": false,
   "e_tag": "\"3650dbad18293b5151e822b45755de1da4fe104d5bf687bb0de5a0054dc6d0d7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h15a006"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-wiesbaden-feedstock/pull/8",
   "id": 5891080494,
   "labels": [],
-  "last_fetched": "2026-12-17T16:40:24.999550",
+  "last_fetched": "2026-12-17T16:44:26.103558Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T16:42:39Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-17T16:40:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T16:42:43Z"
 }

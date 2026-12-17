@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6caee5086d9d7208e9acbd377b69e81c8bb4b3180ea14a6f8144f3f79b487d9c\"",
+  "Last-Modified": "Thu, 17 Dec 2026 15:02:40 GMT",
   "base": {
     "repo": {
       "name": "rabbitmq-server-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T15:02:40Z",
   "closed_by": null,
   "created_at": "2026-12-17T14:55:45Z",
   "draft": false,
   "e_tag": "\"3bb1a98f643415336bbaa9a17c7646ba9044ebf5bcc8fefdc4d2e193b4f3d966\"",
   "head": {
-    "ref": "4.4.2_h1209ae"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rabbitmq-server-feedstock/pull/160",
   "id": 5889118886,
   "labels": [],
-  "last_fetched": "2026-12-17T14:55:46.357592",
+  "last_fetched": "2026-12-17T15:04:00.928340Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T15:02:40Z",
   "number": 160,
-  "state": "open",
-  "updated_at": "2026-12-17T14:55:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T15:02:40Z"
 }

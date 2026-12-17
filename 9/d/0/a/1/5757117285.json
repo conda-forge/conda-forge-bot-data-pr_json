@@ -1,29 +1,29 @@
 {
-  "ETag": "\"8fb27435eede93319364179827907b103246c6f306ebf19cd72d5af615cadc49\"",
-  "Last-Modified": "Fri, 11 Dec 2026 07:08:28 GMT",
+  "ETag": "\"922472ed30bb6b802445ed3d528a5c5c2a508f18c6888a699d10d32879200bb5\"",
+  "Last-Modified": "Thu, 17 Dec 2026 09:09:42 GMT",
   "base": {
     "repo": {
       "name": "hdf5-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T09:09:33Z",
   "closed_by": null,
   "created_at": "2026-12-10T15:07:09Z",
   "draft": false,
   "e_tag": "\"49fe3dfb43b7658bd6fdde58f085d066f732c246ce8568b013b4da4686a29b2b\"",
   "head": {
-    "ref": "bot-pr_riscv64_hcf4233"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hdf5-feedstock/pull/341",
   "id": 5757117285,
   "labels": [],
-  "last_fetched": "2026-12-11T07:46:44.903773",
+  "last_fetched": "2026-12-17T09:11:01.883297Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T09:09:33Z",
   "number": 341,
-  "state": "open",
-  "updated_at": "2026-12-11T07:08:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T09:09:42Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"24a78df5e537d8952fd05a7d3e795a594fb22b6bed9f670069e93cf0cba8c779\"",
+  "Last-Modified": "Thu, 17 Dec 2026 00:14:04 GMT",
   "base": {
     "repo": {
       "name": "r-rextendr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T00:14:00Z",
   "closed_by": null,
   "created_at": "2026-12-17T00:11:49Z",
   "draft": false,
   "e_tag": "\"215df49b602b3ec155dd238bb2f025a5e82c363fe988272d7a4a55c83e0063ea\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9cfd45"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rextendr-feedstock/pull/2",
   "id": 5876780905,
   "labels": [],
-  "last_fetched": "2026-12-17T00:11:50.700656",
+  "last_fetched": "2026-12-17T00:15:17.519773Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T00:14:00Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-17T00:11:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T00:14:04Z"
 }

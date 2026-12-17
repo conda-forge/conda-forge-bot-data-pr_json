@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4fb8f533ed92727bb4b26f6b36b2758a121651ad0ca755b5f872e80f45484d37\"",
-  "Last-Modified": "Thu, 17 Dec 2026 18:12:23 GMT",
+  "ETag": "\"2e3401e5ac8316d061676578667e3f6f69d3f7dcba98cc57aa13aa9b90d0cc39\"",
+  "Last-Modified": "Thu, 17 Dec 2026 20:16:25 GMT",
   "base": {
     "repo": {
       "name": "nodejs-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/nodejs-feedstock/pull/542",
   "id": 5892672500,
-  "labels": [],
-  "last_fetched": "2026-12-17T19:15:17.154009Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891025611,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI1NjEx",
+      "url": "https://api.github.com/repos/conda-forge/nodejs-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T20:17:48.764407Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 542,
   "state": "open",
-  "updated_at": "2026-12-17T18:12:23Z"
+  "updated_at": "2026-12-17T20:16:25Z"
 }

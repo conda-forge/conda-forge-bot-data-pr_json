@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6ab40f519e1151f2298cccc40a4dd6e583bad975a33e5174309735933cecfc3c\"",
+  "Last-Modified": "Thu, 17 Dec 2026 01:26:39 GMT",
   "base": {
     "repo": {
       "name": "r-protr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T01:26:35Z",
   "closed_by": null,
   "created_at": "2026-12-17T01:24:06Z",
   "draft": false,
   "e_tag": "\"7a9f49e695f915124ab64937c86874ec02cd93a8954dd4a734252cfc2923bd2a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9b65da"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-protr-feedstock/pull/14",
   "id": 5877632183,
   "labels": [],
-  "last_fetched": "2026-12-17T01:24:07.191944",
+  "last_fetched": "2026-12-17T01:28:13.070602Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T01:26:35Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-17T01:24:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T01:26:39Z"
 }

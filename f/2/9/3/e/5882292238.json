@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b4032a055e698bf7b084fb87a4850db9d6a33f7d9e6e893d7b1fcc4c8cc3e42e\"",
-  "Last-Modified": "Thu, 17 Dec 2026 07:59:20 GMT",
+  "ETag": "\"93b848dd977d1df9a4d5993e6bde5a941fc94713f3498ef79742df5eb1b50d8e\"",
+  "Last-Modified": "Thu, 17 Dec 2026 15:19:21 GMT",
   "base": {
     "repo": {
       "name": "climkern-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/climkern-feedstock/pull/3",
   "id": 5882292238,
-  "labels": [],
-  "last_fetched": "2026-12-17T08:45:07.195564Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8656584153,
+      "name": "automerge",
+      "node_id": "LA_kwDOOugX0M8AAAACA_j92Q",
+      "url": "https://api.github.com/repos/conda-forge/climkern-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T15:19:52.965226Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 3,
   "state": "open",
-  "updated_at": "2026-12-17T07:59:20Z"
+  "updated_at": "2026-12-17T15:19:21Z"
 }

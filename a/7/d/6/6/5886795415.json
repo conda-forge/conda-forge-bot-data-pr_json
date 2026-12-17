@@ -1,29 +1,29 @@
 {
-  "ETag": "\"09618b668d7d9ea3b04bd5288913650d480848df55ce7aeff47c33bb1d94dd48\"",
-  "Last-Modified": "Thu, 17 Dec 2026 12:48:32 GMT",
+  "ETag": "\"576c46da1081ed4b739a52c708edeb2c20fede65bd92bf5fdedd2646632cbfdb\"",
+  "Last-Modified": "Thu, 17 Dec 2026 13:55:55 GMT",
   "base": {
     "repo": {
       "name": "databricks-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T13:55:55Z",
   "closed_by": null,
   "created_at": "2026-12-17T12:46:56Z",
   "draft": false,
   "e_tag": "\"f7ae1ad152acc1921dc8a03a6133c575ba878d655b9473620f9a87944b55af90\"",
   "head": {
-    "ref": "0.178.0_h017d92"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/databricks-sdk-feedstock/pull/195",
   "id": 5886795415,
   "labels": [],
-  "last_fetched": "2026-12-17T13:17:26.363919Z",
+  "last_fetched": "2026-12-17T13:57:06.342761Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T13:55:55Z",
   "number": 195,
-  "state": "open",
-  "updated_at": "2026-12-17T12:48:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T13:55:55Z"
 }

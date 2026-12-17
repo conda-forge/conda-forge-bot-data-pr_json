@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5821f17857f765099e15142598f1a31245d524803f8d39e51285042c162c7466\"",
+  "Last-Modified": "Thu, 17 Dec 2026 12:04:59 GMT",
   "base": {
     "repo": {
       "name": "r-rattle-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T12:04:56Z",
   "closed_by": null,
   "created_at": "2026-12-17T12:02:16Z",
   "draft": false,
   "e_tag": "\"2dae66949de7b783b5e62d77a6949b5de5c2ce1467fa0cd62612bd2c2ab12623\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha8ef5a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rattle-feedstock/pull/8",
   "id": 5886080112,
   "labels": [],
-  "last_fetched": "2026-12-17T12:02:17.522145",
+  "last_fetched": "2026-12-17T12:07:06.549035Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T12:04:56Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-17T12:02:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T12:04:59Z"
 }

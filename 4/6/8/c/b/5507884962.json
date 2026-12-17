@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f01d799a0a30dc4a162876b0bc7084ac352395751507eafefc1bc178e4343853\"",
-  "Last-Modified": "Thu, 26 Nov 2026 10:01:49 GMT",
+  "ETag": "\"57f5ae1453880f0d4c6d394641beb587f982d8660aedab8a00b03eee3ccb2754\"",
+  "Last-Modified": "Thu, 17 Dec 2026 17:15:22 GMT",
   "base": {
     "repo": {
       "name": "picows-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T17:15:22Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-26T10:00:14Z",
   "draft": false,
   "e_tag": "\"0d031dbb12054298cf9189ba54a728f4f0eb42399941ac729cf65b2f4bba63c5\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/picows-feedstock/pull/38",
   "id": 5507884962,
-  "labels": [],
-  "last_fetched": "2026-12-10T15:31:15.298329",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T17:15:25.767165Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-11-26T10:01:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T17:15:22Z"
 }

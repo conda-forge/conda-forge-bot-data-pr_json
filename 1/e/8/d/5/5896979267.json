@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ca318685fd51e040dcf0185b96a9a445a3fcde80e1391715df1319ceab299e38\"",
+  "Last-Modified": "Thu, 17 Dec 2026 22:49:41 GMT",
   "base": {
     "repo": {
       "name": "r-dt-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T22:49:37Z",
   "closed_by": null,
   "created_at": "2026-12-17T22:47:05Z",
   "draft": false,
   "e_tag": "\"2cb28b134bd2d758eb3234ca101d8f84c76fb559c8bfdeb8cd6d5d4e3d343726\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd7044b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dt-feedstock/pull/42",
   "id": 5896979267,
   "labels": [],
-  "last_fetched": "2026-12-17T22:47:05.917467",
+  "last_fetched": "2026-12-17T22:51:16.567561Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T22:49:37Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-17T22:47:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T22:49:41Z"
 }

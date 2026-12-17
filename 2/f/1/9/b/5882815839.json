@@ -1,27 +1,29 @@
 {
+  "ETag": "\"348092ac10d9b4baea8d3703a8d5e133df95490c9b3c8055b528e5a29a751d88\"",
+  "Last-Modified": "Thu, 17 Dec 2026 08:35:55 GMT",
   "base": {
     "repo": {
       "name": "r-measurements-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T08:35:50Z",
   "closed_by": null,
   "created_at": "2026-12-17T08:33:41Z",
   "draft": false,
   "e_tag": "\"63bead282c93335e5556994514b072be25c379a0387d68f102850b7556dc4e7f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha6f470"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-measurements-feedstock/pull/7",
   "id": 5882815839,
   "labels": [],
-  "last_fetched": "2026-12-17T08:33:42.638341",
+  "last_fetched": "2026-12-17T08:37:15.610173Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T08:35:50Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-17T08:33:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T08:35:55Z"
 }

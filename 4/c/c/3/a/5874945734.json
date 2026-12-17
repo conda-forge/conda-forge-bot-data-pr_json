@@ -1,18 +1,18 @@
 {
-  "ETag": "\"565d031912e6221d9422abc1ec58fcf36c4786329117b5363501915c2ac86de7\"",
-  "Last-Modified": "Wed, 16 Dec 2026 21:56:25 GMT",
+  "ETag": "\"6f2034e13f75215fff98a4c0470d0f776a84e5ca4774324a3ef64a6cb8f897fe\"",
+  "Last-Modified": "Thu, 17 Dec 2026 02:12:53 GMT",
   "base": {
     "repo": {
       "name": "rerun-sdk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T02:12:49Z",
   "closed_by": null,
   "created_at": "2026-12-16T21:54:39Z",
   "draft": false,
   "e_tag": "\"12c3e144461e0e9dada20611d1d9e436b3842e6aa1045e85772e0e86908440a2\"",
   "head": {
-    "ref": "0.47.0_h0ecddd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rerun-sdk-feedstock/pull/169",
   "id": 5874945734,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/rerun-sdk-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-16T21:57:56.564686Z",
+  "last_fetched": "2026-12-17T02:14:37.277976Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T02:12:49Z",
   "number": 169,
-  "state": "open",
-  "updated_at": "2026-12-16T21:56:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T02:12:53Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"3e55158faecd0ae5d08c9731e166a74d6ad4da89bcb7d760207ea909228082fd\"",
-  "Last-Modified": "Wed, 16 Dec 2026 22:06:36 GMT",
+  "ETag": "\"b6d207dd8610aed058d75fe684d6354a0fcfefcd9d7fbaf98881cd0e11498058\"",
+  "Last-Modified": "Thu, 17 Dec 2026 05:25:07 GMT",
   "base": {
     "repo": {
       "name": "perspective-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T05:25:04Z",
   "closed_by": null,
   "created_at": "2026-12-16T22:05:00Z",
   "draft": false,
   "e_tag": "\"3fa943bfa615af68250e47de73a9d87ecf53fc502f68a0898c84de40302593ed\"",
   "head": {
-    "ref": "5.13.1_h5083f8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/perspective-feedstock/pull/268",
   "id": 5875099555,
-  "labels": [],
-  "last_fetched": "2026-12-16T22:29:15.515854Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2118291765,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMTE4MjkxNzY1",
+      "url": "https://api.github.com/repos/conda-forge/perspective-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T05:25:46.638987Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T05:25:04Z",
   "number": 268,
-  "state": "open",
-  "updated_at": "2026-12-16T22:06:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T05:25:07Z"
 }

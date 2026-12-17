@@ -1,13 +1,13 @@
 {
-  "ETag": "\"cd0677003eaa2a0cb38bdcf7b21726d4381db66aef120ad0ae02501f4ab4bd6b\"",
-  "Last-Modified": "Thu, 10 Dec 2026 12:00:54 GMT",
+  "ETag": "\"fcc8d0762ea2d2941fe06c91b4f9c1ac638bd7d429b2489c9a45818c82afdc45\"",
+  "Last-Modified": "Thu, 17 Dec 2026 15:43:40 GMT",
   "base": {
     "repo": {
       "name": "grass-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T15:43:40Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-10T11:59:14Z",
   "draft": false,
   "e_tag": "\"cc0d80c52ed592922967b7c8450e64abca2a41d3f0cd4c7e1589a3ed069d5d6b\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/grass-feedstock/pull/23",
   "id": 5753845440,
-  "labels": [],
-  "last_fetched": "2026-12-10T15:20:05.342788",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T15:43:43.273903Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-10T12:00:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T15:43:40Z"
 }

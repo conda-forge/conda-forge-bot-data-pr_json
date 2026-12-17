@@ -1,18 +1,18 @@
 {
-  "ETag": "\"2e3401e5ac8316d061676578667e3f6f69d3f7dcba98cc57aa13aa9b90d0cc39\"",
-  "Last-Modified": "Thu, 17 Dec 2026 20:16:25 GMT",
+  "ETag": "\"2f0830ed3cd105ea56141574e05e0b448e38f0dfc38f25832f41dceb2c69652f\"",
+  "Last-Modified": "Thu, 17 Dec 2026 21:45:27 GMT",
   "base": {
     "repo": {
       "name": "nodejs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T21:45:23Z",
   "closed_by": null,
   "created_at": "2026-12-17T18:10:45Z",
   "draft": false,
   "e_tag": "\"8f9261f70af93b0374f87112c6594bcfb92e41d720d8f7a7f5a67cdaf08330bc\"",
   "head": {
-    "ref": "26.15.1_h010dde"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nodejs-feedstock/pull/542",
   "id": 5892672500,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/nodejs-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-17T20:17:48.764407Z",
+  "last_fetched": "2026-12-17T21:46:53.769687Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T21:45:23Z",
   "number": 542,
-  "state": "open",
-  "updated_at": "2026-12-17T20:16:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T21:45:27Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f24d9d12dc5041c8aea028208810f56b256f805fff89421bccc289caa7bedb90\"",
+  "Last-Modified": "Thu, 17 Dec 2026 04:52:50 GMT",
   "base": {
     "repo": {
       "name": "libinput-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T04:52:50Z",
   "closed_by": null,
   "created_at": "2026-12-17T03:53:44Z",
   "draft": false,
   "e_tag": "\"047e8557156c721d6b57363a68e40b709822dab92cf43c9e4b8efef676588c6f\"",
   "head": {
-    "ref": "1.33.1_h0ee570"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libinput-feedstock/pull/3",
   "id": 5879373098,
   "labels": [],
-  "last_fetched": "2026-12-17T03:53:44.920954",
+  "last_fetched": "2026-12-17T04:54:26.115060Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T04:52:50Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-17T03:53:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T04:52:50Z"
 }

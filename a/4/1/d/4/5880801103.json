@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dfa6e6f4f55b7da29f9d53858bb3733b85c34293e4791d7a4ce94c770f576a0e\"",
+  "Last-Modified": "Thu, 17 Dec 2026 06:03:47 GMT",
   "base": {
     "repo": {
       "name": "google-adk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T06:03:43Z",
   "closed_by": null,
   "created_at": "2026-12-17T06:01:27Z",
   "draft": false,
   "e_tag": "\"8a6a24b338d6e436909f81fbcda8766d8ad4d1fe3fa14ac16010b37726ed65ad\"",
   "head": {
-    "ref": "2.17.0_h9e2c9c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/google-adk-feedstock/pull/58",
   "id": 5880801103,
   "labels": [],
-  "last_fetched": "2026-12-17T06:01:28.585909",
+  "last_fetched": "2026-12-17T06:05:19.714597Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T06:03:42Z",
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-12-17T06:01:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T06:03:47Z"
 }

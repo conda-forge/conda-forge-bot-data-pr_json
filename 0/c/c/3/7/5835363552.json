@@ -1,29 +1,29 @@
 {
-  "ETag": "\"0191953bb5c3fc4832a35889f2de9074f4c4a0fccd474ab7e0f7318d9a18a38d\"",
-  "Last-Modified": "Tue, 15 Dec 2026 03:13:15 GMT",
+  "ETag": "\"42bfac758bf092d4d202a930b04afd1672122c0e5a00e4a98ef4e96191e35f04\"",
+  "Last-Modified": "Thu, 17 Dec 2026 01:37:15 GMT",
   "base": {
     "repo": {
       "name": "pytorch-cpu-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T01:37:15Z",
   "closed_by": null,
   "created_at": "2026-12-15T03:11:39Z",
   "draft": false,
   "e_tag": "\"b8f39f1018a108ce4d62a9741bfb7e8901ff235c7460f5a5d0817a7a959102c0\"",
   "head": {
-    "ref": "bot-pr_riscv64_ha33894"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pytorch-cpu-feedstock/pull/583",
   "id": 5835363552,
   "labels": [],
-  "last_fetched": "2026-12-15T07:59:06.897310Z",
+  "last_fetched": "2026-12-17T01:39:00.308732Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T01:37:15Z",
   "number": 583,
-  "state": "open",
-  "updated_at": "2026-12-15T03:13:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T01:37:15Z"
 }

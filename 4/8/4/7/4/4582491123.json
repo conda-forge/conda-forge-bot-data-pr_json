@@ -1,12 +1,13 @@
 {
-  "ETag": "\"69b3e130de6e7d8bdc2719c1691dee164e07951dfbadc816e3703cdd4b406784\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"661f65e52e3fff24c786d31c8a7331b5a657e1d6aeeaaa171cf56bcda830a1f0\"",
+  "Last-Modified": "Thu, 17 Dec 2026 11:22:29 GMT",
   "base": {
     "repo": {
       "name": "sphn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T11:22:29Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-20T05:18:39Z",
   "draft": false,
   "e_tag": "\"2eee29d8ddf2bc74beb138e34130a99ea0ffa938ebba293cdd447996f47d1c0f\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/sphn-feedstock/pull/2",
   "id": 4582491123,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:51:05.613202Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 11676296196,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOToT4H88AAAACt_YkBA",
+      "url": "https://api.github.com/repos/conda-forge/sphn-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T11:22:32.784554Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-09-20T05:20:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T11:22:29Z"
 }

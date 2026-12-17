@@ -1,29 +1,41 @@
 {
-  "ETag": "\"99e7e9cf5ba2e75b4fee66207d13d09ace12ae005074f821c1c1499e0f97d497\"",
-  "Last-Modified": "Wed, 02 Dec 2026 12:43:07 GMT",
+  "ETag": "\"8e2f9b940dd53119b75c1753faa556e4e2ed0c3e92facd0ba3a8d2d0146a188e\"",
+  "Last-Modified": "Thu, 17 Dec 2026 18:14:04 GMT",
   "base": {
     "repo": {
       "name": "ccflow-etl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T18:14:01Z",
   "closed_by": null,
   "created_at": "2026-12-02T11:04:54Z",
   "draft": false,
   "e_tag": "\"af245ec086a2956a422453fbb7c64d9579593897e0f4b83a78c464be310b9a18\"",
   "head": {
-    "ref": "0.4.4_h475544"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ccflow-etl-feedstock/pull/8",
   "id": 5605123945,
-  "labels": [],
-  "last_fetched": "2026-12-16T18:19:09.838228Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11131553292,
+      "name": "automerge",
+      "node_id": "LA_kwDOSv-ZD88AAAACl34GDA",
+      "url": "https://api.github.com/repos/conda-forge/ccflow-etl-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T18:14:55.227548Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T18:14:00Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-02T12:43:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T18:14:04Z"
 }

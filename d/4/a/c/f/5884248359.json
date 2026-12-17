@@ -1,27 +1,29 @@
 {
+  "ETag": "\"48bacba9f31dbdc8f418ab0743972977ed77503a804053fab13ab6c9742e5191\"",
+  "Last-Modified": "Thu, 17 Dec 2026 10:10:48 GMT",
   "base": {
     "repo": {
       "name": "r-errorist-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T10:10:44Z",
   "closed_by": null,
   "created_at": "2026-12-17T10:07:07Z",
   "draft": false,
   "e_tag": "\"6610d9ebe599a5a6c867e1c01b2637c715fb0f0f56ce57fe056e9d067ad44bef\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h558c05"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-errorist-feedstock/pull/9",
   "id": 5884248359,
   "labels": [],
-  "last_fetched": "2026-12-17T10:07:08.584681",
+  "last_fetched": "2026-12-17T10:12:14.096006Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T10:10:44Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-17T10:07:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T10:10:48Z"
 }

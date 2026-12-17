@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1483ab430fac0a6e86d556a8924f4858acdd84fcf64c574f62109ab76905ecab\"",
+  "Last-Modified": "Thu, 17 Dec 2026 00:25:06 GMT",
   "base": {
     "repo": {
       "name": "r-binhf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T00:25:03Z",
   "closed_by": null,
   "created_at": "2026-12-17T00:22:59Z",
   "draft": false,
   "e_tag": "\"05589a10821b3162ee9473ce5f8ab42eda385bd3f190837ac5736abfd0c73f03\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6c4acd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-binhf-feedstock/pull/12",
   "id": 5876912270,
   "labels": [],
-  "last_fetched": "2026-12-17T00:23:00.583068",
+  "last_fetched": "2026-12-17T00:26:10.357806Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T00:25:02Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-17T00:22:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T00:25:06Z"
 }

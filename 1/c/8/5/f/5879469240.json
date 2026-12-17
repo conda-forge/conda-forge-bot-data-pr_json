@@ -1,13 +1,13 @@
 {
-  "ETag": "\"45d3d9d163d0aa7380e739a15578fca01d8505fcfaf0664a47bfe8ebbfb604d9\"",
-  "Last-Modified": "Thu, 17 Dec 2026 04:03:42 GMT",
+  "ETag": "\"299008fc6e252424bba9eee57dfc90b1d4145717dcb29999d2c31bbe65aba4b4\"",
+  "Last-Modified": "Thu, 17 Dec 2026 05:28:38 GMT",
   "base": {
     "repo": {
       "name": "skfolio-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-17T05:28:38Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-17T04:02:02Z",
   "draft": false,
   "e_tag": "\"1c993487d5773bc984ffa39fe6681ebb534a60aa42e9e2addb56945d223fc7d1\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/skfolio-feedstock/pull/144",
   "id": 5879469240,
-  "labels": [],
-  "last_fetched": "2026-12-17T04:59:46.837018Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 6406429388,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOLCR7kc8AAAABfdpazA",
+      "url": "https://api.github.com/repos/conda-forge/skfolio-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-17T05:28:41.584122Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 144,
-  "state": "open",
-  "updated_at": "2026-12-17T04:03:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T05:28:38Z"
 }

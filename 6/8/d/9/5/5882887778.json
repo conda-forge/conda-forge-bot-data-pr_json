@@ -1,27 +1,29 @@
 {
+  "ETag": "\"34191dc003d9ea510b1fdcde8ae414bb7278debf2341466083be6f2358f08dbb\"",
+  "Last-Modified": "Thu, 17 Dec 2026 08:45:52 GMT",
   "base": {
     "repo": {
       "name": "r-validate-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T08:45:48Z",
   "closed_by": null,
   "created_at": "2026-12-17T08:38:44Z",
   "draft": false,
   "e_tag": "\"aedfa6ef8a452023da4323ae39274af8659c0bff7c782b1c14bef28536636540\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb26555"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-validate-feedstock/pull/24",
   "id": 5882887778,
   "labels": [],
-  "last_fetched": "2026-12-17T08:38:45.247979",
+  "last_fetched": "2026-12-17T08:47:24.661421Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T08:45:48Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-17T08:38:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T08:45:52Z"
 }

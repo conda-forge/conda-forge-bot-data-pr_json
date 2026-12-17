@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d04501865b944d0bd653cc78e5c11eb7fcd07710cfb9cbde7c3c13ae309e3cd7\"",
+  "Last-Modified": "Thu, 17 Dec 2026 11:52:11 GMT",
   "base": {
     "repo": {
       "name": "r-ximage-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T11:52:07Z",
   "closed_by": null,
   "created_at": "2026-12-17T11:50:13Z",
   "draft": false,
   "e_tag": "\"0b4f5ca520439f4865207c442cd22a7795080f8e07834468b1f2ecf3fedcc681\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0ea4d1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ximage-feedstock/pull/4",
   "id": 5885880881,
   "labels": [],
-  "last_fetched": "2026-12-17T11:50:14.304468",
+  "last_fetched": "2026-12-17T11:53:40.610333Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T11:52:07Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-17T11:50:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T11:52:11Z"
 }

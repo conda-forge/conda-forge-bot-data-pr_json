@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fee3e83e4549fc64fa95b014f3e7b9ba752a9f3c4770ae733c7bad06cbdf4227\"",
+  "Last-Modified": "Thu, 17 Dec 2026 09:59:58 GMT",
   "base": {
     "repo": {
       "name": "r-saver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T09:59:54Z",
   "closed_by": null,
   "created_at": "2026-12-17T09:57:33Z",
   "draft": false,
   "e_tag": "\"c3046b10c72660fb354d9dafaf050b9ee22cbef9f32b2e2730f50c3089dcc02c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h514ae2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-saver-feedstock/pull/9",
   "id": 5884097255,
   "labels": [],
-  "last_fetched": "2026-12-17T09:57:34.140325",
+  "last_fetched": "2026-12-17T10:01:35.867168Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-17T09:59:54Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-17T09:57:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T09:59:58Z"
 }

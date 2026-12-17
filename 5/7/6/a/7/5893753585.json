@@ -1,18 +1,18 @@
 {
-  "ETag": "\"3baf452590cf45dbd97eccf7f1c6b2cfa315f2167d4f8d85b83eada71bce5bb5\"",
-  "Last-Modified": "Thu, 17 Dec 2026 19:22:52 GMT",
+  "ETag": "\"6c8c074901c820b671c22eeb504bb9db6d1dbbef50ee59ab0269fbe0964e9fae\"",
+  "Last-Modified": "Thu, 17 Dec 2026 19:41:48 GMT",
   "base": {
     "repo": {
       "name": "nano-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-17T19:41:44Z",
   "closed_by": null,
   "created_at": "2026-12-17T19:16:35Z",
   "draft": false,
   "e_tag": "\"e40ec348013d5ee8e83489c4953dd04b7a7ed768d16ba31fd77256143055ec6a\"",
   "head": {
-    "ref": "9.4_he24369"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nano-feedstock/pull/28",
   "id": 5893753585,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/nano-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-17T19:24:06.687936Z",
+  "last_fetched": "2026-12-17T19:42:57.100408Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-17T19:41:44Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-17T19:22:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-17T19:41:48Z"
 }

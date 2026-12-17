@@ -1,4 +1,6 @@
 {
+  "ETag": "\"fe001655097602434147cfc488cc78535b442bf782879d6513f0440da2984de8\"",
+  "Last-Modified": "Thu, 17 Dec 2026 13:46:28 GMT",
   "base": {
     "repo": {
       "name": "tiledb-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/tiledb-feedstock/pull/529",
   "id": 5887798491,
-  "labels": [],
-  "last_fetched": "2026-12-17T13:44:53.419123",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891418354,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDE4MzU0",
+      "url": "https://api.github.com/repos/conda-forge/tiledb-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-17T13:47:43.067679Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 529,
   "state": "open",
-  "updated_at": "2026-12-17T13:44:52Z"
+  "updated_at": "2026-12-17T13:46:28Z"
 }

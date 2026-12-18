@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1ea0ec942ecbe25ff7bc70abb50ad2af820a30a2ff119c6c91ba05ba935e887e\"",
-  "Last-Modified": "Fri, 18 Dec 2026 14:34:42 GMT",
+  "ETag": "\"bdbc93ff1dc8c5e57fe8463b3c82910d69d890dca2c3df33a8030c52588c8744\"",
+  "Last-Modified": "Fri, 18 Dec 2026 20:13:43 GMT",
   "base": {
     "repo": {
       "name": "torchani-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/torchani-feedstock/pull/88",
   "id": 5908722082,
-  "labels": [],
-  "last_fetched": "2026-12-18T14:42:50.758570Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2255816103,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMjU1ODE2MTAz",
+      "url": "https://api.github.com/repos/conda-forge/torchani-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T20:15:50.009498Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 88,
   "state": "open",
-  "updated_at": "2026-12-18T14:34:42Z"
+  "updated_at": "2026-12-18T20:13:43Z"
 }

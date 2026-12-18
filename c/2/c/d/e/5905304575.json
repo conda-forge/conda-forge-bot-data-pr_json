@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bf4b6aeac0a44a76c66963aae60c221a335e15219eb238e88b29def4bacf4715\"",
-  "Last-Modified": "Fri, 18 Dec 2026 10:32:17 GMT",
+  "ETag": "\"7f0572e2518e6c478f6e066d17180d1de778d13cbcaa14c11e9251d6461c3bc9\"",
+  "Last-Modified": "Fri, 18 Dec 2026 11:20:11 GMT",
   "base": {
     "repo": {
       "name": "grplot-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/grplot-feedstock/pull/13",
   "id": 5905304575,
-  "labels": [],
-  "last_fetched": "2026-12-18T10:43:58.997482Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4556362180,
+      "name": "automerge",
+      "node_id": "LA_kwDOICMDu88AAAABD5SRxA",
+      "url": "https://api.github.com/repos/conda-forge/grplot-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T11:20:32.038266Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 13,
   "state": "open",
-  "updated_at": "2026-12-18T10:32:17Z"
+  "updated_at": "2026-12-18T11:20:11Z"
 }

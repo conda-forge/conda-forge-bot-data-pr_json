@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9233c7a6d342aa1ceb32b9407605ee6bb69c18286810874936f24288acc83382\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:27:05 GMT",
   "base": {
     "repo": {
       "name": "r-sampling-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T19:27:01Z",
   "closed_by": null,
   "created_at": "2026-12-18T19:20:35Z",
   "draft": false,
   "e_tag": "\"1e63c8b20645c06471267d80ac8a5a18cea86d635cfc8d94ebe9556887f8e14b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he35a1d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sampling-feedstock/pull/14",
   "id": 5913512651,
   "labels": [],
-  "last_fetched": "2026-12-18T19:20:36.704766",
+  "last_fetched": "2026-12-18T19:28:33.393293Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T19:27:01Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-18T19:20:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T19:27:05Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"95dcb147508260996cc55324584015645015c6f0c22d59232dd164cd5bf4ba3b\"",
-  "Last-Modified": "Fri, 18 Dec 2026 08:19:44 GMT",
+  "ETag": "\"369b01ff16852a33772b635c0ec114ad64935df6a360a22702b29799c87a58b7\"",
+  "Last-Modified": "Fri, 18 Dec 2026 22:48:46 GMT",
   "base": {
     "repo": {
       "name": "filelock-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/filelock-feedstock/pull/147",
   "id": 5903400652,
-  "labels": [],
-  "last_fetched": "2026-12-18T08:32:01.010453Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890876643,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc2NjQz",
+      "url": "https://api.github.com/repos/conda-forge/filelock-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T22:50:14.796821Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 147,
   "state": "open",
-  "updated_at": "2026-12-18T08:19:44Z"
+  "updated_at": "2026-12-18T22:48:46Z"
 }

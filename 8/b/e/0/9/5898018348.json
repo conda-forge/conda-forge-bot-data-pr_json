@@ -1,27 +1,29 @@
 {
+  "ETag": "\"08beeb728c5417820866aa9070f23346a48b1eb15f33cdfb0fdb470a27d152ea\"",
+  "Last-Modified": "Fri, 18 Dec 2026 00:16:05 GMT",
   "base": {
     "repo": {
       "name": "hs-connectors-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T00:16:02Z",
   "closed_by": null,
   "created_at": "2026-12-18T00:13:32Z",
   "draft": false,
   "e_tag": "\"d48745932026afcc158089110bc881860a98b344e6d18a41a1a08adaa3e6057b\"",
   "head": {
-    "ref": "0.10.0_h352256"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hs-connectors-feedstock/pull/3",
   "id": 5898018348,
   "labels": [],
-  "last_fetched": "2026-12-18T00:13:33.361946",
+  "last_fetched": "2026-12-18T00:17:45.072838Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T00:16:02Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-18T00:13:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T00:16:05Z"
 }

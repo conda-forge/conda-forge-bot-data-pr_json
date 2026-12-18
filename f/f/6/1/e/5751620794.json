@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4dc59677e69bfe6c3badb2528ac3e04633752e33e78d36516b00da3e2d67b7a5\"",
-  "Last-Modified": "Thu, 10 Dec 2026 10:07:01 GMT",
+  "ETag": "\"281eeaff69bcd4099f157ef25de082efb16013f30b1cff81c695c398d318c6e3\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:30:38 GMT",
   "base": {
     "repo": {
       "name": "r-robustbase-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-robustbase-feedstock/pull/32",
   "id": 5751620794,
-  "labels": [],
-  "last_fetched": "2026-12-17T13:31:34.331182Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891261758,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYxNzU4",
+      "url": "https://api.github.com/repos/conda-forge/r-robustbase-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:31:05.832749Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 32,
   "state": "open",
-  "updated_at": "2026-12-10T10:07:01Z"
+  "updated_at": "2026-12-18T10:30:38Z"
 }

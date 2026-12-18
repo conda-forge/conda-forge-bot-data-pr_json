@@ -1,29 +1,29 @@
 {
-  "ETag": "\"de0b586e7fcf478405a6679308a63b33b98e8396196ddb773e213160bfe355cf\"",
-  "Last-Modified": "Fri, 18 Dec 2026 11:45:14 GMT",
+  "ETag": "\"45bdd7a189707b924d4504716ef402960fd9a25c9278ee506597bd434223ea76\"",
+  "Last-Modified": "Fri, 18 Dec 2026 14:44:10 GMT",
   "base": {
     "repo": {
       "name": "usgs-strec-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T14:44:10Z",
   "closed_by": null,
   "created_at": "2026-12-18T04:35:18Z",
   "draft": false,
   "e_tag": "\"fbba152039cdc3368663d2922b469d375f21e82b1a8befb18187507431c52113\"",
   "head": {
-    "ref": "2.3.15_h9b5228"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/usgs-strec-feedstock/pull/17",
   "id": 5900816195,
   "labels": [],
-  "last_fetched": "2026-12-18T13:28:32.472768Z",
+  "last_fetched": "2026-12-18T14:45:49.824272Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T14:44:10Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-18T11:45:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T14:44:10Z"
 }

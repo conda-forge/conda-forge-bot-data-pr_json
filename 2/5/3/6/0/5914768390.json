@@ -1,27 +1,29 @@
 {
+  "ETag": "\"30a183f1a163dd6629725501480f58c71e7c5fe825ebd7295df215d614aeaf34\"",
+  "Last-Modified": "Fri, 18 Dec 2026 21:19:34 GMT",
   "base": {
     "repo": {
       "name": "cmake-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T21:19:31Z",
   "closed_by": null,
   "created_at": "2026-12-18T20:51:15Z",
   "draft": false,
   "e_tag": "\"6ccb448b3ea9db830816c42c1b53999dcafb4dc8763020ee4a493290df958e26\"",
   "head": {
-    "ref": "4.5.2_h3be2b0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cmake-feedstock/pull/281",
   "id": 5914768390,
   "labels": [],
-  "last_fetched": "2026-12-18T20:51:15.964920",
+  "last_fetched": "2026-12-18T21:21:12.549093Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T21:19:31Z",
   "number": 281,
-  "state": "open",
-  "updated_at": "2026-12-18T20:51:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T21:19:34Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1a96ee8f7520120be66e92ba01a253ee64d05d2d24fa3a6e44ab528f54b499c9\"",
+  "Last-Modified": "Fri, 18 Dec 2026 16:07:06 GMT",
   "base": {
     "repo": {
       "name": "r-officer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T16:07:02Z",
   "closed_by": null,
   "created_at": "2026-12-18T16:04:20Z",
   "draft": false,
   "e_tag": "\"529115093f1ba80a14f2c5192156a9e5511ad92ebc66d78c4d2cdbf89c3a1f22\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb2f0d9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-officer-feedstock/pull/60",
   "id": 5910473781,
   "labels": [],
-  "last_fetched": "2026-12-18T16:04:20.945436",
+  "last_fetched": "2026-12-18T16:08:35.238330Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T16:07:02Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-18T16:04:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T16:07:06Z"
 }

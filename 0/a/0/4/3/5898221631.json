@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4eafe799c4e2a9ee856ad9023b7878531726068b8a8214b20ed26fdfd1cd8c1e\"",
+  "Last-Modified": "Fri, 18 Dec 2026 00:34:47 GMT",
   "base": {
     "repo": {
       "name": "assyst-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T00:34:43Z",
   "closed_by": null,
   "created_at": "2026-12-18T00:32:04Z",
   "draft": false,
   "e_tag": "\"97a7b9b25a72121c864136ff0c3083ec11aa31013e18a20e845ce02619164b2c\"",
   "head": {
-    "ref": "1.1.0_hf8414b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/assyst-feedstock/pull/30",
   "id": 5898221631,
   "labels": [],
-  "last_fetched": "2026-12-18T00:32:04.983302",
+  "last_fetched": "2026-12-18T00:36:28.013082Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T00:34:42Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-18T00:32:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T00:34:47Z"
 }

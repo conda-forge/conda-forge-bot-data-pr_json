@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c947b5cbb199d9e77ff290667dfae103fb9f6153512424b88964893708d9a186\"",
+  "Last-Modified": "Fri, 18 Dec 2026 05:00:56 GMT",
   "base": {
     "repo": {
       "name": "ptgp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T05:00:56Z",
   "closed_by": null,
   "created_at": "2026-12-18T04:49:46Z",
   "draft": false,
   "e_tag": "\"ce3659e63b9f890eb0e1c39c5da64a099c482e6c6d09b75053665d510d99b49e\"",
   "head": {
-    "ref": "0.5.0_h12f381"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ptgp-feedstock/pull/7",
   "id": 5900964941,
   "labels": [],
-  "last_fetched": "2026-12-18T04:49:46.906725",
+  "last_fetched": "2026-12-18T05:02:24.762337Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T05:00:55Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-18T04:49:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T05:00:56Z"
 }

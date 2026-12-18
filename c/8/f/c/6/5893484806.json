@@ -1,18 +1,18 @@
 {
-  "ETag": "\"32659094fe433494fde8ff4022ea7a031880c9b1b5ae53a0ebdafdedf9da4633\"",
-  "Last-Modified": "Fri, 18 Dec 2026 12:48:55 GMT",
+  "ETag": "\"e7f54739d8d5da2c1d38066edb9b2a2bb508b5fa7ec57ba84dcc27e8422998ab\"",
+  "Last-Modified": "Fri, 18 Dec 2026 12:58:22 GMT",
   "base": {
     "repo": {
       "name": "icub-main-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T12:58:18Z",
   "closed_by": null,
   "created_at": "2026-12-17T19:00:40Z",
   "draft": false,
   "e_tag": "\"80b4787e8473edea40c2fdd34b80bcd2fe159c5be2e6d3d35d2808005a9b3e5b\"",
   "head": {
-    "ref": "2.12.4_h4450db"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/icub-main-feedstock/pull/68",
   "id": 5893484806,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/icub-main-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-18T12:50:39.747367Z",
+  "last_fetched": "2026-12-18T13:00:05.586331Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T12:58:18Z",
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-18T12:48:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T12:58:22Z"
 }

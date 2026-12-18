@@ -1,4 +1,6 @@
 {
+  "ETag": "\"161a31e8acdfce4b5328979de601f8e502a27b9717435c3db4ebf737993b508f\"",
+  "Last-Modified": "Fri, 18 Dec 2026 14:31:55 GMT",
   "base": {
     "repo": {
       "name": "esmpy-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/esmpy-feedstock/pull/95",
   "id": 5905111454,
-  "labels": [],
-  "last_fetched": "2026-12-18T10:17:11.292357",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890873790,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODczNzkw",
+      "url": "https://api.github.com/repos/conda-forge/esmpy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T14:33:17.466382Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 95,
   "state": "open",
-  "updated_at": "2026-12-18T10:17:10Z"
+  "updated_at": "2026-12-18T14:31:55Z"
 }

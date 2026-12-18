@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d6b66d5dcde68736634f2d0ecf0bcf5eecbd22d23634944f1cdd7fedd96d599d\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"859e313d76f00d5c4e904bf0308fa8a4b8f557c0f20d27f33c5e8384c0815353\"",
+  "Last-Modified": "Fri, 18 Dec 2026 21:14:49 GMT",
   "base": {
     "repo": {
       "name": "grep-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/grep-feedstock/pull/22",
   "id": 5365674347,
-  "labels": [],
-  "last_fetched": "2026-12-14T11:05:51.604709Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5282336217,
+      "name": "automerge",
+      "node_id": "LA_kwDOJLS8Xs8AAAABOtoN2Q",
+      "url": "https://api.github.com/repos/conda-forge/grep-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T21:16:34.527059Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 22,
   "state": "open",
-  "updated_at": "2026-11-17T21:55:54Z"
+  "updated_at": "2026-12-18T21:14:49Z"
 }

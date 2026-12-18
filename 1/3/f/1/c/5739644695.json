@@ -1,29 +1,41 @@
 {
-  "ETag": "\"3d1ea05db676dd1a05e4d06869b74553da66a93e035f02f095143640d9b897f1\"",
-  "Last-Modified": "Wed, 09 Dec 2026 18:26:21 GMT",
+  "ETag": "\"d68ce78cdc8cfb87da3e97a026150fd45e4eb164789136961b8605296c42b142\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:19:28 GMT",
   "base": {
     "repo": {
       "name": "r-permute-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T10:19:25Z",
   "closed_by": null,
   "created_at": "2026-12-09T18:22:30Z",
   "draft": false,
   "e_tag": "\"a71afa91a0d25b90a39aeef92185754f5cdd1a154f755c5420b8dbd6a4e88bc4\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9f08b2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-permute-feedstock/pull/21",
   "id": 5739644695,
-  "labels": [],
-  "last_fetched": "2026-12-17T01:44:16.328262Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891255371,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjU1Mzcx",
+      "url": "https://api.github.com/repos/conda-forge/r-permute-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:19:40.386597Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T10:19:25Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-09T18:26:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T10:19:28Z"
 }

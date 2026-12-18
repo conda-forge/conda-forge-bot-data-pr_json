@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b703905ba8e5679d4ae5b2dccdaf1a86b34c5edb5295202a1378b9754921e371\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:07:49 GMT",
+  "ETag": "\"aa8a2952431899553b169b13a12b41a19050742ab0afd7f2b08619e6998689d3\"",
+  "Last-Modified": "Fri, 18 Dec 2026 12:34:52 GMT",
   "base": {
     "repo": {
       "name": "r-fnn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-fnn-feedstock/pull/23",
   "id": 5746650391,
-  "labels": [],
-  "last_fetched": "2026-12-17T06:24:02.984625Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891190205,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkwMjA1",
+      "url": "https://api.github.com/repos/conda-forge/r-fnn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T12:36:39.065809Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 23,
   "state": "open",
-  "updated_at": "2026-12-10T03:07:49Z"
+  "updated_at": "2026-12-18T12:34:52Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a1d1384d3e007b2ebec157af83562d5044533409b7887709ba419af9990fb07a\"",
+  "Last-Modified": "Fri, 18 Dec 2026 01:57:19 GMT",
   "base": {
     "repo": {
       "name": "aws-vault-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T01:57:15Z",
   "closed_by": null,
   "created_at": "2026-12-18T01:49:03Z",
   "draft": false,
   "e_tag": "\"69b2f805df5acafc76f5659467b8f599e28365dbcc38343cde272b1c3f521633\"",
   "head": {
-    "ref": "7.19.7_h5a43aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-vault-feedstock/pull/55",
   "id": 5899046802,
   "labels": [],
-  "last_fetched": "2026-12-18T01:49:04.003345",
+  "last_fetched": "2026-12-18T01:58:23.552166Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T01:57:15Z",
   "number": 55,
-  "state": "open",
-  "updated_at": "2026-12-18T01:49:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T01:57:19Z"
 }

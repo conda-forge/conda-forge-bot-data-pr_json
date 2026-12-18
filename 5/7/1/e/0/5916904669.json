@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b29bbfad9b916ea983bee95c8c9e30ff4866e610e1d134843762ae81211bf948\"",
+  "Last-Modified": "Fri, 18 Dec 2026 23:48:35 GMT",
   "base": {
     "repo": {
       "name": "hatchet-migrate-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T23:48:31Z",
   "closed_by": null,
   "created_at": "2026-12-18T23:45:16Z",
   "draft": false,
   "e_tag": "\"cb651906ded0576919d84a57b81f3a38f6313134429546fbe6a19a9e7639bc87\"",
   "head": {
-    "ref": "0.126.0_h0fd8b4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hatchet-migrate-feedstock/pull/111",
   "id": 5916904669,
   "labels": [],
-  "last_fetched": "2026-12-18T23:45:17.193312",
+  "last_fetched": "2026-12-18T23:50:10.514952Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T23:48:31Z",
   "number": 111,
-  "state": "open",
-  "updated_at": "2026-12-18T23:45:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T23:48:35Z"
 }

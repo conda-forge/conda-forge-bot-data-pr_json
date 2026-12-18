@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3472f0f53d4dab7f2f5d73725be52682632634f7432371cc36e2198cffc70921\"",
+  "Last-Modified": "Fri, 18 Dec 2026 04:26:59 GMT",
   "base": {
     "repo": {
       "name": "crush-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T04:26:56Z",
   "closed_by": null,
   "created_at": "2026-12-18T04:12:59Z",
   "draft": false,
   "e_tag": "\"054eb8a422d21552df705fa244f5f3ea6d9d317173074d9413c2418fdd056eaf\"",
   "head": {
-    "ref": "1.1.0_h6e44c3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/crush-feedstock/pull/123",
   "id": 5900594899,
   "labels": [],
-  "last_fetched": "2026-12-18T04:13:00.272928",
+  "last_fetched": "2026-12-18T04:28:14.776852Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T04:26:56Z",
   "number": 123,
-  "state": "open",
-  "updated_at": "2026-12-18T04:12:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T04:26:59Z"
 }

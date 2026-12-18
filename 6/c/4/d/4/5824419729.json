@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1c7b449c67fd20e0e9d2c2e2c68698da29b774c64c42dbe57b70c155339cc745\"",
-  "Last-Modified": "Mon, 14 Dec 2026 15:23:50 GMT",
+  "ETag": "\"9cd90785e39568e00e336dc6f4969e57f1ed1de4977eb2d903155a7ec8e27048\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:50:00 GMT",
   "base": {
     "repo": {
       "name": "r-ragg-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-ragg-feedstock/pull/48",
   "id": 5824419729,
-  "labels": [],
-  "last_fetched": "2026-12-14T19:00:29.971686Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891258195,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjU4MTk1",
+      "url": "https://api.github.com/repos/conda-forge/r-ragg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:51:36.262203Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 48,
   "state": "open",
-  "updated_at": "2026-12-14T15:23:50Z"
+  "updated_at": "2026-12-18T10:50:00Z"
 }

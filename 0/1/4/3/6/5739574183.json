@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d02f8fdce15c5761a784d3384ccf9e50a8e29bf77c1e3a273c84befc7ab2a2d9\"",
-  "Last-Modified": "Wed, 09 Dec 2026 18:30:49 GMT",
+  "ETag": "\"cc3e1d23f190dc2fef9e8b0ae3ef9f5980d87d0541ce0274e3a5070a7d5452fd\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:17:04 GMT",
   "base": {
     "repo": {
       "name": "r-deldir-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-deldir-feedstock/pull/31",
   "id": 5739574183,
-  "labels": [],
-  "last_fetched": "2026-12-17T04:30:45.675541Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891185942,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg1OTQy",
+      "url": "https://api.github.com/repos/conda-forge/r-deldir-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:18:10.553718Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 31,
   "state": "open",
-  "updated_at": "2026-12-09T18:30:49Z"
+  "updated_at": "2026-12-18T10:17:04Z"
 }

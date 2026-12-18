@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4cd9fbe25ea65903028e82d35d8fff011438c01859430b5f13b3bb342e63c3cb\"",
+  "Last-Modified": "Fri, 18 Dec 2026 07:12:58 GMT",
   "base": {
     "repo": {
       "name": "databricks-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T07:12:54Z",
   "closed_by": null,
   "created_at": "2026-12-18T06:57:10Z",
   "draft": false,
   "e_tag": "\"8a251620b8f4ae522daa85d415cdb7315fdd8fdfd1155e3650b71717c6d2a69e\"",
   "head": {
-    "ref": "1.32.0_hef900f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/databricks-cli-feedstock/pull/164",
   "id": 5902365738,
   "labels": [],
-  "last_fetched": "2026-12-18T06:57:11.271779",
+  "last_fetched": "2026-12-18T07:14:33.223027Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T07:12:54Z",
   "number": 164,
-  "state": "open",
-  "updated_at": "2026-12-18T06:57:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T07:12:58Z"
 }

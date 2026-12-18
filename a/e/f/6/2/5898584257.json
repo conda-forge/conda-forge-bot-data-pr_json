@@ -1,4 +1,6 @@
 {
+  "ETag": "\"010bc91e165efd34fa9242769e9108a410daaa309866ca31f201625a1c061aa6\"",
+  "Last-Modified": "Fri, 18 Dec 2026 01:21:00 GMT",
   "base": {
     "repo": {
       "name": "ibmcloudant-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/ibmcloudant-feedstock/pull/28",
   "id": 5898584257,
-  "labels": [],
-  "last_fetched": "2026-12-18T01:05:40.450766",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7515108018,
+      "name": "automerge",
+      "node_id": "LA_kwDOM298U88AAAABv-9ysg",
+      "url": "https://api.github.com/repos/conda-forge/ibmcloudant-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T01:22:23.717912Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 28,
   "state": "open",
-  "updated_at": "2026-12-18T01:05:39Z"
+  "updated_at": "2026-12-18T01:21:00Z"
 }

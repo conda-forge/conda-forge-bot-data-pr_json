@@ -1,13 +1,13 @@
 {
-  "ETag": "\"076e62b96df31f18392dd3861ded50ac36c182ddcadd1b981479d34db395e43d\"",
-  "Last-Modified": "Thu, 10 Dec 2026 23:57:11 GMT",
+  "ETag": "\"bff47cacb1be6d6a104cb5ed22e44ef9b8c315cab6058eca84b8c403fd230deb\"",
+  "Last-Modified": "Fri, 18 Dec 2026 08:45:16 GMT",
   "base": {
     "repo": {
       "name": "r-msigdbr-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-18T08:45:16Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-10T23:53:25Z",
   "draft": false,
   "e_tag": "\"b105e9364b9c6c76642580004e3c853704c4d2d2affc1ac85087ce6f8f79c750\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-msigdbr-feedstock/pull/22",
   "id": 5765384249,
-  "labels": [],
-  "last_fetched": "2026-12-11T03:59:00.290320",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-18T08:45:19.698222Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-10T23:57:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T08:45:16Z"
 }

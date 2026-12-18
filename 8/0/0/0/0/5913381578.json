@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6b21d9fba5eefb4394309c52f39034bed859c2e79368612b4a7258169beef08c\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:14:17 GMT",
   "base": {
     "repo": {
       "name": "r-butcher-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T19:14:12Z",
   "closed_by": null,
   "created_at": "2026-12-18T19:11:49Z",
   "draft": false,
   "e_tag": "\"209f9f85bbcea1a746bfb5ba56a8338a1de9a335d0f3fc4107c940f2c920ae0b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4cac53"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-butcher-feedstock/pull/19",
   "id": 5913381578,
   "labels": [],
-  "last_fetched": "2026-12-18T19:11:50.701414",
+  "last_fetched": "2026-12-18T19:15:40.409909Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T19:14:12Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-18T19:11:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T19:14:17Z"
 }

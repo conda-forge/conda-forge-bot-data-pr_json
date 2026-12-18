@@ -1,29 +1,41 @@
 {
-  "ETag": "\"264841438f95b1d58ea4f0f7089a99283a20cafaf20fe172079e03fafc869b92\"",
-  "Last-Modified": "Fri, 18 Dec 2026 18:19:21 GMT",
+  "ETag": "\"cfc67e0ed814908d4661903a672e77c4a02a3cdd8fa844d89fbf905e0327ebf2\"",
+  "Last-Modified": "Fri, 18 Dec 2026 22:47:32 GMT",
   "base": {
     "repo": {
       "name": "pytest-env-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T22:47:28Z",
   "closed_by": null,
   "created_at": "2026-12-18T05:24:19Z",
   "draft": false,
   "e_tag": "\"1d34bff5c83eff41b44c04bf802b95d86117453f1b175e9b1adca59c430d96c1\"",
   "head": {
-    "ref": "1.11.2_hca1e83"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pytest-env-feedstock/pull/36",
   "id": 5901330300,
-  "labels": [],
-  "last_fetched": "2026-12-18T18:43:48.407709Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891112164,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTEyMTY0",
+      "url": "https://api.github.com/repos/conda-forge/pytest-env-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T22:48:22.840610Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T22:47:28Z",
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-12-18T18:19:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T22:47:32Z"
 }

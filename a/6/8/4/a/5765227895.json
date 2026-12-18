@@ -1,13 +1,13 @@
 {
-  "ETag": "\"47faf56c1929819129c23a7bdfcb21aab1baf8a79cccff061daa9f22bae25010\"",
-  "Last-Modified": "Thu, 10 Dec 2026 23:41:50 GMT",
+  "ETag": "\"3be7f4fdab046b036c3c8be1f79b93bcbe1d4869b839124d385e0fee0564bee6\"",
+  "Last-Modified": "Fri, 18 Dec 2026 02:31:27 GMT",
   "base": {
     "repo": {
       "name": "cfn-lint-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-18T02:31:27Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-10T23:39:55Z",
   "draft": false,
   "e_tag": "\"ffe0023de9d946674de5553e65d3f280b23ffe99bf92339106ec170d02f6af3d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/cfn-lint-feedstock/pull/378",
   "id": 5765227895,
-  "labels": [],
-  "last_fetched": "2026-12-11T01:27:32.932841",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-18T02:31:29.639354Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 378,
-  "state": "open",
-  "updated_at": "2026-12-10T23:41:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T02:31:27Z"
 }

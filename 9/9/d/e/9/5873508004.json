@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2b6cadf154264d071603e27c593557f44bd757c95764d1ee5851856fb32d1f3f\"",
-  "Last-Modified": "Wed, 16 Dec 2026 21:56:57 GMT",
+  "ETag": "\"f8f5c3e602273bd785ed1bbdd9aa81f7a8b37044206cfb68ed31cb821c240180\"",
+  "Last-Modified": "Fri, 18 Dec 2026 01:18:17 GMT",
   "base": {
     "repo": {
       "name": "zed-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T01:18:14Z",
   "closed_by": null,
   "created_at": "2026-12-16T20:25:16Z",
   "draft": false,
   "e_tag": "\"1c13efaee258f5b1a56e7cb55f20318a004674f257df1e64662e2c867c2057d1\"",
   "head": {
-    "ref": "1.33.0_h3e0ae2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/zed-feedstock/pull/210",
   "id": 5873508004,
   "labels": [],
-  "last_fetched": "2026-12-17T17:16:01.470788Z",
+  "last_fetched": "2026-12-18T01:19:46.261474Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T01:18:14Z",
   "number": 210,
-  "state": "open",
-  "updated_at": "2026-12-16T21:56:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T01:18:17Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e80035fef9dac0e1cf2a22f4ce35027ce48e344087c3a3ef7d4b662c92f6b671\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:48:16 GMT",
   "base": {
     "repo": {
       "name": "stealthkit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T19:48:16Z",
   "closed_by": null,
   "created_at": "2026-12-18T17:25:19Z",
   "draft": false,
   "e_tag": "\"ec27266cd5c60f09facf8e70ffeaa815c3c9e00ac4fe10497799e544aacbd8a4\"",
   "head": {
-    "ref": "1.1.2_hf50490"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/stealthkit-feedstock/pull/2",
   "id": 5911773830,
   "labels": [],
-  "last_fetched": "2026-12-18T17:25:20.442726",
+  "last_fetched": "2026-12-18T19:50:20.772563Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T19:48:16Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-18T17:25:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T19:48:16Z"
 }

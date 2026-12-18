@@ -1,29 +1,29 @@
 {
-  "ETag": "\"349c5324d39879f9abf498fa27fec44155c24cd668ee59f3e85c19ae8716c85f\"",
-  "Last-Modified": "Fri, 18 Dec 2026 06:45:45 GMT",
+  "ETag": "\"8639852967a4ed072476a740c83c13a17e2e4578232592123e729517e3640138\"",
+  "Last-Modified": "Fri, 18 Dec 2026 08:31:01 GMT",
   "base": {
     "repo": {
       "name": "mise-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T08:30:58Z",
   "closed_by": null,
   "created_at": "2026-12-18T06:43:59Z",
   "draft": false,
   "e_tag": "\"1063a6c6789ec1b9e3958869e300d58f2595f785e6633a90c8524e6cb892ee3d\"",
   "head": {
-    "ref": "2026.12.11_h8cda53"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mise-feedstock/pull/184",
   "id": 5902212839,
   "labels": [],
-  "last_fetched": "2026-12-18T06:58:54.638742Z",
+  "last_fetched": "2026-12-18T08:32:10.251750Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T08:30:58Z",
   "number": 184,
-  "state": "open",
-  "updated_at": "2026-12-18T06:45:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T08:31:01Z"
 }

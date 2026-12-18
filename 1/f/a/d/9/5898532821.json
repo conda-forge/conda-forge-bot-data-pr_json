@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cd10ebb46937d1f8d7ad99da710611de8f3ac6aa7173a087f7be116386301599\"",
+  "Last-Modified": "Fri, 18 Dec 2026 01:04:45 GMT",
   "base": {
     "repo": {
       "name": "tshy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T01:04:41Z",
   "closed_by": null,
   "created_at": "2026-12-18T01:00:51Z",
   "draft": false,
   "e_tag": "\"be16978db161b714cd9349c363bbe132385d539628890f072d96dac5e27533a5\"",
   "head": {
-    "ref": "5.0.0_hec1528"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tshy-feedstock/pull/16",
   "id": 5898532821,
   "labels": [],
-  "last_fetched": "2026-12-18T01:00:52.079450",
+  "last_fetched": "2026-12-18T01:06:30.494370Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T01:04:41Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-18T01:00:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T01:04:45Z"
 }

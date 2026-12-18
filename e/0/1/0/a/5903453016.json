@@ -1,6 +1,6 @@
 {
-  "ETag": "\"75754b894f2ec20dc10d0dded94f760372fd5d105413d89b32ca512f7dc9f117\"",
-  "Last-Modified": "Fri, 18 Dec 2026 08:22:27 GMT",
+  "ETag": "\"1d240f38b4b2d1645d9fec0aea92ee2e0009c4278bcbd461a6f7eff6139beb75\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:09:51 GMT",
   "base": {
     "repo": {
       "name": "libcvcuda-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/libcvcuda-feedstock/pull/6",
   "id": 5903453016,
-  "labels": [],
-  "last_fetched": "2026-12-18T10:17:00.082922Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10685772474,
+      "name": "automerge",
+      "node_id": "LA_kwDOSB3es88AAAACfOvyug",
+      "url": "https://api.github.com/repos/conda-forge/libcvcuda-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T19:11:38.615431Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 6,
   "state": "open",
-  "updated_at": "2026-12-18T08:22:27Z"
+  "updated_at": "2026-12-18T19:09:51Z"
 }

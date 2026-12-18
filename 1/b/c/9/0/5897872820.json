@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bde218d8c0810c58ecc9ddb095ff142eb7f1777111d669e10111fe1abf0682ea\"",
+  "Last-Modified": "Fri, 18 Dec 2026 00:03:19 GMT",
   "base": {
     "repo": {
       "name": "samplomatic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T00:03:16Z",
   "closed_by": null,
   "created_at": "2026-12-18T00:01:05Z",
   "draft": false,
   "e_tag": "\"7612679f97d8bf054c534d53d406ee9e64ca2075eb01bb8ddc8578cc9a76f591\"",
   "head": {
-    "ref": "0.22.0_h7e8ae3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/samplomatic-feedstock/pull/6",
   "id": 5897872820,
   "labels": [],
-  "last_fetched": "2026-12-18T00:01:06.490167",
+  "last_fetched": "2026-12-18T00:04:48.990318Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T00:03:15Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-18T00:01:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T00:03:19Z"
 }

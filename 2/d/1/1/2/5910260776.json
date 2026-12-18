@@ -1,27 +1,29 @@
 {
+  "ETag": "\"cf9a723b798dbd9bf99fcaa02f9adc2e66d20f761dae611a9373e32522f57011\"",
+  "Last-Modified": "Fri, 18 Dec 2026 15:53:41 GMT",
   "base": {
     "repo": {
       "name": "r-doby-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T15:53:37Z",
   "closed_by": null,
   "created_at": "2026-12-18T15:50:51Z",
   "draft": false,
   "e_tag": "\"2b357c71961c15cdbbc7accfdd50ffbf929d1efa967e7edf070d85a1d2cf8683\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he2f56e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-doby-feedstock/pull/40",
   "id": 5910260776,
   "labels": [],
-  "last_fetched": "2026-12-18T15:50:52.000815",
+  "last_fetched": "2026-12-18T15:55:23.105621Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T15:53:37Z",
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-12-18T15:50:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T15:53:41Z"
 }

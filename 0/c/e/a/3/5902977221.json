@@ -1,27 +1,41 @@
 {
+  "ETag": "\"32aa040c91b0327061eeb5db81ce5800c00588e251fcb9c7592c2ec37b4f43f9\"",
+  "Last-Modified": "Fri, 18 Dec 2026 09:37:06 GMT",
   "base": {
     "repo": {
       "name": "pymediainfo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T09:37:06Z",
   "closed_by": null,
   "created_at": "2026-12-18T07:45:47Z",
   "draft": false,
   "e_tag": "\"05563d2dc556614f7b6f879019a67ec0dc6aeeefa99a97e99f782443dcb1cc6b\"",
   "head": {
-    "ref": "8.0.0_h215a30"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pymediainfo-feedstock/pull/27",
   "id": 5902977221,
-  "labels": [],
-  "last_fetched": "2026-12-18T07:45:48.817863",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2052688371,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMDUyNjg4Mzcx",
+      "url": "https://api.github.com/repos/conda-forge/pymediainfo-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T09:37:14.326057Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T09:37:06Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-18T07:45:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T09:37:08Z"
 }

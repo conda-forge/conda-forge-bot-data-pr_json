@@ -1,4 +1,6 @@
 {
+  "ETag": "\"3612cbe3f99e9371864b00fb98cc32703ec12b35a36ca9fe705a5dbc3f29a008\"",
+  "Last-Modified": "Fri, 18 Dec 2026 15:11:21 GMT",
   "base": {
     "repo": {
       "name": "nvtop-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/nvtop-feedstock/pull/16",
   "id": 5908983559,
-  "labels": [],
-  "last_fetched": "2026-12-18T14:33:01.986290",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4262700874,
+      "name": "automerge",
+      "node_id": "LA_kwDOHjSewM7-E6dK",
+      "url": "https://api.github.com/repos/conda-forge/nvtop-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T15:12:47.898760Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 16,
   "state": "open",
-  "updated_at": "2026-12-18T14:33:01Z"
+  "updated_at": "2026-12-18T15:11:21Z"
 }

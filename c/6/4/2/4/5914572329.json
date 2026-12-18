@@ -1,27 +1,29 @@
 {
+  "ETag": "\"badc5544c7a8f8d23c5a79a0e877908b2aba18eb5d6c30d87b47915f184bfeb6\"",
+  "Last-Modified": "Fri, 18 Dec 2026 21:26:51 GMT",
   "base": {
     "repo": {
       "name": "gpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T21:26:51Z",
   "closed_by": null,
   "created_at": "2026-12-18T20:36:41Z",
   "draft": false,
   "e_tag": "\"5e02b1b6ddd800e3f4e2ea2bcb1a02d2de3fd64823e7953ff3b64d16472b8463\"",
   "head": {
-    "ref": "1.16.1_h3e5ad8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gpy-feedstock/pull/53",
   "id": 5914572329,
   "labels": [],
-  "last_fetched": "2026-12-18T20:36:41.759115",
+  "last_fetched": "2026-12-18T21:28:18.030837Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T21:26:51Z",
   "number": 53,
-  "state": "open",
-  "updated_at": "2026-12-18T20:36:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T21:26:51Z"
 }

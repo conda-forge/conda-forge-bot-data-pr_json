@@ -1,29 +1,41 @@
 {
-  "ETag": "\"2a300c304e0df0ac1b02f65d4a2c85cc66395436708364851462682965c7c78d\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:03:09 GMT",
+  "ETag": "\"5573d0b668904200b4f64ae88001b1246d01a2eaa4ce4dff730a433eb48b4b17\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:40:49 GMT",
   "base": {
     "repo": {
       "name": "r-polynom-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T10:40:45Z",
   "closed_by": null,
   "created_at": "2026-12-10T03:01:14Z",
   "draft": false,
   "e_tag": "\"d850ac824f3283c77e23ac8e0e7cd068cb3c1304a66d4e72d21c4070651fb449\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb83395"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-polynom-feedstock/pull/13",
   "id": 5746600143,
-  "labels": [],
-  "last_fetched": "2026-12-17T05:29:32.077935Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891256335,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjU2MzM1",
+      "url": "https://api.github.com/repos/conda-forge/r-polynom-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:41:45.690585Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T10:40:45Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-10T03:03:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T10:40:49Z"
 }

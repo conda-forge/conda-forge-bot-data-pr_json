@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0b276e97beb5902601086e20e0dd93d2eb54ee5aee668f8895d3cf464adf4035\"",
+  "Last-Modified": "Fri, 18 Dec 2026 03:18:39 GMT",
   "base": {
     "repo": {
       "name": "langsmith-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T03:18:35Z",
   "closed_by": null,
   "created_at": "2026-12-18T03:16:26Z",
   "draft": false,
   "e_tag": "\"737c888d5d44747d7ad5214af71b3897b6b54f0865fcf9d675563b20c680c07e\"",
   "head": {
-    "ref": "0.18.0_h2d604f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/langsmith-feedstock/pull/357",
   "id": 5899990394,
   "labels": [],
-  "last_fetched": "2026-12-18T03:16:27.585301",
+  "last_fetched": "2026-12-18T03:20:15.263799Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T03:18:35Z",
   "number": 357,
-  "state": "open",
-  "updated_at": "2026-12-18T03:16:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T03:18:39Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1ab714416a471e8c59334113f69ddb494492d7526baad5a54df8372133ceb19b\"",
+  "Last-Modified": "Fri, 18 Dec 2026 12:28:10 GMT",
   "base": {
     "repo": {
       "name": "r-survey-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T12:28:06Z",
   "closed_by": null,
   "created_at": "2026-12-18T12:21:19Z",
   "draft": false,
   "e_tag": "\"e0a4c8f6c6e98799215096a46b376529c9b6e1b13748e85f2361789046a730eb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4549fd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-survey-feedstock/pull/23",
   "id": 5906924128,
   "labels": [],
-  "last_fetched": "2026-12-18T12:21:20.741224",
+  "last_fetched": "2026-12-18T12:29:35.448817Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T12:28:06Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-18T12:21:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T12:28:10Z"
 }

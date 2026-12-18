@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d19c8cb91000b452078749f3818c4ab84db46ce878e4c46e8f8a543b1893b2c5\"",
-  "Last-Modified": "Wed, 09 Dec 2026 18:43:15 GMT",
+  "ETag": "\"74d8e096009778167525e5fb33baa3f54ca32fc886408449d4d33f119f51d7ac\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:27:04 GMT",
   "base": {
     "repo": {
       "name": "r-rspectra-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rspectra-feedstock/pull/29",
   "id": 5739954408,
-  "labels": [],
-  "last_fetched": "2026-12-16T23:59:18.657862Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891262454,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYyNDU0",
+      "url": "https://api.github.com/repos/conda-forge/r-rspectra-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T10:27:16.336808Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 29,
   "state": "open",
-  "updated_at": "2026-12-09T18:58:33Z"
+  "updated_at": "2026-12-18T10:27:04Z"
 }

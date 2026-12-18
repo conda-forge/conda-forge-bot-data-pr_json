@@ -1,27 +1,41 @@
 {
+  "ETag": "\"f3ea839c961be2e8ded8ece819e83f5690bbaa66dca43f5bd1f656e767efde6d\"",
+  "Last-Modified": "Fri, 18 Dec 2026 09:36:36 GMT",
   "base": {
     "repo": {
       "name": "libzen-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T09:36:33Z",
   "closed_by": null,
   "created_at": "2026-12-18T07:02:15Z",
   "draft": false,
   "e_tag": "\"5536d2dbda3e978df6296584815815180abe26006fbde5cc8f2ab13cf3620f02\"",
   "head": {
-    "ref": "0.4.42_h6d5ae6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libzen-feedstock/pull/23",
   "id": 5902430374,
-  "labels": [],
-  "last_fetched": "2026-12-18T07:02:16.494783",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2052688630,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMDUyNjg4NjMw",
+      "url": "https://api.github.com/repos/conda-forge/libzen-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T09:37:04.203818Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T09:36:33Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-18T07:02:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T09:36:36Z"
 }

@@ -1,27 +1,41 @@
 {
+  "ETag": "\"4b36c5160d28aef6e9cfbe0c1db3280b629c6758db41aaae6b2817f87ed6d00c\"",
+  "Last-Modified": "Fri, 18 Dec 2026 08:44:42 GMT",
   "base": {
     "repo": {
       "name": "gkx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T08:44:38Z",
   "closed_by": null,
   "created_at": "2026-12-18T08:29:56Z",
   "draft": false,
   "e_tag": "\"6c191d6eef88f8cbaa3968ec6f0f2b5830eb8f9af5ed48e5ebefe6fbad8a732a\"",
   "head": {
-    "ref": "2.12.0_h47e4dd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gkx-feedstock/pull/21",
   "id": 5903588392,
-  "labels": [],
-  "last_fetched": "2026-12-18T08:29:57.410556",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11779731364,
+      "name": "automerge",
+      "node_id": "LA_kwDOTzA_JM8AAAACviBvpA",
+      "url": "https://api.github.com/repos/conda-forge/gkx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T08:46:03.811662Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T08:44:38Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-18T08:29:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T08:44:42Z"
 }

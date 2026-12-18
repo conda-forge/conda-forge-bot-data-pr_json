@@ -1,27 +1,41 @@
 {
+  "ETag": "\"a7f05c0b83eee47b00c8db021bc41098fd23ab334a2b9c78d3219fe7f869ed06\"",
+  "Last-Modified": "Fri, 18 Dec 2026 06:54:34 GMT",
   "base": {
     "repo": {
       "name": "traefik-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T06:54:32Z",
   "closed_by": null,
   "created_at": "2026-12-18T03:42:14Z",
   "draft": false,
   "e_tag": "\"1cfbcc529431d766444db37039986e02235f53778eedf18cf7787e06e2e4f0a8\"",
   "head": {
-    "ref": "3.8.3_h44bcad"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/traefik-feedstock/pull/92",
   "id": 5900262129,
-  "labels": [],
-  "last_fetched": "2026-12-18T03:42:15.082011",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5517251119,
+      "name": "automerge",
+      "node_id": "LA_kwDOJkkNbM8AAAABSNqSLw",
+      "url": "https://api.github.com/repos/conda-forge/traefik-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T06:55:35.376970Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T06:54:31Z",
   "number": 92,
-  "state": "open",
-  "updated_at": "2026-12-18T03:42:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T06:54:34Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"849456ab820fff3cca22891786e280193fb9a5d2f1d8ced5f283ff59c9a67d17\"",
+  "Last-Modified": "Fri, 18 Dec 2026 15:25:31 GMT",
   "base": {
     "repo": {
       "name": "skore-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T15:25:31Z",
   "closed_by": null,
   "created_at": "2026-12-18T15:04:01Z",
   "draft": false,
   "e_tag": "\"2bd1cf490e49a5df265bbc643bd4e285882cfd81d818e65c7baf8996ac223940\"",
   "head": {
-    "ref": "0.30.0_h6aad26"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/skore-feedstock/pull/68",
   "id": 5909493658,
   "labels": [],
-  "last_fetched": "2026-12-18T15:04:02.549426",
+  "last_fetched": "2026-12-18T15:27:06.373134Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T15:25:31Z",
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-18T15:04:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T15:25:31Z"
 }

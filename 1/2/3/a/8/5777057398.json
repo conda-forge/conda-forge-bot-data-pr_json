@@ -1,13 +1,13 @@
 {
-  "ETag": "\"c18620e4267f8ee848275767d55ed117350d432ab28485ce2b483c8f0065ce7d\"",
-  "Last-Modified": "Fri, 11 Dec 2026 14:44:31 GMT",
+  "ETag": "\"bfd9a0674a1dd31f92040dcd4b13a7304c4ec76f0af4bd3f27ba535b66b0f37c\"",
+  "Last-Modified": "Fri, 18 Dec 2026 17:44:59 GMT",
   "base": {
     "repo": {
       "name": "r-statmod-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-18T17:44:59Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-11T14:42:51Z",
   "draft": false,
   "e_tag": "\"8e0a35731b43ae83c8dc2b6d8372c842017af8df6cd3015c00c4e8ee5acd443a\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-statmod-feedstock/pull/26",
   "id": 5777057398,
-  "labels": [],
-  "last_fetched": "2026-12-11T15:34:25.817510Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-18T17:45:02.933837Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-11T15:06:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T17:44:59Z"
 }

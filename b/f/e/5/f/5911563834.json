@@ -1,27 +1,29 @@
 {
+  "ETag": "\"23fbc50b70f983c00add12bf3ebb15229fd026715f453ee2454fb9c2658c7b0a\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:56:41 GMT",
   "base": {
     "repo": {
       "name": "starlette-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T19:56:41Z",
   "closed_by": null,
   "created_at": "2026-12-18T17:12:20Z",
   "draft": false,
   "e_tag": "\"d888deea7bf6123cb50a2b832eeb10fb00f5ec915e2f73591aeedf02f18cac3b\"",
   "head": {
-    "ref": "1.11.0_h0854c6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/starlette-feedstock/pull/164",
   "id": 5911563834,
   "labels": [],
-  "last_fetched": "2026-12-18T17:12:21.335104",
+  "last_fetched": "2026-12-18T19:58:10.030029Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T19:56:41Z",
   "number": 164,
-  "state": "open",
-  "updated_at": "2026-12-18T17:12:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T19:56:41Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"eaef822c1d9825ff443c5fc1dc595d90595c75f994927f178ad70046cd33433a\"",
+  "Last-Modified": "Fri, 18 Dec 2026 06:59:26 GMT",
   "base": {
     "repo": {
       "name": "release-please-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T06:58:01Z",
   "closed_by": null,
   "created_at": "2026-12-18T06:54:14Z",
   "draft": false,
   "e_tag": "\"87615d8947ca6fae6719e8157632fbc43bf62105e291ec9dd3a7dabfc2992ead\"",
   "head": {
-    "ref": "17.13.0_he1a9e3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/release-please-feedstock/pull/34",
   "id": 5902329860,
   "labels": [],
-  "last_fetched": "2026-12-18T06:54:15.128252",
+  "last_fetched": "2026-12-18T06:59:42.761083Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T06:58:01Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-18T06:54:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T06:59:26Z"
 }

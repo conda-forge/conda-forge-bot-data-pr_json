@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5bdcd45d081bbb09cd87411abda5a08f4b602bc71c6a18f268c4f7f411e2dfa0\"",
+  "Last-Modified": "Fri, 18 Dec 2026 13:16:48 GMT",
   "base": {
     "repo": {
       "name": "r-ashr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T13:16:44Z",
   "closed_by": null,
   "created_at": "2026-12-18T12:50:13Z",
   "draft": false,
   "e_tag": "\"8399d374a7d9032deea1ee5b300314db59c6b071e0ae125b52319a6589970eaa\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4a47c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ashr-feedstock/pull/21",
   "id": 5907347352,
   "labels": [],
-  "last_fetched": "2026-12-18T12:50:14.300934",
+  "last_fetched": "2026-12-18T13:18:24.225035Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T13:16:44Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-18T12:50:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T13:16:48Z"
 }

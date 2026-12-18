@@ -1,29 +1,29 @@
 {
-  "ETag": "\"54ca2f6d46dd810e35c434e750acc46719c419feac65dbad3896632b6af34050\"",
-  "Last-Modified": "Fri, 18 Dec 2026 01:39:40 GMT",
+  "ETag": "\"4274cf3c12c2558c839dee1bee32e793a6c36675e402e56724487b1e81c5f932\"",
+  "Last-Modified": "Fri, 18 Dec 2026 01:48:55 GMT",
   "base": {
     "repo": {
       "name": "pipx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T01:48:55Z",
   "closed_by": null,
   "created_at": "2026-12-18T01:38:06Z",
   "draft": false,
   "e_tag": "\"4232cd25449340229a2f8f555aeb059a5fe7650dadb29d41cdbaffd68cbc3507\"",
   "head": {
-    "ref": "1.21.7_hb58ab3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pipx-feedstock/pull/66",
   "id": 5898926451,
   "labels": [],
-  "last_fetched": "2026-12-18T01:43:06.257855Z",
+  "last_fetched": "2026-12-18T01:51:05.539015Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T01:48:55Z",
   "number": 66,
-  "state": "open",
-  "updated_at": "2026-12-18T01:39:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T01:48:55Z"
 }

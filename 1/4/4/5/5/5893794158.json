@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1b82db3687b74604698b284dfe0ddf5118e44c761ed996e129ee04bfa818c913\"",
-  "Last-Modified": "Thu, 17 Dec 2026 19:20:34 GMT",
+  "ETag": "\"dbd2baf74dd35f184a18266f2365ba7ba1dbcac08dffc2a10eb9c57c2fa756d8\"",
+  "Last-Modified": "Fri, 18 Dec 2026 11:05:01 GMT",
   "base": {
     "repo": {
       "name": "qasync-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T11:05:01Z",
   "closed_by": null,
   "created_at": "2026-12-17T19:18:58Z",
   "draft": false,
   "e_tag": "\"ab9304570d5ce7fdbc7c5117256092a6a57cb9ad77bf676e27f1d466c52c9459\"",
   "head": {
-    "ref": "0.29.0_h4fd4de"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/qasync-feedstock/pull/22",
   "id": 5893794158,
   "labels": [],
-  "last_fetched": "2026-12-18T00:59:41.059181Z",
+  "last_fetched": "2026-12-18T11:06:49.099342Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T11:05:01Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-17T19:20:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T11:05:01Z"
 }

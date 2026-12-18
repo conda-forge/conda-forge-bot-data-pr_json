@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d8e9a011740b092b51a775d4e2b159a020d985317ad596daeec8bc76c369c67b\"",
+  "Last-Modified": "Fri, 18 Dec 2026 04:11:51 GMT",
   "base": {
     "repo": {
       "name": "hatchet-admin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T04:11:47Z",
   "closed_by": null,
   "created_at": "2026-12-18T04:03:25Z",
   "draft": false,
   "e_tag": "\"c71bde743b208a4553673510b836cbd4d2b59ba00b120115e1be4775601c1415\"",
   "head": {
-    "ref": "0.125.7_h1d93aa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hatchet-admin-feedstock/pull/110",
   "id": 5900489513,
   "labels": [],
-  "last_fetched": "2026-12-18T04:03:26.527101",
+  "last_fetched": "2026-12-18T04:13:11.686666Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-18T04:11:47Z",
   "number": 110,
-  "state": "open",
-  "updated_at": "2026-12-18T04:03:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T04:11:51Z"
 }

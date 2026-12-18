@@ -1,18 +1,18 @@
 {
-  "ETag": "\"5f44be97f02e6e97ed3b42936fbc21fbb06026d3855ede027ec5a2d09449fbc5\"",
-  "Last-Modified": "Fri, 18 Dec 2026 09:17:51 GMT",
+  "ETag": "\"ac1ff21bcc441965b560a511aafb58949394bfbe87ee1cce71e6fa2fd045ecfc\"",
+  "Last-Modified": "Fri, 18 Dec 2026 10:00:13 GMT",
   "base": {
     "repo": {
       "name": "bun-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-18T10:00:09Z",
   "closed_by": null,
   "created_at": "2026-11-19T15:32:53Z",
   "draft": false,
   "e_tag": "\"d7243a1932f35b538c29595855511d5a5323d61cc67eb2bd22c4b60047842b8b\"",
   "head": {
-    "ref": "1.4.5_h6ece75"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bun-feedstock/pull/38",
   "id": 5397890263,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/bun-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-18T09:19:13.483019Z",
+  "last_fetched": "2026-12-18T10:01:56.060410Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-18T10:00:09Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-12-18T09:17:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T10:00:13Z"
 }

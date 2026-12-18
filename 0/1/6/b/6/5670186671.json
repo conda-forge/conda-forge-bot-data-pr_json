@@ -1,13 +1,13 @@
 {
-  "ETag": "\"c8f8be76075de040a9317971caa6d89fde38965a19e3aede0cd6bb69de8137f2\"",
-  "Last-Modified": "Sun, 06 Dec 2026 01:44:10 GMT",
+  "ETag": "\"08b03c7fba0f7eccc60733bb0f8954dd6589b039fb77533d6467abb4d7bcc4fc\"",
+  "Last-Modified": "Fri, 18 Dec 2026 19:44:22 GMT",
   "base": {
     "repo": {
       "name": "openconnect-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-18T19:44:22Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-06T01:42:30Z",
   "draft": false,
   "e_tag": "\"30bd1ee19d0e2aaf3ad903815e11f4e2a5a36f6bcccfa424294c05e3b87d7b88\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/openconnect-feedstock/pull/43",
   "id": 5670186671,
-  "labels": [],
-  "last_fetched": "2026-12-13T06:53:32.709806Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 2105909948,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwyMTA1OTA5OTQ4",
+      "url": "https://api.github.com/repos/conda-forge/openconnect-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-18T19:44:24.957902Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 43,
-  "state": "open",
-  "updated_at": "2026-12-06T01:44:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-18T19:44:22Z"
 }

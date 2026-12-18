@@ -1,6 +1,6 @@
 {
-  "ETag": "\"310cd1ca4ff5d3eb8b4c176b81d22c800ff4b691b5e9031b2e4b549ebed77b3b\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"5f44be97f02e6e97ed3b42936fbc21fbb06026d3855ede027ec5a2d09449fbc5\"",
+  "Last-Modified": "Fri, 18 Dec 2026 09:17:51 GMT",
   "base": {
     "repo": {
       "name": "bun-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/bun-feedstock/pull/38",
   "id": 5397890263,
-  "labels": [],
-  "last_fetched": "2026-12-14T10:20:15.196170Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10177478654,
+      "name": "automerge",
+      "node_id": "LA_kwDORNCujc8AAAACXp___g",
+      "url": "https://api.github.com/repos/conda-forge/bun-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-18T09:19:13.483019Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 38,
   "state": "open",
-  "updated_at": "2026-11-19T15:34:36Z"
+  "updated_at": "2026-12-18T09:17:51Z"
 }

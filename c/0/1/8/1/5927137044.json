@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b5c392782cbeefb9f3bc16791f8325f3c3519fb27f46b73b203a88400192e90d\"",
+  "Last-Modified": "Sat, 19 Dec 2026 19:42:06 GMT",
   "base": {
     "repo": {
       "name": "hstream-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T19:42:06Z",
   "closed_by": null,
   "created_at": "2026-12-19T18:54:06Z",
   "draft": false,
   "e_tag": "\"816b0434f4f906decb434c70ea4339fa5620163e9e159d0e6ba66fdbc8ef7a46\"",
   "head": {
-    "ref": "0.12.0_h2a0210"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hstream-feedstock/pull/21",
   "id": 5927137044,
   "labels": [],
-  "last_fetched": "2026-12-19T18:54:07.207060",
+  "last_fetched": "2026-12-19T19:43:55.714649Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T19:42:06Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-19T18:54:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T19:42:06Z"
 }

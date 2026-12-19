@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f4a25a3c53fb88789b3d5c208f49fb8fdde30b98a2e9547f3335d1899f477c32\"",
-  "Last-Modified": "Fri, 27 Nov 2026 17:41:00 GMT",
+  "ETag": "\"9a9614b614628a01fe4a140d21227eef67410e238cbc89eff5ce15305d51c09d\"",
+  "Last-Modified": "Sat, 19 Dec 2026 03:45:02 GMT",
   "base": {
     "repo": {
       "name": "r-distributions3-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-19T03:45:02Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-27T17:37:25Z",
   "draft": false,
   "e_tag": "\"9b041bee74f531816b8617831e132699529ea0e5a5cdb56f6637288303a3a052\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-distributions3-feedstock/pull/9",
   "id": 5530772739,
-  "labels": [],
-  "last_fetched": "2026-12-12T03:22:51.149369Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-19T03:45:05.787121Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-11-27T17:41:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T03:45:02Z"
 }

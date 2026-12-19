@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1d18dab3dfbe076427d1f81135223a5b4d96e2f4fc2ee94d030de588149a8409\"",
+  "Last-Modified": "Sat, 19 Dec 2026 11:52:48 GMT",
   "base": {
     "repo": {
       "name": "r-connector-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T11:52:44Z",
   "closed_by": null,
   "created_at": "2026-12-19T11:49:45Z",
   "draft": false,
   "e_tag": "\"4953dd12c1af817974616117d967138d5958624cd26ffa8e419f29a87612f73e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7105ae"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-connector-feedstock/pull/4",
   "id": 5922870917,
   "labels": [],
-  "last_fetched": "2026-12-19T11:49:45.860151",
+  "last_fetched": "2026-12-19T11:54:21.895026Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T11:52:43Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-19T11:49:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T11:52:48Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"da3e2ae62431c0a1e17ba20ae4f50f817f14922470027985edf046bb3d021c15\"",
-  "Last-Modified": "Sat, 19 Dec 2026 00:50:05 GMT",
+  "ETag": "\"631d801618d33a64bd69d67a57e6e3e12d84bbe534f91bd23ba81fbaaea1e1eb\"",
+  "Last-Modified": "Sat, 19 Dec 2026 00:50:03 GMT",
   "base": {
     "repo": {
       "name": "sofa-python3-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sofa-python3-feedstock/pull/7",
   "id": 5782547109,
-  "labels": [],
-  "last_fetched": "2026-12-19T00:51:25.647308Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-19T00:50:06.373936Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-19T00:50:05Z"
+  "updated_at": "2026-12-19T00:50:03Z"
 }

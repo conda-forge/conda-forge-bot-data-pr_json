@@ -1,29 +1,41 @@
 {
-  "ETag": "\"d2121fe5798fc24d50ced80f10df958b946b3a0e3df330fe4b50cd434af03fcf\"",
-  "Last-Modified": "Fri, 18 Dec 2026 23:41:38 GMT",
+  "ETag": "\"fc42b1e85b92f131727c3ada1dd0bd4fad5b66e952cea505d8e8d1b86a1eeb75\"",
+  "Last-Modified": "Sat, 19 Dec 2026 18:45:08 GMT",
   "base": {
     "repo": {
       "name": "shader-slang-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T18:45:03Z",
   "closed_by": null,
   "created_at": "2026-12-18T23:39:51Z",
   "draft": false,
   "e_tag": "\"49bcfb1e8d949c7b5aa71a652d8a6b5bd007f7230f0e599e4b8a778620f27280\"",
   "head": {
-    "ref": "2026.24.2_hf2c7af"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/shader-slang-feedstock/pull/14",
   "id": 5916844068,
-  "labels": [],
-  "last_fetched": "2026-12-19T00:34:48.065670Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11642502925,
+      "name": "automerge",
+      "node_id": "LA_kwDOTk1jGc8AAAACtfJ_DQ",
+      "url": "https://api.github.com/repos/conda-forge/shader-slang-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-19T18:45:56.488059Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-19T18:45:03Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-18T23:41:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T18:45:08Z"
 }

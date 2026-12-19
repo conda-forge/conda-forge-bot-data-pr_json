@@ -1,13 +1,13 @@
 {
-  "ETag": "\"37ae0cccfaa98bcfbc30376b38cff01384b083455375df50f9fdf3da9586f066\"",
-  "Last-Modified": "Fri, 11 Dec 2026 22:25:28 GMT",
+  "ETag": "\"ecafbfe1da04b4d5e1632f9b7b70af881832eef2b4c90fe13cd906177c4f6f25\"",
+  "Last-Modified": "Sat, 19 Dec 2026 05:16:14 GMT",
   "base": {
     "repo": {
       "name": "jupyter-ai-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-19T05:16:14Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-11T22:23:48Z",
   "draft": false,
   "e_tag": "\"45d05c0065783c831e8a01b980b976a405e4e5db17063e645981e0aeaaa3258c\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/jupyter-ai-feedstock/pull/119",
   "id": 5784117804,
-  "labels": [],
-  "last_fetched": "2026-12-12T01:26:46.504105Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-19T05:16:16.915455Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 119,
-  "state": "open",
-  "updated_at": "2026-12-11T22:25:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T05:16:14Z"
 }

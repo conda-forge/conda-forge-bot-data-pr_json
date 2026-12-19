@@ -1,27 +1,29 @@
 {
+  "ETag": "\"54ba057684dd80e2d2bd175f6fe2b26f6f5130aabdc939164819989449d7e205\"",
+  "Last-Modified": "Sat, 19 Dec 2026 09:39:21 GMT",
   "base": {
     "repo": {
       "name": "empymod-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T09:39:21Z",
   "closed_by": null,
   "created_at": "2026-12-19T01:41:06Z",
   "draft": false,
   "e_tag": "\"89688a83f499fc41ff622f9cf89b0ccafc4ce399ae8383b5e941f9557acf2d05\"",
   "head": {
-    "ref": "2.6.2_h6aa610"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/empymod-feedstock/pull/43",
   "id": 5918021078,
   "labels": [],
-  "last_fetched": "2026-12-19T01:41:07.589463",
+  "last_fetched": "2026-12-19T09:40:50.535796Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T09:39:21Z",
   "number": 43,
-  "state": "open",
-  "updated_at": "2026-12-19T01:41:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T09:39:21Z"
 }

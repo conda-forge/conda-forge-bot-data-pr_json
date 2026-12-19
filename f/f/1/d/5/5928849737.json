@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c6de1df032f56ef284c24c8e69fc3e167ec0be7125732a043514e2764a6f36e7\"",
+  "Last-Modified": "Sat, 19 Dec 2026 21:59:29 GMT",
   "base": {
     "repo": {
       "name": "r-bezier-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T21:59:24Z",
   "closed_by": null,
   "created_at": "2026-12-19T21:56:55Z",
   "draft": false,
   "e_tag": "\"0e61d61ad8a379e0ab2c595fff271ae113f47099db126236a0c0c11ee90f9c52\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha8913d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bezier-feedstock/pull/9",
   "id": 5928849737,
   "labels": [],
-  "last_fetched": "2026-12-19T21:56:55.644243",
+  "last_fetched": "2026-12-19T22:00:51.280202Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T21:59:24Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-19T21:56:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T21:59:29Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2982e6b2105d69a7293743c2a8b2fd6016e3f48e9c1792cbd287c2ca914628a9\"",
-  "Last-Modified": "Sat, 19 Dec 2026 05:13:23 GMT",
+  "ETag": "\"a18e6a9564d4737e7f05147f500ded3398eccb4fbc6ab253c1e701ebc5fa7c68\"",
+  "Last-Modified": "Sat, 19 Dec 2026 09:09:01 GMT",
   "base": {
     "repo": {
       "name": "conda-forge-pinning-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T09:09:01Z",
   "closed_by": null,
   "created_at": "2026-12-19T05:11:30Z",
   "draft": false,
   "e_tag": "\"dc35224dab91a1b8bd397ba5c557a295c8a51bba2737fcf658c53c71973b487c\"",
   "head": {
-    "ref": "rebuild-capnproto161-0-1_h86940d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/conda-forge-pinning-feedstock/pull/9428",
   "id": 5919688767,
   "labels": [],
-  "last_fetched": "2026-12-19T05:57:56.390553Z",
+  "last_fetched": "2026-12-19T09:10:16.202129Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-19T09:09:01Z",
   "number": 9428,
-  "state": "open",
-  "updated_at": "2026-12-19T05:13:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T09:09:01Z"
 }

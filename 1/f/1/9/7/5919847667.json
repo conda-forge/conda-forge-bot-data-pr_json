@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ac2d33c9eb47a2dfcf3a434bc6d8a136e3907958cb7d7ac411e0f309388f29a6\"",
+  "Last-Modified": "Sat, 19 Dec 2026 05:35:13 GMT",
   "base": {
     "repo": {
       "name": "r-pals-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T05:35:10Z",
   "closed_by": null,
   "created_at": "2026-12-19T05:32:49Z",
   "draft": false,
   "e_tag": "\"e1e6a6c322a65c089aa6921a3014d020d08443336aabdbf5091de3c7f612ec21\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7638dd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pals-feedstock/pull/15",
   "id": 5919847667,
   "labels": [],
-  "last_fetched": "2026-12-19T05:32:50.632469",
+  "last_fetched": "2026-12-19T05:36:37.826894Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T05:35:10Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-19T05:32:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T05:35:13Z"
 }

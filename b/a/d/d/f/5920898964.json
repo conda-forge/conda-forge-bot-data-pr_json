@@ -1,27 +1,29 @@
 {
+  "ETag": "\"40b371479236e0c67f48b564e81f521d309dca2906320f771ee208f8265a15f5\"",
+  "Last-Modified": "Sat, 19 Dec 2026 07:55:18 GMT",
   "base": {
     "repo": {
       "name": "tgrep-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T07:55:15Z",
   "closed_by": null,
   "created_at": "2026-12-19T07:46:45Z",
   "draft": false,
   "e_tag": "\"49c6a319d3a09ea927dd95a0edaf57476bc13e28dbd860b5b2b24527754a2ce5\"",
   "head": {
-    "ref": "1.3.3_h739991"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tgrep-feedstock/pull/20",
   "id": 5920898964,
   "labels": [],
-  "last_fetched": "2026-12-19T07:46:45.942294",
+  "last_fetched": "2026-12-19T07:56:30.431339Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T07:55:15Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-19T07:46:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T07:55:18Z"
 }

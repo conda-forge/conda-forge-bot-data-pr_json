@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c409933ee79942f89702ce829456192f0975458e9786391989173ae2a2a67af3\"",
+  "Last-Modified": "Sat, 19 Dec 2026 18:07:15 GMT",
   "base": {
     "repo": {
       "name": "r-compare-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T18:07:11Z",
   "closed_by": null,
   "created_at": "2026-12-19T18:04:47Z",
   "draft": false,
   "e_tag": "\"6581d0f810059a57efa97adde3a9b0e68b032a1c2e691ebd7de8f7042de743f7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h59d7e1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-compare-feedstock/pull/8",
   "id": 5926644421,
   "labels": [],
-  "last_fetched": "2026-12-19T18:04:48.566904",
+  "last_fetched": "2026-12-19T18:09:07.311800Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T18:07:11Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-19T18:04:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T18:07:15Z"
 }

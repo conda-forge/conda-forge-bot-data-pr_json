@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4a37477ca657716aa3affdc257e017d08723ba5163f15eacbe9ddacde8982206\"",
+  "Last-Modified": "Sat, 19 Dec 2026 15:15:25 GMT",
   "base": {
     "repo": {
       "name": "google-genai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T15:15:21Z",
   "closed_by": null,
   "created_at": "2026-12-19T15:13:01Z",
   "draft": false,
   "e_tag": "\"35370cc2378565eeda2d093ca00244ee651ffaac429c178266d7bb61cf5e2e91\"",
   "head": {
-    "ref": "3.12.0_h1f85d8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/google-genai-feedstock/pull/132",
   "id": 5924831042,
   "labels": [],
-  "last_fetched": "2026-12-19T15:13:02.659609",
+  "last_fetched": "2026-12-19T15:16:47.493037Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T15:15:21Z",
   "number": 132,
-  "state": "open",
-  "updated_at": "2026-12-19T15:13:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T15:15:25Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c16e300b1b51ea6f979ab5bd06647413656b309bad0979be90e1c20acc3829fb\"",
+  "Last-Modified": "Sat, 19 Dec 2026 05:25:28 GMT",
   "base": {
     "repo": {
       "name": "r-gggenes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T05:25:24Z",
   "closed_by": null,
   "created_at": "2026-12-19T05:22:50Z",
   "draft": false,
   "e_tag": "\"dc551437a221c516f356cf088697329a26892661213b112b76afb52e9a5b6ef2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h806933"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gggenes-feedstock/pull/16",
   "id": 5919773807,
   "labels": [],
-  "last_fetched": "2026-12-19T05:22:50.984934",
+  "last_fetched": "2026-12-19T05:26:52.981876Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T05:25:24Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-19T05:22:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T05:25:28Z"
 }

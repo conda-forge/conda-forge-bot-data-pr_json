@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1e6deb0891ba0e04cc6feb8d9e7570ad0f5b0e322670c88b78cd2bf1e6b55b41\"",
-  "Last-Modified": "Fri, 18 Dec 2026 23:44:07 GMT",
+  "ETag": "\"465f1b7af2d38a528794aa20338b6f63d2b29d5a4b57fab7f226d66a6dc09c5a\"",
+  "Last-Modified": "Sat, 19 Dec 2026 02:23:25 GMT",
   "base": {
     "repo": {
       "name": "linkml-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/linkml-feedstock/pull/18",
   "id": 5916891398,
-  "labels": [],
-  "last_fetched": "2026-12-18T23:58:09.733974Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9092502398,
+      "name": "automerge",
+      "node_id": "LA_kwDOPcEe488AAAACHfSTfg",
+      "url": "https://api.github.com/repos/conda-forge/linkml-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-19T02:24:07.396992Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-18T23:44:07Z"
+  "updated_at": "2026-12-19T02:23:25Z"
 }

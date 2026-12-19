@@ -1,27 +1,29 @@
 {
+  "ETag": "\"54f682911fd6df494fbe476d9d5bc4c58e542dd3f9b98d718912bfeed82a4611\"",
+  "Last-Modified": "Sat, 19 Dec 2026 14:42:17 GMT",
   "base": {
     "repo": {
       "name": "arf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T14:42:13Z",
   "closed_by": null,
   "created_at": "2026-12-19T14:05:13Z",
   "draft": false,
   "e_tag": "\"69ec9ba86b2488bc7a5ca1c4d3ccc63a360001daed66db9151bfb3b5ebebcacb\"",
   "head": {
-    "ref": "0.7.4_h2563f8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arf-feedstock/pull/18",
   "id": 5924156892,
   "labels": [],
-  "last_fetched": "2026-12-19T14:05:14.419810",
+  "last_fetched": "2026-12-19T14:43:34.082917Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T14:42:13Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-19T14:05:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T14:42:17Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"d977f99aa5c794f99327087c9a58530f3fa81439192a99482f5acb28bc8d090b\"",
-  "Last-Modified": "Sat, 19 Dec 2026 00:22:13 GMT",
+  "ETag": "\"82c216181d366bb8f66ece6da77ebaebee105179cd0f400c588af3612eb6fcf9\"",
+  "Last-Modified": "Sat, 19 Dec 2026 08:00:08 GMT",
   "base": {
     "repo": {
       "name": "root-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T08:00:08Z",
   "closed_by": null,
   "created_at": "2026-12-19T00:19:53Z",
   "draft": false,
   "e_tag": "\"5eea4d6554b88809bf407750e411b67440f2a092def5de801b4219dafdac6933\"",
   "head": {
-    "ref": "rebuild-cfitsio480-0-1_h50cbca"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/root-feedstock/pull/417",
   "id": 5917271858,
   "labels": [],
-  "last_fetched": "2026-12-19T01:29:36.994989Z",
+  "last_fetched": "2026-12-19T08:01:44.051476Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-19T08:00:08Z",
   "number": 417,
-  "state": "open",
-  "updated_at": "2026-12-19T00:22:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T08:00:08Z"
 }

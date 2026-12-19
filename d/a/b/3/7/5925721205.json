@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3a9dc276c9855a08107ef2168238f8585bcc03334d97a2e8debeb45b8f5823b1\"",
+  "Last-Modified": "Sat, 19 Dec 2026 17:35:35 GMT",
   "base": {
     "repo": {
       "name": "aioquic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T17:35:35Z",
   "closed_by": null,
   "created_at": "2026-12-19T16:37:23Z",
   "draft": false,
   "e_tag": "\"3d7b9254a3bf464d4408a06114eefaae7670d6bd180e4a1ca98b5e938f5f6cbe\"",
   "head": {
-    "ref": "1.10.0_hbc3dc6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aioquic-feedstock/pull/22",
   "id": 5925721205,
   "labels": [],
-  "last_fetched": "2026-12-19T16:37:23.970459",
+  "last_fetched": "2026-12-19T17:36:51.114016Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T17:35:35Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-19T16:37:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T17:35:35Z"
 }

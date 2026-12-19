@@ -1,27 +1,29 @@
 {
+  "ETag": "\"06bc150c07eb9bbcfc236155956e46cafeb623165d8d3ed332c38d56a66af703\"",
+  "Last-Modified": "Sat, 19 Dec 2026 11:32:58 GMT",
   "base": {
     "repo": {
       "name": "r-compute.es-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T11:32:54Z",
   "closed_by": null,
   "created_at": "2026-12-19T11:30:40Z",
   "draft": false,
   "e_tag": "\"1c7a978d120783ef6a1318bfaa08fb0cea136de732355be583cc337da0315af0\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h29d834"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-compute.es-feedstock/pull/14",
   "id": 5922696926,
   "labels": [],
-  "last_fetched": "2026-12-19T11:30:41.291656",
+  "last_fetched": "2026-12-19T11:34:38.333240Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T11:32:54Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-19T11:30:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T11:32:58Z"
 }

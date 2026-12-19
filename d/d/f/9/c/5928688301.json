@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ba69d4e0c562d9c7fc4d7900a35b2fa10aaafbe0cc035a5cd3b4aaa7fd3857aa\"",
+  "Last-Modified": "Sat, 19 Dec 2026 21:43:59 GMT",
   "base": {
     "repo": {
       "name": "r-arm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T21:43:55Z",
   "closed_by": null,
   "created_at": "2026-12-19T21:41:12Z",
   "draft": false,
   "e_tag": "\"6d5ca2629eb5828dfcaf701f8e6ecb66951700790b2d054d9afe3f46f0c60f44\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hdfa0e8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-arm-feedstock/pull/22",
   "id": 5928688301,
   "labels": [],
-  "last_fetched": "2026-12-19T21:41:12.926444",
+  "last_fetched": "2026-12-19T21:45:23.071918Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T21:43:55Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-19T21:41:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T21:43:59Z"
 }

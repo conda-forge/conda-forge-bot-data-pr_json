@@ -1,27 +1,29 @@
 {
+  "ETag": "\"030adc9bca6e7f1b21b299f335413b9d3c0c0d1c3a5d27a0ee3d9a39e3fc0979\"",
+  "Last-Modified": "Sat, 19 Dec 2026 15:58:44 GMT",
   "base": {
     "repo": {
       "name": "r-piggyback-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T15:58:41Z",
   "closed_by": null,
   "created_at": "2026-12-19T15:56:21Z",
   "draft": false,
   "e_tag": "\"bb5e6bca7ef9424ca4840f53c53f3b14952e57336ec461b7bef59d35b461cb8a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2ee8f1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-piggyback-feedstock/pull/6",
   "id": 5925300965,
   "labels": [],
-  "last_fetched": "2026-12-19T15:56:22.289445",
+  "last_fetched": "2026-12-19T16:00:17.202735Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T15:58:40Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-19T15:56:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T15:58:44Z"
 }

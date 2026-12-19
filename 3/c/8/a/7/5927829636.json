@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6f00ca81724a4a86df147c4fdda3509bd8fe234898e4cea424a3e373d7289a92\"",
+  "Last-Modified": "Sat, 19 Dec 2026 20:09:24 GMT",
   "base": {
     "repo": {
       "name": "r-pkgnet-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T20:09:21Z",
   "closed_by": null,
   "created_at": "2026-12-19T20:06:39Z",
   "draft": false,
   "e_tag": "\"bfa3f19cde012f1a8a9fbeabc655025894d6fb8220962dd7f420eacd3e94d75b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9b50d3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pkgnet-feedstock/pull/16",
   "id": 5927829636,
   "labels": [],
-  "last_fetched": "2026-12-19T20:06:40.178715",
+  "last_fetched": "2026-12-19T20:10:58.412286Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T20:09:20Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-19T20:06:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T20:09:24Z"
 }

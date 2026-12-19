@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ad8a29565aeb027f39d3b368fa2d493a9c683517347c72e5f8cc71b1e01e6990\"",
+  "Last-Modified": "Sat, 19 Dec 2026 10:45:39 GMT",
   "base": {
     "repo": {
       "name": "hk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T10:45:35Z",
   "closed_by": null,
   "created_at": "2026-12-19T10:26:04Z",
   "draft": false,
   "e_tag": "\"30221f10a508a902c343bd5101c8b298822d57cd5a8a4d214dfcb3c483821b05\"",
   "head": {
-    "ref": "2.18.0_ha7e069"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hk-feedstock/pull/48",
   "id": 5922156146,
   "labels": [],
-  "last_fetched": "2026-12-19T10:26:05.057128",
+  "last_fetched": "2026-12-19T10:47:22.692709Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T10:45:35Z",
   "number": 48,
-  "state": "open",
-  "updated_at": "2026-12-19T10:26:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T10:45:39Z"
 }

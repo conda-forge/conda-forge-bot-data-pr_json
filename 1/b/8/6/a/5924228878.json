@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5c78b78aff0bee02b9f9fd5bd472c607617f3752e96a7b39b5ff83c267b3e5c0\"",
-  "Last-Modified": "Sat, 19 Dec 2026 14:14:30 GMT",
+  "ETag": "\"c326fa14f4ef0f2125b210d9b43ef38cdc0e676595975d52f2818ce48e51cb0e\"",
+  "Last-Modified": "Sat, 19 Dec 2026 14:35:15 GMT",
   "base": {
     "repo": {
       "name": "libcst-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/libcst-feedstock/pull/71",
   "id": 5924228878,
-  "labels": [],
-  "last_fetched": "2026-12-19T14:14:40.932432Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1964074033,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxOTY0MDc0MDMz",
+      "url": "https://api.github.com/repos/conda-forge/libcst-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-19T14:36:29.354611Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 71,
   "state": "open",
-  "updated_at": "2026-12-19T14:14:30Z"
+  "updated_at": "2026-12-19T14:35:15Z"
 }

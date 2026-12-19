@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aa2d39bbc79b31cb21bf4ab1da172981c34b089bedb3cc5bbe96cfac409a88b7\"",
+  "Last-Modified": "Sat, 19 Dec 2026 11:49:34 GMT",
   "base": {
     "repo": {
       "name": "r-fakemake-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T11:49:30Z",
   "closed_by": null,
   "created_at": "2026-12-19T11:47:03Z",
   "draft": false,
   "e_tag": "\"61ad3ae57adad2cbaf73056e958ce35d840e80caafb08e4863acad237f2ceff8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h07bd88"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fakemake-feedstock/pull/3",
   "id": 5922846868,
   "labels": [],
-  "last_fetched": "2026-12-19T11:47:04.640296",
+  "last_fetched": "2026-12-19T11:51:04.937072Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T11:49:29Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-19T11:47:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T11:49:34Z"
 }

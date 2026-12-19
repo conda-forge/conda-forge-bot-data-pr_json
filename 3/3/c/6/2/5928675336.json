@@ -1,27 +1,29 @@
 {
+  "ETag": "\"31b93ad13a6c1ab202a5442d7cec923efb9f9e0e36a2f6a1242537695ba06873\"",
+  "Last-Modified": "Sat, 19 Dec 2026 21:42:33 GMT",
   "base": {
     "repo": {
       "name": "r-lmertest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T21:42:29Z",
   "closed_by": null,
   "created_at": "2026-12-19T21:39:47Z",
   "draft": false,
   "e_tag": "\"3490ec4f88205f526f1030b7270fbea3648940df7108aa6a03b7c273797d60cd\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6a3e05"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lmertest-feedstock/pull/21",
   "id": 5928675336,
   "labels": [],
-  "last_fetched": "2026-12-19T21:39:48.378368",
+  "last_fetched": "2026-12-19T21:43:40.741813Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T21:42:29Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-19T21:39:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T21:42:33Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"df54a0f6f6e19f9e656c657fa4d011b1c41b7e9a26dac3155c38782a66e367ab\"",
-  "Last-Modified": "Sat, 19 Dec 2026 08:59:22 GMT",
+  "ETag": "\"1de98b32e8e965103cd5feaaa4fb71031ae0e23e689c57a62007190bd88ca32c\"",
+  "Last-Modified": "Sat, 19 Dec 2026 09:24:25 GMT",
   "base": {
     "repo": {
       "name": "zsh-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T09:24:22Z",
   "closed_by": null,
   "created_at": "2026-12-19T08:47:48Z",
   "draft": false,
   "e_tag": "\"5052333da5e03c094fb67b2a4275cbf5293eef201a42dc28e4d3427cdcc5db2d\"",
   "head": {
-    "ref": "5.9.3_h9d908e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/zsh-feedstock/pull/19",
   "id": 5921370061,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/zsh-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-19T09:00:54.874540Z",
+  "last_fetched": "2026-12-19T09:26:00.110693Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-19T09:24:22Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-19T08:59:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T09:24:25Z"
 }

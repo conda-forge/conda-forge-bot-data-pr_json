@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b8b45847bde6b66b897dc35c244ba2232109be00e009f9319ad47af1f20b49a4\"",
-  "Last-Modified": "Sat, 19 Dec 2026 17:56:57 GMT",
+  "ETag": "\"1beb70a4cb9590dbda1bfdd486fa2c8126853f280da56dab19af17b557dc6dd7\"",
+  "Last-Modified": "Sat, 19 Dec 2026 18:23:00 GMT",
   "base": {
     "repo": {
       "name": "cmake-no-system-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T18:22:57Z",
   "closed_by": null,
   "created_at": "2026-12-19T02:34:26Z",
   "draft": false,
   "e_tag": "\"87948d0585d92ba5b6cd71d1ea93715c0a586f0ee68376f81036724a5021e77a\"",
   "head": {
-    "ref": "4.5.2_h716e71"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cmake-no-system-feedstock/pull/91",
   "id": 5918466519,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/cmake-no-system-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-19T17:59:00.684677Z",
+  "last_fetched": "2026-12-19T18:24:16.530637Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-19T18:22:57Z",
   "number": 91,
-  "state": "open",
-  "updated_at": "2026-12-19T17:56:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T18:23:00Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"4e7223bccad3b56d74fc157146efa0e13e4f2da179c4f0ef198cf092f3730ac8\"",
-  "Last-Modified": "Fri, 27 Nov 2026 17:58:30 GMT",
+  "ETag": "\"2be6f05115aa5b7041cd27e2735963a237a62ddb3e2d5d74c0c599e3f717108f\"",
+  "Last-Modified": "Sat, 19 Dec 2026 01:58:26 GMT",
   "base": {
     "repo": {
       "name": "php-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-19T01:58:26Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-27T17:57:09Z",
   "draft": false,
   "e_tag": "\"b1189803b7fb4a76a1ebf7776554c9b434cf7fca5c4a42fcaf52d24750958be5\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/php-feedstock/pull/147",
   "id": 5531004485,
-  "labels": [],
-  "last_fetched": "2026-12-12T01:48:21.039425Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-19T01:58:29.213729Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 147,
-  "state": "open",
-  "updated_at": "2026-11-27T17:58:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T01:58:26Z"
 }

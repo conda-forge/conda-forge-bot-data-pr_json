@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7566adf542f712bdb82ff21ecf00d11755e466cdb0575b73d541ecd4289474c7\"",
+  "Last-Modified": "Sat, 19 Dec 2026 21:51:31 GMT",
   "base": {
     "repo": {
       "name": "r-blme-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-19T21:51:27Z",
   "closed_by": null,
   "created_at": "2026-12-19T21:48:51Z",
   "draft": false,
   "e_tag": "\"3be776b50a9686c2197a18363aadcf527c876918d0d8314acd6074aa8e1f9170\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h585c82"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-blme-feedstock/pull/13",
   "id": 5928761887,
   "labels": [],
-  "last_fetched": "2026-12-19T21:48:51.805210",
+  "last_fetched": "2026-12-19T21:52:54.149031Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-19T21:51:27Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-19T21:48:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-19T21:51:31Z"
 }

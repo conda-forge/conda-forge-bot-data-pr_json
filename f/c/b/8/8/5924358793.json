@@ -1,29 +1,29 @@
 {
-  "ETag": "\"b88117ab7867b66790c35c88dbb088a428c5c9984c2b1efdd2fd00fa91c29df3\"",
-  "Last-Modified": "Sat, 19 Dec 2026 14:27:15 GMT",
+  "ETag": "\"ed3092eb17e2358ad3eb1f85760404487fb98ab6ce7b711ffdf02d15630303df\"",
+  "Last-Modified": "Sun, 20 Dec 2026 15:38:04 GMT",
   "base": {
     "repo": {
       "name": "mcp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T15:38:04Z",
   "closed_by": null,
   "created_at": "2026-12-19T14:25:40Z",
   "draft": false,
   "e_tag": "\"5ffbf0ed4b50d897ae8f2b89db4589ae06f75d7f274b3d7c6cb2548ca66c2966\"",
   "head": {
-    "ref": "2.4.0_h001b42"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mcp-feedstock/pull/64",
   "id": 5924358793,
   "labels": [],
-  "last_fetched": "2026-12-19T14:42:51.045371Z",
+  "last_fetched": "2026-12-20T15:39:50.295535Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-20T15:38:04Z",
   "number": 64,
-  "state": "open",
-  "updated_at": "2026-12-19T14:27:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T15:38:04Z"
 }

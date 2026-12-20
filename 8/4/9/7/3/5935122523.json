@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dad92ef1a3d6c7180589839ab5b94fe8d4684f29e4caccf97b3949455f1c188b\"",
+  "Last-Modified": "Sun, 20 Dec 2026 11:31:50 GMT",
   "base": {
     "repo": {
       "name": "r-msar-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T11:31:50Z",
   "closed_by": null,
   "created_at": "2026-12-20T11:20:56Z",
   "draft": false,
   "e_tag": "\"d09f455cc0418f126ee64a44933f1e36f20efd29068027eaf2d3f6ad12b38cb2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1558c9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-msar-feedstock/pull/5",
   "id": 5935122523,
   "labels": [],
-  "last_fetched": "2026-12-20T11:20:57.520535",
+  "last_fetched": "2026-12-20T11:33:25.293024Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T11:31:49Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-20T11:20:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T11:31:50Z"
 }

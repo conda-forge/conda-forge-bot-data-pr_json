@@ -1,27 +1,29 @@
 {
+  "ETag": "\"be09f15bcd5a268cf11ae227aeb43783301c88a838ae27cb04fd78a69a2ccf2c\"",
+  "Last-Modified": "Sun, 20 Dec 2026 10:50:28 GMT",
   "base": {
     "repo": {
       "name": "r-sparktf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T10:50:23Z",
   "closed_by": null,
   "created_at": "2026-12-20T10:48:05Z",
   "draft": false,
   "e_tag": "\"cbefc7cbacaf37630afbb327484fccc556ee59715318532cb43476cb93b91a88\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h88e73f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sparktf-feedstock/pull/8",
   "id": 5934836511,
   "labels": [],
-  "last_fetched": "2026-12-20T10:48:06.024122",
+  "last_fetched": "2026-12-20T10:52:19.271074Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T10:50:23Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-20T10:48:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T10:50:28Z"
 }

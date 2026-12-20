@@ -1,28 +1,28 @@
 {
-  "ETag": "\"7823c4a9b46438dff4e457919a1195eb03e28d724ba2a73e602757213f8a8b26\"",
-  "Last-Modified": "Sun, 20 Dec 2026 23:34:30 GMT",
+  "ETag": "\"73c27e95bba7ad423c5e424ecafa7a2c3aff842ab0432a1c0351e3e1fd68a712\"",
+  "Last-Modified": "Sun, 20 Dec 2026 23:50:03 GMT",
   "base": {
     "repo": {
       "name": "voms-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T23:50:03Z",
   "created_at": "2026-10-07T19:34:03Z",
   "draft": false,
   "e_tag": "\"a63096ddbd25d30646ef8721c7218b41ab36e23971fcb5df5b9a2166ecb949e2\"",
   "head": {
-    "ref": "2.1.4_h395ac8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/voms-feedstock/pull/25",
   "id": 4777509009,
   "labels": [],
-  "last_fetched": "2026-12-20T23:36:03.624945Z",
+  "last_fetched": "2026-12-20T23:51:39.201638Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-20T23:50:03Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-20T23:34:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T23:50:03Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8a223fbb6c45b1125b72fbee3439316e65e0dc75d8a4f73e55cc3886c8b89667\"",
-  "Last-Modified": "Sun, 20 Dec 2026 14:02:36 GMT",
+  "ETag": "\"f61af14549ef36ab37134af22b661f79056e1384eb2d97be6f33c1defe4330ec\"",
+  "Last-Modified": "Sun, 20 Dec 2026 16:28:28 GMT",
   "base": {
     "repo": {
       "name": "dartsim-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/dartsim-feedstock/pull/190",
   "id": 5933176455,
-  "labels": [],
-  "last_fetched": "2026-12-20T15:17:24.136288Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2423109294,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNDIzMTA5Mjk0",
+      "url": "https://api.github.com/repos/conda-forge/dartsim-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-20T16:30:06.881983Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 190,
   "state": "open",
-  "updated_at": "2026-12-20T14:02:36Z"
+  "updated_at": "2026-12-20T16:28:28Z"
 }

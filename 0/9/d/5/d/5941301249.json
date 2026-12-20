@@ -1,27 +1,29 @@
 {
+  "ETag": "\"86493b28ca7fb98aef00f501759f4086a5b611e9df7a9631dbfc216f6c9b2915\"",
+  "Last-Modified": "Sun, 20 Dec 2026 22:04:34 GMT",
   "base": {
     "repo": {
       "name": "unstructured-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T22:04:30Z",
   "closed_by": null,
   "created_at": "2026-12-20T22:02:27Z",
   "draft": false,
   "e_tag": "\"d86c1e112d042242f4f6fdafc338df86a5b5fbdb4dcb3edc07b5a01c0876bacd\"",
   "head": {
-    "ref": "0.27.40_hdfcbba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/unstructured-feedstock/pull/114",
   "id": 5941301249,
   "labels": [],
-  "last_fetched": "2026-12-20T22:02:28.628140",
+  "last_fetched": "2026-12-20T22:06:05.822320Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T22:04:30Z",
   "number": 114,
-  "state": "open",
-  "updated_at": "2026-12-20T22:02:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T22:04:34Z"
 }

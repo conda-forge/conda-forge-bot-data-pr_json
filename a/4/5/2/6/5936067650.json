@@ -1,27 +1,29 @@
 {
+  "ETag": "\"15252c41f284716986a345c00f6981bb135ea1fe836a5ef700dabb9688b2df96\"",
+  "Last-Modified": "Sun, 20 Dec 2026 13:53:21 GMT",
   "base": {
     "repo": {
       "name": "lifelib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T13:53:21Z",
   "closed_by": null,
   "created_at": "2026-12-20T13:06:48Z",
   "draft": false,
   "e_tag": "\"5a976d64b5ab98cb939516f1e9299107acd3c28b5d18329f7c481f19efedbd67\"",
   "head": {
-    "ref": "0.17.7_hed0bb6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/lifelib-feedstock/pull/32",
   "id": 5936067650,
   "labels": [],
-  "last_fetched": "2026-12-20T13:06:49.123971",
+  "last_fetched": "2026-12-20T13:54:45.498620Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T13:53:20Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-20T13:06:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T13:53:21Z"
 }

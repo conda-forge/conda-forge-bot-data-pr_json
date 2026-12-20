@@ -1,27 +1,29 @@
 {
+  "ETag": "\"404dbc2a311193e85f6177fc4f9321894476a36abafdeb450169124fc87174ea\"",
+  "Last-Modified": "Sun, 20 Dec 2026 01:57:24 GMT",
   "base": {
     "repo": {
       "name": "r-liftr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T01:57:20Z",
   "closed_by": null,
   "created_at": "2026-12-20T01:54:37Z",
   "draft": false,
   "e_tag": "\"3c2184ba54da6302df12dd69a23a9278ebee7bc355882003d730399a03b951d6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf287cb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-liftr-feedstock/pull/12",
   "id": 5930821835,
   "labels": [],
-  "last_fetched": "2026-12-20T01:54:38.689361",
+  "last_fetched": "2026-12-20T01:59:00.216541Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T01:57:20Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-20T01:54:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T01:57:24Z"
 }

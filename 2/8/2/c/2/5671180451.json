@@ -1,13 +1,13 @@
 {
-  "ETag": "\"ec6a868de30d4dee17b95ffe9fc38a568da090af987268131a82a06ce453dfab\"",
-  "Last-Modified": "Sun, 06 Dec 2026 03:40:46 GMT",
+  "ETag": "\"ae633cfa098a8bf1c67ef38e416788f79b7761494155870d917bebfce51ff951\"",
+  "Last-Modified": "Sun, 20 Dec 2026 11:14:00 GMT",
   "base": {
     "repo": {
       "name": "r-pdftools-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-20T11:14:00Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-06T03:39:19Z",
   "draft": false,
   "e_tag": "\"c7dcbd35f1e539e4a577e6ccc425e427205a9dd73767b1a24c672d097fcca45f\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-pdftools-feedstock/pull/68",
   "id": 5671180451,
-  "labels": [],
-  "last_fetched": "2026-12-13T09:19:10.460386Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-20T11:14:03.273724Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-06T03:40:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T11:14:00Z"
 }

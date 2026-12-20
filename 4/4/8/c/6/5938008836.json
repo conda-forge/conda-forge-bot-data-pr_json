@@ -1,27 +1,29 @@
 {
+  "ETag": "\"40262fd063b8f5ec8d9c9900ec02889521e0320cf95459d927e0a19344a52314\"",
+  "Last-Modified": "Sun, 20 Dec 2026 16:45:01 GMT",
   "base": {
     "repo": {
       "name": "aws-c-io-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T16:44:57Z",
   "closed_by": null,
   "created_at": "2026-12-20T16:24:36Z",
   "draft": false,
   "e_tag": "\"1215fe0c7f1f8f30f2ed34c7a31577e2f9991d5ca4185a8713c08dbaf00a35d1\"",
   "head": {
-    "ref": "rebuild-aws_dec26-0-1_h4eced0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aws-c-io-feedstock/pull/437",
   "id": 5938008836,
   "labels": [],
-  "last_fetched": "2026-12-20T16:24:37.118148",
+  "last_fetched": "2026-12-20T16:46:27.828433Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T16:44:57Z",
   "number": 437,
-  "state": "open",
-  "updated_at": "2026-12-20T16:24:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T16:45:01Z"
 }

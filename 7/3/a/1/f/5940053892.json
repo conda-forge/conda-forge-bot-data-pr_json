@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8bd2ae6b7d6fcf73d2ce8796af9b5b2b0238a63da2b40e10007bca738c890c4e\"",
+  "Last-Modified": "Sun, 20 Dec 2026 19:55:31 GMT",
   "base": {
     "repo": {
       "name": "r-coloc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T19:55:27Z",
   "closed_by": null,
   "created_at": "2026-12-20T19:52:55Z",
   "draft": false,
   "e_tag": "\"1b6cac0308f2b6fbb5ba5ed233662e79f11decd8f6192cf3fdcceb5f7bba2968\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h91a3f5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-coloc-feedstock/pull/5",
   "id": 5940053892,
   "labels": [],
-  "last_fetched": "2026-12-20T19:52:55.843954",
+  "last_fetched": "2026-12-20T19:56:51.419778Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T19:55:27Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-20T19:52:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T19:55:31Z"
 }

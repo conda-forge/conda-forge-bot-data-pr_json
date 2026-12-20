@@ -1,6 +1,6 @@
 {
-  "ETag": "\"46a4bfea6030e12a6f954745f60c441962e22a0416a026af67c98233ea66da3f\"",
-  "Last-Modified": "Sun, 20 Dec 2026 23:18:42 GMT",
+  "ETag": "\"e59c547635444013033b6de99d38edb719c3415709cd823c2b26bb71e5154fc7\"",
+  "Last-Modified": "Sun, 20 Dec 2026 23:18:40 GMT",
   "base": {
     "repo": {
       "name": "r-ggrefine-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggrefine-feedstock/pull/2",
   "id": 5077040624,
-  "labels": [],
-  "last_fetched": "2026-12-20T23:20:20.287918Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-20T23:18:42.798295Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-20T23:18:42Z"
+  "updated_at": "2026-12-20T23:18:40Z"
 }

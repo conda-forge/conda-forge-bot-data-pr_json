@@ -1,27 +1,29 @@
 {
+  "ETag": "\"67e1c364d1d78ca4ca60d80ba799ff9e2e4bf18985e0c802faa5c3eefc482c02\"",
+  "Last-Modified": "Sun, 20 Dec 2026 08:28:46 GMT",
   "base": {
     "repo": {
       "name": "r-phater-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T08:28:43Z",
   "closed_by": null,
   "created_at": "2026-12-20T08:26:04Z",
   "draft": false,
   "e_tag": "\"27569e501e371e823a87bebd6d9f73e52f0162931a5510b807a182b94dd9754f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h437571"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-phater-feedstock/pull/10",
   "id": 5933678848,
   "labels": [],
-  "last_fetched": "2026-12-20T08:26:05.226187",
+  "last_fetched": "2026-12-20T08:30:16.395388Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T08:28:43Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-20T08:26:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T08:28:46Z"
 }

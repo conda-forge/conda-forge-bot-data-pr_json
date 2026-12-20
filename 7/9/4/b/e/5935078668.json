@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a527e08e5a9c047a498e0356abdfba70d52ebf3e2af526a1bf5cca2e3f72fff2\"",
+  "Last-Modified": "Sun, 20 Dec 2026 11:18:14 GMT",
   "base": {
     "repo": {
       "name": "r-metstat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T11:18:11Z",
   "closed_by": null,
   "created_at": "2026-12-20T11:15:47Z",
   "draft": false,
   "e_tag": "\"0edebe418c69491c302d26173c442c1bfdd175f346c2e9dad9d289a240a3d485\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1858c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-metstat-feedstock/pull/7",
   "id": 5935078668,
   "labels": [],
-  "last_fetched": "2026-12-20T11:15:47.880129",
+  "last_fetched": "2026-12-20T11:19:44.094011Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T11:18:10Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-20T11:15:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T11:18:14Z"
 }

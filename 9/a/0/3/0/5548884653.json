@@ -1,13 +1,13 @@
 {
-  "ETag": "\"520ed35fd0c378aa5e206725b258bbcbbb5f1000459d6b7ceadcf800f3bca227\"",
-  "Last-Modified": "Sun, 29 Nov 2026 08:10:11 GMT",
+  "ETag": "\"db7d96ec6a4f72b3ee592dbd23929a2c7fd427f01fb7f54e391150880989ccf4\"",
+  "Last-Modified": "Sun, 20 Dec 2026 18:19:36 GMT",
   "base": {
     "repo": {
       "name": "nbdev-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-20T18:19:36Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-29T08:08:28Z",
   "draft": false,
   "e_tag": "\"f23200b2d95fe78bdee938557945f6a35d02924c75933e77880d228e282591cb\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/nbdev-feedstock/pull/76",
   "id": 5548884653,
-  "labels": [],
-  "last_fetched": "2026-12-13T17:58:14.152600Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-20T18:19:39.149224Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 76,
-  "state": "open",
-  "updated_at": "2026-11-29T08:10:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T18:19:36Z"
 }

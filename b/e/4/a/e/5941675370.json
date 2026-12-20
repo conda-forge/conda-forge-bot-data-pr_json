@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4b27ef277305289f0359efdfa141c5a91f819ca51be1fab5752641a4c37ce79e\"",
+  "Last-Modified": "Sun, 20 Dec 2026 22:48:16 GMT",
   "base": {
     "repo": {
       "name": "r-vapour-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T22:48:13Z",
   "closed_by": null,
   "created_at": "2026-12-20T22:41:32Z",
   "draft": false,
   "e_tag": "\"38a3818bf03a26d021f2bd8ed75629f563ff16d275e26b94ad78e11d62fa7301\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h29a9d8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-vapour-feedstock/pull/3",
   "id": 5941675370,
   "labels": [],
-  "last_fetched": "2026-12-20T22:41:33.269299",
+  "last_fetched": "2026-12-20T22:49:57.744889Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T22:48:13Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-20T22:41:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T22:48:16Z"
 }

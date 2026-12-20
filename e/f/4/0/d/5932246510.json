@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a139178393e5bf8cb2dcabb96d8168f0663f73ef1dace19dde0ebfc77ad97105\"",
+  "Last-Modified": "Sun, 20 Dec 2026 05:08:36 GMT",
   "base": {
     "repo": {
       "name": "r-threeway-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T05:08:33Z",
   "closed_by": null,
   "created_at": "2026-12-20T05:06:12Z",
   "draft": false,
   "e_tag": "\"ab783b8d8724fca46563b73829b3f62a147330a51be6bfa33af0909e5be5ebf8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0dc5a8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-threeway-feedstock/pull/11",
   "id": 5932246510,
   "labels": [],
-  "last_fetched": "2026-12-20T05:06:13.136773",
+  "last_fetched": "2026-12-20T05:10:12.618501Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T05:08:33Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-20T05:06:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T05:08:36Z"
 }

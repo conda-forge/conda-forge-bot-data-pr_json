@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f781c307872857bb71ba9b751201d345572842c8d47139a768823aaa0bb45a9e\"",
+  "Last-Modified": "Sun, 20 Dec 2026 18:10:46 GMT",
   "base": {
     "repo": {
       "name": "r-dcifer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T18:10:42Z",
   "closed_by": null,
   "created_at": "2026-12-20T18:05:47Z",
   "draft": false,
   "e_tag": "\"6436e1c4890ce84a6abe0abf5e047ebaa8fe136e8114dfcc7c39752cea6da4c9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hcee7c0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dcifer-feedstock/pull/2",
   "id": 5939011330,
   "labels": [],
-  "last_fetched": "2026-12-20T18:05:47.824341",
+  "last_fetched": "2026-12-20T18:12:31.346982Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T18:10:42Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-20T18:05:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T18:10:46Z"
 }

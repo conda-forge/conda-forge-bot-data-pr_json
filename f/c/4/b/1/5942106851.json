@@ -1,29 +1,41 @@
 {
-  "ETag": "\"b06b0400c6934915d1585e326730a5186c7776255d839bb00ea6bc8de6d5c20c\"",
-  "Last-Modified": "Sun, 20 Dec 2026 23:42:40 GMT",
+  "ETag": "\"b5bde5046832cd7fb1ff90d08f2756abc8e1d1e38474448b56a149b8aa4499a8\"",
+  "Last-Modified": "Sun, 20 Dec 2026 23:45:02 GMT",
   "base": {
     "repo": {
       "name": "pylint-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T23:44:58Z",
   "closed_by": null,
   "created_at": "2026-12-20T23:28:17Z",
   "draft": false,
   "e_tag": "\"c4e7ac4def22bb84931deb4c5ab7a8e77104ad77ff0845b4d888e19819e07939\"",
   "head": {
-    "ref": "4.2.1_hbc1158"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pylint-feedstock/pull/171",
   "id": 5942106851,
-  "labels": [],
-  "last_fetched": "2026-12-20T23:43:22.307974Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891105953,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTA1OTUz",
+      "url": "https://api.github.com/repos/conda-forge/pylint-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-20T23:46:29.590057Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-20T23:44:58Z",
   "number": 171,
-  "state": "open",
-  "updated_at": "2026-12-20T23:42:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T23:45:02Z"
 }

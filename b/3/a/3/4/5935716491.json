@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8da27469a27c2117e91ab8b820c6064c5b720e4c1f6d7fae2d52caf9bd507142\"",
+  "Last-Modified": "Sun, 20 Dec 2026 12:34:29 GMT",
   "base": {
     "repo": {
       "name": "r-h5lite-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T12:34:26Z",
   "closed_by": null,
   "created_at": "2026-12-20T12:27:54Z",
   "draft": false,
   "e_tag": "\"d1f4ac18d2b37a384466274b36689ea7d8b99783970908567019a1732dec9501\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc7dd03"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-h5lite-feedstock/pull/5",
   "id": 5935716491,
   "labels": [],
-  "last_fetched": "2026-12-20T12:27:55.253815",
+  "last_fetched": "2026-12-20T12:36:19.531177Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T12:34:26Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-20T12:27:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T12:34:29Z"
 }

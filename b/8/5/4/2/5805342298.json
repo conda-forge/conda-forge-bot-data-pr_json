@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b9f2b192d3e6b722f030ea45ca8962e37a1e4659110ac94229fe6230d6412714\"",
-  "Last-Modified": "Sun, 20 Dec 2026 20:20:36 GMT",
+  "ETag": "\"3cd860af6b9b01f256cef17b13e03a52f3ee5f355778651171f2961ab737ded9\"",
+  "Last-Modified": "Sun, 20 Dec 2026 20:20:34 GMT",
   "base": {
     "repo": {
       "name": "rectangle-packer-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rectangle-packer-feedstock/pull/33",
   "id": 5805342298,
-  "labels": [],
-  "last_fetched": "2026-12-20T20:21:47.238526Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-20T20:20:37.305156Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 33,
   "state": "closed",
-  "updated_at": "2026-12-20T20:20:36Z"
+  "updated_at": "2026-12-20T20:20:34Z"
 }

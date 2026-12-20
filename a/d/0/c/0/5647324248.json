@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ddc7da306a7f4302807542f4cdfee03138ab8866fdb182e83b5a3ff459103b0a\"",
-  "Last-Modified": "Fri, 04 Dec 2026 13:27:22 GMT",
+  "ETag": "\"0925eca46a14802f387f6008ba52c3094ded034242fd1efb381e1c919a2e8387\"",
+  "Last-Modified": "Sun, 20 Dec 2026 03:02:40 GMT",
   "base": {
     "repo": {
       "name": "persistence-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T03:02:39Z",
   "closed_by": null,
   "created_at": "2026-12-04T13:25:40Z",
   "draft": false,
   "e_tag": "\"07bfe8f5d5c615be1eb555a35e1f362c6cf45fe441e291aa272acd2ac989c19b\"",
   "head": {
-    "ref": "rebuild-python315-0-1_h122130"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/persistence-feedstock/pull/3",
   "id": 5647324248,
   "labels": [],
-  "last_fetched": "2026-12-19T05:15:56.794559Z",
+  "last_fetched": "2026-12-20T03:04:23.643934Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-20T03:02:38Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-04T13:27:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T03:02:40Z"
 }

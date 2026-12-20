@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1efc2b2a42a9b8aefbedd0996f300dc9a8e13fdb8157675b0bc1b8d016b17587\"",
+  "Last-Modified": "Sun, 20 Dec 2026 08:25:49 GMT",
   "base": {
     "repo": {
       "name": "r-onewaytests-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T08:25:44Z",
   "closed_by": null,
   "created_at": "2026-12-20T08:21:56Z",
   "draft": false,
   "e_tag": "\"effdab051ad396c82f3e1c4300d7ca1ca7480b237496a5c07dda670a32162f7b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h8eb7e4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-onewaytests-feedstock/pull/9",
   "id": 5933647725,
   "labels": [],
-  "last_fetched": "2026-12-20T08:21:57.155318",
+  "last_fetched": "2026-12-20T08:27:34.666958Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T08:25:44Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-20T08:21:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T08:25:49Z"
 }

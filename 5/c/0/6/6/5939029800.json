@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2481fb4f513fc1f14c7f5166dcbad70bfaf114612e7cb0dbb261bf453ce91877\"",
+  "Last-Modified": "Sun, 20 Dec 2026 18:10:13 GMT",
   "base": {
     "repo": {
       "name": "r-aplpack-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T18:10:10Z",
   "closed_by": null,
   "created_at": "2026-12-20T18:07:39Z",
   "draft": false,
   "e_tag": "\"acf4b1f8453837020096555a2f19c1f44012b64734e783a0349812edddc1c4b1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hfc2a3e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-aplpack-feedstock/pull/11",
   "id": 5939029800,
   "labels": [],
-  "last_fetched": "2026-12-20T18:07:40.208810",
+  "last_fetched": "2026-12-20T18:11:46.452332Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T18:10:10Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-20T18:07:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T18:10:13Z"
 }

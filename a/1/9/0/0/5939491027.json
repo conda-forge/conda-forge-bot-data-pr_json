@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d867e5b0dfbbb43ccf9d3abbca9b4c1da4ba53529e601f742864cc8689828710\"",
+  "Last-Modified": "Sun, 20 Dec 2026 18:59:42 GMT",
   "base": {
     "repo": {
       "name": "gopass-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T18:59:38Z",
   "closed_by": null,
   "created_at": "2026-12-20T18:54:55Z",
   "draft": false,
   "e_tag": "\"10435c66175d5973e05192a7292cbfdca93920ed129285c2eed8452e2a239e2e\"",
   "head": {
-    "ref": "1.18.1_h0b67bd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gopass-feedstock/pull/17",
   "id": 5939491027,
   "labels": [],
-  "last_fetched": "2026-12-20T18:54:56.123959",
+  "last_fetched": "2026-12-20T19:01:13.669170Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T18:59:38Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-20T18:54:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T18:59:42Z"
 }

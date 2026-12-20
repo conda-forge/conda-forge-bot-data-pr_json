@@ -1,27 +1,29 @@
 {
+  "ETag": "\"98348c1cf07c8020fbb9e57bd5c1f54d655ec61084bbc1cf6778a1a90d25572f\"",
+  "Last-Modified": "Sun, 20 Dec 2026 02:00:38 GMT",
   "base": {
     "repo": {
       "name": "r-botor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T02:00:34Z",
   "closed_by": null,
   "created_at": "2026-12-20T01:53:21Z",
   "draft": false,
   "e_tag": "\"d0e8b30973828b7848df450e14109ec85277711f7ad351f2100b5ed704ba4b5e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc3ed6c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-botor-feedstock/pull/11",
   "id": 5930812836,
   "labels": [],
-  "last_fetched": "2026-12-20T01:53:22.348867",
+  "last_fetched": "2026-12-20T02:02:24.751475Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T02:00:34Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-20T01:53:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T02:00:38Z"
 }

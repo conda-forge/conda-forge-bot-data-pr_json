@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1c358c9b043e323802c8aa79a3db9b4fbd6b1d43512d393faf740c4e3609f3d9\"",
-  "Last-Modified": "Sun, 20 Dec 2026 11:44:51 GMT",
+  "ETag": "\"608596679049afcaeded09ed220c4feea84467a6e97eca3dba595338e77c2b67\"",
+  "Last-Modified": "Sun, 20 Dec 2026 13:25:01 GMT",
   "base": {
     "repo": {
       "name": "mpich-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T13:25:01Z",
   "closed_by": null,
   "created_at": "2026-12-20T11:43:07Z",
   "draft": false,
   "e_tag": "\"1407916fa34365259cc2fdfe258b920b1c28eec052405b571a391dffd634affc\"",
   "head": {
-    "ref": "5.0.3_h5063eb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mpich-feedstock/pull/151",
   "id": 5935322139,
   "labels": [],
-  "last_fetched": "2026-12-20T12:58:52.383944Z",
+  "last_fetched": "2026-12-20T13:26:49.405387Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-20T13:25:01Z",
   "number": 151,
-  "state": "open",
-  "updated_at": "2026-12-20T11:44:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T13:25:01Z"
 }

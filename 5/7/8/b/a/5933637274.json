@@ -1,27 +1,29 @@
 {
+  "ETag": "\"df7ea149ef29824e0b9dfe0a378efdd9287cff0b93401ce8a40c63e07ea3ee92\"",
+  "Last-Modified": "Sun, 20 Dec 2026 08:25:15 GMT",
   "base": {
     "repo": {
       "name": "r-hiver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T08:25:10Z",
   "closed_by": null,
   "created_at": "2026-12-20T08:20:30Z",
   "draft": false,
   "e_tag": "\"9e74d959ce15b40f25fbe0f7b7f02ee0eb309e585faed300c3f451ae52bd1b04\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h65abf4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hiver-feedstock/pull/11",
   "id": 5933637274,
   "labels": [],
-  "last_fetched": "2026-12-20T08:20:31.711412",
+  "last_fetched": "2026-12-20T08:26:56.497437Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T08:25:10Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-20T08:20:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T08:25:15Z"
 }

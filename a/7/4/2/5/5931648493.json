@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d5b22abd90653307b9001c9b02cec486d87656c23a33f4f168c977ad4509d702\"",
+  "Last-Modified": "Sun, 20 Dec 2026 03:48:46 GMT",
   "base": {
     "repo": {
       "name": "r-domc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T03:48:42Z",
   "closed_by": null,
   "created_at": "2026-12-20T03:46:20Z",
   "draft": false,
   "e_tag": "\"d1006b7353cac1c3e6d632e042e63b19e1ffbc65517453e51effd8a5f0361db7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_he27262"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-domc-feedstock/pull/13",
   "id": 5931648493,
   "labels": [],
-  "last_fetched": "2026-12-20T03:46:21.051566",
+  "last_fetched": "2026-12-20T03:50:20.907486Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T03:48:42Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-20T03:46:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T03:48:46Z"
 }

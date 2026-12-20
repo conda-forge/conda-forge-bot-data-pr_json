@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a270b8444be0ef59c1ec4c15508398cea5b5101a68f83c694371b8400a91f73d\"",
+  "Last-Modified": "Sun, 20 Dec 2026 15:03:10 GMT",
   "base": {
     "repo": {
       "name": "r-origami-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T15:03:06Z",
   "closed_by": null,
   "created_at": "2026-12-20T15:00:40Z",
   "draft": false,
   "e_tag": "\"3e563ef7c51379531ef017fcee621576b6aca06606cf5ee39b18625adfc6e877\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha4ff96"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-origami-feedstock/pull/14",
   "id": 5937161503,
   "labels": [],
-  "last_fetched": "2026-12-20T15:00:41.500033",
+  "last_fetched": "2026-12-20T15:04:44.603449Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T15:03:06Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-20T15:00:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T15:03:10Z"
 }

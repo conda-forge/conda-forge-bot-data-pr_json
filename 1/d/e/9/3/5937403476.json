@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fab7f2cc4d7cb961b5507bbfa5662e2a01583f166e5deeadfda327c22857c6f6\"",
+  "Last-Modified": "Sun, 20 Dec 2026 15:31:36 GMT",
   "base": {
     "repo": {
       "name": "r-fclust-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T15:31:31Z",
   "closed_by": null,
   "created_at": "2026-12-20T15:24:33Z",
   "draft": false,
   "e_tag": "\"5cfb13c97cff492d8996fc587b29dac83e23605c9f54fbc3f24020c809af3f81\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc99064"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fclust-feedstock/pull/1",
   "id": 5937403476,
   "labels": [],
-  "last_fetched": "2026-12-20T15:24:34.654402",
+  "last_fetched": "2026-12-20T15:32:50.134924Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T15:31:31Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-20T15:24:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T15:31:36Z"
 }

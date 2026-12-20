@@ -1,27 +1,29 @@
 {
+  "ETag": "\"de3a932157ee829b997590aa7273e98b4b94698ff6a3ddb3e7ad1e0764964e8a\"",
+  "Last-Modified": "Sun, 20 Dec 2026 08:21:36 GMT",
   "base": {
     "repo": {
       "name": "r-ggalt-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T08:21:32Z",
   "closed_by": null,
   "created_at": "2026-12-20T08:19:07Z",
   "draft": false,
   "e_tag": "\"c0ea813df4151f4823056de750570edcd1590057dbb00381a0c91f7f3ab2cdcf\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h838967"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ggalt-feedstock/pull/13",
   "id": 5933626885,
   "labels": [],
-  "last_fetched": "2026-12-20T08:19:07.831519",
+  "last_fetched": "2026-12-20T08:23:27.375392Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T08:21:32Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-20T08:19:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T08:21:36Z"
 }

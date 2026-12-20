@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1a486049e7edcca7ff981e12a396c40f30757d83f392de84fc43a949edc941ea\"",
+  "Last-Modified": "Sun, 20 Dec 2026 20:40:53 GMT",
   "base": {
     "repo": {
       "name": "torch-flash-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T20:40:49Z",
   "closed_by": null,
   "created_at": "2026-12-20T20:37:35Z",
   "draft": false,
   "e_tag": "\"f4b12c2af854cb9a5c098ac51e8b9c688bef22226e34b900b7f8242e7a18886d\"",
   "head": {
-    "ref": "0.3.1_hf39785"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/torch-flash-feedstock/pull/4",
   "id": 5940489466,
   "labels": [],
-  "last_fetched": "2026-12-20T20:37:36.302515",
+  "last_fetched": "2026-12-20T20:42:41.558131Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T20:40:49Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-20T20:37:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T20:40:53Z"
 }

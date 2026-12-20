@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7f633f2df1ad2c99e25c2c2e96ea4994f7a33956793147415bd109601837537d\"",
+  "Last-Modified": "Sun, 20 Dec 2026 18:13:35 GMT",
   "base": {
     "repo": {
       "name": "r-tnet-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-20T18:13:31Z",
   "closed_by": null,
   "created_at": "2026-12-20T18:11:01Z",
   "draft": false,
   "e_tag": "\"fa8ce525183db39ef64cafcb35ca34229306009ebc9f7eb9593cefd81547f2df\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc033af"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tnet-feedstock/pull/4",
   "id": 5939062564,
   "labels": [],
-  "last_fetched": "2026-12-20T18:11:02.704405",
+  "last_fetched": "2026-12-20T18:14:59.403682Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-20T18:13:31Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-20T18:11:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-20T18:13:35Z"
 }

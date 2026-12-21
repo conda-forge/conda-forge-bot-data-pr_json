@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6279fcafb4b065016c4c4419f5b18b480a773aa88953666e1c7f580645927c0b\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:16:34 GMT",
+  "ETag": "\"70c1b6aa7c2ad07b970bf85b05d1f1085ac18c2bb4c63aef7ab1b558987b0b01\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:16:31 GMT",
   "base": {
     "repo": {
       "name": "tslearn-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/tslearn-feedstock/pull/63",
   "id": 5074632848,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:18:14.035745Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:16:34.691370Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 63,
   "state": "closed",
-  "updated_at": "2026-12-21T17:16:34Z"
+  "updated_at": "2026-12-21T17:16:31Z"
 }

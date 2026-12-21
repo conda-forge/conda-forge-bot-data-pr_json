@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0a612f89b880d6cd3d92555f25cfc49824659a534b06aaf8f49a83d77ab81193\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:09:01 GMT",
   "base": {
     "repo": {
       "name": "r-cyphr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T11:08:57Z",
   "closed_by": null,
   "created_at": "2026-12-21T11:06:09Z",
   "draft": false,
   "e_tag": "\"ad09537a0a98a8cc943fd3b2220de82fd9394f0ab47140247cc0d3a90cd53f95\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5079e3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-cyphr-feedstock/pull/14",
   "id": 5950523675,
   "labels": [],
-  "last_fetched": "2026-12-21T11:06:10.465765",
+  "last_fetched": "2026-12-21T11:10:20.587604Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T11:08:57Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-21T11:06:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T11:09:01Z"
 }

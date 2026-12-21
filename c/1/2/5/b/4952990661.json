@@ -1,13 +1,13 @@
 {
-  "ETag": "\"ab74775ef62622c04a93e2756b63a7636536994a764ab9c8496dbba21923e6ea\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"7f493fa3267e538583c41d2ff555a777f87305133db5402389dd32b346f29244\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:31:21 GMT",
   "base": {
     "repo": {
       "name": "r-onesamplemr-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-21T20:31:21Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-21T14:10:33Z",
   "draft": false,
   "e_tag": "\"e24bb97ebff1b5d8c7bae1f46716fe2fdb077cfa567fde0a24febd5dd9d8604d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-onesamplemr-feedstock/pull/11",
   "id": 4952990661,
-  "labels": [],
-  "last_fetched": "2026-12-14T20:30:56.648160Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:31:24.340209Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-10-21T14:15:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T20:31:21Z"
 }

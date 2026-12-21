@@ -1,12 +1,13 @@
 {
-  "ETag": "\"44e70c2dbfc5b021b9406e716eaaab75a3ca36f8c8e19d2a33526bc7e01d0304\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"a1bcacbc23ce8f492694e7642c74fefa21176f27634ffef67f3719d8ef8fceb0\"",
+  "Last-Modified": "Mon, 21 Dec 2026 07:44:37 GMT",
   "base": {
     "repo": {
       "name": "r-paws.security.identity-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T07:44:37Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-08T10:00:25Z",
   "draft": false,
   "e_tag": "\"c3b9aa2f3ddee07e17fdf11c782d1cdee24a8545d388b326b96d7f3363c68346\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-paws.security.identity-feedstock/pull/14",
   "id": 4785039068,
-  "labels": [],
-  "last_fetched": "2026-12-14T06:42:26.790916Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T07:44:40.828578Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-10-08T10:03:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T07:44:37Z"
 }

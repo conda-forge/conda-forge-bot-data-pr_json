@@ -1,27 +1,29 @@
 {
+  "ETag": "\"63b0149d3be59e385e09d8c2857ee9b64053ef91ea3e471df7d134bcbee38610\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:17:35 GMT",
   "base": {
     "repo": {
       "name": "r-distill-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T00:17:31Z",
   "closed_by": null,
   "created_at": "2026-12-21T00:14:34Z",
   "draft": false,
   "e_tag": "\"0012ebb71decafc20d8967e5d52075a19f68a3f32d367ce22cec4d0f28fc2d06\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7cc87b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-distill-feedstock/pull/14",
   "id": 5942528653,
   "labels": [],
-  "last_fetched": "2026-12-21T00:14:35.433175",
+  "last_fetched": "2026-12-21T00:18:46.327397Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T00:17:31Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-21T00:14:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T00:17:35Z"
 }

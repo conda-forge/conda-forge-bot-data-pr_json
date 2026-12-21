@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0c356cd368b4e049c1cea1c16b9e6fac5ff537fce7efb24a51be05cb5b1ceeeb\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:46:07 GMT",
+  "ETag": "\"9a31116ba6b1ac3b92ae0c6ee4a4c5e2f84f59ee1a1ff6cd4cccf54e40fb3836\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:45:18 GMT",
   "base": {
     "repo": {
       "name": "r-shiny-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-shiny-feedstock/pull/42",
   "id": 5426678411,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:46:50.927080Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:45:22.028104Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 42,
   "state": "closed",
-  "updated_at": "2026-12-21T13:46:07Z"
+  "updated_at": "2026-12-21T13:45:18Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2aeae92eb6fba910c1a712d3db5fb92da216cf85a2e299a9e2426e2a57190686\"",
-  "Last-Modified": "Mon, 21 Dec 2026 06:53:52 GMT",
+  "ETag": "\"e0dbb533ec51a39fc6f3aaaea7e6d468623f6ee889341ae3d85cb753001d1fc7\"",
+  "Last-Modified": "Mon, 21 Dec 2026 06:53:49 GMT",
   "base": {
     "repo": {
       "name": "r-biomod2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-biomod2-feedstock/pull/19",
   "id": 4969340417,
-  "labels": [],
-  "last_fetched": "2026-12-21T06:55:07.425282Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T06:53:53.282658Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-21T06:53:52Z"
+  "updated_at": "2026-12-21T06:53:49Z"
 }

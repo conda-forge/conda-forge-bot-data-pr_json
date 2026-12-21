@@ -1,6 +1,6 @@
 {
-  "ETag": "\"73ce267b0c59b30aceb89dae4ad83e736fcb718e792781c0131baf21377a1756\"",
-  "Last-Modified": "Mon, 21 Dec 2026 04:57:57 GMT",
+  "ETag": "\"ea279ebd22dfa3446df2deda73406b95442645d4937bbe9b9aec2a8304b42b6a\"",
+  "Last-Modified": "Mon, 21 Dec 2026 04:57:54 GMT",
   "base": {
     "repo": {
       "name": "r-xportr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-xportr-feedstock/pull/5",
   "id": 5083953635,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:59:17.068830Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T04:57:57.152712Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-21T04:57:57Z"
+  "updated_at": "2026-12-21T04:57:54Z"
 }

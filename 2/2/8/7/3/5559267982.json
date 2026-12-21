@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fb39946136b371fee48ca6178537f0d00ad6efe5fd355345d14f6feed84a303a\"",
-  "Last-Modified": "Mon, 21 Dec 2026 10:58:40 GMT",
+  "ETag": "\"54fc3ec51c7ce677aa9f45b8a8bf18df8c946793fd449fb0de836b6d7b707288\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:58:37 GMT",
   "base": {
     "repo": {
       "name": "nbdev-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/nbdev-feedstock/pull/77",
   "id": 5559267982,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:00:26.057237Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T10:58:40.910547Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 77,
   "state": "closed",
-  "updated_at": "2026-12-21T10:58:40Z"
+  "updated_at": "2026-12-21T10:58:37Z"
 }

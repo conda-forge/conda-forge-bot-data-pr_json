@@ -1,6 +1,6 @@
 {
-  "ETag": "\"05553ddf7c9dc5d0905e43b81ab4f19d930ae479b2637d10dcd6d24d54b04d56\"",
-  "Last-Modified": "Mon, 21 Dec 2026 22:59:41 GMT",
+  "ETag": "\"3fbb927f36174a128609513d816e8e2b068c1689e8ce0457f1f07841ebb0b13f\"",
+  "Last-Modified": "Mon, 21 Dec 2026 22:59:38 GMT",
   "base": {
     "repo": {
       "name": "simsimd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/simsimd-feedstock/pull/60",
   "id": 5351789871,
-  "labels": [],
-  "last_fetched": "2026-12-21T23:01:16.018739Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T22:59:41.924470Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 60,
   "state": "closed",
-  "updated_at": "2026-12-21T22:59:41Z"
+  "updated_at": "2026-12-21T22:59:38Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8549a8d6961d469575a9c29c059bf54da892ca78b9ea5af8462416ee5693ce57\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:23:03 GMT",
+  "ETag": "\"b61f51af3271c4497157e9245833cbe26669c8a29d0bd95179c4f2a30df52309\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:25:44 GMT",
   "base": {
     "repo": {
       "name": "ijar-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T11:25:41Z",
   "closed_by": null,
   "created_at": "2026-12-18T23:04:20Z",
   "draft": false,
   "e_tag": "\"039288df676179a4adea874c340cdc0ac56c259f2fa2036c5b2dca41f0ca3351\"",
   "head": {
-    "ref": "9.4.0_hfd5c48"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ijar-feedstock/pull/73",
   "id": 5916465820,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/ijar-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-21T11:24:30.438131Z",
+  "last_fetched": "2026-12-21T11:27:08.503655Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T11:25:41Z",
   "number": 73,
-  "state": "open",
-  "updated_at": "2026-12-21T11:23:03Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T11:25:44Z"
 }

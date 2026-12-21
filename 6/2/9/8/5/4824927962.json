@@ -1,6 +1,6 @@
 {
-  "ETag": "\"65d25c70c5366240b6a8565612ad9a2e5f09ef31da2628f11b8bee44e8b8df85\"",
-  "Last-Modified": "Mon, 21 Dec 2026 15:29:24 GMT",
+  "ETag": "\"442bd56491d404d99ab8d41ef8feacbc42a33481f270d0ef3ca88871e9e9193b\"",
+  "Last-Modified": "Mon, 21 Dec 2026 15:28:39 GMT",
   "base": {
     "repo": {
       "name": "pyglet-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pyglet-feedstock/pull/125",
   "id": 4824927962,
-  "labels": [],
-  "last_fetched": "2026-12-21T15:29:52.053694Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T15:28:42.503534Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 125,
   "state": "closed",
-  "updated_at": "2026-12-21T15:29:24Z"
+  "updated_at": "2026-12-21T15:28:39Z"
 }

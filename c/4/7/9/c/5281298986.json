@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f0e9618277818356cead8c81f10f6d575a6947d3be9b0550b3cd72513ce325a4\"",
-  "Last-Modified": "Mon, 21 Dec 2026 00:40:59 GMT",
+  "ETag": "\"d7eeee40f5997d4745511206d478574991af7784bcf15ad03a468f2df52b6f26\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:40:57 GMT",
   "base": {
     "repo": {
       "name": "r-cpprouting-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-cpprouting-feedstock/pull/5",
   "id": 5281298986,
-  "labels": [],
-  "last_fetched": "2026-12-21T00:42:14.372443Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T00:40:59.897318Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-21T00:40:59Z"
+  "updated_at": "2026-12-21T00:40:57Z"
 }

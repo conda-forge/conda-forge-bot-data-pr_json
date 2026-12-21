@@ -1,12 +1,13 @@
 {
-  "ETag": "\"8145afc4daded4ad7a8327417b5518b23a335822f1d04909cd1d19ae3a014be4\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0931172a1f7386518d0710d1b1ba9ae8110357b56be1d714ca0b628c4c3395eb\"",
+  "Last-Modified": "Mon, 21 Dec 2026 18:43:52 GMT",
   "base": {
     "repo": {
       "name": "zlib-state-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T18:43:52Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-11T17:42:54Z",
   "draft": false,
   "e_tag": "\"e0d157444c5417a3793b37caddf295d2e43c5941236ec0e48337378c0d0e380a\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/zlib-state-feedstock/pull/1",
   "id": 4821030611,
-  "labels": [],
-  "last_fetched": "2026-12-14T18:39:09.351217Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T18:43:55.847750Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-10-11T17:45:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T18:43:52Z"
 }

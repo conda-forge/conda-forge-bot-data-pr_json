@@ -1,29 +1,29 @@
 {
-  "ETag": "\"fd1640e7a60dc3e5d26beb197bd585a9da4b4af4a1801ca676f1e7da754f8abc\"",
-  "Last-Modified": "Thu, 17 Dec 2026 13:16:50 GMT",
+  "ETag": "\"0556fb07d18b7c6fc187caf597799ea27925ba9dcf1ac10c185839004d2ef6a7\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:43:51 GMT",
   "base": {
     "repo": {
       "name": "mlflow-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T09:43:51Z",
   "closed_by": null,
   "created_at": "2026-12-17T13:14:31Z",
   "draft": false,
   "e_tag": "\"ddce9c4710f63ec9a42ef1dc0756f2829b4c773e038827132f820d7edf6091dc\"",
   "head": {
-    "ref": "3.18.2_h7fce69"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mlflow-feedstock/pull/277",
   "id": 5887253762,
   "labels": [],
-  "last_fetched": "2026-12-17T16:43:36.817362Z",
+  "last_fetched": "2026-12-21T09:45:30.930865Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T09:43:51Z",
   "number": 277,
-  "state": "open",
-  "updated_at": "2026-12-17T13:16:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T09:43:51Z"
 }

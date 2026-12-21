@@ -1,29 +1,41 @@
 {
-  "ETag": "\"a2c0adc3ce297695b38a0b66450a18532b1b45b0128e736147846d8cc76df09c\"",
-  "Last-Modified": "Sat, 19 Dec 2026 17:42:02 GMT",
+  "ETag": "\"4051b2fb28265a77a4ea6e4376a7bc26d59c5445bd6f961e5cada1aec10ac949\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:13:17 GMT",
   "base": {
     "repo": {
       "name": "adios2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T00:13:13Z",
   "closed_by": null,
   "created_at": "2026-12-19T17:40:14Z",
   "draft": false,
   "e_tag": "\"5ce6eae5028b64a65b04ff77698a674efad04c402a397334eb59c80145dc1f3d\"",
   "head": {
-    "ref": "rebuild-c_blosc2310-0-1_ha8e32d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/adios2-feedstock/pull/166",
   "id": 5926389890,
-  "labels": [],
-  "last_fetched": "2026-12-19T18:16:59.243000Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890790642,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzkwNjQy",
+      "url": "https://api.github.com/repos/conda-forge/adios2-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T00:14:14.122129Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T00:13:13Z",
   "number": 166,
-  "state": "open",
-  "updated_at": "2026-12-19T17:42:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T00:13:17Z"
 }

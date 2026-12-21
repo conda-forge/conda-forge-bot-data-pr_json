@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a82f069afe4aef522d92c8c61f7a07fb06759c431afbccf97a2f266afa558faf\"",
-  "Last-Modified": "Mon, 21 Dec 2026 15:16:01 GMT",
+  "ETag": "\"c2c4252fba22c6fe8da85ce93069c5688b2ce84cd23ea78b7f863c077fbc1188\"",
+  "Last-Modified": "Mon, 21 Dec 2026 15:15:59 GMT",
   "base": {
     "repo": {
       "name": "pybox2d-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pybox2d-feedstock/pull/20",
   "id": 4440170986,
-  "labels": [],
-  "last_fetched": "2026-12-21T15:17:33.787271Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T15:16:02.093479Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 20,
   "state": "closed",
-  "updated_at": "2026-12-21T15:16:01Z"
+  "updated_at": "2026-12-21T15:15:59Z"
 }

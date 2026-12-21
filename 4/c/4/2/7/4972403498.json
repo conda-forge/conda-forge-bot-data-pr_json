@@ -1,6 +1,6 @@
 {
-  "ETag": "\"86b5090a5b365a10be26b516dcf4abb9ba2fa71c3b8057eb6fd1e6cdfe91b6b2\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:20:46 GMT",
+  "ETag": "\"201395c672c8406718530d0fe4ebb8938b46606ee8f73fd9de02d712da733e4e\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:20:43 GMT",
   "base": {
     "repo": {
       "name": "r-datasetjson-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-datasetjson-feedstock/pull/3",
   "id": 4972403498,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:22:20.927370Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:20:46.530918Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-12-21T09:20:46Z"
+  "updated_at": "2026-12-21T09:20:43Z"
 }

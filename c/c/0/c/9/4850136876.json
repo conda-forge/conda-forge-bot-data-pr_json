@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7597a1dd725abb7050906cac5cd70fefde4c54f0a6a7e785c4c88e1e6d45bc18\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:15:43 GMT",
+  "ETag": "\"0b019ef234b7a356c8eb1954326d1fbc5ba35320bdab04b983c5f7067ff0ddcd\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:15:40 GMT",
   "base": {
     "repo": {
       "name": "r-fields-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-fields-feedstock/pull/39",
   "id": 4850136876,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:17:32.030047Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:15:43.982295Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-21T17:15:43Z"
+  "updated_at": "2026-12-21T17:15:40Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c10b70ea166ef002cba59c4779bf62acbbc582c599174cd1295549606977b7fd\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:58:53 GMT",
+  "ETag": "\"823b049295788464c6515f74e39ac234c0c31dd585865a6c4ef0164b8f14a4ce\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:58:04 GMT",
   "base": {
     "repo": {
       "name": "r-mgcv-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mgcv-feedstock/pull/39",
   "id": 5132166843,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:59:48.269091Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:58:07.829653Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-21T11:58:53Z"
+  "updated_at": "2026-12-21T11:58:04Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cf0565da4acf8213ff43016e03d54c2b648a852581c6b7b9a09f4fbf06899dec\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:59:47 GMT",
+  "ETag": "\"f9fc0fc6a71b90973a088a5175063a19d22c6276c1c4dabba15eed5a80ba8fd3\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:59:44 GMT",
   "base": {
     "repo": {
       "name": "python-rapidjson-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/python-rapidjson-feedstock/pull/84",
   "id": 5363564207,
-  "labels": [],
-  "last_fetched": "2026-12-21T18:01:18.071793Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:59:47.681843Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 84,
   "state": "closed",
-  "updated_at": "2026-12-21T17:59:47Z"
+  "updated_at": "2026-12-21T17:59:44Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dee661c709c633401a6c6bd8cbe6725ba272160157987251e4478c68d5049467\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:57:49 GMT",
+  "ETag": "\"9185e035ce73657b8d4fb505f04bd7fb2e485257e09c5e0f06ef0f451f393173\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:57:46 GMT",
   "base": {
     "repo": {
       "name": "audioop-lts-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/audioop-lts-feedstock/pull/11",
   "id": 5344608328,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:59:26.066314Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:57:49.449790Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-21T11:57:49Z"
+  "updated_at": "2026-12-21T11:57:46Z"
 }

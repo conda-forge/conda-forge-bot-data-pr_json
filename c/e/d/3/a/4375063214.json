@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a791d974b872ae4440443a901fb207eb5dee2e267548fb60fb36e528a4a156ce\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:22:37 GMT",
+  "ETag": "\"b7404f20b6dda574dabac8bcc49bef311635ff658acc8b4a348f24afa3047e65\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:22:35 GMT",
   "base": {
     "repo": {
       "name": "r-schoolmath-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-schoolmath-feedstock/pull/4",
   "id": 4375063214,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:24:13.251961Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:22:38.201990Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T09:22:37Z"
+  "updated_at": "2026-12-21T09:22:35Z"
 }

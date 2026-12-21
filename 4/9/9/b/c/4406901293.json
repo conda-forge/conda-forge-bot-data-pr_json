@@ -1,6 +1,6 @@
 {
-  "ETag": "\"502d68c9d86ea7a0aca42a1a2bb0ee14f7d514a5fdc25eba22c9cf2bc1e18874\"",
-  "Last-Modified": "Mon, 21 Dec 2026 16:58:29 GMT",
+  "ETag": "\"33759bc3ff73ad39a38fd88ed061209e250a8fa6a2d0953e973b0d70e58bfdc0\"",
+  "Last-Modified": "Mon, 21 Dec 2026 16:58:26 GMT",
   "base": {
     "repo": {
       "name": "r-chnosz-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-chnosz-feedstock/pull/4",
   "id": 4406901293,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:00:04.434057Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T16:58:29.316380Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T16:58:29Z"
+  "updated_at": "2026-12-21T16:58:26Z"
 }

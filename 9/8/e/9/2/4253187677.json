@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ce578bdedeccf65aefffeb11aa01814b158e0459d6d7d1430039926db8628e9c\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:44:13 GMT",
+  "ETag": "\"493b30349f406683edabe5e66a836cf17d3ca425a59c639f62e2f7af14b629c5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:44:10 GMT",
   "base": {
     "repo": {
       "name": "libstempo-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libstempo-feedstock/pull/45",
   "id": 4253187677,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:45:52.493130Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:44:14.117673Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 45,
   "state": "closed",
-  "updated_at": "2026-12-21T11:44:13Z"
+  "updated_at": "2026-12-21T11:44:10Z"
 }

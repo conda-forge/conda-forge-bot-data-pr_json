@@ -1,6 +1,6 @@
 {
-  "ETag": "\"196454be5c8fcbede64e4d1a7a04fe609301190d5dd981eff1a23a2c514955a9\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:46:06 GMT",
+  "ETag": "\"ba62e9934c7e776106144c0b7ea41b2d444a9efb033aef31d1703fcab213b6a5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:46:03 GMT",
   "base": {
     "repo": {
       "name": "statsmodels-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/statsmodels-feedstock/pull/82",
   "id": 5817289814,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:48:07.083707Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:46:06.757158Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 82,
   "state": "closed",
-  "updated_at": "2026-12-21T13:46:06Z"
+  "updated_at": "2026-12-21T13:46:03Z"
 }

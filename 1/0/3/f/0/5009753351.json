@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fe9ccd1cb6529267fc609da15167aaf825746f6e42d117347a38b07d3e11d334\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:19:01 GMT",
+  "ETag": "\"36eb36069904cb90a08f50407e309a0cba832c53fdb4d080a0c5734e550863b9\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:18:58 GMT",
   "base": {
     "repo": {
       "name": "r-declaredesign-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-declaredesign-feedstock/pull/13",
   "id": 5009753351,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:20:40.439908Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:19:01.237655Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-21T13:19:01Z"
+  "updated_at": "2026-12-21T13:18:58Z"
 }

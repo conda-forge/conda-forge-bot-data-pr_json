@@ -1,6 +1,6 @@
 {
-  "ETag": "\"035d5948b1ee686dd0d22926688ddb3bac36ecc33752dc844760c34f40b2dd53\"",
-  "Last-Modified": "Mon, 21 Dec 2026 14:31:32 GMT",
+  "ETag": "\"031d23aae04e4a24eea5d8a5d77b0f52008c64bfe00aa11c9682d789fffd0a88\"",
+  "Last-Modified": "Mon, 21 Dec 2026 14:31:29 GMT",
   "base": {
     "repo": {
       "name": "rio-color-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rio-color-feedstock/pull/20",
   "id": 4753931032,
-  "labels": [],
-  "last_fetched": "2026-12-21T14:33:05.379905Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T14:31:32.660917Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 20,
   "state": "closed",
-  "updated_at": "2026-12-21T14:31:32Z"
+  "updated_at": "2026-12-21T14:31:29Z"
 }

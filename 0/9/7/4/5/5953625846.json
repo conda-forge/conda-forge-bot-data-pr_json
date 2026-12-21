@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f4574f490da94bc14d76026204c858c4c8351215ce73555a1ef6ee210df20bb\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:17:10 GMT",
   "base": {
     "repo": {
       "name": "sip-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T17:17:10Z",
   "closed_by": null,
   "created_at": "2026-12-21T14:09:26Z",
   "draft": false,
   "e_tag": "\"b17d4d3353a70417cf84bf9cac395be6144df76d895808a9d3aa90157ae8f575\"",
   "head": {
-    "ref": "6.17.5_hb6e27e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sip-feedstock/pull/121",
   "id": 5953625846,
   "labels": [],
-  "last_fetched": "2026-12-21T14:09:27.435727",
+  "last_fetched": "2026-12-21T17:18:29.030976Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T17:17:10Z",
   "number": 121,
-  "state": "open",
-  "updated_at": "2026-12-21T14:09:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T17:17:10Z"
 }

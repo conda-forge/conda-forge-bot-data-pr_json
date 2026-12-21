@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cc17d224b0d5f444c309e8b967857edc25f919bf365a620d28d82357036c8685\"",
-  "Last-Modified": "Mon, 21 Dec 2026 08:49:28 GMT",
+  "ETag": "\"61caaa10b31bcd434f727a9356a2d4bc0d1c9caa3ca42851c06d5cfcbc8e020c\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:49:25 GMT",
   "base": {
     "repo": {
       "name": "r-av-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-av-feedstock/pull/34",
   "id": 4244202534,
-  "labels": [],
-  "last_fetched": "2026-12-21T08:50:50.191659Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T08:49:29.024889Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 34,
   "state": "closed",
-  "updated_at": "2026-12-21T08:49:28Z"
+  "updated_at": "2026-12-21T08:49:25Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9091a4b010a3d059b25852d3ff8f13ababd0ae6ea8e4dcb6f47f8076c4443831\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:08:49 GMT",
   "base": {
     "repo": {
       "name": "r-see-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T12:08:45Z",
   "closed_by": null,
   "created_at": "2026-12-21T12:06:23Z",
   "draft": false,
   "e_tag": "\"a8ce3a1e273a6e081eb44da37108474ff42a7ea554ef781ba05acea4f3007fbf\"",
   "head": {
-    "ref": "0.16.0_h429c5e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-see-feedstock/pull/33",
   "id": 5951463903,
   "labels": [],
-  "last_fetched": "2026-12-21T12:06:24.477527",
+  "last_fetched": "2026-12-21T12:09:54.608217Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T12:08:45Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-21T12:06:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T12:08:49Z"
 }

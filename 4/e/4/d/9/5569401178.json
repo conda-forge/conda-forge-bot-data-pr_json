@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e6ac86e0d7b806f916e3bf17bcdadec0a04d0da1b1536d5d641fed7fd1f36016\"",
-  "Last-Modified": "Mon, 21 Dec 2026 23:16:17 GMT",
+  "ETag": "\"34e4a47442b8bdcedd2a38dcecd24bacb21befc7d163763594155444b05092b5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 23:16:14 GMT",
   "base": {
     "repo": {
       "name": "r-ggtime-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggtime-feedstock/pull/4",
   "id": 5569401178,
-  "labels": [],
-  "last_fetched": "2026-12-21T23:17:49.603117Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T23:16:17.576119Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T23:16:17Z"
+  "updated_at": "2026-12-21T23:16:14Z"
 }

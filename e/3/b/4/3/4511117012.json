@@ -1,6 +1,6 @@
 {
-  "ETag": "\"df59ff25affd092cff862524d28dc1c9f473402c477efeace216b4bd17d8d284\"",
-  "Last-Modified": "Mon, 21 Dec 2026 12:36:29 GMT",
+  "ETag": "\"c47cddf88f9ba3a7e33d5214b87f0bd286381e3e44f958598c1b6f26eee2dcdd\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:36:27 GMT",
   "base": {
     "repo": {
       "name": "cython-blis-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/cython-blis-feedstock/pull/70",
   "id": 4511117012,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:37:58.312565Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:36:30.230145Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 70,
   "state": "closed",
-  "updated_at": "2026-12-21T12:36:29Z"
+  "updated_at": "2026-12-21T12:36:27Z"
 }

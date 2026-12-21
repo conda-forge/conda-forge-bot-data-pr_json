@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d361a6200d17f93031985efb67e518513b3c3e4a29adc4dca1ddd707ec39c58a\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:58:07 GMT",
+  "ETag": "\"768a51e2904906b4376cac28de3a0d1e696efa412f63c72e492c9d97c710e099\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:58:04 GMT",
   "base": {
     "repo": {
       "name": "r-mlr3tuning-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mlr3tuning-feedstock/pull/41",
   "id": 4425663504,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:59:31.684539Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:58:07.691877Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 41,
   "state": "closed",
-  "updated_at": "2026-12-21T09:58:07Z"
+  "updated_at": "2026-12-21T09:58:04Z"
 }

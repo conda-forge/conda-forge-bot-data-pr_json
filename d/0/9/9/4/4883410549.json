@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a921ac1d181e8913c52f4f5e0f76444328b2ee149ef59ae6753e10e3fe56d4a3\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:18:31 GMT",
+  "ETag": "\"c77131849575dc8235d09f27c9f7827a35e93903ba6ed5b22288dbd104caa1bb\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:17:52 GMT",
   "base": {
     "repo": {
       "name": "r-testit-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-testit-feedstock/pull/24",
   "id": 4883410549,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:19:19.170765Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:17:56.020943Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-21T11:18:31Z"
+  "updated_at": "2026-12-21T11:17:52Z"
 }

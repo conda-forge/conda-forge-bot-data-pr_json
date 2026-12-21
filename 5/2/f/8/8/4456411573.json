@@ -1,6 +1,6 @@
 {
-  "ETag": "\"047852c6934ae0e9f9b43b82e3d4b3005d8caeebbdb2b90d07362fa9f536c07f\"",
-  "Last-Modified": "Mon, 21 Dec 2026 19:43:15 GMT",
+  "ETag": "\"ab5a02027d8651162852e708ddaf5de8b43dd52addef59ca08e3a6317e0366f2\"",
+  "Last-Modified": "Mon, 21 Dec 2026 19:43:13 GMT",
   "base": {
     "repo": {
       "name": "dlt-pendulum-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/dlt-pendulum-feedstock/pull/7",
   "id": 4456411573,
-  "labels": [],
-  "last_fetched": "2026-12-21T19:45:15.323185Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T19:43:15.735107Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-21T19:43:15Z"
+  "updated_at": "2026-12-21T19:43:13Z"
 }

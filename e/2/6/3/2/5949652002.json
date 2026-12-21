@@ -1,27 +1,29 @@
 {
+  "ETag": "\"342d2810b5dc7423c786ed4f7b40fa139c45cfcc0c3c3eae07560099b10e5b35\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:12:35 GMT",
   "base": {
     "repo": {
       "name": "pipenv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T10:12:31Z",
   "closed_by": null,
   "created_at": "2026-12-21T10:10:02Z",
   "draft": false,
   "e_tag": "\"147aa46c14d639531528911f6b57ee423480ede9f1c19a3b64d36a03bd8ca126\"",
   "head": {
-    "ref": "2026.14.3_h4433e6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pipenv-feedstock/pull/169",
   "id": 5949652002,
   "labels": [],
-  "last_fetched": "2026-12-21T10:10:03.599943",
+  "last_fetched": "2026-12-21T10:13:52.677456Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T10:12:31Z",
   "number": 169,
-  "state": "open",
-  "updated_at": "2026-12-21T10:10:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T10:12:35Z"
 }

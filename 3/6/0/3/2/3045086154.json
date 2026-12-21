@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3f0d5949fa9496b03436fa4b257216bcece5442719ceb83161def0b57d4e087a\"",
-  "Last-Modified": "Mon, 21 Dec 2026 20:18:28 GMT",
+  "ETag": "\"9cf9c4c0dcb66a2974da3bfdf26511d563b767e75a1df1da440e6d29c91e9890\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:18:25 GMT",
   "base": {
     "repo": {
       "name": "r-adabag-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-adabag-feedstock/pull/8",
   "id": 3045086154,
-  "labels": [],
-  "last_fetched": "2026-12-21T20:20:08.078069Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:18:29.241138Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-21T20:18:28Z"
+  "updated_at": "2026-12-21T20:18:25Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8ddeb0fbb396649e276213ef3157728aa17afaeff83920d904dfc47880adbc98\"",
-  "Last-Modified": "Mon, 21 Dec 2026 06:55:55 GMT",
+  "ETag": "\"a212a2b1feeb5b57dbde347af8f9eed33ffb062f14ca414142adf891d40892e5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 06:55:53 GMT",
   "base": {
     "repo": {
       "name": "lsst-utils-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/lsst-utils-feedstock/pull/12",
   "id": 4069949122,
-  "labels": [],
-  "last_fetched": "2026-12-21T06:57:27.781586Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T06:55:56.300490Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-21T06:55:55Z"
+  "updated_at": "2026-12-21T06:55:53Z"
 }

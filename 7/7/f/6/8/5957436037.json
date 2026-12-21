@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1100cd35e1b37e33359d8d4367c840b7abc702fef48c294d0952bfe631d64e09\"",
+  "Last-Modified": "Mon, 21 Dec 2026 19:42:31 GMT",
   "base": {
     "repo": {
       "name": "myproxy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T19:42:31Z",
   "closed_by": null,
   "created_at": "2026-12-21T17:37:13Z",
   "draft": false,
   "e_tag": "\"5d95c1b7f696e27cfbbbd74617612676a7df8afeae3ec9df636e7e5c6ad1bf1d\"",
   "head": {
-    "ref": "rebuild-gsoap28148_gct62_srm_ifce1248-0-1_hf36336"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/myproxy-feedstock/pull/14",
   "id": 5957436037,
   "labels": [],
-  "last_fetched": "2026-12-21T17:37:14.068873",
+  "last_fetched": "2026-12-21T19:44:11.768140Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T19:42:31Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-21T17:37:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T19:42:31Z"
 }

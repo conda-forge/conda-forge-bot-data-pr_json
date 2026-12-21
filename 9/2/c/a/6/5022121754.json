@@ -1,6 +1,6 @@
 {
-  "ETag": "\"56ad33f75185f1519526971c9434a3f68bcfd31cfb572829c2fc83c8315b0798\"",
-  "Last-Modified": "Mon, 21 Dec 2026 12:20:48 GMT",
+  "ETag": "\"3649f415725f9d997461dd0fd77053feaaa5976da6044f49cb5e753fb4a020b7\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:20:46 GMT",
   "base": {
     "repo": {
       "name": "r-mcp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mcp-feedstock/pull/6",
   "id": 5022121754,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:22:12.344207Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:20:49.280319Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-21T12:20:48Z"
+  "updated_at": "2026-12-21T12:20:46Z"
 }

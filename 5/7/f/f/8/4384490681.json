@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5c3eb2c5ccf8549296a03743b07be0041b5477da45eee23b5938db3df7e0ff14\"",
-  "Last-Modified": "Mon, 21 Dec 2026 08:48:25 GMT",
+  "ETag": "\"6e5b71af1c3a96553e5be5a7d4205ef0104f9f97e6f92bf871b0388ae852855d\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:48:23 GMT",
   "base": {
     "repo": {
       "name": "r-rmixmod-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rmixmod-feedstock/pull/19",
   "id": 4384490681,
-  "labels": [],
-  "last_fetched": "2026-12-21T08:49:37.898076Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T08:48:26.497852Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-21T08:48:25Z"
+  "updated_at": "2026-12-21T08:48:23Z"
 }

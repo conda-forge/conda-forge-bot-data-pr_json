@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ad87ffa2e11d200f692a89854d99378cca8e0c21e0f5c7c689ba4ed291b874da\"",
-  "Last-Modified": "Mon, 21 Dec 2026 04:42:42 GMT",
+  "ETag": "\"114b7b121690597501fd9e44ddd8c062800dd76571b18ece7141a9735aaf5937\"",
+  "Last-Modified": "Mon, 21 Dec 2026 04:42:40 GMT",
   "base": {
     "repo": {
       "name": "tree-sitter-python-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/tree-sitter-python-feedstock/pull/11",
   "id": 4451886586,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:44:17.031861Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T04:42:43.377501Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-21T04:42:42Z"
+  "updated_at": "2026-12-21T04:42:40Z"
 }

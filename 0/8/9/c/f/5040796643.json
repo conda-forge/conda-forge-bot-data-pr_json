@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fc6137c7ff9a3138e37efc6c5f752d289974dfa765cfefb781943f3033bd4a37\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:42:38 GMT",
+  "ETag": "\"784771f49ed24e2a5e03e8b923b756d8d3ac147f493d7f8804e6b386072e62a1\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:42:35 GMT",
   "base": {
     "repo": {
       "name": "r-markdown-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-markdown-feedstock/pull/32",
   "id": 5040796643,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:44:19.173475Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:42:39.153771Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 32,
   "state": "closed",
-  "updated_at": "2026-12-21T17:42:38Z"
+  "updated_at": "2026-12-21T17:42:35Z"
 }

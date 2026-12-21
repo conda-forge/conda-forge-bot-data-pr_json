@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a6f03746f3502c3b374c180cc0d09448e26e8adb34e2d33fcd516c7321c7dae3\"",
-  "Last-Modified": "Mon, 21 Dec 2026 21:17:41 GMT",
+  "ETag": "\"dea682086cc45d3eefab6dac687d7963bb07f7db26c626391ea6be60a24a62b6\"",
+  "Last-Modified": "Mon, 21 Dec 2026 21:17:38 GMT",
   "base": {
     "repo": {
       "name": "pollen-bmi088-imu-library-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pollen-bmi088-imu-library-feedstock/pull/5",
   "id": 4887029957,
-  "labels": [],
-  "last_fetched": "2026-12-21T21:19:20.061449Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T21:17:41.359361Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-21T21:17:41Z"
+  "updated_at": "2026-12-21T21:17:38Z"
 }

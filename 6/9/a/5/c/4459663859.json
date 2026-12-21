@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e6b9de66c9cf57741b9f45fa178f83cd07368fbf47c8a5570b70997ff8728869\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:03:16 GMT",
+  "ETag": "\"f9b80863bb70a235cfbc008ae46f9460282d335295a6dd7cee82df86a054412c\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:03:13 GMT",
   "base": {
     "repo": {
       "name": "taospy-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/taospy-feedstock/pull/54",
   "id": 4459663859,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:04:46.212780Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:03:16.500923Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 54,
   "state": "closed",
-  "updated_at": "2026-12-21T13:03:16Z"
+  "updated_at": "2026-12-21T13:03:13Z"
 }

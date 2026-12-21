@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fd4b202e317a3b67b5b5d5c88235b40403b529ddb54e9be09c91eefd418bae57\"",
-  "Last-Modified": "Mon, 21 Dec 2026 12:22:57 GMT",
+  "ETag": "\"31249cdcb4ff23a39f9149a56300294591f0d5ef3a62eb625e9ee3cf56147076\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:22:54 GMT",
   "base": {
     "repo": {
       "name": "aimrocks-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/aimrocks-feedstock/pull/30",
   "id": 5296837127,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:24:23.157571Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:22:57.635765Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 30,
   "state": "closed",
-  "updated_at": "2026-12-21T12:22:57Z"
+  "updated_at": "2026-12-21T12:22:54Z"
 }

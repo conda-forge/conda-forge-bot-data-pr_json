@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a423a0ee0873052bc64a5ef6d91f3b695f22f2a57e7c39f749f4306cca5e702f\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:16:31 GMT",
+  "ETag": "\"0b0f7f902ebc15b45c0e63de3fa1d779ada867d3ceadf77c528387c56398ef48\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:16:28 GMT",
   "base": {
     "repo": {
       "name": "r-pharmartf-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-pharmartf-feedstock/pull/2",
   "id": 4623768016,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:17:40.944600Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:16:31.808999Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-21T17:16:31Z"
+  "updated_at": "2026-12-21T17:16:28Z"
 }

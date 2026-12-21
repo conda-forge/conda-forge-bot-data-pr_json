@@ -1,4 +1,6 @@
 {
+  "ETag": "\"68b0f896b3adb8ad127ffbf12847eca493156fa990c797454f0d98928b3cc798\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:12:07 GMT",
   "base": {
     "repo": {
       "name": "urllib3-future-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/urllib3-future-feedstock/pull/88",
   "id": 5949870171,
-  "labels": [],
-  "last_fetched": "2026-12-21T10:24:04.762263",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7572588795,
+      "name": "automerge",
+      "node_id": "LA_kwDOM8_fsc8AAAABw1yI-w",
+      "url": "https://api.github.com/repos/conda-forge/urllib3-future-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:13:36.096446Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 88,
   "state": "open",
-  "updated_at": "2026-12-21T10:24:04Z"
+  "updated_at": "2026-12-21T11:12:07Z"
 }

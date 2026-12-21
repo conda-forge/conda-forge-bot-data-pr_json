@@ -1,6 +1,6 @@
 {
-  "ETag": "\"98b9c6c53cd719af5a7dafa4cd06e6bdacab3c2437eea9e54ae8c3c0fb3cc5a5\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:21:21 GMT",
+  "ETag": "\"9f5fa5904dc185d5a88a31b67ccf73e8d7a55ace764f71a24af488f979a09ab5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:21:19 GMT",
   "base": {
     "repo": {
       "name": "r-sf-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-sf-feedstock/pull/165",
   "id": 5228551955,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:23:07.377433Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:21:22.055266Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 165,
   "state": "closed",
-  "updated_at": "2026-12-21T09:21:21Z"
+  "updated_at": "2026-12-21T09:21:19Z"
 }

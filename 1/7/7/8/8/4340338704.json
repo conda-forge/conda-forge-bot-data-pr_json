@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d0fc7d8e2c267cf35ccdabfcac86e15299ae916715d38becafd582defe95cce6\"",
-  "Last-Modified": "Mon, 21 Dec 2026 04:59:13 GMT",
+  "ETag": "\"8ef6942d7bd8ba46b0d2b0d9fede9aa81defa3b8fdddd310d920f8e565bdd8da\"",
+  "Last-Modified": "Mon, 21 Dec 2026 04:59:11 GMT",
   "base": {
     "repo": {
       "name": "r-ipred-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ipred-feedstock/pull/23",
   "id": 4340338704,
-  "labels": [],
-  "last_fetched": "2026-12-21T05:00:53.583874Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T04:59:14.340680Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 23,
   "state": "closed",
-  "updated_at": "2026-12-21T04:59:13Z"
+  "updated_at": "2026-12-21T04:59:11Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"44500287e2ce24d8c7a746d54a9b062175fae5c19d8fbb2fe85c30404c90aaf4\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:46:21 GMT",
+  "ETag": "\"7b65572d28610efca68c3f1f87cec5dad30dfc67b2f46fa81c4d88a673a5041f\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:45:36 GMT",
   "base": {
     "repo": {
       "name": "r-httpgd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-httpgd-feedstock/pull/14",
   "id": 5820749229,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:47:10.092509Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:45:39.919026Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-21T13:46:21Z"
+  "updated_at": "2026-12-21T13:45:36Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"be8abfe3257f001ae21767bee8bf26ea679ecced8fbace93819c592b540cf2ec\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:23:48 GMT",
   "base": {
     "repo": {
       "name": "r-rpref-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T00:23:44Z",
   "closed_by": null,
   "created_at": "2026-12-21T00:16:07Z",
   "draft": false,
   "e_tag": "\"0a253ef004d23ca4ea973ddab62cc18095650beeb22fd9d44725f5b34b9971c5\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd9de44"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rpref-feedstock/pull/10",
   "id": 5942544431,
   "labels": [],
-  "last_fetched": "2026-12-21T00:16:08.312440",
+  "last_fetched": "2026-12-21T00:24:54.898356Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T00:23:44Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-21T00:16:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T00:23:48Z"
 }

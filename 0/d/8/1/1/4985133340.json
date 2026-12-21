@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0089afbee1a31cbd1ac85c70377e2622ac918e843fc80f70951b321dab89ea66\"",
-  "Last-Modified": "Mon, 21 Dec 2026 05:45:27 GMT",
+  "ETag": "\"81d530f834e4f0ebc031658726bb16077700db6cc39c19d00c399654ce07e605\"",
+  "Last-Modified": "Mon, 21 Dec 2026 05:44:46 GMT",
   "base": {
     "repo": {
       "name": "r-lme4-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-lme4-feedstock/pull/44",
   "id": 4985133340,
-  "labels": [],
-  "last_fetched": "2026-12-21T05:46:20.314154Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T05:44:48.972553Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 44,
   "state": "closed",
-  "updated_at": "2026-12-21T05:45:27Z"
+  "updated_at": "2026-12-21T05:44:46Z"
 }

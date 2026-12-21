@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b41515afb4d55fea87695903494d934d098b2aac5f7e9725c835b549e5e143b7\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:32:01 GMT",
   "base": {
     "repo": {
       "name": "r-r.devices-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T08:31:56Z",
   "closed_by": null,
   "created_at": "2026-12-21T08:29:21Z",
   "draft": false,
   "e_tag": "\"30241771224902b238ff550c7f6a9d0901a65ebe48f934862078e44aadf3d464\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1c0cbf"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-r.devices-feedstock/pull/19",
   "id": 5948105229,
   "labels": [],
-  "last_fetched": "2026-12-21T08:29:22.124747",
+  "last_fetched": "2026-12-21T08:33:39.735257Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T08:31:56Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-21T08:29:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T08:32:01Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5be5083174d3c74834778dfc655c57aa45daea51aac35745cfe1247e8d3980bb\"",
-  "Last-Modified": "Mon, 21 Dec 2026 20:16:50 GMT",
+  "ETag": "\"857b3aaecf03fb98b52b5c9549914888fa170eda8fdaedbd5bfe5dfae6798bcf\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:16:48 GMT",
   "base": {
     "repo": {
       "name": "r-covr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-covr-feedstock/pull/31",
   "id": 5346048735,
-  "labels": [],
-  "last_fetched": "2026-12-21T20:18:24.065807Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:16:50.870878Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 31,
   "state": "closed",
-  "updated_at": "2026-12-21T20:16:50Z"
+  "updated_at": "2026-12-21T20:16:48Z"
 }

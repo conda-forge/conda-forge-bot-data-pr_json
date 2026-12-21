@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1088f7777fec4df69256fe8b1d946f0071975c849f5d3d7491da03822760a9c0\"",
-  "Last-Modified": "Sat, 19 Dec 2026 06:26:56 GMT",
+  "ETag": "\"9ed3bcfc887e0d28eb680c815fa10fc6c1e9e961d47e2af772b8444b737d4b0e\"",
+  "Last-Modified": "Mon, 21 Dec 2026 22:47:25 GMT",
   "base": {
     "repo": {
       "name": "llguidance-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/llguidance-feedstock/pull/43",
   "id": 5915903005,
-  "labels": [],
-  "last_fetched": "2026-12-19T07:42:50.873241Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8534540830,
+      "name": "automerge",
+      "node_id": "LA_kwDOOhvUL88AAAAB_LLCHg",
+      "url": "https://api.github.com/repos/conda-forge/llguidance-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T22:49:08.282628Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 43,
   "state": "open",
-  "updated_at": "2026-12-19T06:26:56Z"
+  "updated_at": "2026-12-21T22:47:25Z"
 }

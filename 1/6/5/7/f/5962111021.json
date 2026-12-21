@@ -1,29 +1,29 @@
 {
-  "ETag": "\"29c729074a951efd02ddbfabc0886f878a4bc132952014cab2b3b5bf72e8be68\"",
-  "Last-Modified": "Mon, 21 Dec 2026 22:19:43 GMT",
+  "ETag": "\"290e73cb054f93b24fe3dfa424aae251528e7fd07aed4c78f79929914a993aab\"",
+  "Last-Modified": "Mon, 21 Dec 2026 23:05:56 GMT",
   "base": {
     "repo": {
       "name": "bazel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T23:05:56Z",
   "closed_by": null,
   "created_at": "2026-12-21T22:17:57Z",
   "draft": false,
   "e_tag": "\"6d1e3937b0ca64277f92d663813c827fa837e8989d240f92952765ef4d757bf4\"",
   "head": {
-    "ref": "9.4.0_he4bb54"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bazel-feedstock/pull/318",
   "id": 5962111021,
   "labels": [],
-  "last_fetched": "2026-12-21T22:28:57.507110Z",
+  "last_fetched": "2026-12-21T23:07:42.530047Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T23:05:56Z",
   "number": 318,
-  "state": "open",
-  "updated_at": "2026-12-21T22:19:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T23:05:56Z"
 }

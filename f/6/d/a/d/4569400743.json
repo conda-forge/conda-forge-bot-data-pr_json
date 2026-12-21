@@ -1,6 +1,6 @@
 {
-  "ETag": "\"db4671c1aaaa31ae8b41acd29f2c40535bd1232a0b28225c46e6bf534b0a6f2c\"",
-  "Last-Modified": "Mon, 21 Dec 2026 02:22:48 GMT",
+  "ETag": "\"4b477c694bc6c8e99aadcc03c0ff86795e7098f045c0bfca81174e7b3c991403\"",
+  "Last-Modified": "Mon, 21 Dec 2026 02:22:45 GMT",
   "base": {
     "repo": {
       "name": "uuid-utils-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/uuid-utils-feedstock/pull/31",
   "id": 4569400743,
-  "labels": [],
-  "last_fetched": "2026-12-21T02:24:38.335466Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T02:22:48.366365Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 31,
   "state": "closed",
-  "updated_at": "2026-12-21T02:22:48Z"
+  "updated_at": "2026-12-21T02:22:45Z"
 }

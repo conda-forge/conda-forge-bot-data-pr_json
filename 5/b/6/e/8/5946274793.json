@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aae32492e43a3202a2b327f86669f412f491173201b4250e0663322ea4fc04e4\"",
+  "Last-Modified": "Mon, 21 Dec 2026 06:14:05 GMT",
   "base": {
     "repo": {
       "name": "r-hwriter-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T06:14:00Z",
   "closed_by": null,
   "created_at": "2026-12-21T06:11:43Z",
   "draft": false,
   "e_tag": "\"16d331f372a384fa4260512f53dc8b9192f6ccd11897c8ec364662967615ddb4\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5f5367"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hwriter-feedstock/pull/14",
   "id": 5946274793,
   "labels": [],
-  "last_fetched": "2026-12-21T06:11:44.662186",
+  "last_fetched": "2026-12-21T06:15:29.826199Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T06:14:00Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-21T06:11:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T06:14:05Z"
 }

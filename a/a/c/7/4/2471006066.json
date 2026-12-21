@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1d6f5a78d2790bcb4d978a951de6be08ce5826b086fda37b2c8306f4db77c1ca\"",
-  "Last-Modified": "Mon, 21 Dec 2026 17:15:52 GMT",
+  "ETag": "\"59d2f77472a90eec0ccf0a25958b188204b71d542bfabf02758eac0b5c6ed096\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:15:49 GMT",
   "base": {
     "repo": {
       "name": "m3gnet-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/m3gnet-feedstock/pull/14",
   "id": 2471006066,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:17:09.865251Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:15:53.789358Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-21T17:15:52Z"
+  "updated_at": "2026-12-21T17:15:49Z"
 }

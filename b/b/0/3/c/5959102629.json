@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a24673b70cb1378c1ad649ca8535655a61c61b37347d54c33fcd1d56888b09cd\"",
-  "Last-Modified": "Mon, 21 Dec 2026 20:30:27 GMT",
+  "ETag": "\"1a4b2d3f466bde5390feae11eeaabba1e535f3f2832041f808b94a2094b43618\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:30:24 GMT",
   "base": {
     "repo": {
       "name": "aws-emulator-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/aws-emulator-feedstock/pull/92",
   "id": 5959102629,
-  "labels": [],
-  "last_fetched": "2026-12-21T20:31:49.874925Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:30:28.356174Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 92,
   "state": "closed",
-  "updated_at": "2026-12-21T20:30:27Z"
+  "updated_at": "2026-12-21T20:30:24Z"
 }

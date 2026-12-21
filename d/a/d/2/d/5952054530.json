@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fc62f05b09415851ac2c51fe3067bc7d507225a47921f3f50f50eee01e4d57a9\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:51:38 GMT",
   "base": {
     "repo": {
       "name": "r-einsum-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T12:51:33Z",
   "closed_by": null,
   "created_at": "2026-12-21T12:42:18Z",
   "draft": false,
   "e_tag": "\"cf012521c8fba91d493f18996067806d572bb47e1f7922c580c61e685f7218bf\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h55472e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-einsum-feedstock/pull/7",
   "id": 5952054530,
   "labels": [],
-  "last_fetched": "2026-12-21T12:42:19.016896",
+  "last_fetched": "2026-12-21T12:53:04.042847Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T12:51:32Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-21T12:42:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T12:51:38Z"
 }

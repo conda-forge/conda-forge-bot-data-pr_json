@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8461fd28afcaf65bcd608d20a51710934ed2bb58cb85da227d18a255fac99260\"",
-  "Last-Modified": "Mon, 21 Dec 2026 13:18:59 GMT",
+  "ETag": "\"def6240acb257d77d90bc7c809ed29d2b8c395a3eebe4662294fbeb00c6b0357\"",
+  "Last-Modified": "Mon, 21 Dec 2026 13:18:56 GMT",
   "base": {
     "repo": {
       "name": "pydpc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pydpc-feedstock/pull/16",
   "id": 4442420082,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:20:11.428539Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T13:18:59.764758Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 16,
   "state": "closed",
-  "updated_at": "2026-12-21T13:18:59Z"
+  "updated_at": "2026-12-21T13:18:56Z"
 }

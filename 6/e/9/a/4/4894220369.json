@@ -1,6 +1,6 @@
 {
-  "ETag": "\"02df46db1392dae8044feacdc347a1d29a7be34329993087be7fcf3611c8c2aa\"",
-  "Last-Modified": "Mon, 21 Dec 2026 12:49:57 GMT",
+  "ETag": "\"d4e1e2a862594cf3dcd8725ac820d3eab061ddb8c457f97ca6c00476a16e0a57\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:49:11 GMT",
   "base": {
     "repo": {
       "name": "r-dirichletreg-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-dirichletreg-feedstock/pull/8",
   "id": 4894220369,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:50:47.368612Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:49:14.862617Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-21T12:49:57Z"
+  "updated_at": "2026-12-21T12:49:11Z"
 }

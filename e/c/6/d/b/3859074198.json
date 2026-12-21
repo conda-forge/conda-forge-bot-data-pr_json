@@ -1,6 +1,6 @@
 {
-  "ETag": "\"26bdf7cba0ada9b7990d97f5fc9fdf659b9fe2549dacd6b45909cd7b6eb3ae56\"",
-  "Last-Modified": "Mon, 21 Dec 2026 10:18:59 GMT",
+  "ETag": "\"fad30b10405093a7ceab2142c8e1811e3d5c791ce982112a33c837a140584067\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:18:57 GMT",
   "base": {
     "repo": {
       "name": "r-rapp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rapp-feedstock/pull/4",
   "id": 3859074198,
-  "labels": [],
-  "last_fetched": "2026-12-21T10:20:34.644371Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T10:19:00.151597Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T10:18:59Z"
+  "updated_at": "2026-12-21T10:18:57Z"
 }

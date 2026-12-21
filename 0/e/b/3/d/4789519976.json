@@ -1,12 +1,13 @@
 {
-  "ETag": "\"792bf2af1fec1427fa8b06f0d846d940eede7faf89210a22cee5948df4332da9\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"09c059ae79001e8f26dbc638e21a8abe5be4b5f3494e5172d3877947dc003854\"",
+  "Last-Modified": "Mon, 21 Dec 2026 14:58:35 GMT",
   "base": {
     "repo": {
       "name": "r-biomod2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T14:58:35Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-08T16:03:00Z",
   "draft": false,
   "e_tag": "\"1bfde938adf2bddf7487a76ca3fb67996de079d3e17293481f8b682f8c1f3d73\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-biomod2-feedstock/pull/18",
   "id": 4789519976,
-  "labels": [],
-  "last_fetched": "2026-12-14T06:41:32.255155Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T14:58:38.304173Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-10-08T16:08:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T14:58:35Z"
 }

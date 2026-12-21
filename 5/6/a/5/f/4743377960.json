@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d4c2e6260d56092ad5dfa5b54be9577aa8feff317bdda81d429a7dbe4af57afb\"",
-  "Last-Modified": "Mon, 21 Dec 2026 18:19:38 GMT",
+  "ETag": "\"bbdefa802aadab23e8fd7290cb34a402f2b68e9b1753fe4a83b55f8de623c9c2\"",
+  "Last-Modified": "Mon, 21 Dec 2026 18:19:36 GMT",
   "base": {
     "repo": {
       "name": "rsatoolbox-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rsatoolbox-feedstock/pull/19",
   "id": 4743377960,
-  "labels": [],
-  "last_fetched": "2026-12-21T18:20:46.345587Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T18:19:38.998286Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-21T18:19:38Z"
+  "updated_at": "2026-12-21T18:19:36Z"
 }

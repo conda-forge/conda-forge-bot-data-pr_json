@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4b76396959812779b90a27f4d510573249973253fdc21a93bc55f90c876f0ecf\"",
-  "Last-Modified": "Fri, 18 Dec 2026 17:42:39 GMT",
+  "ETag": "\"31a18d010a423695d699bfae2f8bec68082559cc4cfe950d0fa700682b64dd24\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:17:53 GMT",
   "base": {
     "repo": {
       "name": "ergocub-software-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/ergocub-software-feedstock/pull/44",
   "id": 5911985198,
-  "labels": [],
-  "last_fetched": "2026-12-18T19:16:53.789257Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6887749155,
+      "name": "automerge",
+      "node_id": "LA_kwDOL09hNs8AAAABmoq2Iw",
+      "url": "https://api.github.com/repos/conda-forge/ergocub-software-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T10:19:00.852837Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 44,
   "state": "open",
-  "updated_at": "2026-12-18T17:42:39Z"
+  "updated_at": "2026-12-21T10:17:53Z"
 }

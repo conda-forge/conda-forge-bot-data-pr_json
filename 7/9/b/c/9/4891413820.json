@@ -1,13 +1,13 @@
 {
-  "ETag": "\"ea194fba38861809045dab346493c73392832e5516d10dd47553bcaf0fd9469a\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"5bb79f2dc41aa474f53464c9509dca03f0cc29a1dc5f5bf65f787635c0060b3c\"",
+  "Last-Modified": "Mon, 21 Dec 2026 14:58:40 GMT",
   "base": {
     "repo": {
       "name": "r-dosefinding-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-21T14:58:40Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-16T16:39:20Z",
   "draft": false,
   "e_tag": "\"cf2e9521ae6abc6af6cd7f03057ac7bb9c3760d10957b79349979a60f44345bb\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-dosefinding-feedstock/pull/21",
   "id": 4891413820,
-  "labels": [],
-  "last_fetched": "2026-12-14T14:22:57.978386Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T14:58:42.988112Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-10-16T16:53:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T14:58:40Z"
 }

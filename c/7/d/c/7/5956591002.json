@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e15490fe20d2f36b489314849aa22c0f2dc9de63500c173121bbf211f8051beb\"",
+  "Last-Modified": "Mon, 21 Dec 2026 18:28:51 GMT",
   "base": {
     "repo": {
       "name": "rig-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T18:28:47Z",
   "closed_by": null,
   "created_at": "2026-12-21T16:48:53Z",
   "draft": false,
   "e_tag": "\"74666c8faf627f04af253e32f55488060c63995290526348ec2bdf40b3cc13f1\"",
   "head": {
-    "ref": "0.12.1_h00f541"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rig-feedstock/pull/8",
   "id": 5956591002,
   "labels": [],
-  "last_fetched": "2026-12-21T16:48:54.833838",
+  "last_fetched": "2026-12-21T18:30:28.286206Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T18:28:47Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-21T16:48:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T18:28:51Z"
 }

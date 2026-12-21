@@ -1,13 +1,13 @@
 {
-  "ETag": "\"72bef0d0380a60d72fafb8ac06ad497cde6dac7f6f63981fa9de50dde55c4286\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"913002c0e693ac8c0f07a4a414889bf3d94e570b68e554c23e074a9ec18acf64\"",
+  "Last-Modified": "Mon, 21 Dec 2026 14:19:16 GMT",
   "base": {
     "repo": {
       "name": "r-bayesplot-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-21T14:19:16Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-20T14:14:44Z",
   "draft": false,
   "e_tag": "\"9e9c3c33dc9ddf50d284e6d02e72f25cdcdfc508cb1f1ff662a1e18ad4a0b5df\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-bayesplot-feedstock/pull/26",
   "id": 5414784294,
-  "labels": [],
-  "last_fetched": "2026-12-14T13:51:34.815943Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T14:19:19.984795Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-11-20T14:18:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T14:19:16Z"
 }

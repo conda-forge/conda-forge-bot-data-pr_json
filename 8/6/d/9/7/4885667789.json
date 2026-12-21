@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d48d522f9faa95776928ba70bc6ce0b530597b90d4a8a79e9bd838238c049fc3\"",
-  "Last-Modified": "Mon, 21 Dec 2026 12:36:37 GMT",
+  "ETag": "\"41941efb2708fac03de2bf254c6bc03647741a18d41554159ab09fdc2093e7bb\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:36:35 GMT",
   "base": {
     "repo": {
       "name": "pugixml-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pugixml-feedstock/pull/32",
   "id": 4885667789,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:37:49.348532Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:36:37.847665Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 32,
   "state": "closed",
-  "updated_at": "2026-12-21T12:36:37Z"
+  "updated_at": "2026-12-21T12:36:35Z"
 }

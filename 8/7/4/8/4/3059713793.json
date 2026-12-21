@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8552505eda78f26f30c01500eb52ec92d6b40cce847ea6591616c9358a5dac53\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:21:30 GMT",
+  "ETag": "\"53a69ebb589d0ea77331a91707e24ed4906bb161c85249daa636611d0be99f2c\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:21:28 GMT",
   "base": {
     "repo": {
       "name": "r-mlr3extralearners-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mlr3extralearners-feedstock/pull/5",
   "id": 3059713793,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:22:45.365596Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:21:31.004225Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-21T09:21:30Z"
+  "updated_at": "2026-12-21T09:21:28Z"
 }

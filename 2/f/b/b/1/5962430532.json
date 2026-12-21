@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ec35c05a435253ae852a9865496f6cc32574be01d9174599386bb51c0ee1ef86\"",
+  "Last-Modified": "Mon, 21 Dec 2026 22:47:28 GMT",
   "base": {
     "repo": {
       "name": "hatchet-lite-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T22:47:25Z",
   "closed_by": null,
   "created_at": "2026-12-21T22:38:22Z",
   "draft": false,
   "e_tag": "\"c0fa3da844ef201c7d889254feb2483ec0f9c25be3233a99cbba09550474feb2\"",
   "head": {
-    "ref": "0.126.1_h46e54b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hatchet-lite-feedstock/pull/108",
   "id": 5962430532,
   "labels": [],
-  "last_fetched": "2026-12-21T22:38:22.926073",
+  "last_fetched": "2026-12-21T22:48:46.318837Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T22:47:25Z",
   "number": 108,
-  "state": "open",
-  "updated_at": "2026-12-21T22:38:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T22:47:28Z"
 }

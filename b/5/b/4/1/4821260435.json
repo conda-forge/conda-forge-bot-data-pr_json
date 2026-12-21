@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5cab67f04bfec8e87d7dd93d10dba0abfe251e2c064ca78ef4f3092ca421eeff\"",
-  "Last-Modified": "Mon, 21 Dec 2026 09:58:23 GMT",
+  "ETag": "\"6b1d8919a6111ede7e23a01d8f445e775178b4f5f161946bd1d8844777e6635b\"",
+  "Last-Modified": "Mon, 21 Dec 2026 09:58:20 GMT",
   "base": {
     "repo": {
       "name": "gfnff-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/gfnff-feedstock/pull/4",
   "id": 4821260435,
-  "labels": [],
-  "last_fetched": "2026-12-21T10:00:16.427834Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:58:23.939122Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T09:58:23Z"
+  "updated_at": "2026-12-21T09:58:20Z"
 }

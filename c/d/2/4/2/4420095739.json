@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0d8c6a0d5d964c33365dcd269c18872b1032611773705d0dc450cf935c4a3506\"",
-  "Last-Modified": "Mon, 21 Dec 2026 11:44:10 GMT",
+  "ETag": "\"6a82a61ea7ffd5e8a380a2d3250888e1befb66821253f4b2c15b75d0519bcbcd\"",
+  "Last-Modified": "Mon, 21 Dec 2026 11:44:08 GMT",
   "base": {
     "repo": {
       "name": "r-matrixeqtl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-matrixeqtl-feedstock/pull/11",
   "id": 4420095739,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:45:23.571157Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T11:44:11.363508Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-21T11:44:10Z"
+  "updated_at": "2026-12-21T11:44:08Z"
 }

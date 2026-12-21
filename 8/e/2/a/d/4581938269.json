@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6c9499855057f0c5e1f468b341c3fdc1a8fe43c1a02c0136d41604a88aade5ef\"",
-  "Last-Modified": "Mon, 21 Dec 2026 20:43:14 GMT",
+  "ETag": "\"e773bda8e49de37b5abe91014f8ec4c5f54948c91611e80c2093abd9ff00565f\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:43:11 GMT",
   "base": {
     "repo": {
       "name": "r-precrec-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-precrec-feedstock/pull/27",
   "id": 4581938269,
-  "labels": [],
-  "last_fetched": "2026-12-21T20:44:25.206350Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:43:14.904842Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-21T20:43:14Z"
+  "updated_at": "2026-12-21T20:43:11Z"
 }

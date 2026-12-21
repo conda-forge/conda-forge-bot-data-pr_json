@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ad9a5e7a2719d29da035da45d03b08d4c054e64641ceed901de1f00113b54e83\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:55:36 GMT",
   "base": {
     "repo": {
       "name": "r-rrapply-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T20:55:32Z",
   "closed_by": null,
   "created_at": "2026-12-21T20:50:24Z",
   "draft": false,
   "e_tag": "\"549a435831c2e13ffa58d924703b81a5264008b88608fbe672a4817a78b8b8ee\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7920bb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rrapply-feedstock/pull/13",
   "id": 5960643832,
   "labels": [],
-  "last_fetched": "2026-12-21T20:50:24.827065",
+  "last_fetched": "2026-12-21T20:56:44.073195Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T20:55:32Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-21T20:50:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T20:55:36Z"
 }

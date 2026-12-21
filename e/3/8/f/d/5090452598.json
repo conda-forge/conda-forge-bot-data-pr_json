@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e28f9bdd03254650f98793530c88f6cb21a0ce3ffc17bd714d5cb1087788cbcb\"",
-  "Last-Modified": "Mon, 21 Dec 2026 02:43:28 GMT",
+  "ETag": "\"a1688c65d1c5812059a710bcee00d0073f7ee5bbe250043386280eb91bdf13b0\"",
+  "Last-Modified": "Mon, 21 Dec 2026 02:43:26 GMT",
   "base": {
     "repo": {
       "name": "libpsl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/libpsl-feedstock/pull/34",
   "id": 5090452598,
-  "labels": [],
-  "last_fetched": "2026-12-21T02:45:04.341769Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T02:43:28.728129Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 34,
   "state": "closed",
-  "updated_at": "2026-12-21T02:43:28Z"
+  "updated_at": "2026-12-21T02:43:26Z"
 }

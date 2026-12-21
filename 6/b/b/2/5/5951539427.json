@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8b89523f6d54bc1fd4dd02de99749453056d305768164393a0ddd17862803887\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:53:09 GMT",
   "base": {
     "repo": {
       "name": "arviz-base-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T12:53:09Z",
   "closed_by": null,
   "created_at": "2026-12-21T12:10:50Z",
   "draft": false,
   "e_tag": "\"a499a80f3f369624104ea5a340e42eb7d74c510d47f4b029448eb0430595d2f6\"",
   "head": {
-    "ref": "1.4.0_hfcb143"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arviz-base-feedstock/pull/8",
   "id": 5951539427,
   "labels": [],
-  "last_fetched": "2026-12-21T12:10:51.598959",
+  "last_fetched": "2026-12-21T12:54:43.833975Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T12:53:09Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-21T12:10:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T12:53:09Z"
 }

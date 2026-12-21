@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5b119645178a8d786b7fa9636f80062baa7b2a217795ecc91cac42651b44ee44\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:25:11 GMT",
   "base": {
     "repo": {
       "name": "ghorg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T10:25:06Z",
   "closed_by": null,
   "created_at": "2026-12-21T10:18:05Z",
   "draft": false,
   "e_tag": "\"60f92f7747ac5c9722f99eec89f1624098d68a1ba85fd5d081b2bb2455c227f5\"",
   "head": {
-    "ref": "1.11.19_h27c7d3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ghorg-feedstock/pull/24",
   "id": 5949780961,
   "labels": [],
-  "last_fetched": "2026-12-21T10:18:06.393230",
+  "last_fetched": "2026-12-21T10:27:09.492933Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T10:25:06Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-21T10:18:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T10:25:11Z"
 }

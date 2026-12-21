@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f0cdfcfdb564b978b30187b0bd9709c2be6ac8d4d23adb81500c031a60193958\"",
+  "Last-Modified": "Mon, 21 Dec 2026 22:43:49 GMT",
   "base": {
     "repo": {
       "name": "trunk-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T22:43:46Z",
   "closed_by": null,
   "created_at": "2026-12-21T22:23:05Z",
   "draft": false,
   "e_tag": "\"c218ffe0ad7c33bf0dfcbbe289b3be707301de1325f8a150d17e14f3f9a8356e\"",
   "head": {
-    "ref": "0.22.3_haa862f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/trunk-feedstock/pull/8",
   "id": 5962190684,
   "labels": [],
-  "last_fetched": "2026-12-21T22:23:06.106412",
+  "last_fetched": "2026-12-21T22:45:15.123354Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T22:43:46Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-21T22:23:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T22:43:49Z"
 }

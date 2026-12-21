@@ -1,6 +1,6 @@
 {
-  "ETag": "\"11571001b05e90297e076debe98f520c8896e54666ae35299b8484bae88c9459\"",
-  "Last-Modified": "Mon, 21 Dec 2026 05:19:43 GMT",
+  "ETag": "\"7e2aff1350ff48418bc00af5bcb914dca1a9e43e52016fa16395962891d14b73\"",
+  "Last-Modified": "Mon, 21 Dec 2026 05:19:01 GMT",
   "base": {
     "repo": {
       "name": "r-lbfgsb3c-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-lbfgsb3c-feedstock/pull/15",
   "id": 4764608943,
-  "labels": [],
-  "last_fetched": "2026-12-21T05:20:12.415823Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T05:19:04.379457Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-21T05:19:43Z"
+  "updated_at": "2026-12-21T05:19:01Z"
 }

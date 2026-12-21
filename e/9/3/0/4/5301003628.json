@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a1a851d6e0ff6db32234b25b4be32c7c27e04811157e3ceb244d5da07e36af1f\"",
-  "Last-Modified": "Mon, 21 Dec 2026 15:58:43 GMT",
+  "ETag": "\"212af2f18bb5f998ad78add424d652d7a85eb87469c8db7190e105caa9e38e09\"",
+  "Last-Modified": "Mon, 21 Dec 2026 15:58:40 GMT",
   "base": {
     "repo": {
       "name": "r-rlabkey-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rlabkey-feedstock/pull/50",
   "id": 5301003628,
-  "labels": [],
-  "last_fetched": "2026-12-21T16:00:13.916700Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T15:58:43.340943Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 50,
   "state": "closed",
-  "updated_at": "2026-12-21T15:58:43Z"
+  "updated_at": "2026-12-21T15:58:40Z"
 }

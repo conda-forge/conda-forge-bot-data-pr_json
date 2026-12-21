@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2febffbb25f068adb9c71f0ae3e02ac205163c62001fc2a0147d20110b71ab45\"",
-  "Last-Modified": "Mon, 21 Dec 2026 15:59:14 GMT",
+  "ETag": "\"63e37b4cd5ce97cea56f182259a8c2153c09a2f20b577264c5108d002a8dffd6\"",
+  "Last-Modified": "Mon, 21 Dec 2026 15:59:11 GMT",
   "base": {
     "repo": {
       "name": "r-paws.common-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-paws.common-feedstock/pull/42",
   "id": 4750006932,
-  "labels": [],
-  "last_fetched": "2026-12-21T16:00:41.239401Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T15:59:14.842716Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 42,
   "state": "closed",
-  "updated_at": "2026-12-21T15:59:14Z"
+  "updated_at": "2026-12-21T15:59:11Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b06f98000b2576c1bd5acaa41169e018d7719aaa5f7c1cff1fb5faf3817df86e\"",
-  "Last-Modified": "Mon, 21 Dec 2026 03:58:24 GMT",
+  "ETag": "\"3494080aff977bde7a256375a5a93f90a933a271f52551d028c5712d372152d8\"",
+  "Last-Modified": "Mon, 21 Dec 2026 03:58:21 GMT",
   "base": {
     "repo": {
       "name": "r-vegan-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-vegan-feedstock/pull/38",
   "id": 4406037026,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:00:04.440785Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T03:58:24.861191Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 38,
   "state": "closed",
-  "updated_at": "2026-12-21T03:58:24Z"
+  "updated_at": "2026-12-21T03:58:21Z"
 }

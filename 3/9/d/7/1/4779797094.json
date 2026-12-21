@@ -1,12 +1,13 @@
 {
-  "ETag": "\"38edd8d27b88c830b04854dc57aafa5f92270c6f3967e75cb3597c7be3fe0ab2\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"964d7ae59a5bf931307da754e0d632a65de4fdd477e8dd009534009fe67925a7\"",
+  "Last-Modified": "Mon, 21 Dec 2026 07:19:36 GMT",
   "base": {
     "repo": {
       "name": "r-paws.application.integration-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T07:19:36Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-07T23:39:44Z",
   "draft": false,
   "e_tag": "\"750141a5bd95b62bda7f04b41a2e490d9a02a41752592ed46b0b01bcc1d3e58e\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-paws.application.integration-feedstock/pull/15",
   "id": 4779797094,
-  "labels": [],
-  "last_fetched": "2026-12-14T05:04:10.551768Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T07:19:39.171515Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-10-07T23:43:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T07:19:36Z"
 }

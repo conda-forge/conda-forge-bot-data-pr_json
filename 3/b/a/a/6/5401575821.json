@@ -1,6 +1,6 @@
 {
-  "ETag": "\"621d2941ea89983dc7afaf4aaa80e8a8005aa5803389d6c37d7152955e135bc5\"",
-  "Last-Modified": "Mon, 21 Dec 2026 08:59:20 GMT",
+  "ETag": "\"a2ed995eb3bde964cf272046a2cc897be09761a236f401233f32ba99a2c5e293\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:58:31 GMT",
   "base": {
     "repo": {
       "name": "r-permute-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-permute-feedstock/pull/20",
   "id": 5401575821,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:00:20.197658Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T08:58:35.133987Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 20,
   "state": "closed",
-  "updated_at": "2026-12-21T08:59:20Z"
+  "updated_at": "2026-12-21T08:58:31Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e52d27df158b8808a86ad751ee7648db85311e5d678c14c7ec42654f30efee25\"",
-  "Last-Modified": "Mon, 21 Dec 2026 04:58:52 GMT",
+  "ETag": "\"cdbe404747581e296a2cc72092233f1a23128e6292ca32a08b705140b1ef57d5\"",
+  "Last-Modified": "Mon, 21 Dec 2026 04:58:49 GMT",
   "base": {
     "repo": {
       "name": "r-baseset-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-baseset-feedstock/pull/4",
   "id": 5221918019,
-  "labels": [],
-  "last_fetched": "2026-12-21T05:00:09.397946Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T04:58:52.875170Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-21T04:58:52Z"
+  "updated_at": "2026-12-21T04:58:49Z"
 }

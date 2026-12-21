@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bfcb820870f1d3e3a9a22c3110e62b96213a2d73f3a0f05c39d3b17b4710b85a\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:03:22 GMT",
   "base": {
     "repo": {
       "name": "r-patrick-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T00:03:18Z",
   "closed_by": null,
   "created_at": "2026-12-21T00:00:49Z",
   "draft": false,
   "e_tag": "\"8782a5d45e274e99f91ab677273149a4b23e6e89bbd299ad4c66def457c71767\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h216e32"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-patrick-feedstock/pull/10",
   "id": 5942392476,
   "labels": [],
-  "last_fetched": "2026-12-21T00:00:50.004785",
+  "last_fetched": "2026-12-21T00:04:43.485948Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T00:03:18Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-21T00:00:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T00:03:22Z"
 }

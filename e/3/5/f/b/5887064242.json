@@ -1,41 +1,29 @@
 {
-  "ETag": "\"219eca21b92d5453961b11346f7f68d74ef1e56029f3df747383e991d8d6a9e9\"",
-  "Last-Modified": "Mon, 21 Dec 2026 10:09:32 GMT",
+  "ETag": "\"6f78f87b13304d6df46f191d561b6d8a2126767ae40dbfb67260ff2a637f3d0f\"",
+  "Last-Modified": "Mon, 21 Dec 2026 10:17:54 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-test-utils-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T10:17:54Z",
   "closed_by": null,
   "created_at": "2026-12-17T13:03:17Z",
   "draft": false,
   "e_tag": "\"28a808b0f03031f0d8f824a47c0ce99d7f29a09a6ccb4ad7cdea76222092bbe3\"",
   "head": {
-    "ref": "0.67b2_hcb0b08"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-test-utils-feedstock/pull/2",
   "id": 5887064242,
-  "labels": [
-    {
-      "archived_at": null,
-      "archived_by": null,
-      "color": "0e8a16",
-      "default": false,
-      "description": "Merge the PR when CI passes",
-      "id": 13408577052,
-      "name": "automerge",
-      "node_id": "LA_kwDOWNDsk88AAAADHzamHA",
-      "url": "https://api.github.com/repos/conda-forge/opentelemetry-test-utils-feedstock/labels/automerge"
-    }
-  ],
-  "last_fetched": "2026-12-21T10:11:18.738489Z",
+  "labels": [],
+  "last_fetched": "2026-12-21T10:19:38.764621Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T10:17:54Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-21T10:09:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T10:17:54Z"
 }

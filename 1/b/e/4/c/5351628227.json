@@ -1,6 +1,6 @@
 {
-  "ETag": "\"04080fc3ac574e9638257e594943498dd2c6958dbeb4b1f656b85409ce710d27\"",
-  "Last-Modified": "Mon, 21 Dec 2026 00:40:31 GMT",
+  "ETag": "\"ec6b20f79bfd9c6e9a1dc77e6f7d2fcf38b2d7a4961a0387b9ffabaae8c76322\"",
+  "Last-Modified": "Mon, 21 Dec 2026 00:40:29 GMT",
   "base": {
     "repo": {
       "name": "pygit2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pygit2-feedstock/pull/108",
   "id": 5351628227,
-  "labels": [],
-  "last_fetched": "2026-12-21T00:41:41.602401Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T00:40:31.917230Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 108,
   "state": "closed",
-  "updated_at": "2026-12-21T00:40:31Z"
+  "updated_at": "2026-12-21T00:40:29Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"1693d7546629c5676df654f9d96b6fce25b635de8d25b68c95e1dd888bd0da66\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"3fa6501d96384692dca68fbdfe90236b8c0ff2f360bfba464bc1f762083b1ca8\"",
+  "Last-Modified": "Mon, 21 Dec 2026 07:58:22 GMT",
   "base": {
     "repo": {
       "name": "aimrocks-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-21T07:58:22Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-07T20:43:26Z",
   "draft": false,
   "e_tag": "\"cf5b02b52302f4f6204efecb7a3501826b8edeffd9ee040057331bc9097fc778\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/aimrocks-feedstock/pull/29",
   "id": 5205671197,
-  "labels": [],
-  "last_fetched": "2026-12-14T07:13:17.139502Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T07:58:24.963133Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 29,
-  "state": "open",
-  "updated_at": "2026-11-07T20:44:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T07:58:22Z"
 }

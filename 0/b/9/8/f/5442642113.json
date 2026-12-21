@@ -1,6 +1,6 @@
 {
-  "ETag": "\"04adbfd909a5c3a08b6a3ab3bd18aa1b63e3205f39d801df8d6f60060788c63d\"",
-  "Last-Modified": "Mon, 21 Dec 2026 14:43:33 GMT",
+  "ETag": "\"8233844b5afceba42c4540d9e29a02b882aea328047cbedfcabaf1d8961d05b3\"",
+  "Last-Modified": "Mon, 21 Dec 2026 14:43:31 GMT",
   "base": {
     "repo": {
       "name": "tensorstore-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/tensorstore-feedstock/pull/92",
   "id": 5442642113,
-  "labels": [],
-  "last_fetched": "2026-12-21T14:44:51.098368Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T14:43:34.255710Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 92,
   "state": "closed",
-  "updated_at": "2026-12-21T14:43:33Z"
+  "updated_at": "2026-12-21T14:43:31Z"
 }

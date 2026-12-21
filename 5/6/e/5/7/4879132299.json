@@ -1,6 +1,6 @@
 {
-  "ETag": "\"983158070ad348a89640102b0bca00b3b440701e07896e285ffb3c065635d3b3\"",
-  "Last-Modified": "Mon, 21 Dec 2026 04:14:53 GMT",
+  "ETag": "\"6fdc950d29cb5bfabeadd5afb418db8c82006b1fdbb705273d7dc8b7923ae41d\"",
+  "Last-Modified": "Mon, 21 Dec 2026 12:36:02 GMT",
   "base": {
     "repo": {
       "name": "hiredis-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/hiredis-feedstock/pull/54",
   "id": 4879132299,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:44:42.590805Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890942218,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTQyMjE4",
+      "url": "https://api.github.com/repos/conda-forge/hiredis-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T12:37:42.405546Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 54,
   "state": "open",
-  "updated_at": "2026-12-21T04:14:53Z"
+  "updated_at": "2026-12-21T12:36:02Z"
 }

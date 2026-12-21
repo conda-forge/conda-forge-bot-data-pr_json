@@ -1,6 +1,6 @@
 {
-  "ETag": "\"aa4a3c95a99f4dad3e0e3245a8af60bdb9b637d4250a31ba85de48fa69e68e67\"",
-  "Last-Modified": "Mon, 21 Dec 2026 03:52:32 GMT",
+  "ETag": "\"4fb8e9caa6d306abe8375d3cee2e61a4b2154bb85a7fc57e22c47ddfd78c3ca6\"",
+  "Last-Modified": "Mon, 21 Dec 2026 17:52:58 GMT",
   "base": {
     "repo": {
       "name": "google-cloud-translate-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/google-cloud-translate-feedstock/pull/78",
   "id": 5769285890,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:44:16.523370Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890938387,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwOTM4Mzg3",
+      "url": "https://api.github.com/repos/conda-forge/google-cloud-translate-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T17:53:13.744868Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 78,
   "state": "open",
-  "updated_at": "2026-12-21T03:52:32Z"
+  "updated_at": "2026-12-21T17:52:58Z"
 }

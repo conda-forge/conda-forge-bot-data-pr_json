@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e8a14b7357413cc2638d1fea86edea60b8d535e6ca4431c1051a4b111ed6fe29\"",
+  "Last-Modified": "Mon, 21 Dec 2026 01:20:38 GMT",
   "base": {
     "repo": {
       "name": "r-brisc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T01:20:35Z",
   "closed_by": null,
   "created_at": "2026-12-21T01:14:47Z",
   "draft": false,
   "e_tag": "\"685b05d62358bcba60fada7c03fbdb0cea4a489512bdb6d720c68c0ab82c3ea1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd65c63"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-brisc-feedstock/pull/6",
   "id": 5943167199,
   "labels": [],
-  "last_fetched": "2026-12-21T01:14:47.876952",
+  "last_fetched": "2026-12-21T01:22:16.342567Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T01:20:35Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-21T01:14:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T01:20:38Z"
 }

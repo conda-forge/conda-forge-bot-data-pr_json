@@ -1,27 +1,29 @@
 {
+  "ETag": "\"83eade756193ae6f5cc91a11cf4526466635b6fd220c36f1ff514d5794b45446\"",
+  "Last-Modified": "Mon, 21 Dec 2026 21:05:10 GMT",
   "base": {
     "repo": {
       "name": "r-paintmap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T21:05:05Z",
   "closed_by": null,
   "created_at": "2026-12-21T21:02:33Z",
   "draft": false,
   "e_tag": "\"202537fda909e3846ab730fd4b7b86ce005452b44a30c89800df7a2e36cc432e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0ff540"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-paintmap-feedstock/pull/8",
   "id": 5960840949,
   "labels": [],
-  "last_fetched": "2026-12-21T21:02:34.354129",
+  "last_fetched": "2026-12-21T21:06:49.317602Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T21:05:05Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-21T21:02:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T21:05:10Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"274ae96a172d8c3e43bc054201ea603ee0e912bdd9a13acfcef1863245940580\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"f5da606ce965a0f6156ed909e52f4505f96417e3ac8771b7e3f8da4da488d345\"",
+  "Last-Modified": "Mon, 21 Dec 2026 20:57:53 GMT",
   "base": {
     "repo": {
       "name": "r-datefixr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T20:57:53Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-09-29T17:02:17Z",
   "draft": false,
   "e_tag": "\"a905a3ab3a5bb5dab11f6a9c932b791975dba180ec6ad4082a1d4c8b29df917f\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-datefixr-feedstock/pull/11",
   "id": 2871385587,
-  "labels": [],
-  "last_fetched": "2026-12-14T20:45:02.762085Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T20:57:56.335826Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2025-09-29T17:39:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T20:57:53Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c9b2cbd78444d7286e291eeee689a5646157151496f2b596f787c58461c4ab3c\"",
-  "Last-Modified": "Mon, 21 Dec 2026 15:29:07 GMT",
+  "ETag": "\"4aaf18731aad59ea7b7a166b636bbdc74587286f8f0c05fa02c2fcea073a176f\"",
+  "Last-Modified": "Mon, 21 Dec 2026 15:29:04 GMT",
   "base": {
     "repo": {
       "name": "intel-gmmlib-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/intel-gmmlib-feedstock/pull/59",
   "id": 4590338083,
-  "labels": [],
-  "last_fetched": "2026-12-21T15:30:32.335530Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-21T15:29:07.448103Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 59,
   "state": "closed",
-  "updated_at": "2026-12-21T15:29:07Z"
+  "updated_at": "2026-12-21T15:29:04Z"
 }

@@ -1,17 +1,17 @@
 {
-  "ETag": "\"efca7a177c9c1273b6568d4b6e98874c4f6fac9a3669284d981701568f809c4c\"",
-  "Last-Modified": "Mon, 21 Dec 2026 19:37:20 GMT",
+  "ETag": "\"a27f9431067f6a66fec9b27a23b8b345b3a1505a94ad3b110c66a4b12b80d9ad\"",
+  "Last-Modified": "Mon, 21 Dec 2026 23:33:22 GMT",
   "base": {
     "repo": {
       "name": "google-cloud-monitoring-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T23:33:22Z",
   "created_at": "2026-10-02T02:32:41Z",
   "draft": false,
   "e_tag": "\"b8b23e28765dfff2c25443c27cc534eacd832235cf223d0ba78a20e33e50a8f3\"",
   "head": {
-    "ref": "2.32.0_hc18a90"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/google-cloud-monitoring-feedstock/pull/80",
   "id": 4711995209,
@@ -28,13 +28,13 @@
       "url": "https://api.github.com/repos/conda-forge/google-cloud-monitoring-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-21T20:43:15.029145Z",
+  "last_fetched": "2026-12-21T23:34:48.917016Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T23:33:22Z",
   "number": 80,
-  "state": "open",
-  "updated_at": "2026-12-21T19:37:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T23:33:22Z"
 }

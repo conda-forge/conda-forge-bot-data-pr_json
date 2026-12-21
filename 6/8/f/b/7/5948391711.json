@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d92e09851446b9a07e4b92dc12d5c9fb8d7c2ad89466e7f98008068570f9be50\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:57:47 GMT",
   "base": {
     "repo": {
       "name": "r-emc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T08:57:44Z",
   "closed_by": null,
   "created_at": "2026-12-21T08:48:54Z",
   "draft": false,
   "e_tag": "\"362716cb41f021eb7248579e192781b0e2753e9a8bead79a0e0dbc0b50b163d1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hdf1811"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-emc-feedstock/pull/5",
   "id": 5948391711,
   "labels": [],
-  "last_fetched": "2026-12-21T08:48:55.801479",
+  "last_fetched": "2026-12-21T08:59:20.429481Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-21T08:57:44Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-21T08:48:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T08:57:47Z"
 }

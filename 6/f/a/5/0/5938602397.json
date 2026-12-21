@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e3941fc287155af48af60126b9d5cb6821b8472a2d86502a32cab3e38f02bfa5\"",
-  "Last-Modified": "Mon, 21 Dec 2026 16:43:02 GMT",
+  "ETag": "\"12e907257c0bf4b56617e035e435aefb6d8f6a22ebcd6a629020753a65b07935\"",
+  "Last-Modified": "Mon, 21 Dec 2026 16:46:28 GMT",
   "base": {
     "repo": {
       "name": "pyroomacoustics-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/pyroomacoustics-feedstock/pull/9",
   "id": 5938602397,
-  "labels": [],
-  "last_fetched": "2026-12-21T16:44:42.944810Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11082812623,
+      "name": "automerge",
+      "node_id": "LA_kwDOSq7Rq88AAAAClJZMzw",
+      "url": "https://api.github.com/repos/conda-forge/pyroomacoustics-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T16:46:30.455903Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 9,
   "state": "open",
-  "updated_at": "2026-12-21T16:43:02Z"
+  "updated_at": "2026-12-21T16:46:28Z"
 }

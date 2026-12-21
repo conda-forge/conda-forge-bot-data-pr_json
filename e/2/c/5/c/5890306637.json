@@ -1,29 +1,41 @@
 {
-  "ETag": "\"591fc649e8d0316d5a2d3ba8d2fc178fe48bcbba503e33b16ce6b748bda73dd6\"",
-  "Last-Modified": "Thu, 17 Dec 2026 16:00:22 GMT",
+  "ETag": "\"055a9fb5ab2f2ca20d64565bc27ef1c5601024c7c8a79fb1773eb7d36364d487\"",
+  "Last-Modified": "Mon, 21 Dec 2026 08:59:42 GMT",
   "base": {
     "repo": {
       "name": "fractal-server-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-21T08:59:39Z",
   "closed_by": null,
   "created_at": "2026-12-17T15:55:51Z",
   "draft": false,
   "e_tag": "\"48f51aad37fca2c8ad53da295826d0be47ebf5fd44a475d458eca12bcb39be90\"",
   "head": {
-    "ref": "2.29.0_h4b5553"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fractal-server-feedstock/pull/124",
   "id": 5890306637,
-  "labels": [],
-  "last_fetched": "2026-12-17T19:15:07.677145Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6042845129,
+      "name": "automerge",
+      "node_id": "LA_kwDOKb-NVs8AAAABaC5_yQ",
+      "url": "https://api.github.com/repos/conda-forge/fractal-server-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-21T09:00:17.489435Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-21T08:59:39Z",
   "number": 124,
-  "state": "open",
-  "updated_at": "2026-12-17T16:00:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-21T08:59:42Z"
 }

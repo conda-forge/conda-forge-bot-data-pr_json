@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9df2fc2c480c304becec705903a71f0a3a4606ec94f6ee24033a3e0ba8910563\"",
-  "Last-Modified": "Mon, 14 Dec 2026 21:18:30 GMT",
+  "ETag": "\"af3179c1971bdd928c2e886c9f10b7b38748ea468ee8d0fbd9ccbbb45c91bf0d\"",
+  "Last-Modified": "Tue, 22 Dec 2026 02:23:06 GMT",
   "base": {
     "repo": {
       "name": "libboost-mpi-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T02:23:06Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-14T21:16:53Z",
   "draft": false,
   "e_tag": "\"5781d1b61956be794e08d4de87ac739c84c4067bc0619d19dc4bdfa7675a91a9\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/libboost-mpi-feedstock/pull/62",
   "id": 5830788968,
-  "labels": [],
-  "last_fetched": "2026-12-14T23:45:11.470271Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T02:23:08.903637Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 62,
-  "state": "open",
-  "updated_at": "2026-12-14T21:18:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T02:23:06Z"
 }

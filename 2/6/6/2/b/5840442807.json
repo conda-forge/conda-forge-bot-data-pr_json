@@ -1,13 +1,13 @@
 {
-  "ETag": "\"eae8b6ea9c26907673a29324e6b2ed11095c5bfb287370d21e3c3c5df55f2d3a\"",
-  "Last-Modified": "Tue, 15 Dec 2026 09:43:26 GMT",
+  "ETag": "\"4233c6528918d47d23bdb80444562542d3d2af3e67368d1421b3425b480e1dab\"",
+  "Last-Modified": "Tue, 22 Dec 2026 10:59:48 GMT",
   "base": {
     "repo": {
       "name": "r-correctr-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T10:59:48Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T09:41:16Z",
   "draft": false,
   "e_tag": "\"79f98c3818c1a5fa9f34231a90a545c49addfc4fc7c44c918032f896db14c8b8\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-correctr-feedstock/pull/4",
   "id": 5840442807,
-  "labels": [],
-  "last_fetched": "2026-12-15T10:20:58.818683Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T10:59:51.266177Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-15T09:43:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T10:59:48Z"
 }

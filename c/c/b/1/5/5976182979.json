@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e188439fdeae5b2350358f7846408fb316dfe62b612f4dfb0b8564379ca061e8\"",
+  "Last-Modified": "Tue, 22 Dec 2026 12:50:17 GMT",
   "base": {
     "repo": {
       "name": "kisiac-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T12:50:14Z",
   "closed_by": null,
   "created_at": "2026-12-22T12:47:56Z",
   "draft": false,
   "e_tag": "\"e8d2b1e978594e61040437f9393630b40cf191fef141071fa7026bff2e875d61\"",
   "head": {
-    "ref": "2.5.0_h2ac8c0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kisiac-feedstock/pull/19",
   "id": 5976182979,
   "labels": [],
-  "last_fetched": "2026-12-22T12:47:57.791897",
+  "last_fetched": "2026-12-22T12:51:29.107679Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T12:50:14Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-22T12:47:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T12:50:17Z"
 }

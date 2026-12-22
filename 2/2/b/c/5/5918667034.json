@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4a40f2770104247fcc72a3896aaaeea108c5a1c38d16f6239bccfbaa30977286\"",
-  "Last-Modified": "Sat, 19 Dec 2026 16:56:34 GMT",
+  "ETag": "\"68e94034333eeb6bf50ca4b14039e63a0d86558c5fb6051166f0f7f0d412a6bd\"",
+  "Last-Modified": "Tue, 22 Dec 2026 01:28:47 GMT",
   "base": {
     "repo": {
       "name": "openconnect-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/openconnect-feedstock/pull/44",
   "id": 5918667034,
-  "labels": [],
-  "last_fetched": "2026-12-19T17:57:52.836438Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2105909944,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMTA1OTA5OTQ0",
+      "url": "https://api.github.com/repos/conda-forge/openconnect-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T01:30:30.032082Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 44,
   "state": "open",
-  "updated_at": "2026-12-19T16:56:34Z"
+  "updated_at": "2026-12-22T01:28:47Z"
 }

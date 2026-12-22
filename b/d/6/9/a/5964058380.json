@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7282799cc2d8ace1d246c9c78fc5ff0922033f6e4592187457b7670538de7507\"",
+  "Last-Modified": "Tue, 22 Dec 2026 00:28:52 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-sqlalchemy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T00:28:48Z",
   "closed_by": null,
   "created_at": "2026-12-22T00:26:13Z",
   "draft": false,
   "e_tag": "\"033d91bab5ad3071958338a8eb1cbb4b385518a75b96e9601e75ecb4ab33e8c4\"",
   "head": {
-    "ref": "0.67b2_hce2457"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-sqlalchemy-feedstock/pull/60",
   "id": 5964058380,
   "labels": [],
-  "last_fetched": "2026-12-22T00:26:13.817849",
+  "last_fetched": "2026-12-22T00:30:36.332801Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T00:28:48Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-22T00:26:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T00:28:52Z"
 }

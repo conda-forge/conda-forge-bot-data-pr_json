@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cf90a7f6dc91c3d7ee65e33d066e06ce9d4371f69e48deb1644dc80afef85300\"",
-  "Last-Modified": "Sun, 20 Dec 2026 18:50:21 GMT",
+  "ETag": "\"8ead29f85d129060ca21a6cfdcaace4513bd3b226b06442aa2024000f066d101\"",
+  "Last-Modified": "Tue, 22 Dec 2026 19:19:48 GMT",
   "base": {
     "repo": {
       "name": "vcrpy-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/vcrpy-feedstock/pull/51",
   "id": 5939430080,
-  "labels": [],
-  "last_fetched": "2026-12-20T20:31:56.334161Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891424108,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDI0MTA4",
+      "url": "https://api.github.com/repos/conda-forge/vcrpy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T19:21:09.530043Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 51,
   "state": "open",
-  "updated_at": "2026-12-20T18:50:21Z"
+  "updated_at": "2026-12-22T19:19:48Z"
 }

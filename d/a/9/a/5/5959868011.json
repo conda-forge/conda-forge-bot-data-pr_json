@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3ee0c061799bab3c7a05ef82ad0dd80fe9a870f0d2ef33676b029a977a9e98a1\"",
-  "Last-Modified": "Mon, 21 Dec 2026 20:05:56 GMT",
+  "ETag": "\"947f9253fce2603da90b963a383c28dd08dab8dfe38acb0e8c1a971ee81c9c8f\"",
+  "Last-Modified": "Tue, 22 Dec 2026 07:39:01 GMT",
   "base": {
     "repo": {
       "name": "aria2p-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/aria2p-feedstock/pull/5",
   "id": 5959868011,
-  "labels": [],
-  "last_fetched": "2026-12-21T20:58:53.091361Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5102942679,
+      "name": "automerge",
+      "node_id": "LA_kwDOI4Zbps8AAAABMCi51w",
+      "url": "https://api.github.com/repos/conda-forge/aria2p-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T07:40:18.174134Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-21T20:05:56Z"
+  "updated_at": "2026-12-22T07:39:01Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"fec2a0691271a4af9deee4c2a0e6c2f251f510d925f84b847b1a009eb48bf553\"",
-  "Last-Modified": "Tue, 15 Dec 2026 17:56:52 GMT",
+  "ETag": "\"28f58ef48ebaa49a9ee5d8e421199d8c9ce42630ef59bdee6cc05af1bd54bb03\"",
+  "Last-Modified": "Tue, 22 Dec 2026 22:43:36 GMT",
   "base": {
     "repo": {
       "name": "rubinenv-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T22:43:36Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T17:55:12Z",
   "draft": false,
   "e_tag": "\"582dc70cdb439537bb7829d3a1c05dc8f8ae071c6436ccfedb932ad9fd435645\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/rubinenv-feedstock/pull/525",
   "id": 5849234556,
-  "labels": [],
-  "last_fetched": "2026-12-15T18:24:28.049162Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T22:43:38.969323Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 525,
-  "state": "open",
-  "updated_at": "2026-12-15T17:56:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T22:43:36Z"
 }

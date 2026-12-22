@@ -1,12 +1,13 @@
 {
-  "ETag": "\"c233764b1822ff8f90e4ff115b04de9dec70c0bb3e34b0ba592cd39f96800182\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"bcfe4b867111a22b5dabf8dc56b573f50ef9c6a94e5efd49c334d08be1e77f1d\"",
+  "Last-Modified": "Tue, 22 Dec 2026 01:38:27 GMT",
   "base": {
     "repo": {
       "name": "dython-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T01:38:27Z",
+  "closed_by": "sarthakpati",
   "created_at": "2025-10-06T18:20:16Z",
   "draft": false,
   "e_tag": "\"33ae7580c93068a935f420ccfee97b158edf4799f075e5990e96d290fb70081e\"",
@@ -28,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/dython-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-21T08:59:32.540412Z",
+  "last_fetched": "2026-12-22T01:40:11.555010Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 22,
-  "state": "open",
-  "updated_at": "2025-10-08T01:38:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T01:38:27Z"
 }

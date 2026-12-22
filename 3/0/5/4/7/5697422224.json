@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9721536e3a0411a016eb2e1a5b16e8e3c1a64f9a674787e2a5fe8332df00c8b4\"",
-  "Last-Modified": "Tue, 22 Dec 2026 00:34:34 GMT",
+  "ETag": "\"37cefafee2b0bbf2d6dc864fcb7fe1c7c3aee2448e471304fee42d3e296adf2e\"",
+  "Last-Modified": "Tue, 22 Dec 2026 00:34:31 GMT",
   "base": {
     "repo": {
       "name": "hidapi-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/hidapi-feedstock/pull/27",
   "id": 5697422224,
-  "labels": [],
-  "last_fetched": "2026-12-22T00:36:20.244110Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T00:34:34.640339Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-22T00:34:34Z"
+  "updated_at": "2026-12-22T00:34:31Z"
 }

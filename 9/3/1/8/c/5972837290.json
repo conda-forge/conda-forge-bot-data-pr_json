@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8d7240ec38daa81172dc0fa2124e53d0e6492e0aee2973aaa9696e2c5ebd8b45\"",
+  "Last-Modified": "Tue, 22 Dec 2026 09:59:26 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-aiopg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T09:59:22Z",
   "closed_by": null,
   "created_at": "2026-12-22T09:56:53Z",
   "draft": false,
   "e_tag": "\"21a9fdc318126660c1ed997e143aa35609f8a61351fb431b41566bf073bd6e1e\"",
   "head": {
-    "ref": "0.67b2_hc25302"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-aiopg-feedstock/pull/61",
   "id": 5972837290,
   "labels": [],
-  "last_fetched": "2026-12-22T09:56:54.193828",
+  "last_fetched": "2026-12-22T10:01:10.556799Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T09:59:22Z",
   "number": 61,
-  "state": "open",
-  "updated_at": "2026-12-22T09:56:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T09:59:26Z"
 }

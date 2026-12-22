@@ -1,13 +1,13 @@
 {
-  "ETag": "\"26f382fcb09fb98daf4710e309716c1fa3f3e08b9f8d5148ee77926b37f904f8\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"f01b88dbcd212c632a8e67ff334013f1afa52277527144e86de5bd254a4ccf45\"",
+  "Last-Modified": "Tue, 22 Dec 2026 06:49:21 GMT",
   "base": {
     "repo": {
       "name": "r-testit-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T06:49:21Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-02T21:39:35Z",
   "draft": false,
   "e_tag": "\"b7e4c1df8049f5c9e6104a8c763e0257bc9defe2ad952b6b70b54b33ef312257\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-testit-feedstock/pull/25",
   "id": 5127850775,
-  "labels": [],
-  "last_fetched": "2026-12-15T02:50:28.003049Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T06:49:24.751779Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-11-02T21:43:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T06:49:21Z"
 }

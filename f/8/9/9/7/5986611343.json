@@ -1,18 +1,18 @@
 {
-  "ETag": "\"83583b07a688aaed3010f77734e2ac3436f7339a3729d0449c2b2a8a7b6c7a60\"",
-  "Last-Modified": "Tue, 22 Dec 2026 22:06:14 GMT",
+  "ETag": "\"07f36155aff18cfca0277831d3a95b677d7ea07d00ed1f18ec3287065efce74e\"",
+  "Last-Modified": "Tue, 22 Dec 2026 22:14:20 GMT",
   "base": {
     "repo": {
       "name": "openai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T22:14:20Z",
   "closed_by": null,
   "created_at": "2026-12-22T21:10:58Z",
   "draft": false,
   "e_tag": "\"94f5c9b56db8f461f77b77221ee961c3ebd396563001eea4c5d686e805b19012\"",
   "head": {
-    "ref": "3.75.0_h3738f8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/openai-feedstock/pull/457",
   "id": 5986611343,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/openai-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-22T22:07:35.160384Z",
+  "last_fetched": "2026-12-22T22:15:53.950283Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T22:14:20Z",
   "number": 457,
-  "state": "open",
-  "updated_at": "2026-12-22T22:06:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T22:14:20Z"
 }

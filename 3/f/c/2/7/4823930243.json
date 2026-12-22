@@ -1,12 +1,13 @@
 {
-  "ETag": "\"803e38f1b7475a87c9df3bfc6664293999108f218ce54ef72258d2ce1a4fd3ba\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"70b15745c29de5fa34e5bb97dba98801bbecc0886d56a246a77f5ec7aa9d6e86\"",
+  "Last-Modified": "Tue, 22 Dec 2026 03:58:22 GMT",
   "base": {
     "repo": {
       "name": "r-shidashi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T03:58:22Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-12T01:39:57Z",
   "draft": false,
   "e_tag": "\"7ba597536d44a37a01775e8fd802800c7ad052265be474941bfbfd98d1850562\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-shidashi-feedstock/pull/8",
   "id": 4823930243,
-  "labels": [],
-  "last_fetched": "2026-12-15T01:07:27.377049Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T03:58:25.316935Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-10-12T05:22:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T03:58:22Z"
 }

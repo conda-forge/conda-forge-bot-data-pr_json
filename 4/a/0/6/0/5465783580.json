@@ -1,6 +1,6 @@
 {
-  "ETag": "\"34e4329b7c4b3beb0059104761a9a0a354e0079982796f2ff50b363db1274250\"",
-  "Last-Modified": "Tue, 22 Dec 2026 17:57:40 GMT",
+  "ETag": "\"a434c0d8739f6d35b593ae4b145885c763df025e5cf1f712152cc139c00fbee2\"",
+  "Last-Modified": "Tue, 22 Dec 2026 17:57:37 GMT",
   "base": {
     "repo": {
       "name": "whisper.cpp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/whisper.cpp-feedstock/pull/21",
   "id": 5465783580,
-  "labels": [],
-  "last_fetched": "2026-12-22T17:59:22.049956Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T17:57:40.428022Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 21,
   "state": "closed",
-  "updated_at": "2026-12-22T17:57:40Z"
+  "updated_at": "2026-12-22T17:57:37Z"
 }

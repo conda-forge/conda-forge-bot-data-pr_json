@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4c8271ab52a4ed180685626b36a978adbe74178e798bd3f2c1597536d2026efa\"",
+  "Last-Modified": "Tue, 22 Dec 2026 01:18:49 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-starlette-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T01:18:45Z",
   "closed_by": null,
   "created_at": "2026-12-22T01:10:25Z",
   "draft": false,
   "e_tag": "\"fbd9bdd8677bda4fb96873d9a30f3ec7e3b8f773efe06cec27ebe1c582d21c14\"",
   "head": {
-    "ref": "0.67b2_hf600ab"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-starlette-feedstock/pull/58",
   "id": 5964673327,
   "labels": [],
-  "last_fetched": "2026-12-22T01:10:26.282167",
+  "last_fetched": "2026-12-22T01:20:21.409058Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T01:18:45Z",
   "number": 58,
-  "state": "open",
-  "updated_at": "2026-12-22T01:10:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T01:18:49Z"
 }

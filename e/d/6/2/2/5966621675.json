@@ -1,29 +1,29 @@
 {
-  "ETag": "\"abd2bded24e664e65268476e9ecfae6fdc4067919063609f4aafa0941cbf6dec\"",
-  "Last-Modified": "Tue, 22 Dec 2026 03:34:52 GMT",
+  "ETag": "\"1de73aafbbd08f215a34ca069f791d0734756463a2e07357480d5ecdbc309295\"",
+  "Last-Modified": "Tue, 22 Dec 2026 12:01:35 GMT",
   "base": {
     "repo": {
       "name": "sliderule-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T12:01:35Z",
   "closed_by": null,
   "created_at": "2026-12-22T03:32:56Z",
   "draft": false,
   "e_tag": "\"5e12adcaa5969cba2541a84ee37ec448092f508634cecd2cc3d8139ec18a4201\"",
   "head": {
-    "ref": "5.10.0_hc7d1b0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sliderule-feedstock/pull/153",
   "id": 5966621675,
   "labels": [],
-  "last_fetched": "2026-12-22T07:18:56.416179Z",
+  "last_fetched": "2026-12-22T12:03:21.395721Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T12:01:35Z",
   "number": 153,
-  "state": "open",
-  "updated_at": "2026-12-22T03:34:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T12:01:35Z"
 }

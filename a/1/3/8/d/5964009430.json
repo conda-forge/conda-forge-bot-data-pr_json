@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4ada95b4674835bd0db8cd1c7feb644724bd83253949af9fe6a342db6d6988a8\"",
+  "Last-Modified": "Tue, 22 Dec 2026 00:28:42 GMT",
   "base": {
     "repo": {
       "name": "fakeredis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T00:28:41Z",
   "closed_by": null,
   "created_at": "2026-12-22T00:22:53Z",
   "draft": false,
   "e_tag": "\"3a8653998bbea5af3ab6f616ad9616f85f9af98a54d826ccdcdc40c222429cbf\"",
   "head": {
-    "ref": "2.42.0_hde9ae4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fakeredis-feedstock/pull/94",
   "id": 5964009430,
   "labels": [],
-  "last_fetched": "2026-12-22T00:22:54.581535",
+  "last_fetched": "2026-12-22T00:30:24.445313Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T00:28:41Z",
   "number": 94,
-  "state": "open",
-  "updated_at": "2026-12-22T00:22:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T00:28:42Z"
 }

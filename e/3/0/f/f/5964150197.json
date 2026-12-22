@@ -1,27 +1,29 @@
 {
+  "ETag": "\"44632453a2c83384c68e481de583dfd6056bf2e234b97237e33b720b98bea17d\"",
+  "Last-Modified": "Tue, 22 Dec 2026 00:35:16 GMT",
   "base": {
     "repo": {
       "name": "kaggle-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T00:35:12Z",
   "closed_by": null,
   "created_at": "2026-12-22T00:32:35Z",
   "draft": false,
   "e_tag": "\"c6577f753c676c95c786f8304a4d31c44f2e3c3a2d226ca02eeed7a30bf23266\"",
   "head": {
-    "ref": "2.2.6_ha7e163"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kaggle-feedstock/pull/71",
   "id": 5964150197,
   "labels": [],
-  "last_fetched": "2026-12-22T00:32:36.484781",
+  "last_fetched": "2026-12-22T00:36:48.002914Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T00:35:12Z",
   "number": 71,
-  "state": "open",
-  "updated_at": "2026-12-22T00:32:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T00:35:16Z"
 }

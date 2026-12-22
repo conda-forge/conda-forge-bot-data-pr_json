@@ -1,29 +1,41 @@
 {
-  "ETag": "\"76768e72b979c4e1a50f178af76fb41a79dd574a9f2ed8788aa8db51f3cbf4d0\"",
-  "Last-Modified": "Mon, 21 Dec 2026 05:26:47 GMT",
+  "ETag": "\"866d79d9f93b4d8d0a4b2bca807efe14ef229126904c5fa2b56a1ca96b700558\"",
+  "Last-Modified": "Tue, 22 Dec 2026 05:59:31 GMT",
   "base": {
     "repo": {
       "name": "booz-xform-jax-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T05:59:26Z",
   "closed_by": null,
   "created_at": "2026-12-21T05:25:00Z",
   "draft": false,
   "e_tag": "\"7c747a7514d2969d7825e852953c94d221f7ebc7ff804143c3822bb7ef011c3b\"",
   "head": {
-    "ref": "0.8.3_h9df29e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/booz-xform-jax-feedstock/pull/18",
   "id": 5945722379,
-  "labels": [],
-  "last_fetched": "2026-12-21T08:38:00.550720Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10845004695,
+      "name": "automerge",
+      "node_id": "LA_kwDOSSXN1s8AAAAChmmjlw",
+      "url": "https://api.github.com/repos/conda-forge/booz-xform-jax-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T06:00:32.526469Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T05:59:26Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-21T05:26:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T05:59:31Z"
 }

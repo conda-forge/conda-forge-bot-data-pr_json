@@ -1,13 +1,13 @@
 {
-  "ETag": "\"51ab264113ba349c83d3524123a5d761e63db5e9e9fe9ecafbe13f37d89bccc1\"",
-  "Last-Modified": "Mon, 07 Dec 2026 19:54:33 GMT",
+  "ETag": "\"29c6e7d1b7c38edf7326cfce70eeb7452670cee24744260b5ef6163950028e02\"",
+  "Last-Modified": "Tue, 22 Dec 2026 01:19:55 GMT",
   "base": {
     "repo": {
       "name": "odrpack-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T01:19:55Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-07T19:52:47Z",
   "draft": false,
   "e_tag": "\"2bd3545947d2c7eabb4d3a3dfc05e96a384f4f3e16203c32844e14e48a79fe50\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/odrpack-feedstock/pull/23",
   "id": 5698988851,
-  "labels": [],
-  "last_fetched": "2026-12-15T01:08:15.722846Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T01:19:58.272905Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-07T19:54:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T01:19:55Z"
 }

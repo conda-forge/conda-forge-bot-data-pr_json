@@ -1,4 +1,6 @@
 {
+  "ETag": "\"9a1087632622ef489ff228a4b6949b7a817cc9a24c9449f37795fb9b859d64bb\"",
+  "Last-Modified": "Tue, 22 Dec 2026 18:54:05 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-pinecone-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-pinecone-feedstock/pull/94",
   "id": 5983853812,
-  "labels": [],
-  "last_fetched": "2026-12-22T18:48:11.397568",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8313641381,
+      "name": "automerge",
+      "node_id": "LA_kwDOOKprcM8AAAAB74gZpQ",
+      "url": "https://api.github.com/repos/conda-forge/opentelemetry-instrumentation-pinecone-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T18:55:47.615610Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 94,
   "state": "open",
-  "updated_at": "2026-12-22T18:48:10Z"
+  "updated_at": "2026-12-22T18:54:05Z"
 }

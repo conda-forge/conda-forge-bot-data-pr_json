@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f0022e21d1d7d9910db5c43823b46b18fd8477327ff270bcfe8967f7e77e3133\"",
-  "Last-Modified": "Tue, 15 Dec 2026 05:32:45 GMT",
+  "ETag": "\"721b90dd1faa8015f69fe93b376288042a9a354f260b5dec6abd06d23bd9fd07\"",
+  "Last-Modified": "Tue, 22 Dec 2026 13:44:51 GMT",
   "base": {
     "repo": {
       "name": "r-kernelknn-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-22T13:44:51Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T05:27:31Z",
   "draft": false,
   "e_tag": "\"dc6ebc088d4571250e27055d837aa6e849da81c0c6d84ce72dd47a0a4d7232e9\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-kernelknn-feedstock/pull/19",
   "id": 5836928502,
-  "labels": [],
-  "last_fetched": "2026-12-15T11:44:30.741891Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T13:44:56.968330Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-15T05:32:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T13:44:51Z"
 }

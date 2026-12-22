@@ -1,29 +1,29 @@
 {
-  "ETag": "\"d4dca6a609e7cdfa6c7c1c22073758ba267464380e735691310d902d915b45aa\"",
-  "Last-Modified": "Tue, 22 Dec 2026 14:23:55 GMT",
+  "ETag": "\"b6a4895c3a42d5035d23c8539725ea4856cd24f492d60e6902ea2ab97012d5b5\"",
+  "Last-Modified": "Tue, 22 Dec 2026 21:03:51 GMT",
   "base": {
     "repo": {
       "name": "ocp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T21:03:51Z",
   "closed_by": null,
   "created_at": "2026-12-22T14:22:07Z",
   "draft": false,
   "e_tag": "\"0a462a68f470e2778e2172749efbfa5b7975da2ca98fce23d7fe123097eb6944\"",
   "head": {
-    "ref": "rebuild-python315-0-1_h0afe06"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ocp-feedstock/pull/107",
   "id": 5978192767,
   "labels": [],
-  "last_fetched": "2026-12-22T16:31:26.711198Z",
+  "last_fetched": "2026-12-22T21:05:08.482290Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T21:03:51Z",
   "number": 107,
-  "state": "open",
-  "updated_at": "2026-12-22T14:23:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T21:03:51Z"
 }

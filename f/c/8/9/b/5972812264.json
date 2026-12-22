@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c1fc0651ea5947b0d57a7748a09e6cc36a5d53423458900e4919b173a373450e\"",
-  "Last-Modified": "Tue, 22 Dec 2026 09:57:15 GMT",
+  "ETag": "\"70085a46f2c3045a24874245c88f6b38617c228953f25269e374d0240e07cab0\"",
+  "Last-Modified": "Tue, 22 Dec 2026 13:56:32 GMT",
   "base": {
     "repo": {
       "name": "pylsqpack-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/pylsqpack-feedstock/pull/20",
   "id": 5972812264,
-  "labels": [],
-  "last_fetched": "2026-12-22T12:59:20.574239Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6008910570,
+      "name": "automerge",
+      "node_id": "LA_kwDOKYaBDc8AAAABZiiy6g",
+      "url": "https://api.github.com/repos/conda-forge/pylsqpack-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T13:57:49.967841Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 20,
   "state": "open",
-  "updated_at": "2026-12-22T09:57:15Z"
+  "updated_at": "2026-12-22T13:56:32Z"
 }

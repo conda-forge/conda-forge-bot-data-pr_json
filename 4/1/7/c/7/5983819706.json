@@ -1,27 +1,29 @@
 {
+  "ETag": "\"934e079c4ca36580d1365b574d818596de043126a1fb1de52a846f1183fd33c0\"",
+  "Last-Modified": "Tue, 22 Dec 2026 19:11:27 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-groq-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T19:11:27Z",
   "closed_by": null,
   "created_at": "2026-12-22T18:46:22Z",
   "draft": false,
   "e_tag": "\"b441664d116d03d0cd2012cd5337ab2ddada3d3a635f90f3cbba5c09e88fc963\"",
   "head": {
-    "ref": "0.64.2_hf4e64f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-groq-feedstock/pull/95",
   "id": 5983819706,
   "labels": [],
-  "last_fetched": "2026-12-22T18:46:23.609675",
+  "last_fetched": "2026-12-22T19:13:10.212649Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T19:11:27Z",
   "number": 95,
-  "state": "open",
-  "updated_at": "2026-12-22T18:46:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T19:11:27Z"
 }

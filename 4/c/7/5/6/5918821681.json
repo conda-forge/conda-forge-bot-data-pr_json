@@ -1,18 +1,18 @@
 {
-  "ETag": "\"23712c40491781d0bd772cbf0b3dc5df7de088ac32e773ede84493834a454620\"",
-  "Last-Modified": "Tue, 22 Dec 2026 22:06:22 GMT",
+  "ETag": "\"9378c4c6b27a6655a4fc12d13dbe367c8c57e53b4f24301d59723b36c611e6e2\"",
+  "Last-Modified": "Tue, 22 Dec 2026 22:15:37 GMT",
   "base": {
     "repo": {
       "name": "nvidia-dali-python-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T22:14:23Z",
   "closed_by": null,
   "created_at": "2026-12-19T03:19:08Z",
   "draft": false,
   "e_tag": "\"7708d1ebe6e205a7a98e5c72e07bd52f499089edb97b763a26d413e27c5d57fa\"",
   "head": {
-    "ref": "rebuild-cfitsio480-0-1_hf410f3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nvidia-dali-python-feedstock/pull/93",
   "id": 5918821681,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/nvidia-dali-python-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-22T22:08:00.593988Z",
+  "last_fetched": "2026-12-22T22:15:57.617516Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T22:14:23Z",
   "number": 93,
-  "state": "open",
-  "updated_at": "2026-12-22T22:06:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T22:15:37Z"
 }

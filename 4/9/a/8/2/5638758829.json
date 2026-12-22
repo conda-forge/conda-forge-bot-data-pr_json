@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f2192cf99e13fa5a3c073cf2225e2b473c68afb6ab437cbea59e834bd0d938c7\"",
-  "Last-Modified": "Fri, 04 Dec 2026 02:15:21 GMT",
+  "ETag": "\"2a37f8179b483c533af6355131bac08d2ff3188b7d5ea30df1c1c8e61e6a1f95\"",
+  "Last-Modified": "Tue, 22 Dec 2026 20:57:48 GMT",
   "base": {
     "repo": {
       "name": "gladier-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/gladier-feedstock/pull/17",
   "id": 5638758829,
-  "labels": [],
-  "last_fetched": "2026-12-18T02:32:03.389487Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4863636231,
+      "name": "automerge",
+      "node_id": "LA_kwDOIik-rs8AAAABIeUzBw",
+      "url": "https://api.github.com/repos/conda-forge/gladier-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T20:59:22.933637Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 17,
   "state": "open",
-  "updated_at": "2026-12-04T02:15:21Z"
+  "updated_at": "2026-12-22T20:57:48Z"
 }

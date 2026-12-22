@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4ee23c64acf71b875837f8775a3868e89316804628976d05a4bcc8839ed33916\"",
-  "Last-Modified": "Thu, 03 Dec 2026 07:27:01 GMT",
+  "ETag": "\"1ef3d0c586660bc844dcb1d2076992391a1b2be28d2c1ea04b284ac1cd357865\"",
+  "Last-Modified": "Tue, 22 Dec 2026 19:25:19 GMT",
   "base": {
     "repo": {
       "name": "kokkos-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/kokkos-feedstock/pull/89",
   "id": 5621955623,
-  "labels": [],
-  "last_fetched": "2026-12-17T10:43:49.863274Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4391644206,
+      "name": "automerge",
+      "node_id": "LA_kwDOHw2Xv88AAAABBcMsLg",
+      "url": "https://api.github.com/repos/conda-forge/kokkos-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T19:26:58.195786Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 89,
   "state": "open",
-  "updated_at": "2026-12-03T07:27:01Z"
+  "updated_at": "2026-12-22T19:25:19Z"
 }

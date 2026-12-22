@@ -1,27 +1,29 @@
 {
+  "ETag": "\"39ae2abbe6c361736d0f6cfd0feb1966512ab2b0fd93642efe6cc6940fa0a082\"",
+  "Last-Modified": "Tue, 22 Dec 2026 18:08:47 GMT",
   "base": {
     "repo": {
       "name": "hstcal-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T18:08:47Z",
   "closed_by": null,
   "created_at": "2026-12-22T17:40:47Z",
   "draft": false,
   "e_tag": "\"dabb9d44a88f6ffce7879411fa448b8b4c3785066c28a56ab465a7a829200502\"",
   "head": {
-    "ref": "rebuild-cfitsio480-0-1_h42243d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hstcal-feedstock/pull/49",
   "id": 5982496607,
   "labels": [],
-  "last_fetched": "2026-12-22T17:40:48.321965",
+  "last_fetched": "2026-12-22T18:10:41.076646Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T18:08:47Z",
   "number": 49,
-  "state": "open",
-  "updated_at": "2026-12-22T17:40:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T18:08:47Z"
 }

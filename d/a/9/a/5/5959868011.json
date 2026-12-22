@@ -1,18 +1,18 @@
 {
-  "ETag": "\"947f9253fce2603da90b963a383c28dd08dab8dfe38acb0e8c1a971ee81c9c8f\"",
-  "Last-Modified": "Tue, 22 Dec 2026 07:39:01 GMT",
+  "ETag": "\"7892b554bda022ab2e24d5b88e37c901c22ab61dcb256614184a1ea5667c282b\"",
+  "Last-Modified": "Tue, 22 Dec 2026 07:48:47 GMT",
   "base": {
     "repo": {
       "name": "aria2p-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T07:48:47Z",
   "closed_by": null,
   "created_at": "2026-12-21T20:04:08Z",
   "draft": false,
   "e_tag": "\"796f633575de987f3073da96481f34fcbbe0ca15a38149c4dafed05e398d6c68\"",
   "head": {
-    "ref": "0.13.0_h5583d6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/aria2p-feedstock/pull/5",
   "id": 5959868011,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/aria2p-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-22T07:40:18.174134Z",
+  "last_fetched": "2026-12-22T07:49:52.522645Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-22T07:48:47Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-22T07:39:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T07:48:47Z"
 }

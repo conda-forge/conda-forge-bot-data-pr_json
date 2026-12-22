@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2ce6e17ce817c670e522769cb80fd8cc56ad8821ae7ea4342f7afe151304bba3\"",
-  "Last-Modified": "Tue, 22 Dec 2026 08:19:43 GMT",
+  "ETag": "\"d84b6b2216926dd281e373e44006482caea37ef87d17e687e0a77f56f4786e64\"",
+  "Last-Modified": "Tue, 22 Dec 2026 08:19:40 GMT",
   "base": {
     "repo": {
       "name": "r-marquee-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-marquee-feedstock/pull/11",
   "id": 5702800214,
-  "labels": [],
-  "last_fetched": "2026-12-22T08:21:20.027413Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-22T08:19:43.611295Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-22T08:19:43Z"
+  "updated_at": "2026-12-22T08:19:40Z"
 }

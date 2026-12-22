@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f772220f581e9a2f24a89e81ebe91b3c02158ace5cedf687bce0bb9a07f98621\"",
+  "Last-Modified": "Tue, 22 Dec 2026 14:08:38 GMT",
   "base": {
     "repo": {
       "name": "sqllineage-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T14:08:38Z",
   "closed_by": null,
   "created_at": "2026-12-22T12:46:33Z",
   "draft": false,
   "e_tag": "\"4b72dd7b5896c2cd0895566d8bf0090962aa2413e05fd896bf747ff32c2076be\"",
   "head": {
-    "ref": "1.5.10_h0ef15b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqllineage-feedstock/pull/26",
   "id": 5976154677,
   "labels": [],
-  "last_fetched": "2026-12-22T12:46:34.441521",
+  "last_fetched": "2026-12-22T14:10:31.574170Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T14:08:38Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-22T12:46:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T14:08:38Z"
 }

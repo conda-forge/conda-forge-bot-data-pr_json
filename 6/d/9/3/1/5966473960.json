@@ -1,27 +1,41 @@
 {
+  "ETag": "\"4c69687b229014a57f563aa1125b8438fe26bbf2b0ad0c275c56f226635320ce\"",
+  "Last-Modified": "Tue, 22 Dec 2026 04:31:36 GMT",
   "base": {
     "repo": {
       "name": "python-sbom-backend-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T04:31:33Z",
   "closed_by": null,
   "created_at": "2026-12-22T03:21:41Z",
   "draft": false,
   "e_tag": "\"b6dd76fce8ab06e7f3ddbf35196d1ad0b7e83face6e62b2a00aa93c26e390cc8\"",
   "head": {
-    "ref": "0.1.2_had5b49"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/python-sbom-backend-feedstock/pull/2",
   "id": 5966473960,
-  "labels": [],
-  "last_fetched": "2026-12-22T03:21:42.130393",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13491790361,
+      "name": "automerge",
+      "node_id": "LA_kwDOWU18dc8AAAADJCxiGQ",
+      "url": "https://api.github.com/repos/conda-forge/python-sbom-backend-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T04:32:19.563938Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T04:31:33Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-22T03:21:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T04:31:36Z"
 }

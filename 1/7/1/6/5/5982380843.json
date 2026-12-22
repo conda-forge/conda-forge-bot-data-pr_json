@@ -1,4 +1,6 @@
 {
+  "ETag": "\"0c00802981efa297c030bcaff131f1471b4d91197a58baa462c8fd5b7f1a95f9\"",
+  "Last-Modified": "Tue, 22 Dec 2026 18:40:10 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-transformers-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-transformers-feedstock/pull/93",
   "id": 5982380843,
-  "labels": [],
-  "last_fetched": "2026-12-22T17:35:15.118828",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8313632659,
+      "name": "automerge",
+      "node_id": "LA_kwDOOKpn388AAAAB74f3kw",
+      "url": "https://api.github.com/repos/conda-forge/opentelemetry-instrumentation-transformers-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T18:41:52.057107Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 93,
   "state": "open",
-  "updated_at": "2026-12-22T17:35:13Z"
+  "updated_at": "2026-12-22T18:40:10Z"
 }

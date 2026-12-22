@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ef2911bc36a4ed24b2f2764b15b4acd42110dfe4aa9d08f36800e5320d8e7b5a\"",
+  "Last-Modified": "Tue, 22 Dec 2026 04:23:05 GMT",
   "base": {
     "repo": {
       "name": "r-framecleaner-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-22T04:23:00Z",
   "closed_by": null,
   "created_at": "2026-12-22T04:20:09Z",
   "draft": false,
   "e_tag": "\"7b573e2df3d574ff44cdf918e929f5114cd4d9a875f3efc2d94a90068bb5dca3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h52cb30"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-framecleaner-feedstock/pull/6",
   "id": 5967269924,
   "labels": [],
-  "last_fetched": "2026-12-22T04:20:10.432584",
+  "last_fetched": "2026-12-22T04:25:01.758698Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-22T04:23:00Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-22T04:20:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-22T04:23:05Z"
 }

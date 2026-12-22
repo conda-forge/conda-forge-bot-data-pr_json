@@ -1,4 +1,6 @@
 {
+  "ETag": "\"8b8f00c32c89266a4040abf6893963e7964ff79229838a0c680f9a37d6430151\"",
+  "Last-Modified": "Tue, 22 Dec 2026 18:54:05 GMT",
   "base": {
     "repo": {
       "name": "opentelemetry-instrumentation-weaviate-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/opentelemetry-instrumentation-weaviate-feedstock/pull/93",
   "id": 5983676271,
-  "labels": [],
-  "last_fetched": "2026-12-22T18:38:53.766287",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8313651924,
+      "name": "automerge",
+      "node_id": "LA_kwDOOKpv3M8AAAAB74hC1A",
+      "url": "https://api.github.com/repos/conda-forge/opentelemetry-instrumentation-weaviate-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T18:55:28.768418Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 93,
   "state": "open",
-  "updated_at": "2026-12-22T18:38:53Z"
+  "updated_at": "2026-12-22T18:54:05Z"
 }

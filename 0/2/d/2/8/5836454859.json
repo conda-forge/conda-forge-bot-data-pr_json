@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a643e19d1d09d8395459ce379aae6f4285e937faf027b594de09097c08a2bd80\"",
-  "Last-Modified": "Tue, 15 Dec 2026 04:49:14 GMT",
+  "ETag": "\"3b0f33a7c30d56f14c423657ee5f71ce74f6f722c60a4b46b7ef8ad033db3da4\"",
+  "Last-Modified": "Tue, 22 Dec 2026 21:01:47 GMT",
   "base": {
     "repo": {
       "name": "ptychodus-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/ptychodus-feedstock/pull/47",
   "id": 5836454859,
-  "labels": [],
-  "last_fetched": "2026-12-22T07:29:28.661676Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4204117245,
+      "name": "automerge",
+      "node_id": "LA_kwDOHdI-XM76lbz9",
+      "url": "https://api.github.com/repos/conda-forge/ptychodus-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-22T21:01:50.290148Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 47,
   "state": "open",
-  "updated_at": "2026-12-15T04:49:14Z"
+  "updated_at": "2026-12-22T21:01:47Z"
 }

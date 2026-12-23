@@ -1,27 +1,29 @@
 {
+  "ETag": "\"34a686e06be287af77aeabf7bf32468855f54c2e121a158cf727c18565708cde\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:07:08 GMT",
   "base": {
     "repo": {
       "name": "r-smooth-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:07:03Z",
   "closed_by": null,
   "created_at": "2026-12-23T19:59:22Z",
   "draft": false,
   "e_tag": "\"fdd8f65237db0fe3291a6e84c30155f21c95e58f5b0e5a4f871dc783fee78846\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4c3d84"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-smooth-feedstock/pull/3",
   "id": 6011081057,
   "labels": [],
-  "last_fetched": "2026-12-23T19:59:23.722186",
+  "last_fetched": "2026-12-23T20:08:51.168955Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T20:07:03Z",
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-12-23T19:59:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:07:08Z"
 }

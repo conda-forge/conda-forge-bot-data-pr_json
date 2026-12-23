@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b3001fd225dccdbc3a8006f7d006dac49cc0400f7a52d9637b0e22b42776f1e1\"",
+  "Last-Modified": "Wed, 23 Dec 2026 09:14:01 GMT",
   "base": {
     "repo": {
       "name": "r-genetics-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T09:13:57Z",
   "closed_by": null,
   "created_at": "2026-12-23T09:11:33Z",
   "draft": false,
   "e_tag": "\"55b3a40bfafeddf42e1e6b7934c77037a1cad8f8828e6ccd8f8ab90c0a2d2112\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hddb82e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-genetics-feedstock/pull/13",
   "id": 5998212376,
   "labels": [],
-  "last_fetched": "2026-12-23T09:11:34.618683",
+  "last_fetched": "2026-12-23T09:15:16.361518Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T09:13:57Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-23T09:11:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T09:14:01Z"
 }

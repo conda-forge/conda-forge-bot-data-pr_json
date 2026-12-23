@@ -1,29 +1,41 @@
 {
-  "ETag": "\"7cfd8052de1914e5fe05ee7b36acbd291af92c689eb0d6c69e010aae7553207e\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:17:13 GMT",
+  "ETag": "\"7a16b4aa8fdd5b4044ca149223eca8567dd0e31c4709196d2afa1e47edca83eb\"",
+  "Last-Modified": "Wed, 23 Dec 2026 07:16:35 GMT",
   "base": {
     "repo": {
       "name": "r-slam-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T07:16:31Z",
   "closed_by": null,
   "created_at": "2026-12-10T03:15:27Z",
   "draft": false,
   "e_tag": "\"1bd3d9df638c374eb058d77e9a14cd9c25670fc2d52e8da8eaa650387b48eab1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h42248a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-slam-feedstock/pull/28",
   "id": 5746751868,
-  "labels": [],
-  "last_fetched": "2026-12-17T11:59:12.457211Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891264553,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjY0NTUz",
+      "url": "https://api.github.com/repos/conda-forge/r-slam-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T07:17:05.618782Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T07:16:31Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-10T03:17:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T07:16:35Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"84f3885c3cf3d0acc58636ed945b3df67d62ef66023ecb2b8f3c7652dade6016\"",
-  "Last-Modified": "Wed, 23 Dec 2026 21:41:43 GMT",
+  "ETag": "\"076371b9fcb034a4fbe39ad73fb5025ec55549ea8086db39c2759a8e3d1d7d73\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:44:57 GMT",
   "base": {
     "repo": {
       "name": "types-dateparser-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:44:54Z",
   "closed_by": null,
   "created_at": "2026-12-23T16:49:46Z",
   "draft": false,
   "e_tag": "\"cec2caf18613e97378019870c107fa6e73d1be7785091081ab218be5f3c1cade\"",
   "head": {
-    "ref": "1.5.0.20261223_hffb916"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-dateparser-feedstock/pull/60",
   "id": 6007395855,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/types-dateparser-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-23T21:43:21.373591Z",
+  "last_fetched": "2026-12-23T21:46:34.769494Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T21:44:54Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-23T21:41:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:44:57Z"
 }

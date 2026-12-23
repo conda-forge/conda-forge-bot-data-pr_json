@@ -1,29 +1,41 @@
 {
-  "ETag": "\"645322b4ab47bbbd05dc8e86a12549c565b94a202297db620b6cbf17ff830e32\"",
-  "Last-Modified": "Thu, 10 Dec 2026 06:35:10 GMT",
+  "ETag": "\"a398ac69e10227971837f42bf74fffb25d9d035ba043c4d56afb0799d01ec69d\"",
+  "Last-Modified": "Wed, 23 Dec 2026 07:31:29 GMT",
   "base": {
     "repo": {
       "name": "r-dicedesign-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T07:31:25Z",
   "closed_by": null,
   "created_at": "2026-12-10T06:33:39Z",
   "draft": false,
   "e_tag": "\"0757acb8141c2b3bd96f9979d0912e178389c19c1836d1fd5765ac7a30ae5a7e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf87985"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dicedesign-feedstock/pull/11",
   "id": 5748984965,
-  "labels": [],
-  "last_fetched": "2026-12-17T09:00:02.230620Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891186383,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg2Mzgz",
+      "url": "https://api.github.com/repos/conda-forge/r-dicedesign-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T07:32:29.348783Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T07:31:25Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-10T06:35:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T07:31:29Z"
 }

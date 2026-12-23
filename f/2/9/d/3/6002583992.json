@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a61a6f93cada8ccd90fed64abd09665af21cef4e33692baa5bb31cdeec4c0a41\"",
+  "Last-Modified": "Wed, 23 Dec 2026 13:01:28 GMT",
   "base": {
     "repo": {
       "name": "types-python-dateutil-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T13:01:23Z",
   "closed_by": null,
   "created_at": "2026-12-23T12:59:20Z",
   "draft": false,
   "e_tag": "\"3d3515ed261148ccc577b1f7dd0fd7784fe08eeeffdb3e39bec6c57eb52a0b3c\"",
   "head": {
-    "ref": "2.9.0.20261223_h4d9692"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-python-dateutil-feedstock/pull/75",
   "id": 6002583992,
   "labels": [],
-  "last_fetched": "2026-12-23T12:59:21.083095",
+  "last_fetched": "2026-12-23T13:02:39.319253Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T13:01:23Z",
   "number": 75,
-  "state": "open",
-  "updated_at": "2026-12-23T12:59:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T13:01:28Z"
 }

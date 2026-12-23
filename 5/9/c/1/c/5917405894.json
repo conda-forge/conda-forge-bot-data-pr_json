@@ -1,29 +1,41 @@
 {
-  "ETag": "\"3d8bb2bc25be0f247e0b660acba1dd8641c48c1844e8592561cd2831485802e9\"",
-  "Last-Modified": "Wed, 23 Dec 2026 07:23:55 GMT",
+  "ETag": "\"d9c3b79ab6e58e1d41e6ce6ca8cec40a15d3df71048211a9b2c0d59a58c2464a\"",
+  "Last-Modified": "Wed, 23 Dec 2026 16:03:52 GMT",
   "base": {
     "repo": {
       "name": "r-statmod-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T16:03:49Z",
   "closed_by": null,
   "created_at": "2026-12-19T00:32:53Z",
   "draft": false,
   "e_tag": "\"d66c78edfa1c34c39cff50cc2a394bce56369592e1694f7717444260869f87f7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h8a5b24"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-statmod-feedstock/pull/28",
   "id": 5917405894,
-  "labels": [],
-  "last_fetched": "2026-12-23T13:17:51.735624Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891319668,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzE5NjY4",
+      "url": "https://api.github.com/repos/conda-forge/r-statmod-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T16:05:06.682947Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T16:03:49Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-23T07:23:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T16:03:52Z"
 }

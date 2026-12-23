@@ -1,29 +1,41 @@
 {
-  "ETag": "\"f2a934027627bb5a4b0272a1acfbff296640bc2cfade7f9462618363a0bf42eb\"",
-  "Last-Modified": "Wed, 23 Dec 2026 22:40:39 GMT",
+  "ETag": "\"06b32e6b6e6a9e39f9b0426d2b5b4be50efd914ffda29c04f4b5d9362b2ad25b\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:13:43 GMT",
   "base": {
     "repo": {
       "name": "r-fastglm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:13:40Z",
   "closed_by": null,
   "created_at": "2026-12-19T23:44:13Z",
   "draft": false,
   "e_tag": "\"7b58f690c174f83aa921dccef75d7e18b20b3e39d177902e81e4ae793fb556c1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7bac72"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fastglm-feedstock/pull/12",
   "id": 5929778934,
-  "labels": [],
-  "last_fetched": "2026-12-23T22:45:08.650611Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6083417358,
+      "name": "automerge",
+      "node_id": "LA_kwDOKgPeWc8AAAABapmVDg",
+      "url": "https://api.github.com/repos/conda-forge/r-fastglm-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T23:14:48.071712Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:13:40Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-23T22:40:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:13:43Z"
 }

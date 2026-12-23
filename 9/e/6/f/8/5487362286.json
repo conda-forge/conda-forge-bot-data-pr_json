@@ -1,6 +1,6 @@
 {
-  "ETag": "\"772c02941613cb96f345b51a563da000d45155a39f35631af1cbe9473c680226\"",
-  "Last-Modified": "Wed, 23 Dec 2026 15:59:21 GMT",
+  "ETag": "\"a4d9d35450e8883b688575f98992b819075f0c95984f7aabe97686c28cd62ff0\"",
+  "Last-Modified": "Wed, 23 Dec 2026 15:58:37 GMT",
   "base": {
     "repo": {
       "name": "r-markovchain-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-markovchain-feedstock/pull/33",
   "id": 5487362286,
-  "labels": [],
-  "last_fetched": "2026-12-23T16:00:20.882301Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T15:58:40.394893Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 33,
   "state": "closed",
-  "updated_at": "2026-12-23T15:59:21Z"
+  "updated_at": "2026-12-23T15:58:37Z"
 }

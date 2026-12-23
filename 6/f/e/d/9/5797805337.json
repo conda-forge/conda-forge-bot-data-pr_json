@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4dd8d616b36820fd39bd663ac0277ec3e437e28589f8f2231ad8fb7116ad49ee\"",
-  "Last-Modified": "Sat, 12 Dec 2026 22:37:39 GMT",
+  "ETag": "\"25d7228a9fd6c1fa0aaa5fb92f8597c0e2299034cdd579209aea29deb564be33\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:51:27 GMT",
   "base": {
     "repo": {
       "name": "r-semver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T22:51:24Z",
   "closed_by": null,
   "created_at": "2026-12-12T22:27:44Z",
   "draft": false,
   "e_tag": "\"e7e5381775c54640cd957943cd319e1a7f2d54fdbd3b60ed23c06c93eb933ed7\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd99a30"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-semver-feedstock/pull/9",
   "id": 5797805337,
-  "labels": [],
-  "last_fetched": "2026-12-20T03:42:47.884871Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3231493879,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMjMxNDkzODc5",
+      "url": "https://api.github.com/repos/conda-forge/r-semver-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T22:52:21.567900Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T22:51:24Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-12T22:37:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:51:27Z"
 }

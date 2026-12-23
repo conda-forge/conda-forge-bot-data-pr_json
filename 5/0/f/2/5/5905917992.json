@@ -1,18 +1,18 @@
 {
-  "ETag": "\"91877f86830c54768b788b4337caa550c8f9cdb1d8414e596942d0c843355695\"",
-  "Last-Modified": "Wed, 23 Dec 2026 21:45:35 GMT",
+  "ETag": "\"07007b5f0801b736dbea7d225778697c591e0b552dea2046535936ac1055741e\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:47:25 GMT",
   "base": {
     "repo": {
       "name": "spatialdata-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:47:22Z",
   "closed_by": null,
   "created_at": "2026-12-18T11:11:17Z",
   "draft": false,
   "e_tag": "\"265c8167fe47fa60b328952ac9d0a0a84fdd4d66c5e4b423fce68059cb5293df\"",
   "head": {
-    "ref": "0.9.1_h5bbf3f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spatialdata-feedstock/pull/39",
   "id": 5905917992,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/spatialdata-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-23T21:46:47.180842Z",
+  "last_fetched": "2026-12-23T21:48:36.163221Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T21:47:22Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2026-12-23T21:45:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:47:25Z"
 }

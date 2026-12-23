@@ -1,27 +1,29 @@
 {
+  "ETag": "\"73f22b56203a2aea6ead2682b6f9927f2ef77865b1c74449ea685956cb5e5279\"",
+  "Last-Modified": "Wed, 23 Dec 2026 09:33:10 GMT",
   "base": {
     "repo": {
       "name": "python-gitlab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T09:33:05Z",
   "closed_by": null,
   "created_at": "2026-12-23T09:30:41Z",
   "draft": false,
   "e_tag": "\"5030ff96244a376f6d55b9efb1ffb62ab17ab14ab8b42e19e765126d5141b1a1\"",
   "head": {
-    "ref": "9.1.0_heb0acb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/python-gitlab-feedstock/pull/96",
   "id": 5998561613,
   "labels": [],
-  "last_fetched": "2026-12-23T09:30:42.338850",
+  "last_fetched": "2026-12-23T09:34:47.217460Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T09:33:05Z",
   "number": 96,
-  "state": "open",
-  "updated_at": "2026-12-23T09:30:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T09:33:10Z"
 }

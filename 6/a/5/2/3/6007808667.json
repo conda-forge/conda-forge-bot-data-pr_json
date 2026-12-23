@@ -1,27 +1,41 @@
 {
+  "ETag": "\"d174e0e0793d53de75582c75fd5e4feb10d1cb4fd71a1fbb882199bbed556171\"",
+  "Last-Modified": "Wed, 23 Dec 2026 18:01:48 GMT",
   "base": {
     "repo": {
       "name": "fastjet-cxx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T18:01:44Z",
   "closed_by": null,
   "created_at": "2026-12-23T17:10:25Z",
   "draft": false,
   "e_tag": "\"3d4c584aeb6448c2a5e0632388d4a42878c6d1c75f5bced042fab0b1c402430a\"",
   "head": {
-    "ref": "3.6.0_hb5806f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fastjet-cxx-feedstock/pull/35",
   "id": 6007808667,
-  "labels": [],
-  "last_fetched": "2026-12-23T17:10:26.226369",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7874300835,
+      "name": "automerge",
+      "node_id": "LA_kwDONcmheM8AAAAB1VhLow",
+      "url": "https://api.github.com/repos/conda-forge/fastjet-cxx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T18:03:12.052115Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T18:01:44Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-23T17:10:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T18:01:48Z"
 }

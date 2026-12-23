@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4b8cc05c539ce2b0e6bd9722d440c3c21f3c73811cab7131cba024d8d2e5d8b4\"",
-  "Last-Modified": "Sat, 12 Dec 2026 05:19:57 GMT",
+  "ETag": "\"02ac8d3a96c9f2ee08683ed80fe4aed63668b0be7d61101ee08a45dda24a88f5\"",
+  "Last-Modified": "Wed, 23 Dec 2026 19:18:05 GMT",
   "base": {
     "repo": {
       "name": "r-tokenizers-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T19:18:02Z",
   "closed_by": null,
   "created_at": "2026-12-12T05:09:51Z",
   "draft": false,
   "e_tag": "\"07eac3b428416b47340eb69e16399556c5d937d82ab3894e19baa8b2bfdc1fa9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1dadf1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tokenizers-feedstock/pull/17",
   "id": 5788141024,
-  "labels": [],
-  "last_fetched": "2026-12-19T08:42:54.312726Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891322054,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzIyMDU0",
+      "url": "https://api.github.com/repos/conda-forge/r-tokenizers-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T19:19:06.115007Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T19:18:02Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-12T05:19:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T19:18:05Z"
 }

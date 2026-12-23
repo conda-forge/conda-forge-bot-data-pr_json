@@ -1,27 +1,29 @@
 {
+  "ETag": "\"484763249eaa55faf4c6e139ff688d44e8890ee4d9f4bfd436930e8d1627c677\"",
+  "Last-Modified": "Wed, 23 Dec 2026 08:43:49 GMT",
   "base": {
     "repo": {
       "name": "r-coin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T08:43:45Z",
   "closed_by": null,
   "created_at": "2026-12-23T08:36:45Z",
   "draft": false,
   "e_tag": "\"57ca7dabcc3eeefe807f645542d9da8557cc10bf733f819969a48d22f23469b6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd5f8e5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-coin-feedstock/pull/24",
   "id": 5997579170,
   "labels": [],
-  "last_fetched": "2026-12-23T08:36:46.577551",
+  "last_fetched": "2026-12-23T08:45:21.801758Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T08:43:45Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-23T08:36:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T08:43:49Z"
 }

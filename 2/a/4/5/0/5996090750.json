@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4c430d18607335435896a8d6f42d63d4f46341ebbcc99f370b25dec83f7786df\"",
-  "Last-Modified": "Wed, 23 Dec 2026 07:11:41 GMT",
+  "ETag": "\"994a34c840f33276071a23221ab10f12d4455874fe5cdbd0e1ba3945b8acdea7\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:05:24 GMT",
   "base": {
     "repo": {
       "name": "matrix-sdk-python-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/matrix-sdk-python-feedstock/pull/3",
   "id": 5996090750,
-  "labels": [],
-  "last_fetched": "2026-12-23T11:58:00.478928Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13190535514,
+      "name": "automerge",
+      "node_id": "LA_kwDOV4o6qs8AAAADEjeZWg",
+      "url": "https://api.github.com/repos/conda-forge/matrix-sdk-python-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:06:48.655629Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 3,
   "state": "open",
-  "updated_at": "2026-12-23T07:11:41Z"
+  "updated_at": "2026-12-23T20:05:24Z"
 }

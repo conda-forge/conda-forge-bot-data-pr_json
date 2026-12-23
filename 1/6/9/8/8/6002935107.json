@@ -1,18 +1,18 @@
 {
-  "ETag": "\"86704813c8a33df959f83bdee3e3462838b61a0c3b5da40ab0800e5087de5f6a\"",
-  "Last-Modified": "Wed, 23 Dec 2026 13:59:36 GMT",
+  "ETag": "\"1cf986b91bb5c2e21cbd038e9e0414639741842e7e00f2177491731a3fe5415a\"",
+  "Last-Modified": "Wed, 23 Dec 2026 14:02:29 GMT",
   "base": {
     "repo": {
       "name": "types-bleach-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T14:02:25Z",
   "closed_by": null,
   "created_at": "2026-12-23T13:16:04Z",
   "draft": false,
   "e_tag": "\"9643512618cde72b8f743724d221a8f52312193d7826e6fb47377e27e72bcbe5\"",
   "head": {
-    "ref": "6.4.0.20261223_h7a3853"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-bleach-feedstock/pull/40",
   "id": 6002935107,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/types-bleach-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-23T14:00:22.276973Z",
+  "last_fetched": "2026-12-23T14:03:43.257082Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T14:02:25Z",
   "number": 40,
-  "state": "open",
-  "updated_at": "2026-12-23T13:59:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T14:02:29Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"19af5d35adb79a47842be3c32473d1771b05de8ffa5e0cd8195583c770626e39\"",
-  "Last-Modified": "Wed, 25 Nov 2026 05:10:06 GMT",
+  "ETag": "\"5eb69ed39c3d26294f04510782cf3f345aa2000ac39afe5d7bb5fbda85d90021\"",
+  "Last-Modified": "Wed, 23 Dec 2026 13:18:05 GMT",
   "base": {
     "repo": {
       "name": "r-netmeta-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-23T13:18:05Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-25T05:06:00Z",
   "draft": false,
   "e_tag": "\"84f2fd143fbce04891d12e42e74a1f55a6da6a6163b02604a8f8906455a85988\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-netmeta-feedstock/pull/22",
   "id": 5485522142,
-  "labels": [],
-  "last_fetched": "2026-12-16T12:21:50.578690Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T13:18:09.026152Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-11-25T05:10:06Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T13:18:05Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"dfe7e34c2213da3b9bb6e067760cc7568aea04c0c3780eaaf86e67ed2d0923bf\"",
-  "Last-Modified": "Sun, 13 Dec 2026 06:30:59 GMT",
+  "ETag": "\"66286855fc52a40a24bd4118a654151685dc67c36449c42fec3e34d79b46b5da\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:11:30 GMT",
   "base": {
     "repo": {
       "name": "r-ncvreg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:11:27Z",
   "closed_by": null,
   "created_at": "2026-12-13T06:09:23Z",
   "draft": false,
   "e_tag": "\"d90fc89e2e31dddb3fcfb91e1a603d936c37f47d53de8967e6ef70606eee94ae\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2c7cbd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ncvreg-feedstock/pull/13",
   "id": 5801580263,
-  "labels": [],
-  "last_fetched": "2026-12-20T09:17:21.403596Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2203025369,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMjAzMDI1MzY5",
+      "url": "https://api.github.com/repos/conda-forge/r-ncvreg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T23:12:17.495137Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:11:27Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T06:30:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:11:30Z"
 }

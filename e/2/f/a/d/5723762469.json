@@ -1,6 +1,6 @@
 {
-  "ETag": "\"32224af1bcb751c8d899c089fe811dfdb6490de32b438ca544997510c7a84b86\"",
-  "Last-Modified": "Wed, 23 Dec 2026 02:58:54 GMT",
+  "ETag": "\"e9467237067f7fae94180469ad7c18e579f009d3de2a9842e42fbfbd781886d6\"",
+  "Last-Modified": "Wed, 23 Dec 2026 02:58:16 GMT",
   "base": {
     "repo": {
       "name": "r-bdgraph-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-bdgraph-feedstock/pull/19",
   "id": 5723762469,
-  "labels": [],
-  "last_fetched": "2026-12-23T02:59:36.320627Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T02:58:19.281405Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-23T02:58:54Z"
+  "updated_at": "2026-12-23T02:58:16Z"
 }

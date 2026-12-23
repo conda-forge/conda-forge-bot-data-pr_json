@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4fe24c516c4661db74aae1653bf0d508546caa43fb0f80b30cf068ef9064ee35\"",
+  "Last-Modified": "Wed, 23 Dec 2026 18:04:56 GMT",
   "base": {
     "repo": {
       "name": "r-hier.part-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T18:04:52Z",
   "closed_by": null,
   "created_at": "2026-12-23T17:56:15Z",
   "draft": false,
   "e_tag": "\"ed8d7d1b116c86ea771734febd3ebebd33434496efc18c8a5d08b1c956170224\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_haf24e2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hier.part-feedstock/pull/12",
   "id": 6008702901,
   "labels": [],
-  "last_fetched": "2026-12-23T17:56:16.359405",
+  "last_fetched": "2026-12-23T18:06:55.004801Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T18:04:52Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-23T17:56:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T18:04:56Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d724a91e1c7e13707fa442a776c981dd1f3b0aa9234babcfdd5e6d758562ec2a\"",
+  "Last-Modified": "Wed, 23 Dec 2026 06:23:22 GMT",
   "base": {
     "repo": {
       "name": "terraform-provider-kubectl-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T06:23:19Z",
   "closed_by": null,
   "created_at": "2026-12-23T06:10:36Z",
   "draft": false,
   "e_tag": "\"dc6b090f328fff1a6d96a0c0f433dcd6e0b5b6c7e15d8216781987290ee6e288\"",
   "head": {
-    "ref": "3.0.4_hafbd29"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terraform-provider-kubectl-feedstock/pull/21",
   "id": 5995131288,
   "labels": [],
-  "last_fetched": "2026-12-23T06:10:37.253607",
+  "last_fetched": "2026-12-23T06:25:02.305793Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T06:23:19Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-23T06:10:36Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T06:23:22Z"
 }

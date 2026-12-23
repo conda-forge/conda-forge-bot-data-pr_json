@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ee896e7628dd53f00e89913059036fd5499d8ed1fc5144d3c7bb2fb1bc00cc7d\"",
-  "Last-Modified": "Mon, 21 Dec 2026 22:48:29 GMT",
+  "ETag": "\"8ee88ef2854374d8fa95c35a50fd46dc7daddf64bd72644c2fafa1922f81c2b7\"",
+  "Last-Modified": "Wed, 23 Dec 2026 09:46:53 GMT",
   "base": {
     "repo": {
       "name": "coconut-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T09:46:53Z",
   "closed_by": null,
   "created_at": "2026-12-21T22:46:46Z",
   "draft": false,
   "e_tag": "\"5514b9106815cd40e60a981f40dc90020e0950b17ce64075e7db14dd273ca804\"",
   "head": {
-    "ref": "3.4.0_haa9e50"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/coconut-feedstock/pull/46",
   "id": 5962560199,
   "labels": [],
-  "last_fetched": "2026-12-22T02:42:28.171700Z",
+  "last_fetched": "2026-12-23T09:48:30.439105Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T09:46:53Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-12-21T22:48:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T09:46:53Z"
 }

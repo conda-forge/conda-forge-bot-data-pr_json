@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c62cff5468b3c7920d188de93b3a44ee1ccc43cff383c5c4f3b76f365c14faa8\"",
-  "Last-Modified": "Wed, 23 Dec 2026 19:28:01 GMT",
+  "ETag": "\"c8e40afe79d9b02c2128b87632d6b8674ccd0817da2e06863c2d84389a64102c\"",
+  "Last-Modified": "Wed, 23 Dec 2026 19:42:50 GMT",
   "base": {
     "repo": {
       "name": "r-tiff-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-tiff-feedstock/pull/23",
   "id": 5789644880,
-  "labels": [],
-  "last_fetched": "2026-12-23T19:28:18.214796Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891321578,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzIxNTc4",
+      "url": "https://api.github.com/repos/conda-forge/r-tiff-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T19:44:14.368158Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 23,
   "state": "open",
-  "updated_at": "2026-12-23T19:28:01Z"
+  "updated_at": "2026-12-23T19:42:50Z"
 }

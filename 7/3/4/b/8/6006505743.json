@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aa691213fc5bfd422f76bf90b7b707754965d540069eb65c8f7c358bdc71cedf\"",
+  "Last-Modified": "Wed, 23 Dec 2026 16:16:47 GMT",
   "base": {
     "repo": {
       "name": "r-bigstatsr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T16:16:43Z",
   "closed_by": null,
   "created_at": "2026-12-23T16:05:51Z",
   "draft": false,
   "e_tag": "\"84ddb145cd9f9534302a020462d3647e48ea035548572d417c3fa4a6e382f2f4\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb8766a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bigstatsr-feedstock/pull/14",
   "id": 6006505743,
   "labels": [],
-  "last_fetched": "2026-12-23T16:05:52.709427",
+  "last_fetched": "2026-12-23T16:17:53.299362Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T16:16:43Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-23T16:05:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T16:16:47Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"f99fd53488a0f8bbf87e479dd1d8aa516aa194a8a3abc33904b4bb01d00a92a9\"",
-  "Last-Modified": "Sun, 13 Dec 2026 09:17:22 GMT",
+  "ETag": "\"58decfe79f4bd886cb62338e12dbdb8e04a6bdd2dc81ab590a120d7425363ac5\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:10:38 GMT",
   "base": {
     "repo": {
       "name": "r-memisc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:10:35Z",
   "closed_by": null,
   "created_at": "2026-12-13T08:51:36Z",
   "draft": false,
   "e_tag": "\"d0d028646764d111cd2d221a0657cf7241ee74e12de0df78236fc1a6713971ea\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hda8260"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-memisc-feedstock/pull/13",
   "id": 5802809352,
-  "labels": [],
-  "last_fetched": "2026-12-20T14:58:48.066265Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5149974440,
+      "name": "automerge",
+      "node_id": "LA_kwDOI9WR788AAAABMvZfqA",
+      "url": "https://api.github.com/repos/conda-forge/r-memisc-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T23:12:10.763331Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:10:35Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-13T09:17:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:10:38Z"
 }

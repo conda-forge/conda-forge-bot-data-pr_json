@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4c5b0d28fcc5ce5953f822e668760b93cf6981784c5cf6fc4a368bfdfa145812\"",
+  "Last-Modified": "Wed, 23 Dec 2026 19:54:12 GMT",
   "base": {
     "repo": {
       "name": "r-rvenn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T19:54:09Z",
   "closed_by": null,
   "created_at": "2026-12-23T19:51:24Z",
   "draft": false,
   "e_tag": "\"85dc3f9d31963a8a6654e906fb3ceb19c15bfdd2d05ea26bcab2fabc0d9c5af3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h2bb70a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rvenn-feedstock/pull/5",
   "id": 6010930908,
   "labels": [],
-  "last_fetched": "2026-12-23T19:51:25.480720",
+  "last_fetched": "2026-12-23T19:55:26.792055Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T19:54:09Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-23T19:51:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T19:54:12Z"
 }

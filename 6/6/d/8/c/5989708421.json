@@ -1,6 +1,6 @@
 {
-  "ETag": "\"79d50a5098550c1b7465ecbf01d453793e885c3a1cfd72543f83977feb36260d\"",
-  "Last-Modified": "Wed, 23 Dec 2026 00:07:30 GMT",
+  "ETag": "\"3544548994913423c87f038e1e390f68ca44be7d5233453286e386a9b60d24e6\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:15:03 GMT",
   "base": {
     "repo": {
       "name": "r-rmarkdown-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rmarkdown-feedstock/pull/69",
   "id": 5989708421,
-  "labels": [],
-  "last_fetched": "2026-12-23T01:17:55.376091Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891261341,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYxMzQx",
+      "url": "https://api.github.com/repos/conda-forge/r-rmarkdown-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T21:15:22.444194Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 69,
   "state": "open",
-  "updated_at": "2026-12-23T00:07:30Z"
+  "updated_at": "2026-12-23T21:15:03Z"
 }

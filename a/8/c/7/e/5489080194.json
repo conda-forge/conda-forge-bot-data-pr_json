@@ -1,13 +1,13 @@
 {
-  "ETag": "\"16721ca2ba4939b88034b538870ab7b1497a06a06dae8198acaae57977b54e11\"",
-  "Last-Modified": "Wed, 25 Nov 2026 10:11:34 GMT",
+  "ETag": "\"48564118f4bfbc73388314b18e826103ee52c3b57e76d61954067531cbe3b453\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:43:23 GMT",
   "base": {
     "repo": {
       "name": "r-ahocorasicktrie-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-23T22:43:23Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-25T09:58:11Z",
   "draft": false,
   "e_tag": "\"1ead3d543bb5349deb15e889de43f1c8e605d7f0c7b129b15912f1f97c69926d\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-ahocorasicktrie-feedstock/pull/13",
   "id": 5489080194,
-  "labels": [],
-  "last_fetched": "2026-12-16T18:43:28.289176Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T22:43:25.973459Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-11-25T10:11:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:43:23Z"
 }

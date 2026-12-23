@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fb83fddcf7d5ea013516345020ce9632ff3dd608fa965bf5b6210f477d1d0fc1\"",
-  "Last-Modified": "Tue, 22 Dec 2026 18:32:01 GMT",
+  "ETag": "\"5f8b621e33781e8f01b52c19ef8e831ab2f5853427c41d570eeb50049a6112cd\"",
+  "Last-Modified": "Wed, 23 Dec 2026 11:00:11 GMT",
   "base": {
     "repo": {
       "name": "vgm-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/vgm-feedstock/pull/12",
   "id": 5983476575,
-  "labels": [],
-  "last_fetched": "2026-12-22T23:18:27.609820Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11206148753,
+      "name": "automerge",
+      "node_id": "LA_kwDOS3rSWs8AAAACm_BCkQ",
+      "url": "https://api.github.com/repos/conda-forge/vgm-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T11:01:33.377365Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 12,
   "state": "open",
-  "updated_at": "2026-12-22T18:32:01Z"
+  "updated_at": "2026-12-23T11:00:11Z"
 }

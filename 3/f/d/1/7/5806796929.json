@@ -1,29 +1,41 @@
 {
-  "ETag": "\"dc9f5d29066feee258a67488146c6b64be69b20e295974bfa7e217cd342a56d7\"",
-  "Last-Modified": "Wed, 23 Dec 2026 23:12:20 GMT",
+  "ETag": "\"2f8367ffe37a028650963ee18a728521b13458fbca4ba468cbce2bf023c4ae2a\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:20:55 GMT",
   "base": {
     "repo": {
       "name": "r-salso-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:20:52Z",
   "closed_by": null,
   "created_at": "2026-12-13T16:10:10Z",
   "draft": false,
   "e_tag": "\"5f7e8dfd8af5f505460d99876605f67ddad25d3ba53f88739cf99a3b43cbf096\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7ccd1f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-salso-feedstock/pull/16",
   "id": 5806796929,
-  "labels": [],
-  "last_fetched": "2026-12-23T23:12:56.842982Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5140625944,
+      "name": "automerge",
+      "node_id": "LA_kwDOI8XBrM8AAAABMme6GA",
+      "url": "https://api.github.com/repos/conda-forge/r-salso-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T23:21:46.733167Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:20:52Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-23T23:12:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:20:55Z"
 }

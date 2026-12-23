@@ -1,29 +1,29 @@
 {
-  "ETag": "\"28f2f982b4603c8ad533d0853e4b793eaebb2e02ecb5dbab2a718673c884c481\"",
-  "Last-Modified": "Sun, 13 Dec 2026 17:32:32 GMT",
+  "ETag": "\"7bb5bed7ef20b456a2a92a436af5e6f429f9b8010115a0126b69ba227a3d4de0\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:53:07 GMT",
   "base": {
     "repo": {
       "name": "r-gapminder-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T22:53:07Z",
   "closed_by": null,
   "created_at": "2026-12-13T17:30:20Z",
   "draft": false,
   "e_tag": "\"29790b583a2fdbec72afa79f35b0a16d44fe6b7d60a3452fe65b2305ae92f77b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1a1e66"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gapminder-feedstock/pull/12",
   "id": 5807600282,
   "labels": [],
-  "last_fetched": "2026-12-21T07:57:37.449448Z",
+  "last_fetched": "2026-12-23T23:58:28.047996Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T22:53:07Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-13T17:32:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:53:07Z"
 }

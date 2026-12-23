@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f84a531a5bfbe26f02965a973a07ff9eca75ce517555e0c1c49decbbc1e18189\"",
-  "Last-Modified": "Tue, 01 Dec 2026 19:49:09 GMT",
+  "ETag": "\"bb376b24c02354083a7ee481a4b063cbe73eff4a919984d6833fc9d0b119b86f\"",
+  "Last-Modified": "Wed, 23 Dec 2026 11:49:55 GMT",
   "base": {
     "repo": {
       "name": "age-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T11:49:55Z",
   "closed_by": null,
   "created_at": "2026-12-01T19:47:34Z",
   "draft": false,
   "e_tag": "\"25a3928ad2073c635c042b20ee950ee2d6bb0d0bb458dfc9336f29e5505a67c8\"",
   "head": {
-    "ref": "1.4.0_ha6328a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/age-feedstock/pull/12",
   "id": 5593255386,
   "labels": [],
-  "last_fetched": "2026-12-23T10:30:56.720692Z",
+  "last_fetched": "2026-12-23T11:51:36.710176Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T11:49:55Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-01T19:49:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T11:49:55Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a937a4c17e45549c24a758224f0531c0fad81923600b3a6aea57cb442b1329fa\"",
+  "Last-Modified": "Wed, 23 Dec 2026 14:11:44 GMT",
   "base": {
     "repo": {
       "name": "r-hdrcde-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T14:11:41Z",
   "closed_by": null,
   "created_at": "2026-12-23T13:49:17Z",
   "draft": false,
   "e_tag": "\"df8a3e18f4cd81c7ae615fb1f0ffacaedcc0bf8e550f1cb878ef93cae077aec4\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd53a4b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hdrcde-feedstock/pull/19",
   "id": 6003616574,
   "labels": [],
-  "last_fetched": "2026-12-23T13:49:18.390618",
+  "last_fetched": "2026-12-23T14:13:30.504558Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T14:11:41Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-23T13:49:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T14:11:44Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c2f62ede4897b6b8f5602e08284478dff88bc5b183360f7573a576a059b260b4\"",
+  "Last-Modified": "Wed, 23 Dec 2026 19:29:52 GMT",
   "base": {
     "repo": {
       "name": "r-stacks-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T19:29:48Z",
   "closed_by": null,
   "created_at": "2026-12-23T19:27:20Z",
   "draft": false,
   "e_tag": "\"cd8d3652bf6cdb5ee17d722b50f0fe55432475980ead2fa69b4e08f8482eb8bb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd68f23"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-stacks-feedstock/pull/18",
   "id": 6010492006,
   "labels": [],
-  "last_fetched": "2026-12-23T19:27:21.236155",
+  "last_fetched": "2026-12-23T19:31:31.357330Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T19:29:48Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-23T19:27:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T19:29:52Z"
 }

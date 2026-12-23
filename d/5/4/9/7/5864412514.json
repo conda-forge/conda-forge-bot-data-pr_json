@@ -1,13 +1,13 @@
 {
-  "ETag": "\"8c8544065eee7817167962fa2103032817e92bff3f3bb0d9fd9cd94a6191e386\"",
-  "Last-Modified": "Wed, 16 Dec 2026 12:01:56 GMT",
+  "ETag": "\"dffdb01fcd980ccbffa5193ea1d4c58a384bbde1e9e4567b06f96cf85a5c72b1\"",
+  "Last-Modified": "Wed, 23 Dec 2026 16:18:42 GMT",
   "base": {
     "repo": {
       "name": "labmaze-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-23T16:18:42Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-16T12:00:18Z",
   "draft": false,
   "e_tag": "\"9e19a1b59593d2c356175c7739341cf21dcd1852e8e0e8a13c5f1602eefcf295\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/labmaze-feedstock/pull/30",
   "id": 5864412514,
-  "labels": [],
-  "last_fetched": "2026-12-16T14:18:50.705696Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T16:18:44.976050Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-16T12:01:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T16:18:42Z"
 }

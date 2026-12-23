@@ -1,6 +1,6 @@
 {
-  "ETag": "\"af05fce74d01697c1740e6cd69e9ffd617f568bc326a4c20319684ede843e8d0\"",
-  "Last-Modified": "Thu, 17 Dec 2026 01:48:56 GMT",
+  "ETag": "\"05398d08576048cadd3cff3f8e95dcd23c4ecf262b0f4536e2816b38ccb45cc1\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:27:51 GMT",
   "base": {
     "repo": {
       "name": "r-gifski-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-gifski-feedstock/pull/25",
   "id": 5877714498,
-  "labels": [],
-  "last_fetched": "2026-12-17T01:58:59.923698Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891193167,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkzMTY3",
+      "url": "https://api.github.com/repos/conda-forge/r-gifski-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T23:29:21.756477Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 25,
   "state": "open",
-  "updated_at": "2026-12-17T01:48:56Z"
+  "updated_at": "2026-12-23T23:27:51Z"
 }

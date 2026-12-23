@@ -1,27 +1,29 @@
 {
+  "ETag": "\"502d1ff430d97184e9fa7e9ca800c138fd8e78c2b5eea6336d1d5fa73a97e4bb\"",
+  "Last-Modified": "Wed, 23 Dec 2026 13:53:17 GMT",
   "base": {
     "repo": {
       "name": "r-irkernel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T13:53:12Z",
   "closed_by": null,
   "created_at": "2026-12-23T13:50:42Z",
   "draft": false,
   "e_tag": "\"a63f123629fbeaf0a6de886742d862b04aacf4ac11aec75d97ad80c21b82e6d2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc839cd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-irkernel-feedstock/pull/42",
   "id": 6003647278,
   "labels": [],
-  "last_fetched": "2026-12-23T13:50:43.533469",
+  "last_fetched": "2026-12-23T13:54:32.384537Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T13:53:12Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-23T13:50:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T13:53:17Z"
 }

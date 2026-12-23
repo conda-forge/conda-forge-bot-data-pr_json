@@ -1,27 +1,29 @@
 {
+  "ETag": "\"27c15a8ed1b351f7ff8d99aa5f70455a0536fbcea7e7ab63d68dde733a541e26\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:00:44 GMT",
   "base": {
     "repo": {
       "name": "r-fdboost-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:00:40Z",
   "closed_by": null,
   "created_at": "2026-12-23T19:56:18Z",
   "draft": false,
   "e_tag": "\"d65fffb1de5406fa05aaf618d18ccf6a0f6614302c481d5f3b2f3f9b9c402384\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha285cb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fdboost-feedstock/pull/16",
   "id": 6011020487,
   "labels": [],
-  "last_fetched": "2026-12-23T19:56:18.993956",
+  "last_fetched": "2026-12-23T20:02:26.617302Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T20:00:40Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-23T19:56:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:00:44Z"
 }

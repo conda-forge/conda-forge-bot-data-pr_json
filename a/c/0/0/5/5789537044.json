@@ -1,29 +1,41 @@
 {
-  "ETag": "\"895be45c17f033135c191015cf2a7997b4701f89aacc9c8d658d425c12750bfd\"",
-  "Last-Modified": "Sat, 12 Dec 2026 07:56:47 GMT",
+  "ETag": "\"43fdb73ee54e9bf9209bbbe4ca2f6e28d579a758e631dac32758a4e8558e0229\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:24:03 GMT",
   "base": {
     "repo": {
       "name": "r-rngwell-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:24:00Z",
   "closed_by": null,
   "created_at": "2026-12-12T07:55:23Z",
   "draft": false,
   "e_tag": "\"b0fa0bbbf603c33fcee86c6c71dcf925d6b9bb8c8208793bc5eb7c27ca9480d8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0988a5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rngwell-feedstock/pull/16",
   "id": 5789537044,
-  "labels": [],
-  "last_fetched": "2026-12-19T12:20:43.976051Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891261602,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYxNjAy",
+      "url": "https://api.github.com/repos/conda-forge/r-rngwell-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:24:35.149970Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T20:24:00Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-12T08:04:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:24:03Z"
 }

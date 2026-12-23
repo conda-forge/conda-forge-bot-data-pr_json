@@ -1,27 +1,29 @@
 {
+  "ETag": "\"31270902499dea8fa7829d0b8890a3901612a28e41ea8aca91fe1ee5533a9b2d\"",
+  "Last-Modified": "Wed, 23 Dec 2026 17:33:45 GMT",
   "base": {
     "repo": {
       "name": "r-fds-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T17:33:41Z",
   "closed_by": null,
   "created_at": "2026-12-23T17:31:02Z",
   "draft": false,
   "e_tag": "\"d02be5c646536e13b8c8accfd0b02c5fd4ebfa8654856215c864049b085529c2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1fc680"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-fds-feedstock/pull/11",
   "id": 6008215541,
   "labels": [],
-  "last_fetched": "2026-12-23T17:31:03.619535",
+  "last_fetched": "2026-12-23T17:35:46.650011Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T17:33:41Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-23T17:31:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T17:33:45Z"
 }

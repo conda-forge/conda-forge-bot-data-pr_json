@@ -1,29 +1,41 @@
 {
-  "ETag": "\"99f6105c0e11ab0350e3a2d3af0923e6c4aa1d9586cd5bb1f7b4af5c30ee5a83\"",
-  "Last-Modified": "Wed, 23 Dec 2026 19:39:42 GMT",
+  "ETag": "\"6dfae2aa5d7ee80b33266d562f0ff7e44a58d715375685234a47dd7327f1a93f\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:23:16 GMT",
   "base": {
     "repo": {
       "name": "r-dbscan-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:23:14Z",
   "closed_by": null,
   "created_at": "2026-12-12T10:52:37Z",
   "draft": false,
   "e_tag": "\"1b3c3e993a93bfe2a2e0d7da7d025c3ed6838a3b0b0f4ca8aa00703524d7773d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h41dfb3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dbscan-feedstock/pull/29",
   "id": 5790989528,
-  "labels": [],
-  "last_fetched": "2026-12-23T19:59:59.933621Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891185765,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg1NzY1",
+      "url": "https://api.github.com/repos/conda-forge/r-dbscan-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:23:43.965107Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T20:23:13Z",
   "number": 29,
-  "state": "open",
-  "updated_at": "2026-12-23T19:39:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:23:16Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"9f5af354b74072bd0e5b4bfa2dbe4e20c1c2edf56b129aab2f3fb030ebb335f9\"",
-  "Last-Modified": "Mon, 14 Dec 2026 02:40:13 GMT",
+  "ETag": "\"fb1e2b3aba27b6606ba13f5f7dfe6c086c7f0e25275df7ae12ca388eb5f94caf\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:23:11 GMT",
   "base": {
     "repo": {
       "name": "r-gsignal-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:23:07Z",
   "closed_by": null,
   "created_at": "2026-12-12T11:09:32Z",
   "draft": false,
   "e_tag": "\"5d7d19ebd8edc4a4e95d85e67ec6b27653310c35152253312f7bc5bdb6024a40\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd05695"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gsignal-feedstock/pull/8",
   "id": 5791131263,
-  "labels": [],
-  "last_fetched": "2026-12-21T03:59:06.598151Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7423468769,
+      "name": "automerge",
+      "node_id": "LA_kwDOMtVJ4c8AAAABunkk4Q",
+      "url": "https://api.github.com/repos/conda-forge/r-gsignal-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:23:51.165731Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T20:23:07Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-14T02:40:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:23:11Z"
 }

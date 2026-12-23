@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2f79c89cc105b7d0f0ec3ceab8311f6555862ebdf57927435840c41bc679c9a4\"",
-  "Last-Modified": "Wed, 23 Dec 2026 15:18:50 GMT",
+  "ETag": "\"62daa6ad5f51b878c599e1756da1208a1ed9e82fd22e9fb8a7f4bd758aad883c\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:58:10 GMT",
   "base": {
     "repo": {
       "name": "r-knitr-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-knitr-feedstock/pull/50",
   "id": 6005449664,
-  "labels": [],
-  "last_fetched": "2026-12-23T16:29:55.116285Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891248163,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjQ4MTYz",
+      "url": "https://api.github.com/repos/conda-forge/r-knitr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:58:28.011639Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 50,
   "state": "open",
-  "updated_at": "2026-12-23T15:18:50Z"
+  "updated_at": "2026-12-23T20:58:10Z"
 }

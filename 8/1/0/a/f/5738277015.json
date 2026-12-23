@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f0c468c687aefcb7e03fca0a3eea035280b43efeac25e5920cae61d23a8531eb\"",
-  "Last-Modified": "Wed, 09 Dec 2026 17:01:44 GMT",
+  "ETag": "\"57808807a4e3b1c49703b23db26ab1b981e46512d8432576fca1a9b9e10bfb60\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:43:43 GMT",
   "base": {
     "repo": {
       "name": "qt-main-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-23T22:43:43Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-09T17:00:01Z",
   "draft": false,
   "e_tag": "\"8f068a5a27f71eddc4aa30f6bac08bd7e436b0dd66b7524b0df5c0cd9908f035\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/qt-main-feedstock/pull/444",
   "id": 5738277015,
-  "labels": [],
-  "last_fetched": "2026-12-16T20:19:04.076438Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-23T22:43:46.248421Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 444,
-  "state": "open",
-  "updated_at": "2026-12-09T17:01:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:43:43Z"
 }

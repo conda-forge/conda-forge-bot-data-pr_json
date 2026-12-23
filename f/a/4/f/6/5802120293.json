@@ -1,29 +1,41 @@
 {
-  "ETag": "\"fff2e60f0924a00c2d74cd8eb88a787262127bccdd9ed3b9c5e3b63bcaa5940e\"",
-  "Last-Modified": "Sun, 13 Dec 2026 07:26:20 GMT",
+  "ETag": "\"d275c0146e5399a69a2a39f50adc6a6c654a8a11b762fe168f924513ed7573d7\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:46:31 GMT",
   "base": {
     "repo": {
       "name": "r-gensa-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T22:46:28Z",
   "closed_by": null,
   "created_at": "2026-12-13T07:24:44Z",
   "draft": false,
   "e_tag": "\"9a2089248b4ef8df33ca3bcec5912e939dabed943d44d06826cb6beb30cac42a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h9de504"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gensa-feedstock/pull/24",
   "id": 5802120293,
-  "labels": [],
-  "last_fetched": "2026-12-20T10:27:18.125562Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891191703,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkxNzAz",
+      "url": "https://api.github.com/repos/conda-forge/r-gensa-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T22:47:09.166570Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T22:46:28Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-13T07:32:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:46:31Z"
 }

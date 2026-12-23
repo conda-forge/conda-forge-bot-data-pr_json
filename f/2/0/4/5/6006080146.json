@@ -1,18 +1,18 @@
 {
-  "ETag": "\"e9d941917300880b7294e57fa2441ae0d6be7ee08c074467ed373740f54f7cd0\"",
-  "Last-Modified": "Wed, 23 Dec 2026 16:16:37 GMT",
+  "ETag": "\"80af68e3ceec49dbb9fef8877c01c78394a637e98cc9caba36a7c8c5f3bb62ec\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:00:16 GMT",
   "base": {
     "repo": {
       "name": "mypy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:00:16Z",
   "closed_by": null,
   "created_at": "2026-12-23T15:45:04Z",
   "draft": false,
   "e_tag": "\"57326dfccd0d50c00f82a9df1291c167af45b580e60e6442afa4aa29af4785e3\"",
   "head": {
-    "ref": "rebuild-python315t-0-1_hf0796e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mypy-feedstock/pull/160",
   "id": 6006080146,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/mypy-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-23T16:17:52.653228Z",
+  "last_fetched": "2026-12-23T21:02:12.769342Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T21:00:16Z",
   "number": 160,
-  "state": "open",
-  "updated_at": "2026-12-23T16:16:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:00:16Z"
 }

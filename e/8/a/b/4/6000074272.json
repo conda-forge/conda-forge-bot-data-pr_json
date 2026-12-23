@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c6acd2406277c615e0031d17a21151fcfa07cdb11379e338156ab5f2eb50a6a7\"",
-  "Last-Modified": "Wed, 23 Dec 2026 10:53:01 GMT",
+  "ETag": "\"1f968d50dd78928687262aff016635d9b393835235e8529ee7ef81870895dc49\"",
+  "Last-Modified": "Wed, 23 Dec 2026 14:23:13 GMT",
   "base": {
     "repo": {
       "name": "types-tabulate-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/types-tabulate-feedstock/pull/28",
   "id": 6000074272,
-  "labels": [],
-  "last_fetched": "2026-12-23T13:30:13.914652Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3097791651,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMDk3NzkxNjUx",
+      "url": "https://api.github.com/repos/conda-forge/types-tabulate-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T14:24:51.403527Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 28,
   "state": "open",
-  "updated_at": "2026-12-23T10:53:01Z"
+  "updated_at": "2026-12-23T14:23:13Z"
 }

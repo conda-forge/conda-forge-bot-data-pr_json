@@ -1,29 +1,41 @@
 {
-  "ETag": "\"1f555e7bda96747dee49f07426aecec8dccf62374d7cd4cee50285f0bedaf3ab\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:12:37 GMT",
+  "ETag": "\"846bf978aba3504f64f755274ccbd5ec183f469b85d23c6d9403915635f26992\"",
+  "Last-Modified": "Wed, 23 Dec 2026 06:40:07 GMT",
   "base": {
     "repo": {
       "name": "r-corpcor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T06:40:04Z",
   "closed_by": null,
   "created_at": "2026-12-10T03:10:52Z",
   "draft": false,
   "e_tag": "\"668118a215bd4b78f63b1242e1cc944ee1d1529e60436291ee4f9276147f9d23\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h48d9ec"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-corpcor-feedstock/pull/13",
   "id": 5746703072,
-  "labels": [],
-  "last_fetched": "2026-12-17T10:58:25.616081Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891184635,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg0NjM1",
+      "url": "https://api.github.com/repos/conda-forge/r-corpcor-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T06:40:54.743627Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T06:40:04Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-10T03:12:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T06:40:07Z"
 }

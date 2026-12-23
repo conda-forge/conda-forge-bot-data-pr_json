@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ddbf88aa51c4af83bd857f6227849c9064fe4fdf603fe90886e7bdb19ea74281\"",
-  "Last-Modified": "Sun, 13 Dec 2026 06:39:01 GMT",
+  "ETag": "\"6ae011060cfc1c96632767a947fe414b449fe9947cb26acbce5ce7f9193cec76\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:23:06 GMT",
   "base": {
     "repo": {
       "name": "r-runjags-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-runjags-feedstock/pull/14",
   "id": 5801700497,
-  "labels": [],
-  "last_fetched": "2026-12-20T08:18:54.835276Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3162754782,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTYyNzU0Nzgy",
+      "url": "https://api.github.com/repos/conda-forge/r-runjags-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T21:24:34.785960Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 14,
   "state": "open",
-  "updated_at": "2026-12-13T06:39:01Z"
+  "updated_at": "2026-12-23T21:23:06Z"
 }

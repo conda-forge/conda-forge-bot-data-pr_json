@@ -1,12 +1,13 @@
 {
-  "ETag": "\"1be4af7f839f365673e418d1860f0bcfd51b6574bdb7ddd11f6675beb197265a\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"a9e8de7ffeef3eaf59c82f7ad119a84d778ce11b380d2e452445b1ce8e1ce007\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:40:43 GMT",
   "base": {
     "repo": {
       "name": "r-matchit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:40:43Z",
+  "closed_by": "dbast",
   "created_at": "2026-09-27T02:40:11Z",
   "draft": false,
   "e_tag": "\"fa8c26d28a4c1528d79fd485c1f20fe599efd2e68194f24455fdc69af4c0aee9\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/r-matchit-feedstock/pull/23",
   "id": 4651200714,
   "labels": [],
-  "last_fetched": "2026-12-21T15:29:39.503803Z",
+  "last_fetched": "2026-12-23T21:42:33.646009Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-09-27T02:51:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:40:43Z"
 }

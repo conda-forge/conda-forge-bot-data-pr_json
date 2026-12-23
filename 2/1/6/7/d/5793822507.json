@@ -1,29 +1,29 @@
 {
-  "ETag": "\"6c73bc8d43c2e9ea2b0bc153987b33d29faf6d01187d55fd5a6e3ef8bc4a521e\"",
-  "Last-Modified": "Wed, 23 Dec 2026 20:29:55 GMT",
+  "ETag": "\"ab1db53ede58ae285643c5edd3ceb9c2643cf9f88339c708bba22a6d056890f2\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:26:57 GMT",
   "base": {
     "repo": {
       "name": "r-bwstest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:26:57Z",
   "closed_by": null,
   "created_at": "2026-12-12T15:53:20Z",
   "draft": false,
   "e_tag": "\"9d0fd2748d5621b98eda0e6cb934399635d8d62e698a437af0e544abdf9f9001\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1f1176"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bwstest-feedstock/pull/13",
   "id": 5793822507,
   "labels": [],
-  "last_fetched": "2026-12-23T20:44:04.849349Z",
+  "last_fetched": "2026-12-23T21:28:38.597892Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T21:26:57Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-23T20:29:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:26:57Z"
 }

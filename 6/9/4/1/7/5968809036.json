@@ -1,29 +1,29 @@
 {
-  "ETag": "\"ed1050151b0849a91b5aaf359f1039dac2a9b0e0a9ae55fa00b0fb2e884d6345\"",
-  "Last-Modified": "Wed, 23 Dec 2026 11:20:44 GMT",
+  "ETag": "\"781c1d649c3bdb8f3214af79571dc084122a8c0683b181966e41e9f5553468e2\"",
+  "Last-Modified": "Wed, 23 Dec 2026 15:55:20 GMT",
   "base": {
     "repo": {
       "name": "r-foreign-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T15:55:20Z",
   "closed_by": null,
   "created_at": "2026-12-22T06:09:29Z",
   "draft": false,
   "e_tag": "\"9741eaf162e8fa491b128271c2ba83f261cc8cda09ef0d4bb718c0854c10adfe\"",
   "head": {
-    "ref": "0.8_92_h0e0d51"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-foreign-feedstock/pull/38",
   "id": 5968809036,
   "labels": [],
-  "last_fetched": "2026-12-23T12:21:44.718324Z",
+  "last_fetched": "2026-12-23T15:56:46.387291Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T15:55:20Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-12-23T11:20:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T15:55:20Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4d133480147f31dceaa887a3949ef9f613854224a6e862f498df839ef14166f4\"",
-  "Last-Modified": "Sat, 19 Dec 2026 00:55:57 GMT",
+  "ETag": "\"b5e8d8a1413097327daa531028f5c34db375e52be5da903da31531b76590c532\"",
+  "Last-Modified": "Wed, 23 Dec 2026 22:51:33 GMT",
   "base": {
     "repo": {
       "name": "r-copula-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T22:51:30Z",
   "closed_by": null,
   "created_at": "2026-12-19T00:50:20Z",
   "draft": false,
   "e_tag": "\"50ed3cf1613db3b3cd02ab9a3a1b3d640dc7ac17d623ca1fb950f6a469eeb466\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6dcee5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-copula-feedstock/pull/27",
   "id": 5917571704,
-  "labels": [],
-  "last_fetched": "2026-12-19T02:59:58.592276Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891184555,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg0NTU1",
+      "url": "https://api.github.com/repos/conda-forge/r-copula-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T22:52:08.677667Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T22:51:30Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-19T00:55:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T22:51:33Z"
 }

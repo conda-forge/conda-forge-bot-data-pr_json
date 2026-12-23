@@ -1,29 +1,41 @@
 {
-  "ETag": "\"fd6fdc6e91ce0b4ed5fc32d0285fe7b77683a33b46538fe12f4c3120fd230359\"",
-  "Last-Modified": "Tue, 22 Dec 2026 15:33:35 GMT",
+  "ETag": "\"4093abf00858c6398781936ad47d152bec16612f94e01eeb744008ea6389c9dd\"",
+  "Last-Modified": "Wed, 23 Dec 2026 18:07:25 GMT",
   "base": {
     "repo": {
       "name": "scooter-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T18:07:21Z",
   "closed_by": null,
   "created_at": "2026-12-22T15:31:51Z",
   "draft": false,
   "e_tag": "\"4dfb120c6719043be47cefb2d29e138db6df9db3e42b64db25332a0b7defe6ef\"",
   "head": {
-    "ref": "0.11.0_h030949"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/scooter-feedstock/pull/6",
   "id": 5979738314,
-  "labels": [],
-  "last_fetched": "2026-12-22T18:00:03.341590Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10114215906,
+      "name": "automerge",
+      "node_id": "LA_kwDORGbOE88AAAACWtqv4g",
+      "url": "https://api.github.com/repos/conda-forge/scooter-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T18:08:19.711551Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T18:07:21Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-22T15:33:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T18:07:25Z"
 }

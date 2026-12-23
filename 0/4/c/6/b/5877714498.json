@@ -1,18 +1,18 @@
 {
-  "ETag": "\"05398d08576048cadd3cff3f8e95dcd23c4ecf262b0f4536e2816b38ccb45cc1\"",
-  "Last-Modified": "Wed, 23 Dec 2026 23:27:51 GMT",
+  "ETag": "\"0a34902b3845b5eee5ddcf097c42f56ed19cb577dd10ef7aaaad99436d047f01\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:38:15 GMT",
   "base": {
     "repo": {
       "name": "r-gifski-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:38:13Z",
   "closed_by": null,
   "created_at": "2026-12-17T01:31:40Z",
   "draft": false,
   "e_tag": "\"0f272b251d7ae2243bf2bd9faa42bd87835a2a0c428de9a01b3304256f8b9118\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6dbed2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gifski-feedstock/pull/25",
   "id": 5877714498,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-gifski-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-23T23:29:21.756477Z",
+  "last_fetched": "2026-12-23T23:39:47.832322Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:38:12Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-23T23:27:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:38:15Z"
 }

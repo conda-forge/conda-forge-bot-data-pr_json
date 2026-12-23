@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b4ad5631981eaae9e138d1152e229d09591276630aca609fd221ecc5b5501743\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:03:16 GMT",
   "base": {
     "repo": {
       "name": "roborev-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:03:11Z",
   "closed_by": null,
   "created_at": "2026-12-23T20:56:07Z",
   "draft": false,
   "e_tag": "\"71dbc5f63300c51c2d98760cf9fceb4e845f82b70d09c4a695dc652f068130be\"",
   "head": {
-    "ref": "0.80.0_h8c8a8e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/roborev-feedstock/pull/32",
   "id": 6012174883,
   "labels": [],
-  "last_fetched": "2026-12-23T20:56:08.479822",
+  "last_fetched": "2026-12-23T21:04:25.791701Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T21:03:11Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-23T20:56:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:03:16Z"
 }

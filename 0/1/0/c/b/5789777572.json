@@ -1,29 +1,41 @@
 {
-  "ETag": "\"0d4308d5b6f48a3e2f68c5f736a8a9ddc74a0cab62d4ae11adf3d496df07959d\"",
-  "Last-Modified": "Sat, 12 Dec 2026 08:39:25 GMT",
+  "ETag": "\"f2179c455bebae50bcb4642d4c157e28189b19d6027040794b4cf6b25189fb6e\"",
+  "Last-Modified": "Wed, 23 Dec 2026 20:23:52 GMT",
   "base": {
     "repo": {
       "name": "r-spacefillr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T20:23:50Z",
   "closed_by": null,
   "created_at": "2026-12-12T08:24:02Z",
   "draft": false,
   "e_tag": "\"ea9f391623d38483ca4b0d661d36e9afe9374bf5ac53adc7163dfe86f86a9c3d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h29b22a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-spacefillr-feedstock/pull/14",
   "id": 5789777572,
-  "labels": [],
-  "last_fetched": "2026-12-19T14:42:20.460330Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3428763349,
+      "name": "automerge",
+      "node_id": "LA_kwDOGLiG-c7MXsbV",
+      "url": "https://api.github.com/repos/conda-forge/r-spacefillr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T20:24:22.128683Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T20:23:50Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-12T08:39:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T20:23:52Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"e9d941917300880b7294e57fa2441ae0d6be7ee08c074467ed373740f54f7cd0\"",
+  "Last-Modified": "Wed, 23 Dec 2026 16:16:37 GMT",
   "base": {
     "repo": {
       "name": "mypy-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/mypy-feedstock/pull/160",
   "id": 6006080146,
-  "labels": [],
-  "last_fetched": "2026-12-23T15:45:05.228717",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891022313,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDIyMzEz",
+      "url": "https://api.github.com/repos/conda-forge/mypy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T16:17:52.653228Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 160,
   "state": "open",
-  "updated_at": "2026-12-23T15:45:04Z"
+  "updated_at": "2026-12-23T16:16:37Z"
 }

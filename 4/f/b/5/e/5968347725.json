@@ -1,29 +1,29 @@
 {
-  "ETag": "\"e58b4306690a19aab6d434f7252a18021a394898846826d928220047c8b942f1\"",
-  "Last-Modified": "Tue, 22 Dec 2026 05:40:32 GMT",
+  "ETag": "\"d8134c52c22b80f6e2e123672578d939c4662be7dcb7cfc557b11dc1851ec255\"",
+  "Last-Modified": "Wed, 23 Dec 2026 23:33:37 GMT",
   "base": {
     "repo": {
       "name": "miller-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T23:33:37Z",
   "closed_by": null,
   "created_at": "2026-12-22T05:38:38Z",
   "draft": false,
   "e_tag": "\"144ed56ad989715ffc92aa3c4f3a8754264a09d5ba760d389de368f5e2b572c7\"",
   "head": {
-    "ref": "6.25.0_h749240"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/miller-feedstock/pull/46",
   "id": 5968347725,
   "labels": [],
-  "last_fetched": "2026-12-22T07:42:13.495420Z",
+  "last_fetched": "2026-12-23T23:35:05.764782Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T23:33:37Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-12-22T05:40:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T23:33:37Z"
 }

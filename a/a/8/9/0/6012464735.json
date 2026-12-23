@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ce76b8eb71fa8ca25ca2207f64197c56624db714c4100151d3f7e0e6cbbc1738\"",
+  "Last-Modified": "Wed, 23 Dec 2026 21:15:33 GMT",
   "base": {
     "repo": {
       "name": "r-rsconnect-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T21:15:29Z",
   "closed_by": null,
   "created_at": "2026-12-23T21:12:01Z",
   "draft": false,
   "e_tag": "\"44f47f405636709150d1cb2945d393ce39e3e5128024018c2253d30e10bde80c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hbba48c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rsconnect-feedstock/pull/56",
   "id": 6012464735,
   "labels": [],
-  "last_fetched": "2026-12-23T21:12:02.060178",
+  "last_fetched": "2026-12-23T21:17:01.035385Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-23T21:15:29Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-23T21:12:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T21:15:33Z"
 }

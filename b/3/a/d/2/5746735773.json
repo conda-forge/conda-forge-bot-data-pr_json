@@ -1,29 +1,41 @@
 {
-  "ETag": "\"8a6ab1da513e8dd6fee198f132c35da77347a82a65f376533b12c3fc89aa0410\"",
-  "Last-Modified": "Thu, 10 Dec 2026 03:16:01 GMT",
+  "ETag": "\"ac897c7d1629d5d176504ca15e5011cc7347b8d3a5d33bd894dc9815b07c41f7\"",
+  "Last-Modified": "Wed, 23 Dec 2026 06:46:11 GMT",
   "base": {
     "repo": {
       "name": "r-gmp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-23T06:46:07Z",
   "closed_by": null,
   "created_at": "2026-12-10T03:13:57Z",
   "draft": false,
   "e_tag": "\"2145589ee11cbdd90a677bb8361359cbc3cf728a5893e7af20fc27b38062c407\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hba8b8f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gmp-feedstock/pull/42",
   "id": 5746735773,
-  "labels": [],
-  "last_fetched": "2026-12-17T12:20:35.337904Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891193578,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkzNTc4",
+      "url": "https://api.github.com/repos/conda-forge/r-gmp-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-23T06:46:35.944028Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-23T06:46:07Z",
   "number": 42,
-  "state": "open",
-  "updated_at": "2026-12-10T03:16:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-23T06:46:11Z"
 }

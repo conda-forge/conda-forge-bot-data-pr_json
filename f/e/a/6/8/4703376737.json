@@ -1,12 +1,13 @@
 {
-  "ETag": "\"946301fefeb868f8fc167b103254ce7e9ee31b3bdb0fc06af0fc2a2ed270251a\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0ce1c67887809f33f3b58e7d964f89483c882d82bee1e54df6d4bd66030a4692\"",
+  "Last-Modified": "Thu, 24 Dec 2026 09:22:55 GMT",
   "base": {
     "repo": {
       "name": "r-dplr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T09:22:55Z",
+  "closed_by": "dbast",
   "created_at": "2026-10-01T12:04:54Z",
   "draft": false,
   "e_tag": "\"3564e4115db415d62be2153cd69f63a305e6fc8e84e0949f77d00537d56ac1db\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/r-dplr-feedstock/pull/18",
   "id": 4703376737,
   "labels": [],
-  "last_fetched": "2026-12-21T07:45:41.543501Z",
+  "last_fetched": "2026-12-24T09:24:11.254378Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-10-01T12:20:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T09:22:55Z"
 }

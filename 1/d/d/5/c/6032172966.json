@@ -1,4 +1,6 @@
 {
+  "ETag": "\"fe15434771f5cb85e42646bf6fde4c940d2d8a146e2a479fd65cd969423871e0\"",
+  "Last-Modified": "Thu, 24 Dec 2026 18:18:28 GMT",
   "base": {
     "repo": {
       "name": "libvalkey-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/libvalkey-feedstock/pull/18",
   "id": 6032172966,
-  "labels": [],
-  "last_fetched": "2026-12-24T17:23:36.950654",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8719268598,
+      "name": "automerge",
+      "node_id": "LA_kwDOO1Gcy88AAAACB7V69g",
+      "url": "https://api.github.com/repos/conda-forge/libvalkey-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T18:19:42.755055Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-24T17:23:36Z"
+  "updated_at": "2026-12-24T18:18:28Z"
 }

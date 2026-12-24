@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a7ba61bec5b176c1f32333d9797e1b580387c543824d7222f49572f42b86869d\"",
-  "Last-Modified": "Thu, 24 Dec 2026 12:08:53 GMT",
+  "ETag": "\"f628345cb2846fb913209de0479f00fbdf076a77d9661c369b2e4a1fa34c647c\"",
+  "Last-Modified": "Thu, 24 Dec 2026 12:22:20 GMT",
   "base": {
     "repo": {
       "name": "libipld-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T12:21:54Z",
   "closed_by": null,
   "created_at": "2026-12-24T11:32:03Z",
   "draft": false,
   "e_tag": "\"8e65491003effba69938df56d01fb3be97b57cd7e98a36c4a25255ca902cd643\"",
   "head": {
-    "ref": "4.2.0_hbffc95"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/libipld-feedstock/pull/21",
   "id": 6026189991,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/libipld-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-24T12:10:40.515913Z",
+  "last_fetched": "2026-12-24T12:23:10.391402Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T12:21:54Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-24T12:08:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T12:22:20Z"
 }

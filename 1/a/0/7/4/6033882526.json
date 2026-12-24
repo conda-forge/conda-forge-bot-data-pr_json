@@ -1,4 +1,6 @@
 {
+  "ETag": "\"0256d649643c2ecde3c4a98a32f0e7347c2c2b626d6dc31cba8b3a3ff2ffb4f2\"",
+  "Last-Modified": "Thu, 24 Dec 2026 20:12:37 GMT",
   "base": {
     "repo": {
       "name": "momentum-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/momentum-feedstock/pull/321",
   "id": 6033882526,
-  "labels": [],
-  "last_fetched": "2026-12-24T19:12:02.536827",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7176581922,
+      "name": "automerge",
+      "node_id": "LA_kwDOMTYQYM8AAAABq8HzIg",
+      "url": "https://api.github.com/repos/conda-forge/momentum-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T20:14:00.909366Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 321,
   "state": "open",
-  "updated_at": "2026-12-24T19:12:01Z"
+  "updated_at": "2026-12-24T20:12:37Z"
 }

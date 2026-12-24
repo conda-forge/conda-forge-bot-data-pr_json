@@ -1,29 +1,41 @@
 {
-  "ETag": "\"66b8eab0c69a2b4e537f8076edffd8d24e0141f82396e7d2fde3cff853b42a65\"",
-  "Last-Modified": "Thu, 24 Dec 2026 15:52:34 GMT",
+  "ETag": "\"19e905bcc5182666e7ead3ba6fb85d96018152ba4dc7a4631d2b66e79e19f202\"",
+  "Last-Modified": "Thu, 24 Dec 2026 17:46:05 GMT",
   "base": {
     "repo": {
       "name": "dispenso-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T17:46:05Z",
   "closed_by": null,
   "created_at": "2026-12-24T15:45:47Z",
   "draft": false,
   "e_tag": "\"5a02904ee67d5c3987777e01e4189ff869d28122fe67c355b9e4163e533a39fd\"",
   "head": {
-    "ref": "1.8.0_hfd5547"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dispenso-feedstock/pull/21",
   "id": 6030541891,
-  "labels": [],
-  "last_fetched": "2026-12-24T15:56:56.961416Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7114172695,
+      "name": "automerge",
+      "node_id": "LA_kwDOMMzdLc8AAAABqAmpFw",
+      "url": "https://api.github.com/repos/conda-forge/dispenso-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T17:47:10.036915Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T17:46:05Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-24T15:52:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T17:46:05Z"
 }

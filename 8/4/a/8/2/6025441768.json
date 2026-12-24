@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0ac7d43f702c04a907dbed56d8de4c8eda87c7cb7769df9f9a8301a50089aa31\"",
+  "Last-Modified": "Thu, 24 Dec 2026 10:52:19 GMT",
   "base": {
     "repo": {
       "name": "r-baguette-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T10:52:14Z",
   "closed_by": null,
   "created_at": "2026-12-24T10:49:47Z",
   "draft": false,
   "e_tag": "\"b36322e8eb440c92b88b124fec3afd63709801a1885d7721fb270b9554f473f4\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4a5d00"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-baguette-feedstock/pull/15",
   "id": 6025441768,
   "labels": [],
-  "last_fetched": "2026-12-24T10:49:48.114037",
+  "last_fetched": "2026-12-24T10:53:49.491854Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T10:52:14Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-24T10:49:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T10:52:19Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"937dc727a0d52571c5b4ff9f2ea9b9d2272e44bd0e689a61ceb6490dd0ccde27\"",
+  "Last-Modified": "Thu, 24 Dec 2026 04:55:59 GMT",
   "base": {
     "repo": {
       "name": "rivet-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rivet-feedstock/pull/24",
   "id": 6019666810,
-  "labels": [],
-  "last_fetched": "2026-12-24T04:46:57.849065",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8357877342,
+      "name": "automerge",
+      "node_id": "LA_kwDOOPP5vc8AAAAB8isWXg",
+      "url": "https://api.github.com/repos/conda-forge/rivet-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T04:57:40.001586Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 24,
   "state": "open",
-  "updated_at": "2026-12-24T04:46:57Z"
+  "updated_at": "2026-12-24T04:55:59Z"
 }

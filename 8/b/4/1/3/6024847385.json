@@ -1,27 +1,29 @@
 {
+  "ETag": "\"db4267a15615ce5e01a3135e01ace4b46797ad13be2121e2bc65f970d3f5d3b9\"",
+  "Last-Modified": "Thu, 24 Dec 2026 12:15:28 GMT",
   "base": {
     "repo": {
       "name": "tree-sitter-php-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T12:15:24Z",
   "closed_by": null,
   "created_at": "2026-12-24T10:14:10Z",
   "draft": false,
   "e_tag": "\"b7ecda5f717fd3d97cc97b0d163fe61ffc788847f7b889953742174699dc79bf\"",
   "head": {
-    "ref": "0.26.0_hbb03c5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tree-sitter-php-feedstock/pull/8",
   "id": 6024847385,
   "labels": [],
-  "last_fetched": "2026-12-24T10:14:11.470631",
+  "last_fetched": "2026-12-24T12:17:05.109631Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T12:15:24Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-24T10:14:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T12:15:28Z"
 }

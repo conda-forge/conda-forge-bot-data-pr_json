@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8d29fdcf34a6c1ba69b83f82628e63b41a5c1ffe62a2136e4dfe5457f033e571\"",
+  "Last-Modified": "Thu, 24 Dec 2026 14:58:55 GMT",
   "base": {
     "repo": {
       "name": "r-redux-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T14:58:51Z",
   "closed_by": null,
   "created_at": "2026-12-24T14:53:12Z",
   "draft": false,
   "e_tag": "\"a10359e0e8bd817e633f11f452cd51602a4c8d2cb474f12c86859b82c42a0c9a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6833ef"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-redux-feedstock/pull/7",
   "id": 6029623795,
   "labels": [],
-  "last_fetched": "2026-12-24T14:53:13.106778",
+  "last_fetched": "2026-12-24T15:00:41.697954Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T14:58:51Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-24T14:53:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T14:58:55Z"
 }

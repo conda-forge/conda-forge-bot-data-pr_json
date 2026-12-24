@@ -1,29 +1,29 @@
 {
-  "ETag": "\"40ea8a43849ff3ef5a9db7cd36f52863620319ab96ff151fecf4feae1445d064\"",
-  "Last-Modified": "Thu, 24 Dec 2026 07:19:25 GMT",
+  "ETag": "\"324ee96f606f70c265c856b4508a86c191bf36ca89ea537359a7be01ce4b6752\"",
+  "Last-Modified": "Thu, 24 Dec 2026 11:53:32 GMT",
   "base": {
     "repo": {
       "name": "awkward-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T11:53:32Z",
   "closed_by": null,
   "created_at": "2026-12-24T03:56:02Z",
   "draft": false,
   "e_tag": "\"2eb5898272f3711d90e5bad34f16f307ec0476b37e06f98f9bf3aad798e9ee29\"",
   "head": {
-    "ref": "2.16.0_hf407a8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/awkward-feedstock/pull/184",
   "id": 6018954019,
   "labels": [],
-  "last_fetched": "2026-12-24T08:59:43.875421Z",
+  "last_fetched": "2026-12-24T11:54:38.925308Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T11:53:31Z",
   "number": 184,
-  "state": "open",
-  "updated_at": "2026-12-24T07:19:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T11:53:32Z"
 }

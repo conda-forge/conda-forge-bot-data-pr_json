@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1a4fed7ad27dcf639839dbfa8feb64a379a850681a1a036e12eeb2cdcd98f911\"",
+  "Last-Modified": "Thu, 24 Dec 2026 16:36:16 GMT",
   "base": {
     "repo": {
       "name": "r-pre-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T16:36:12Z",
   "closed_by": null,
   "created_at": "2026-12-24T16:33:49Z",
   "draft": false,
   "e_tag": "\"bd1587b783e28b45eedc33f0526bd7eb48fbff230b126cc25ee4626e30406211\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h8b175b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pre-feedstock/pull/8",
   "id": 6031356953,
   "labels": [],
-  "last_fetched": "2026-12-24T16:33:49.881939",
+  "last_fetched": "2026-12-24T16:37:26.130154Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T16:36:12Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-24T16:33:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T16:36:16Z"
 }

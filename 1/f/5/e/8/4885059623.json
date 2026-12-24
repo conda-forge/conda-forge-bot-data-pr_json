@@ -1,29 +1,41 @@
 {
-  "ETag": "\"5641fb6cce442304ca4048bcd670629ccffabbb688e45135933fcdd3bd247b40\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0190fe4d8b399a6770e8d483f730cdef35bc8a05107c67c2da6720d098eded57\"",
+  "Last-Modified": "Thu, 24 Dec 2026 05:43:31 GMT",
   "base": {
     "repo": {
       "name": "r-lime-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T05:43:28Z",
   "closed_by": null,
   "created_at": "2026-10-16T07:34:21Z",
   "draft": false,
   "e_tag": "\"8d40e2aee7cb47a2828ed2e7b46fde3d9c6dd0043752127e0ef327d95c769410\"",
   "head": {
-    "ref": "0.5.5_hf4310f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lime-feedstock/pull/14",
   "id": 4885059623,
-  "labels": [],
-  "last_fetched": "2026-12-21T16:00:10.328954Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891249182,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjQ5MTgy",
+      "url": "https://api.github.com/repos/conda-forge/r-lime-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T05:44:08.226673Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T05:43:28Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-10-16T07:50:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T05:43:31Z"
 }

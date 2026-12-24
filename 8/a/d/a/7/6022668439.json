@@ -1,41 +1,29 @@
 {
-  "ETag": "\"b42c9a895c9ae79d7e4bab4985c40bb0c262ab51e94b3b72d33a07bfe962e868\"",
-  "Last-Modified": "Thu, 24 Dec 2026 13:34:41 GMT",
+  "ETag": "\"78137e6112c13bbac4604d89ade67b36513c1aea33bfaf24836189cb1b3e09d3\"",
+  "Last-Modified": "Thu, 24 Dec 2026 13:40:38 GMT",
   "base": {
     "repo": {
       "name": "atproto-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T13:40:37Z",
   "closed_by": null,
   "created_at": "2026-12-24T08:04:43Z",
   "draft": false,
   "e_tag": "\"309799369bd94f0ea5332d2baf2d5ad60259a27fdf595a0fc8802f7e4540089d\"",
   "head": {
-    "ref": "0.0.76_hf8a308"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/atproto-feedstock/pull/24",
   "id": 6022668439,
-  "labels": [
-    {
-      "archived_at": null,
-      "archived_by": null,
-      "color": "0e8a16",
-      "default": false,
-      "description": "Merge the PR when CI passes",
-      "id": 7715600617,
-      "name": "automerge",
-      "node_id": "LA_kwDONL-ULM8AAAABy-K46Q",
-      "url": "https://api.github.com/repos/conda-forge/atproto-feedstock/labels/automerge"
-    }
-  ],
-  "last_fetched": "2026-12-24T13:36:17.192324Z",
+  "labels": [],
+  "last_fetched": "2026-12-24T13:42:18.770784Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T13:40:37Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-24T13:34:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T13:40:38Z"
 }

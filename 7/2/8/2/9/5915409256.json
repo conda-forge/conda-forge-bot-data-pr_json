@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e916a4558ac7292baa4e0eccdc4ad7f4c8e70cf0452924b62f20912cb845195e\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:19:43 GMT",
+  "ETag": "\"435499272d32c229f4d8548081b5504beb2a03066521160d1dd312aa56269c6c\"",
+  "Last-Modified": "Thu, 24 Dec 2026 04:23:04 GMT",
   "base": {
     "repo": {
       "name": "r-hts-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/r-hts-feedstock/pull/5",
   "id": 5915409256,
-  "labels": [],
-  "last_fetched": "2026-12-24T04:19:43.242744Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4731890858,
+      "name": "automerge",
+      "node_id": "LA_kwDOIUrmns8AAAABGgrsqg",
+      "url": "https://api.github.com/repos/conda-forge/r-hts-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T04:24:12.900422Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-24T04:19:43Z"
+  "updated_at": "2026-12-24T04:23:04Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"db1c232674777c3668fb2d5af6b1243f09de63a83b97936d27ec88bb37b9ce1c\"",
-  "Last-Modified": "Sat, 19 Dec 2026 07:02:20 GMT",
+  "ETag": "\"2e0482ce9b6302fa7966ba0a2b8142b3803d992e69b5c43906013cc6118befba\"",
+  "Last-Modified": "Thu, 24 Dec 2026 02:47:26 GMT",
   "base": {
     "repo": {
       "name": "r-latentnet-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T02:47:24Z",
   "closed_by": null,
   "created_at": "2026-12-19T06:58:32Z",
   "draft": false,
   "e_tag": "\"d1058c2271aed705c1158e2ef52d45498b6ae94f127110fcf8def0c0d28f49c1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h469745"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-latentnet-feedstock/pull/8",
   "id": 5920513333,
-  "labels": [],
-  "last_fetched": "2026-12-19T08:27:43.702440Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3440154654,
+      "name": "automerge",
+      "node_id": "LA_kwDOGMu87M7NDJge",
+      "url": "https://api.github.com/repos/conda-forge/r-latentnet-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T02:48:12.025966Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T02:47:24Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-19T07:02:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T02:47:26Z"
 }

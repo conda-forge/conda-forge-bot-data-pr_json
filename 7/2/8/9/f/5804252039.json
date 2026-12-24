@@ -1,6 +1,6 @@
 {
-  "ETag": "\"780488cfd5189dc62edb8996aca0217b8d1534c99a892f772c9cd985a277d2f7\"",
-  "Last-Modified": "Sun, 13 Dec 2026 11:53:49 GMT",
+  "ETag": "\"525ddef4b907a07a910886c6accf7a6088a90063a7d473a6dc6e4a95389ab691\"",
+  "Last-Modified": "Thu, 24 Dec 2026 05:13:53 GMT",
   "base": {
     "repo": {
       "name": "r-terrainmeshr-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-terrainmeshr-feedstock/pull/7",
   "id": 5804252039,
-  "labels": [],
-  "last_fetched": "2026-12-20T16:38:05.451541Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2739324812,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzM5MzI0ODEy",
+      "url": "https://api.github.com/repos/conda-forge/r-terrainmeshr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T05:15:34.653937Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-13T11:53:49Z"
+  "updated_at": "2026-12-24T05:13:53Z"
 }

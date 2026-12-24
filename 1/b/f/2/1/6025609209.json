@@ -1,6 +1,6 @@
 {
-  "ETag": "\"74fab3426ab2132aab26bf928ece61a39ce4efa9569a1d75d58f89c761b675be\"",
-  "Last-Modified": "Thu, 24 Dec 2026 11:00:54 GMT",
+  "ETag": "\"f2c35fa14f3705966c58e2237a968bd7f1c27db5e40c38529499475aa777c99d\"",
+  "Last-Modified": "Thu, 24 Dec 2026 18:25:05 GMT",
   "base": {
     "repo": {
       "name": "r-rselenium-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rselenium-feedstock/pull/9",
   "id": 6025609209,
-  "labels": [],
-  "last_fetched": "2026-12-24T18:18:24.184077Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3231493537,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMjMxNDkzNTM3",
+      "url": "https://api.github.com/repos/conda-forge/r-rselenium-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T18:26:59.230410Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 9,
   "state": "open",
-  "updated_at": "2026-12-24T11:00:54Z"
+  "updated_at": "2026-12-24T18:25:05Z"
 }

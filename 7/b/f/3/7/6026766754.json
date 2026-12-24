@@ -1,27 +1,29 @@
 {
+  "ETag": "\"37c23ce613829155d48c206d5721fefe7283ecbab9d73a46167354bb376b6368\"",
+  "Last-Modified": "Thu, 24 Dec 2026 12:08:58 GMT",
   "base": {
     "repo": {
       "name": "r-ggtern-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T12:08:55Z",
   "closed_by": null,
   "created_at": "2026-12-24T12:06:21Z",
   "draft": false,
   "e_tag": "\"bc1620265f146513115f4df8d53edf81307f6990a3a3f0013d5c7336c74fc2f8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hebe53c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-ggtern-feedstock/pull/19",
   "id": 6026766754,
   "labels": [],
-  "last_fetched": "2026-12-24T12:06:22.224034",
+  "last_fetched": "2026-12-24T12:10:35.033076Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T12:08:55Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-24T12:06:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T12:08:58Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"42577eeb01ee9f8772ee1323ba3435c75f478e9ca5961d19741ca130a93ef900\"",
-  "Last-Modified": "Sat, 12 Dec 2026 15:52:52 GMT",
+  "ETag": "\"9175b6dbd1a918e5e3ddac72ef78d36305f0a4390b38ab065e9d8ee0bfa5f571\"",
+  "Last-Modified": "Thu, 24 Dec 2026 00:33:12 GMT",
   "base": {
     "repo": {
       "name": "r-rsvg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T00:33:10Z",
   "closed_by": null,
   "created_at": "2026-12-12T15:38:18Z",
   "draft": false,
   "e_tag": "\"8bf39b98cf8e2881f3ffa48f8b554bcc577f792919a172626b64c157088a8741\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd4a30c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rsvg-feedstock/pull/37",
   "id": 5793662209,
-  "labels": [],
-  "last_fetched": "2026-12-20T01:16:55.890308Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891262536,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYyNTM2",
+      "url": "https://api.github.com/repos/conda-forge/r-rsvg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T00:33:45.466493Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T00:33:10Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-12T15:52:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T00:33:12Z"
 }

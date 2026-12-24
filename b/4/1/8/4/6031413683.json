@@ -1,41 +1,29 @@
 {
-  "ETag": "\"0d9b2abcdcc11ba12e31443e9af5ba90edba931fe25e0bba3ac4ca6a97bb4a94\"",
-  "Last-Modified": "Thu, 24 Dec 2026 17:23:10 GMT",
+  "ETag": "\"89d304470a0361763cea5435eecad0ad63e08a0e57dba9a56566d6e54f0eeedc\"",
+  "Last-Modified": "Thu, 24 Dec 2026 18:22:07 GMT",
   "base": {
     "repo": {
       "name": "r-graphlayouts-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T18:22:07Z",
   "closed_by": null,
   "created_at": "2026-12-24T16:37:04Z",
   "draft": false,
   "e_tag": "\"c30fc9f04aef1f4726024862700e9579daeba9ac5da8af3dac2e02d1ccf17e2f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hacd762"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-graphlayouts-feedstock/pull/32",
   "id": 6031413683,
-  "labels": [
-    {
-      "archived_at": null,
-      "archived_by": null,
-      "color": "0e8a16",
-      "default": false,
-      "description": "Merge the PR when CI passes",
-      "id": 1891193887,
-      "name": "automerge",
-      "node_id": "MDU6TGFiZWwxODkxMTkzODg3",
-      "url": "https://api.github.com/repos/conda-forge/r-graphlayouts-feedstock/labels/automerge"
-    }
-  ],
-  "last_fetched": "2026-12-24T17:24:45.720583Z",
+  "labels": [],
+  "last_fetched": "2026-12-24T18:23:23.695186Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T18:22:07Z",
   "number": 32,
-  "state": "open",
-  "updated_at": "2026-12-24T17:24:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T18:22:07Z"
 }

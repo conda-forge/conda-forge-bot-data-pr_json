@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b0377a3003a1bd3049677a066444592e1433b768ce791474121e46a79ca849d3\"",
+  "Last-Modified": "Thu, 24 Dec 2026 12:20:05 GMT",
   "base": {
     "repo": {
       "name": "r-miscf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T12:20:01Z",
   "closed_by": null,
   "created_at": "2026-12-24T12:12:33Z",
   "draft": false,
   "e_tag": "\"2f8e0ea93d671347320558227ea4071a76d5b475635c59bd74c446fae4e53bc9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_haa79c3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-miscf-feedstock/pull/10",
   "id": 6026873328,
   "labels": [],
-  "last_fetched": "2026-12-24T12:12:34.038469",
+  "last_fetched": "2026-12-24T12:21:45.482493Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T12:20:01Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-24T12:12:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T12:20:05Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"756c55291de39a2536d880fc8d2aa28c659fb1f0159b860eae7aa0360127d234\"",
+  "Last-Modified": "Thu, 24 Dec 2026 05:48:12 GMT",
   "base": {
     "repo": {
       "name": "r-mbsts-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T05:48:08Z",
   "closed_by": null,
   "created_at": "2026-12-24T05:44:18Z",
   "draft": false,
   "e_tag": "\"2c939b5bad5be91a042a18633b3b45ac3fd5ead17fbed81450b06bf34263aeb3\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h962e60"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mbsts-feedstock/pull/10",
   "id": 6020524528,
   "labels": [],
-  "last_fetched": "2026-12-24T05:44:19.574446",
+  "last_fetched": "2026-12-24T05:49:24.824359Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T05:48:08Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-24T05:44:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T05:48:12Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"95826858a05a46ee9d5dfe802cf8bbd989ffc5058dfbc9db28919bed2158cf04\"",
+  "Last-Modified": "Thu, 24 Dec 2026 03:50:48 GMT",
   "base": {
     "repo": {
       "name": "r-tweedie-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T03:50:44Z",
   "closed_by": null,
   "created_at": "2026-12-24T03:27:43Z",
   "draft": false,
   "e_tag": "\"22d219dacd565fc31d981feeb1733a5f4ef41cc6ba06221e55a62fc6ed48e87f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha7fdb1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tweedie-feedstock/pull/25",
   "id": 6018549956,
   "labels": [],
-  "last_fetched": "2026-12-24T03:27:43.985867",
+  "last_fetched": "2026-12-24T03:52:28.197756Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T03:50:44Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2026-12-24T03:27:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T03:50:48Z"
 }

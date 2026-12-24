@@ -1,18 +1,18 @@
 {
-  "ETag": "\"46a024cd1b1c42a24fe1af8bd8e6cbeb548f22346dce4fcdfa03655cb97869f0\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:57:09 GMT",
+  "ETag": "\"7e501bea1ad232529335f9b7c84adaf3d680c93e17efff138757048b8d70c961\"",
+  "Last-Modified": "Thu, 24 Dec 2026 05:04:43 GMT",
   "base": {
     "repo": {
       "name": "delphes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T05:04:39Z",
   "closed_by": null,
   "created_at": "2026-12-24T04:50:28Z",
   "draft": false,
   "e_tag": "\"beff72b836504c3aa9140d350d30e12627f923fd47080da5ac644c2e9b745705\"",
   "head": {
-    "ref": "rebuild-fastjet_cxx36-0-1_h5b36d6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/delphes-feedstock/pull/24",
   "id": 6019717909,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/delphes-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-24T04:58:33.805396Z",
+  "last_fetched": "2026-12-24T05:06:10.663458Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T05:04:39Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-24T04:57:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T05:04:43Z"
 }

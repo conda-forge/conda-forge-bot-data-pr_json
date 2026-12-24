@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4af6bd8384d313c86361f94b6bf7318cd04dcca536027d8b7c03c7862390a108\"",
+  "Last-Modified": "Thu, 24 Dec 2026 00:46:40 GMT",
   "base": {
     "repo": {
       "name": "r-biclust-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T00:46:36Z",
   "closed_by": null,
   "created_at": "2026-12-24T00:38:21Z",
   "draft": false,
   "e_tag": "\"235b21ec045d71211b1be4028d207e6bdc006b053855d0b4071c91ea4956d3d6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hde01bb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-biclust-feedstock/pull/14",
   "id": 6015974897,
   "labels": [],
-  "last_fetched": "2026-12-24T00:38:22.608778",
+  "last_fetched": "2026-12-24T00:47:51.522639Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T00:46:36Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-24T00:38:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T00:46:40Z"
 }

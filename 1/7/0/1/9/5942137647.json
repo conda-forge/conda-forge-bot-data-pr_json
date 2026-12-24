@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e4e6c970eeaaa3f84a0ec26f54b5999be1268537c5ab159796c4477750be0526\"",
-  "Last-Modified": "Sun, 20 Dec 2026 23:34:09 GMT",
+  "ETag": "\"5d55b256bd325a353519ab8edbc30517b3aa4f9b9a239e67430a0b887e0f898b\"",
+  "Last-Modified": "Thu, 24 Dec 2026 11:50:25 GMT",
   "base": {
     "repo": {
       "name": "cloup-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/cloup-feedstock/pull/36",
   "id": 5942137647,
-  "labels": [],
-  "last_fetched": "2026-12-20T23:43:37.264300Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3011192774,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMDExMTkyNzc0",
+      "url": "https://api.github.com/repos/conda-forge/cloup-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T11:51:48.303237Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 36,
   "state": "open",
-  "updated_at": "2026-12-20T23:34:09Z"
+  "updated_at": "2026-12-24T11:50:25Z"
 }

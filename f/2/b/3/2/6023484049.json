@@ -1,29 +1,41 @@
 {
-  "ETag": "\"103a32691cf4f987bff1eeb31709b787ab0573efafa8447dc2a2a2ea309a21dc\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:55:10 GMT",
+  "ETag": "\"0262c1da6bcae64e71e2a4fdefa3f505669a518d01ed3d06598603cb9ffc91db\"",
+  "Last-Modified": "Thu, 24 Dec 2026 17:39:17 GMT",
   "base": {
     "repo": {
       "name": "r-bimets-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T17:39:13Z",
   "closed_by": null,
   "created_at": "2026-12-24T08:53:28Z",
   "draft": false,
   "e_tag": "\"5fb76c77f83cea874e741d1abaef2cbe8d80f148eb299004e977c5b6912dd94f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h614c52"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bimets-feedstock/pull/6",
   "id": 6023484049,
-  "labels": [],
-  "last_fetched": "2026-12-24T13:58:56.489108Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8214477715,
+      "name": "automerge",
+      "node_id": "LA_kwDOOATLNs8AAAAB6Z77kw",
+      "url": "https://api.github.com/repos/conda-forge/r-bimets-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T17:40:05.722704Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T17:39:12Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-24T08:55:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T17:39:17Z"
 }

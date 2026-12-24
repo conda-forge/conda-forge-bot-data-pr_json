@@ -1,27 +1,29 @@
 {
+  "ETag": "\"72552ab884a3e7af008fa3608913c88290fa8049814330e7a5f80079817d3e39\"",
+  "Last-Modified": "Thu, 24 Dec 2026 12:40:15 GMT",
   "base": {
     "repo": {
       "name": "r-forestfloor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T12:40:12Z",
   "closed_by": null,
   "created_at": "2026-12-24T12:34:57Z",
   "draft": false,
   "e_tag": "\"f76d2ce585297ec7b1fd76c9c90033881901bbb11d079b117716fa0314ba657f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_haa9568"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-forestfloor-feedstock/pull/10",
   "id": 6027241438,
   "labels": [],
-  "last_fetched": "2026-12-24T12:34:58.100795",
+  "last_fetched": "2026-12-24T12:41:38.730381Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T12:40:12Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-24T12:34:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T12:40:15Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"923000cde9ca6b41dcbe6f75ed5b8c2c4568e28c1c3b396c2768025999daa933\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"e26d63b1c7d5ecc4f48acc462dc9cec042ac19fdeef4302e2b442810cf793af1\"",
+  "Last-Modified": "Thu, 24 Dec 2026 05:47:52 GMT",
   "base": {
     "repo": {
       "name": "r-tibblify-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-tibblify-feedstock/pull/1",
   "id": 4990108261,
-  "labels": [],
-  "last_fetched": "2026-12-21T08:59:51.516153Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11089309468,
+      "name": "automerge",
+      "node_id": "LA_kwDOSrmX2s8AAAAClPlvHA",
+      "url": "https://api.github.com/repos/conda-forge/r-tibblify-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T05:49:37.271546Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 1,
   "state": "open",
-  "updated_at": "2026-10-23T22:39:04Z"
+  "updated_at": "2026-12-24T05:47:52Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c9758f3b5e6e4b5ea0576c5e8ef4f90220669d2c87c8396a47719bc6d5b3b43a\"",
+  "Last-Modified": "Thu, 24 Dec 2026 11:04:54 GMT",
   "base": {
     "repo": {
       "name": "r-pacotest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T11:04:50Z",
   "closed_by": null,
   "created_at": "2026-12-24T10:57:17Z",
   "draft": false,
   "e_tag": "\"b88659bc5a4e17f8cf63321203d7c8121f5e684018127b40175fdb441ee5ee14\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h14b103"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pacotest-feedstock/pull/1",
   "id": 6025577433,
   "labels": [],
-  "last_fetched": "2026-12-24T10:57:18.179840",
+  "last_fetched": "2026-12-24T11:06:32.205599Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T11:04:50Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-24T10:57:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T11:04:54Z"
 }

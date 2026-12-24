@@ -1,29 +1,41 @@
 {
-  "ETag": "\"d3bc4163598d5b1c9a381b69dacc975268f249a8788abbe743a1f5bb7bb99b50\"",
-  "Last-Modified": "Thu, 24 Dec 2026 13:54:01 GMT",
+  "ETag": "\"02db9a5a6e9e978e87ccf425d077b076e05f64c94cf23e6bf9e3435c7d59ff5c\"",
+  "Last-Modified": "Thu, 24 Dec 2026 18:27:52 GMT",
   "base": {
     "repo": {
       "name": "r-vinereg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T18:27:49Z",
   "closed_by": null,
   "created_at": "2026-12-24T13:52:14Z",
   "draft": false,
   "e_tag": "\"a5748046fc823cb4a13bc3eca05b268e38ec4e7f1beee6a526f71a0cefd4414a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hef8994"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-vinereg-feedstock/pull/2",
   "id": 6028546798,
-  "labels": [],
-  "last_fetched": "2026-12-24T13:58:31.306656Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10191718349,
+      "name": "automerge",
+      "node_id": "LA_kwDOROhMTM8AAAACX3lHzQ",
+      "url": "https://api.github.com/repos/conda-forge/r-vinereg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T18:28:23.661844Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-24T18:27:49Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-24T13:54:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T18:27:52Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6012876bf46d07e240f696d8786c7d11d1e2dc15e261566e3f6c9e50900230dc\"",
-  "Last-Modified": "Wed, 23 Dec 2026 23:34:40 GMT",
+  "ETag": "\"f90d674e370b2ea6a626cb5831b1ea61d5c0e8b75129da713dc4f31891c0f8ef\"",
+  "Last-Modified": "Thu, 24 Dec 2026 03:43:36 GMT",
   "base": {
     "repo": {
       "name": "r-cubature-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-cubature-feedstock/pull/28",
   "id": 5775278319,
-  "labels": [],
-  "last_fetched": "2026-12-23T23:43:59.133253Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891185228,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg1MjI4",
+      "url": "https://api.github.com/repos/conda-forge/r-cubature-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T03:45:13.560483Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 28,
   "state": "open",
-  "updated_at": "2026-12-23T23:34:40Z"
+  "updated_at": "2026-12-24T03:43:36Z"
 }

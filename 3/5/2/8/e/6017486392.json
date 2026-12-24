@@ -1,27 +1,29 @@
 {
+  "ETag": "\"2fa6f65dcb80d82cdc8b3c0b316c2bd274119132f7a11ff332f8880f3d5d0d8b\"",
+  "Last-Modified": "Thu, 24 Dec 2026 02:19:44 GMT",
   "base": {
     "repo": {
       "name": "checkov-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T02:19:40Z",
   "closed_by": null,
   "created_at": "2026-12-24T02:17:19Z",
   "draft": false,
   "e_tag": "\"4b017dd4ebf54996241eef246c6716c0eee2395a5c86c607966adebfb0b9d763\"",
   "head": {
-    "ref": "3.4.16_h3c35ac"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/checkov-feedstock/pull/284",
   "id": 6017486392,
   "labels": [],
-  "last_fetched": "2026-12-24T02:17:20.067449",
+  "last_fetched": "2026-12-24T02:21:28.710054Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T02:19:40Z",
   "number": 284,
-  "state": "open",
-  "updated_at": "2026-12-24T02:17:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T02:19:44Z"
 }

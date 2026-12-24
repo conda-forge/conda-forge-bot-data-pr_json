@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6aa8f643a22ea3fe26ad2016bb1a8f15361db01df4f16ad61cf011dc9d8cddd1\"",
+  "Last-Modified": "Thu, 24 Dec 2026 23:11:37 GMT",
   "base": {
     "repo": {
       "name": "r-grab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-24T23:11:33Z",
   "closed_by": null,
   "created_at": "2026-12-24T22:59:27Z",
   "draft": false,
   "e_tag": "\"afbe76d8513fe9cde17066b0464d90457e8d6cbb7b875d853c82705a873cee4a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_heb92e3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-grab-feedstock/pull/9",
   "id": 6037058624,
   "labels": [],
-  "last_fetched": "2026-12-24T22:59:28.086754",
+  "last_fetched": "2026-12-24T23:13:12.081949Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-24T23:11:33Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-24T22:59:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-24T23:11:37Z"
 }

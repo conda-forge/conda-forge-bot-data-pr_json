@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f76174268496f9a770530dc53fde475785891b441a495feafac43f3650137809\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:12:45 GMT",
+  "ETag": "\"88b20612d31623710d7dbec6bd124b2d66b73d4b97dd9af0d133c0c90ffafe2f\"",
+  "Last-Modified": "Thu, 24 Dec 2026 13:33:00 GMT",
   "base": {
     "repo": {
       "name": "pgrouting-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/pgrouting-feedstock/pull/34",
   "id": 6022769975,
-  "labels": [],
-  "last_fetched": "2026-12-24T10:42:42.648084Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891094843,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDk0ODQz",
+      "url": "https://api.github.com/repos/conda-forge/pgrouting-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-24T13:34:40.731813Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 34,
   "state": "open",
-  "updated_at": "2026-12-24T08:12:45Z"
+  "updated_at": "2026-12-24T13:33:00Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4a0a02652ca8d839281e9f7716d1325607e78f1a1d92e07da60e98d225ad5769\"",
-  "Last-Modified": "Fri, 25 Dec 2026 20:19:06 GMT",
+  "ETag": "\"1cbce09c2be5c30d6716caf7754c285f4559c5218045b777debe6c5af854e48f\"",
+  "Last-Modified": "Fri, 25 Dec 2026 22:33:43 GMT",
   "base": {
     "repo": {
       "name": "r-ampir-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-ampir-feedstock/pull/6",
   "id": 6053199386,
-  "labels": [],
-  "last_fetched": "2026-12-25T21:42:15.619844Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3613058322,
+      "name": "automerge",
+      "node_id": "LA_kwDOGe9poc7XWuUS",
+      "url": "https://api.github.com/repos/conda-forge/r-ampir-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T22:34:59.732112Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 6,
   "state": "open",
-  "updated_at": "2026-12-25T20:19:06Z"
+  "updated_at": "2026-12-25T22:33:43Z"
 }

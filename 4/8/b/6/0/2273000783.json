@@ -1,12 +1,13 @@
 {
-  "ETag": "\"c4d951d02705846ed629340d962efd5b495374be998e48c69a7832be548b23cc\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:16:00 GMT",
+  "ETag": "\"4549034314538bb897d9dbc421fbbc4c766809baac677dcf57fa215f934abe7b\"",
+  "Last-Modified": "Fri, 25 Dec 2026 19:13:37 GMT",
   "base": {
     "repo": {
       "name": "n2snusertools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T19:13:37Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-13T05:19:04Z",
   "draft": false,
   "e_tag": "\"cd61af80e687949040cef980afa4a8505a17a5acf6548c57207c5f20598cf598\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/n2snusertools-feedstock/pull/5",
   "id": 2273000783,
-  "labels": [],
-  "last_fetched": "2026-12-24T09:18:04.738547Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3177684975,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTc3Njg0OTc1",
+      "url": "https://api.github.com/repos/conda-forge/n2snusertools-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-25T19:13:39.309733Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-24T04:16:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T19:13:37Z"
 }

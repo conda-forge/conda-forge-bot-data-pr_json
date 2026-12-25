@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0cdd166eee31e7dc551ecd0c3c8f01a2baf053db51ea00c29ed356636de66299\"",
+  "Last-Modified": "Fri, 25 Dec 2026 04:08:12 GMT",
   "base": {
     "repo": {
       "name": "r-bonsai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T04:08:08Z",
   "closed_by": null,
   "created_at": "2026-12-25T04:05:35Z",
   "draft": false,
   "e_tag": "\"0f900dddebc3a4f9a7bb809bb877dce9b4213be5a3dbac8781b7690d74b824ad\"",
   "head": {
-    "ref": "0.5.0_h3c9464"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bonsai-feedstock/pull/11",
   "id": 6041018010,
   "labels": [],
-  "last_fetched": "2026-12-25T04:05:36.074590",
+  "last_fetched": "2026-12-25T04:09:40.979032Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T04:08:08Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-25T04:05:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T04:08:12Z"
 }

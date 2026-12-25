@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0980b0330c5e4247f24bb4c13102e7ed559f70ba4663ecfcf8fb9394efa31724\"",
+  "Last-Modified": "Fri, 25 Dec 2026 00:01:27 GMT",
   "base": {
     "repo": {
       "name": "r-agricolae-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T00:01:23Z",
   "closed_by": null,
   "created_at": "2026-12-24T23:58:48Z",
   "draft": false,
   "e_tag": "\"02f1ec753bd808c25201e8d9973fe8a857cf83d80f7430bdb00ea7af433e0d3b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h01032a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-agricolae-feedstock/pull/21",
   "id": 6037828205,
   "labels": [],
-  "last_fetched": "2026-12-24T23:58:49.124400",
+  "last_fetched": "2026-12-25T00:02:55.588451Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T00:01:23Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-24T23:58:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T00:01:27Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"5f360675219c95ac8a4dee0cedf16008891f897fcdc60c9e3738bda2e42f172a\"",
-  "Last-Modified": "Thu, 24 Dec 2026 22:11:05 GMT",
+  "ETag": "\"060951f562397e8893964a4f671ea30027397dac4eac32ccf4109606380ca873\"",
+  "Last-Modified": "Fri, 25 Dec 2026 17:08:56 GMT",
   "base": {
     "repo": {
       "name": "r-rayrender-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T17:08:54Z",
   "closed_by": null,
   "created_at": "2026-12-24T05:14:24Z",
   "draft": false,
   "e_tag": "\"8db3daa56a00e56a19fef79fd1fe283f2671d6e12f756c65c6938ac149d329a5\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h727fc3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rayrender-feedstock/pull/16",
   "id": 6020071547,
-  "labels": [],
-  "last_fetched": "2026-12-24T22:28:20.833516Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3442109027,
+      "name": "automerge",
+      "node_id": "LA_kwDOGM8Jus7NKmpj",
+      "url": "https://api.github.com/repos/conda-forge/r-rayrender-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T17:09:40.681550Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T17:08:54Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-24T22:11:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T17:08:56Z"
 }

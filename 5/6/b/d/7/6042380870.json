@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ffa2fbcc1ed68ff58c29c690dc0341d88a0a779fe644f74403f81e2972491e41\"",
+  "Last-Modified": "Fri, 25 Dec 2026 05:57:06 GMT",
   "base": {
     "repo": {
       "name": "grakel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T05:57:03Z",
   "closed_by": null,
   "created_at": "2026-12-25T05:50:15Z",
   "draft": false,
   "e_tag": "\"43e5f240cba7afa12ef554429f4812601aec4843e2c861fa0e0c0c1cc30611bc\"",
   "head": {
-    "ref": "0.1.12_h855d95"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/grakel-feedstock/pull/22",
   "id": 6042380870,
   "labels": [],
-  "last_fetched": "2026-12-25T05:50:16.055690",
+  "last_fetched": "2026-12-25T05:58:33.379779Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T05:57:03Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-25T05:50:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T05:57:06Z"
 }

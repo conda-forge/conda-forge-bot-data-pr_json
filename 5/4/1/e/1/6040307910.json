@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a0982a3eaa06dff4d3c61532fe39a1463c4fcbf5bc762ba46ae5e0a7999c6d17\"",
-  "Last-Modified": "Fri, 25 Dec 2026 17:07:27 GMT",
+  "ETag": "\"4a8f29294c5fac8e194ad141a1b184b86d87e37c6e2ca1d66887cd17688f773d\"",
+  "Last-Modified": "Fri, 25 Dec 2026 17:09:35 GMT",
   "base": {
     "repo": {
       "name": "r-tidygraph-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T17:09:33Z",
   "closed_by": null,
   "created_at": "2026-12-25T03:08:32Z",
   "draft": false,
   "e_tag": "\"df1287f459601adadd6b37b63ece8a5d3bb1a43c895e23ca751dd5c48c27f1a1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb01505"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tidygraph-feedstock/pull/20",
   "id": 6040307910,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-tidygraph-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-25T17:09:16.871634Z",
+  "last_fetched": "2026-12-25T17:11:16.055704Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T17:09:33Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-25T17:07:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T17:09:35Z"
 }

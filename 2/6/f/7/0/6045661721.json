@@ -1,29 +1,41 @@
 {
-  "ETag": "\"1d1991f348b3e2f39062cb8ea05e5a47c2742c3b9cd6bf7f3e492974661a9f54\"",
-  "Last-Modified": "Fri, 25 Dec 2026 09:59:58 GMT",
+  "ETag": "\"dba812736fb6904aaa30d27b8992d600dfc1e3a374efc515fb12bfec984073ee\"",
+  "Last-Modified": "Fri, 25 Dec 2026 17:33:42 GMT",
   "base": {
     "repo": {
       "name": "r-visualizer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T17:33:38Z",
   "closed_by": null,
   "created_at": "2026-12-25T09:58:23Z",
   "draft": false,
   "e_tag": "\"97a8c83b51bb045087edd05984748bd5230f4164d24c24491db6ff2b8868e27d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd33175"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-visualizer-feedstock/pull/15",
   "id": 6045661721,
-  "labels": [],
-  "last_fetched": "2026-12-25T13:28:55.965780Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4145019821,
+      "name": "automerge",
+      "node_id": "LA_kwDOHW6vZc73D_ut",
+      "url": "https://api.github.com/repos/conda-forge/r-visualizer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T17:34:35.049741Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T17:33:38Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-25T09:59:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T17:33:42Z"
 }

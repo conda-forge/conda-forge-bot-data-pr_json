@@ -1,27 +1,41 @@
 {
+  "ETag": "\"41612e871efcd4fb38491b5350a774f25e639fcf786c7cf71cf09fbd121c4c29\"",
+  "Last-Modified": "Fri, 25 Dec 2026 22:48:45 GMT",
   "base": {
     "repo": {
       "name": "r-gtsummary-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T22:48:41Z",
   "closed_by": null,
   "created_at": "2026-12-25T20:36:34Z",
   "draft": false,
   "e_tag": "\"e6cffe43e61c7c808bc8cefeda555b5b813fb30b61b21800e6f1545b21f1aae8\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h808e14"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-gtsummary-feedstock/pull/46",
   "id": 6053478241,
-  "labels": [],
-  "last_fetched": "2026-12-25T20:36:35.406307",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2006592006,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMDA2NTkyMDA2",
+      "url": "https://api.github.com/repos/conda-forge/r-gtsummary-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T22:49:58.580028Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T22:48:41Z",
   "number": 46,
-  "state": "open",
-  "updated_at": "2026-12-25T20:36:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T22:48:45Z"
 }

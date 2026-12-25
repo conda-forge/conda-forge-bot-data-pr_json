@@ -1,29 +1,41 @@
 {
-  "ETag": "\"3eb27b835a7c4a2d8d0e0d5d65a7d32acb0d08c68a1c69ca2d1e3dc1f41f45c8\"",
-  "Last-Modified": "Fri, 25 Dec 2026 02:10:15 GMT",
+  "ETag": "\"5150fd3e716090bd0de72454d91f16a62bd1789a8c5a178b910354d5bb13fee3\"",
+  "Last-Modified": "Fri, 25 Dec 2026 17:18:32 GMT",
   "base": {
     "repo": {
       "name": "r-wheatmap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T17:18:30Z",
   "closed_by": null,
   "created_at": "2026-12-25T02:07:41Z",
   "draft": false,
   "e_tag": "\"206b792bc2080346c4ed109ed7b9e80f01d459d1c80ca486ec8fd1724b22d9dc\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h743ada"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-wheatmap-feedstock/pull/11",
   "id": 6039517684,
-  "labels": [],
-  "last_fetched": "2026-12-25T02:33:09.274901Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891323877,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzIzODc3",
+      "url": "https://api.github.com/repos/conda-forge/r-wheatmap-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T17:19:49.296733Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T17:18:30Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-25T02:10:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T17:18:32Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c291bc2123214e2dec84f176f20b0c184e2ba873e6e008dd341fb78a0a9ccf90\"",
+  "Last-Modified": "Fri, 25 Dec 2026 00:00:40 GMT",
   "base": {
     "repo": {
       "name": "nickel-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T00:00:36Z",
   "closed_by": null,
   "created_at": "2026-12-24T23:41:58Z",
   "draft": false,
   "e_tag": "\"68557455eabaf1e6ddfb2c252a5ebf0d3b13ebf9c127bdbb5ec089976dd716ae\"",
   "head": {
-    "ref": "1.19.0_h3f4d26"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nickel-feedstock/pull/13",
   "id": 6037607810,
   "labels": [],
-  "last_fetched": "2026-12-24T23:41:58.909271",
+  "last_fetched": "2026-12-25T00:02:00.886392Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T00:00:36Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-24T23:41:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T00:00:40Z"
 }

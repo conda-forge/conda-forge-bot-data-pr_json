@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e09c2d12857423a0547374fcdc2abaa640493d743a9f55032d5b8a844915eadd\"",
+  "Last-Modified": "Fri, 25 Dec 2026 08:32:55 GMT",
   "base": {
     "repo": {
       "name": "r-rcarb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T08:32:51Z",
   "closed_by": null,
   "created_at": "2026-12-25T08:30:18Z",
   "draft": false,
   "e_tag": "\"e579ee0f459fb7051a6894754118397d858cade60b105ee478214837ed3712c1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hffe99d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rcarb-feedstock/pull/11",
   "id": 6044540467,
   "labels": [],
-  "last_fetched": "2026-12-25T08:30:19.273093",
+  "last_fetched": "2026-12-25T08:34:05.159870Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T08:32:51Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-25T08:30:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T08:32:55Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"1087ffb1713882a557fa7c2849e2811747c3286986dbfdd7ff04846f6e1a46a6\"",
-  "Last-Modified": "Fri, 25 Dec 2026 22:29:26 GMT",
+  "ETag": "\"e18149d8b76f0a2cd7438b8da2ccde38a3ca7573de411a483d8810765a0f007e\"",
+  "Last-Modified": "Fri, 25 Dec 2026 22:31:07 GMT",
   "base": {
     "repo": {
       "name": "cadwyn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T22:31:03Z",
   "closed_by": null,
   "created_at": "2026-12-21T05:23:59Z",
   "draft": false,
   "e_tag": "\"7b71e8fc4101f70526168fd20cceb08e313c16f5d361b31f5d29fda7dc66c9a3\"",
   "head": {
-    "ref": "9.2.1_hcd0e6d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cadwyn-feedstock/pull/35",
   "id": 5945710180,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/cadwyn-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-25T22:30:56.582579Z",
+  "last_fetched": "2026-12-25T22:32:40.079915Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T22:31:03Z",
   "number": 35,
-  "state": "open",
-  "updated_at": "2026-12-25T22:29:26Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T22:31:07Z"
 }

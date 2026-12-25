@@ -1,29 +1,41 @@
 {
-  "ETag": "\"59278037fbc9ea11805f89ed8a8c790f55c9cc663370166ca36a457bb212bf18\"",
-  "Last-Modified": "Fri, 25 Dec 2026 21:13:41 GMT",
+  "ETag": "\"a1ab68d31030053f1cf855de45e0535c9a92d48afa9ca920894a0ffbfdb683fc\"",
+  "Last-Modified": "Fri, 25 Dec 2026 21:40:17 GMT",
   "base": {
     "repo": {
       "name": "r-influencer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T21:40:15Z",
   "closed_by": null,
   "created_at": "2026-12-25T10:27:15Z",
   "draft": false,
   "e_tag": "\"7af798cda046c5d4a4787982731ff832e94050b9d9187199307a5d9fd7008acb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h072894"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-influencer-feedstock/pull/16",
   "id": 6046026123,
-  "labels": [],
-  "last_fetched": "2026-12-25T21:15:22.905450Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891246955,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjQ2OTU1",
+      "url": "https://api.github.com/repos/conda-forge/r-influencer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T21:41:01.764054Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T21:40:15Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-25T21:13:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T21:40:17Z"
 }

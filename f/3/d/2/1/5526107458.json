@@ -1,13 +1,13 @@
 {
-  "ETag": "\"65c21be73be3e098ecc2004e9a55e10a3e3d10672ed6c9f11834d39db17d9026\"",
-  "Last-Modified": "Fri, 27 Nov 2026 11:50:33 GMT",
+  "ETag": "\"3486d54f2434e6f5871eb4a71ef0fa80d6d0ca358b6116733d71467df1e5c58d\"",
+  "Last-Modified": "Fri, 25 Dec 2026 18:20:10 GMT",
   "base": {
     "repo": {
       "name": "r-seqminer-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-25T18:20:10Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-27T11:48:49Z",
   "draft": false,
   "e_tag": "\"50941cfb5d8066f58e0b9cee9bf3ebb288129fec9d7fbc43f4048b0a6c284587\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-seqminer-feedstock/pull/22",
   "id": 5526107458,
-  "labels": [],
-  "last_fetched": "2026-12-18T17:58:21.659301Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-25T18:20:13.906931Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-11-27T11:50:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T18:20:10Z"
 }

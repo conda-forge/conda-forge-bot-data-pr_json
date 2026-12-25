@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ee1def7d9841219836fb03b416c835ee64f36403f4c234b467491f3023a8f7c0\"",
+  "Last-Modified": "Fri, 25 Dec 2026 00:10:49 GMT",
   "base": {
     "repo": {
       "name": "r-pgirmess-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T00:10:44Z",
   "closed_by": null,
   "created_at": "2026-12-25T00:08:08Z",
   "draft": false,
   "e_tag": "\"1ff7c97d37b2500805cd51671c890440e4cd42a87891d2dc05040924e2f1f6d0\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h22be23"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-pgirmess-feedstock/pull/17",
   "id": 6037953463,
   "labels": [],
-  "last_fetched": "2026-12-25T00:08:09.548268",
+  "last_fetched": "2026-12-25T00:12:24.800793Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T00:10:44Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-25T00:08:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T00:10:49Z"
 }

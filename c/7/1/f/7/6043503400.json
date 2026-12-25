@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1e8dd5c0386408e46ac447f1b4c2b2805ba15a9d11dd1d23fc57ca8e8f8cfa52\"",
-  "Last-Modified": "Fri, 25 Dec 2026 07:15:09 GMT",
+  "ETag": "\"bf8c5359551f0c35014b620148a38e6817a6151360d9c804be48795cf023c2a1\"",
+  "Last-Modified": "Fri, 25 Dec 2026 19:08:49 GMT",
   "base": {
     "repo": {
       "name": "redis-dict-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T19:08:49Z",
   "closed_by": null,
   "created_at": "2026-12-25T07:13:19Z",
   "draft": false,
   "e_tag": "\"d9feaf3784199b369e43e4d1a3b9acaf5be6404bfddef1c8856e67cf1def735f\"",
   "head": {
-    "ref": "3.6.0_h41cc7b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/redis-dict-feedstock/pull/28",
   "id": 6043503400,
   "labels": [],
-  "last_fetched": "2026-12-25T09:29:25.915109Z",
+  "last_fetched": "2026-12-25T19:10:21.115017Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T19:08:49Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2026-12-25T07:15:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T19:08:49Z"
 }

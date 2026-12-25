@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dc737446206d05ae8d930f6035b357bdf86db37e0854a164af54e7bd2287743d\"",
-  "Last-Modified": "Wed, 23 Dec 2026 18:58:14 GMT",
+  "ETag": "\"32fe692afa966e2e295bcca3749e5f8ab000e67d804493d2ec3d957b4373c5a3\"",
+  "Last-Modified": "Fri, 25 Dec 2026 14:54:25 GMT",
   "base": {
     "repo": {
       "name": "autobahn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/autobahn-feedstock/pull/94",
   "id": 6009910692,
-  "labels": [],
-  "last_fetched": "2026-12-23T19:28:41.226912Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890796034,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzk2MDM0",
+      "url": "https://api.github.com/repos/conda-forge/autobahn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T14:55:55.156814Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 94,
   "state": "open",
-  "updated_at": "2026-12-23T18:58:14Z"
+  "updated_at": "2026-12-25T14:54:25Z"
 }

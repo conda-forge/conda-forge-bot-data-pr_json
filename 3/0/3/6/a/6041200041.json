@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cec673b8b401a63ea22815f29b1656685f155f55f064bc88fcec19f84e5cddc4\"",
-  "Last-Modified": "Fri, 25 Dec 2026 04:21:18 GMT",
+  "ETag": "\"b2501e21358552e8da6c6c5d7ef475191d90fa741d7224550dab7cab74301dba\"",
+  "Last-Modified": "Fri, 25 Dec 2026 12:17:15 GMT",
   "base": {
     "repo": {
       "name": "ffmpeg-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/ffmpeg-feedstock/pull/430",
   "id": 6041200041,
-  "labels": [],
-  "last_fetched": "2026-12-25T07:18:42.268115Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890876355,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc2MzU1",
+      "url": "https://api.github.com/repos/conda-forge/ffmpeg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-25T12:18:57.587224Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 430,
   "state": "open",
-  "updated_at": "2026-12-25T04:21:18Z"
+  "updated_at": "2026-12-25T12:17:15Z"
 }

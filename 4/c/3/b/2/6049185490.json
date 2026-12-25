@@ -1,27 +1,29 @@
 {
+  "ETag": "\"599eb3a8dec413ee979cd3fa9d1a92e1a92d5e8d0e145298ef3125e056b71a04\"",
+  "Last-Modified": "Fri, 25 Dec 2026 14:39:59 GMT",
   "base": {
     "repo": {
       "name": "r-mbess-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T14:39:55Z",
   "closed_by": null,
   "created_at": "2026-12-25T14:37:08Z",
   "draft": false,
   "e_tag": "\"98fca906d67920794cfa18daf214be75c221fa252a521deb0b8a984b1b0a103c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hcb99f1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mbess-feedstock/pull/21",
   "id": 6049185490,
   "labels": [],
-  "last_fetched": "2026-12-25T14:37:09.344596",
+  "last_fetched": "2026-12-25T14:41:18.572690Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-25T14:39:55Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-25T14:37:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T14:39:59Z"
 }

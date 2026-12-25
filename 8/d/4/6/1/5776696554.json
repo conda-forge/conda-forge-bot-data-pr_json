@@ -1,29 +1,29 @@
 {
-  "ETag": "\"69104ff8984547682a243081b139924595feba8ce9d466ca526567912121b292\"",
-  "Last-Modified": "Fri, 11 Dec 2026 14:23:22 GMT",
+  "ETag": "\"94606146aa03741c61c5824b045792473f8ff2c5d60af64cb140d586d78709d3\"",
+  "Last-Modified": "Fri, 25 Dec 2026 17:25:55 GMT",
   "base": {
     "repo": {
       "name": "r-terra-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-25T17:25:55Z",
   "closed_by": null,
   "created_at": "2026-12-11T14:21:50Z",
   "draft": false,
   "e_tag": "\"b0f281d8f8ffd72ccabcbbe55621532658cda4062b80c8d5a61b2ef556f1d920\"",
   "head": {
-    "ref": "rebuild-geos3151-0-1_h22eeec"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-terra-feedstock/pull/153",
   "id": 5776696554,
   "labels": [],
-  "last_fetched": "2026-12-18T15:42:55.524692Z",
+  "last_fetched": "2026-12-25T17:27:42.798386Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-25T17:25:55Z",
   "number": 153,
-  "state": "open",
-  "updated_at": "2026-12-11T14:23:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-25T17:25:55Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ff25bb0a30293b40b7bf28953b9462ee9f92b252e6d8dc1a90044b708f4f0c61\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:20:43 GMT",
+  "ETag": "\"e399741221b9d08f9dc88446818e963446bbe18b195253856b45ca61dae644fe\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:49:14 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-databricks-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-databricks-feedstock/pull/86",
   "id": 6019274725,
-  "labels": [],
-  "last_fetched": "2026-12-24T08:21:24.929419Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746829680,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODI5Njgw",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-databricks-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:50:25.543231Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 86,
   "state": "open",
-  "updated_at": "2026-12-24T04:20:43Z"
+  "updated_at": "2026-12-26T17:49:14Z"
 }

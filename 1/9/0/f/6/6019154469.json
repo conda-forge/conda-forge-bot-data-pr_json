@@ -1,18 +1,18 @@
 {
-  "ETag": "\"6cf5cd712a63bed50e6f3462e3d8459f5f934554d47467cfd891f4869db6d046\"",
-  "Last-Modified": "Sat, 26 Dec 2026 17:44:25 GMT",
+  "ETag": "\"f95458863b85bba57370cedbc944b04e65dafa34258dce3aca916602d1cd9b94\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:46:34 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-openai-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T17:46:31Z",
   "closed_by": null,
   "created_at": "2026-12-24T04:10:28Z",
   "draft": false,
   "e_tag": "\"be157eb1b07ec2366ee1156dcbd1d6e24afab5aed06b83230016d4dce818f1a5\"",
   "head": {
-    "ref": "3.0.1_hd11bdb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-openai-feedstock/pull/18",
   "id": 6019154469,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-openai-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-26T17:46:13.112773Z",
+  "last_fetched": "2026-12-26T17:48:14.256895Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T17:46:31Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-26T17:44:25Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T17:46:34Z"
 }

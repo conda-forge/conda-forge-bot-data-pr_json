@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f5747b0f3d255966f2dd706f132a21af7093946f7455af67fe8a67fc348bf9fb\"",
+  "Last-Modified": "Sat, 26 Dec 2026 04:29:48 GMT",
   "base": {
     "repo": {
       "name": "r-umx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T04:29:44Z",
   "closed_by": null,
   "created_at": "2026-12-26T04:26:41Z",
   "draft": false,
   "e_tag": "\"75434f32fa45c478f8a06893dba54e6f650f57852cad536bb3d5a53ff2129fb1\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6187d7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-umx-feedstock/pull/23",
   "id": 6058500481,
   "labels": [],
-  "last_fetched": "2026-12-26T04:26:42.244597",
+  "last_fetched": "2026-12-26T04:31:25.638816Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T04:29:44Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-26T04:26:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T04:29:48Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"051caaa229844339f0696f135a52966852be46101867285c009f5f13ab652506\"",
+  "Last-Modified": "Sat, 26 Dec 2026 21:11:11 GMT",
   "base": {
     "repo": {
       "name": "onefetch-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T21:11:07Z",
   "closed_by": null,
   "created_at": "2026-12-26T21:00:38Z",
   "draft": false,
   "e_tag": "\"9f905e40d54bdb47372b0519b6d9d5a5a82f0068240e84e7eb8b338f9bfd8cb1\"",
   "head": {
-    "ref": "3.6.0_h944f99"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/onefetch-feedstock/pull/18",
   "id": 6069775164,
   "labels": [],
-  "last_fetched": "2026-12-26T21:00:38.792432",
+  "last_fetched": "2026-12-26T21:12:44.785122Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T21:11:07Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-26T21:00:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T21:11:11Z"
 }

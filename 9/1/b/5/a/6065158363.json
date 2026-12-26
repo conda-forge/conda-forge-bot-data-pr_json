@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c40048eb8f6eccc5e047b870902329fff84387cf9456217b35b443d87acbd2fa\"",
+  "Last-Modified": "Sat, 26 Dec 2026 14:53:51 GMT",
   "base": {
     "repo": {
       "name": "r-cenroc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T14:53:47Z",
   "closed_by": null,
   "created_at": "2026-12-26T14:46:44Z",
   "draft": false,
   "e_tag": "\"ca5fad3595f11b009fcf26f299fa01e25587f5c88f2dc2ad4f2fae19679c144b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc7e363"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-cenroc-feedstock/pull/6",
   "id": 6065158363,
   "labels": [],
-  "last_fetched": "2026-12-26T14:46:44.856073",
+  "last_fetched": "2026-12-26T14:55:31.711618Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T14:53:47Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-26T14:46:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T14:53:51Z"
 }

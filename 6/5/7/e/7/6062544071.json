@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d85c3c2036f2b6b5daaddd67fbc72e86f90268799f32f4654427ebc6ec49f1d6\"",
+  "Last-Modified": "Sat, 26 Dec 2026 11:07:12 GMT",
   "base": {
     "repo": {
       "name": "r-longitudinal-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T11:07:07Z",
   "closed_by": null,
   "created_at": "2026-12-26T11:04:49Z",
   "draft": false,
   "e_tag": "\"fda4bdf0a77c1300ad49e817efb7bb3c163e9f628d0b0d5262be2f48db5e5190\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h663aa3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-longitudinal-feedstock/pull/13",
   "id": 6062544071,
   "labels": [],
-  "last_fetched": "2026-12-26T11:04:50.465750",
+  "last_fetched": "2026-12-26T11:09:04.225397Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T11:07:07Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-26T11:04:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T11:07:12Z"
 }

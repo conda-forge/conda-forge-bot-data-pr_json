@@ -1,6 +1,6 @@
 {
-  "ETag": "\"41b986447095c4bc20bc4ce22d7033dfbf70e521427791d07113abc775c15dac\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:09:20 GMT",
+  "ETag": "\"d22f19a38533c09375c978869972c2bf139c928e65abc5bf25c3995ccaddee80\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:47:58 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-apache-iceberg-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-apache-iceberg-feedstock/pull/20",
   "id": 6022711952,
-  "labels": [],
-  "last_fetched": "2026-12-24T08:42:13.280870Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6975127144,
+      "name": "automerge",
+      "node_id": "LA_kwDOL-KiQM8AAAABn7_-aA",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-apache-iceberg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:49:11.462310Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 20,
   "state": "open",
-  "updated_at": "2026-12-24T08:09:20Z"
+  "updated_at": "2026-12-26T17:47:58Z"
 }

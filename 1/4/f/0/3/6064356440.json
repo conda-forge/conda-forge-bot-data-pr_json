@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f2893ad3d30f121e281916a6adb5a68c36b48350f3bc160db500e8d44f24f3a4\"",
-  "Last-Modified": "Sat, 26 Dec 2026 13:48:25 GMT",
+  "ETag": "\"c5994eb77d16023c39b6ef2262d1e0fe2ab54f3a1fd52d11728c02a39556d4a9\"",
+  "Last-Modified": "Sat, 26 Dec 2026 18:48:58 GMT",
   "base": {
     "repo": {
       "name": "r-phangorn-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-phangorn-feedstock/pull/27",
   "id": 6064356440,
-  "labels": [],
-  "last_fetched": "2026-12-26T14:14:56.503807Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891255410,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjU1NDEw",
+      "url": "https://api.github.com/repos/conda-forge/r-phangorn-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T18:50:28.663186Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 27,
   "state": "open",
-  "updated_at": "2026-12-26T13:48:25Z"
+  "updated_at": "2026-12-26T18:48:58Z"
 }

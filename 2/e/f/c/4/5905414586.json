@@ -1,13 +1,13 @@
 {
-  "ETag": "\"033a1ed8a8369c10643baedc678e4ac93451d5f5b4aefd0b9b87a3e031899ccf\"",
-  "Last-Modified": "Fri, 18 Dec 2026 11:09:57 GMT",
+  "ETag": "\"4e9a7c37a27daea8e3fd5c004910c54af128bc5fd09e698b294d5e5c71cab796\"",
+  "Last-Modified": "Sat, 26 Dec 2026 18:19:32 GMT",
   "base": {
     "repo": {
       "name": "mlx-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T18:19:32Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-18T10:38:05Z",
   "draft": false,
   "e_tag": "\"2400973f19147ff74f7d709a59280ac9bd9f5d8bd1f37f30be89ccbc5bc28969\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/mlx-feedstock/pull/120",
   "id": 5905414586,
-  "labels": [],
-  "last_fetched": "2026-12-25T14:31:50.481470Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T18:19:34.959990Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 120,
-  "state": "open",
-  "updated_at": "2026-12-18T11:09:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T18:19:32Z"
 }

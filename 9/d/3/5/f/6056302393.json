@@ -1,27 +1,29 @@
 {
+  "ETag": "\"edb98e1bdd0a7dda75058121dd1b65ea086a7f42cafb1b00552b0283f47f711d\"",
+  "Last-Modified": "Sat, 26 Dec 2026 00:54:15 GMT",
   "base": {
     "repo": {
       "name": "tensordict-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T00:54:12Z",
   "closed_by": null,
   "created_at": "2026-12-26T00:51:50Z",
   "draft": false,
   "e_tag": "\"e792244bf3be3e5d1aa833b1866a4c2991f3b64075682244e982e033d3d77758\"",
   "head": {
-    "ref": "0.16.2_h805015"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tensordict-feedstock/pull/76",
   "id": 6056302393,
   "labels": [],
-  "last_fetched": "2026-12-26T00:51:51.397401",
+  "last_fetched": "2026-12-26T00:55:53.245945Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T00:54:12Z",
   "number": 76,
-  "state": "open",
-  "updated_at": "2026-12-26T00:51:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T00:54:15Z"
 }

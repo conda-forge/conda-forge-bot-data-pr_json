@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a82408893002834adc1fca55e7756cb5e9fc9b989e5a0d61226d504a32107e89\"",
-  "Last-Modified": "Sat, 26 Dec 2026 04:08:37 GMT",
+  "ETag": "\"78cd9ada532ebe75f24a77f6c5c74d66622d3c53abee5bd17d713ceb15d80de1\"",
+  "Last-Modified": "Sat, 26 Dec 2026 11:17:35 GMT",
   "base": {
     "repo": {
       "name": "cargo-update-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/cargo-update-feedstock/pull/21",
   "id": 6058059774,
-  "labels": [],
-  "last_fetched": "2026-12-26T09:28:17.447242Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10636991387,
+      "name": "automerge",
+      "node_id": "LA_kwDOR8zJY88AAAACegObmw",
+      "url": "https://api.github.com/repos/conda-forge/cargo-update-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T11:19:05.310776Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 21,
   "state": "open",
-  "updated_at": "2026-12-26T04:08:37Z"
+  "updated_at": "2026-12-26T11:17:35Z"
 }

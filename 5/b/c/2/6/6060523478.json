@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4532ed0550b5b35ab96a7310ae93e003645fdcff5d52f5ba0c4f188b57532d6b\"",
+  "Last-Modified": "Sat, 26 Dec 2026 07:54:10 GMT",
   "base": {
     "repo": {
       "name": "r-greg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T07:54:07Z",
   "closed_by": null,
   "created_at": "2026-12-26T07:50:50Z",
   "draft": false,
   "e_tag": "\"35b6a859b2c9c649c9f11fa2cba6595bcd43cd1c4b73fc150b3b0885cf98e892\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7e1031"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-greg-feedstock/pull/6",
   "id": 6060523478,
   "labels": [],
-  "last_fetched": "2026-12-26T07:50:51.167559",
+  "last_fetched": "2026-12-26T07:55:34.484067Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T07:54:07Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-26T07:50:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T07:54:10Z"
 }

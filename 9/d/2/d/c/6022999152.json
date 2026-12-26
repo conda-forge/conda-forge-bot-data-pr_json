@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c71fbaffb460cd5ccd70e25159dfafd389b4beb2535918be3cccd0e7979c9736\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:26:39 GMT",
+  "ETag": "\"0356e6f356e3e2ebf992ad58c89b4c03f007b64b966e9467131bdd79389a44a9\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:53:14 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-snowflake-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-snowflake-feedstock/pull/90",
   "id": 6022999152,
-  "labels": [],
-  "last_fetched": "2026-12-24T11:59:33.348076Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746835455,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODM1NDU1",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-snowflake-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:54:56.253965Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 90,
   "state": "open",
-  "updated_at": "2026-12-24T08:26:39Z"
+  "updated_at": "2026-12-26T17:53:14Z"
 }

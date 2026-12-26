@@ -1,4 +1,6 @@
 {
+  "ETag": "\"0bb24d4b1dcc5c9585a863568d101ab5ac8f2350f2804ad4ed2c172f48d821a4\"",
+  "Last-Modified": "Sat, 26 Dec 2026 15:12:34 GMT",
   "base": {
     "repo": {
       "name": "types-paramiko-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/types-paramiko-feedstock/pull/88",
   "id": 6063320489,
-  "labels": [],
-  "last_fetched": "2026-12-26T12:15:47.287874",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3104595872,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTA0NTk1ODcy",
+      "url": "https://api.github.com/repos/conda-forge/types-paramiko-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T15:12:54.539106Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 88,
   "state": "open",
-  "updated_at": "2026-12-26T12:15:46Z"
+  "updated_at": "2026-12-26T15:12:34Z"
 }

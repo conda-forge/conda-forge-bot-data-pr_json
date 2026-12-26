@@ -1,13 +1,13 @@
 {
-  "ETag": "\"6a5126f2d833e649a0802c987df5e44bad663f69a89e8c6ac046cc51580f3516\"",
-  "Last-Modified": "Fri, 27 Nov 2026 10:39:15 GMT",
+  "ETag": "\"646221f21723ccfb8897dd9099a9c18a4c902f7ab6558c979c93d030b89f3348\"",
+  "Last-Modified": "Sat, 26 Dec 2026 01:01:15 GMT",
   "base": {
     "repo": {
       "name": "r-bamlss-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T01:01:15Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-27T10:26:09Z",
   "draft": false,
   "e_tag": "\"53f4e34840ba0c790bc8bec51b8c314e4eca8fb75f8bce23f59f3d157cd771fe\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-bamlss-feedstock/pull/15",
   "id": 5525044331,
-  "labels": [],
-  "last_fetched": "2026-12-18T22:14:03.423738Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T01:01:18.690691Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-11-27T10:39:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T01:01:15Z"
 }

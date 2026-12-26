@@ -1,6 +1,6 @@
 {
-  "ETag": "\"11dc1ae7fbadd48cca226428504a79744cb4826b9918cfb195ab0a0af6269a7a\"",
-  "Last-Modified": "Sat, 26 Dec 2026 18:51:16 GMT",
+  "ETag": "\"331ccda70ee808fbf89ffba97770b726f3f6d5d3ce69a3b104c410815950b3e5\"",
+  "Last-Modified": "Sat, 26 Dec 2026 20:39:07 GMT",
   "base": {
     "repo": {
       "name": "mlx-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/mlx-feedstock/pull/121",
   "id": 5978240852,
-  "labels": [],
-  "last_fetched": "2026-12-26T19:28:17.354883Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6338598055,
+      "name": "automerge",
+      "node_id": "LA_kwDOK7IVyc8AAAABec9Upw",
+      "url": "https://api.github.com/repos/conda-forge/mlx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T20:40:49.198217Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 121,
   "state": "open",
-  "updated_at": "2026-12-26T18:51:16Z"
+  "updated_at": "2026-12-26T20:39:07Z"
 }

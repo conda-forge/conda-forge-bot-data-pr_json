@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7c1e78cb4270f366328f07ac1f44b0e2bb6641fb4d48a25930e0879898bbe121\"",
-  "Last-Modified": "Fri, 04 Dec 2026 20:28:49 GMT",
+  "ETag": "\"9bf793b2a12a72fbdce7fdf9b9b03919899b485f2fdf6056cd6e8dc36a82d0e1\"",
+  "Last-Modified": "Sat, 26 Dec 2026 02:21:04 GMT",
   "base": {
     "repo": {
       "name": "r-admiraldev-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T02:21:04Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-04T20:28:48Z",
   "draft": false,
   "e_tag": "\"086511785cff490e66c9adf2dbfaafa30924f5a68bd596533c9efea52a982ed9\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-admiraldev-feedstock/pull/6",
   "id": 5653845744,
-  "labels": [],
-  "last_fetched": "2026-12-19T01:44:47.261384Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T02:21:07.689442Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-04T20:30:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T02:21:04Z"
 }

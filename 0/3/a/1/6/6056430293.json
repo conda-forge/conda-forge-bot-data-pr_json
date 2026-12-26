@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7c615c9d5ebf78179b9389f41d1c7ecfb4ce265ad77f37bde2ad0ccf31330284\"",
+  "Last-Modified": "Sat, 26 Dec 2026 01:05:29 GMT",
   "base": {
     "repo": {
       "name": "r-correlation-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T01:05:25Z",
   "closed_by": null,
   "created_at": "2026-12-26T01:03:00Z",
   "draft": false,
   "e_tag": "\"26cfeccc61b17352f41748da0ffceab6079262e49e409ce3477a348d54021991\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6b1fc8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-correlation-feedstock/pull/24",
   "id": 6056430293,
   "labels": [],
-  "last_fetched": "2026-12-26T01:03:01.480892",
+  "last_fetched": "2026-12-26T01:06:48.738501Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T01:05:25Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-26T01:03:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T01:05:29Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"e1db6a4eb008e4f4f27f9a4fe92585a899114928f042e6f5cb5d04736c202a91\"",
-  "Last-Modified": "Sat, 26 Dec 2026 15:01:45 GMT",
+  "ETag": "\"11e00da1add11bc06c30c92207ea65b6cf744fe638e2126b3310e4f61905d39e\"",
+  "Last-Modified": "Sat, 26 Dec 2026 15:03:56 GMT",
   "base": {
     "repo": {
       "name": "types-toml-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T15:03:54Z",
   "closed_by": null,
   "created_at": "2026-12-26T14:04:31Z",
   "draft": false,
   "e_tag": "\"f3671fc378a4a4bc81ab7e986f59e648c185564721476693c3d52560f0297fd9\"",
   "head": {
-    "ref": "0.10.8.20261226_h606cc8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/types-toml-feedstock/pull/27",
   "id": 6064632749,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/types-toml-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-26T15:03:18.839371Z",
+  "last_fetched": "2026-12-26T15:05:38.050501Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T15:03:54Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-26T15:01:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T15:03:56Z"
 }

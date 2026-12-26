@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3b73ab0cfa78e4453ce7c2fdb3fb754fcbd57837a02d13a6b872fc46b89aa483\"",
-  "Last-Modified": "Sat, 26 Dec 2026 17:58:13 GMT",
+  "ETag": "\"7f858686d3fb70282ac14bbdf3e324f763520ec577a1cf02b0ed5b902426922e\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:58:11 GMT",
   "base": {
     "repo": {
       "name": "remage-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/remage-feedstock/pull/54",
   "id": 5787989937,
-  "labels": [],
-  "last_fetched": "2026-12-26T17:59:34.385993Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:58:13.922037Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 54,
   "state": "closed",
-  "updated_at": "2026-12-26T17:58:13Z"
+  "updated_at": "2026-12-26T17:58:11Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c4074aa8c0ba0eff5358feee450c981f2f07d56057b0ad90fae1f33e234d7e83\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:25:30 GMT",
+  "ETag": "\"44ccd35de0ca2a5960dc48ad2ef233d3cb082b023cedfb29d6d06ee9f3cb2234\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:52:19 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-papermill-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-papermill-feedstock/pull/43",
   "id": 6022979725,
-  "labels": [],
-  "last_fetched": "2026-12-24T13:17:35.463328Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746834230,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODM0MjMw",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-papermill-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:53:26.503081Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 43,
   "state": "open",
-  "updated_at": "2026-12-24T08:25:30Z"
+  "updated_at": "2026-12-26T17:52:19Z"
 }

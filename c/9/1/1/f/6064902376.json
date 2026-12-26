@@ -1,27 +1,29 @@
 {
+  "ETag": "\"824e59719f32f266fb94dc855763767514b90b1771689b1db8524a171116e3a3\"",
+  "Last-Modified": "Sat, 26 Dec 2026 14:28:38 GMT",
   "base": {
     "repo": {
       "name": "arlpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T14:28:33Z",
   "closed_by": null,
   "created_at": "2026-12-26T14:26:24Z",
   "draft": false,
   "e_tag": "\"3302d86a991fceeca5f43cc37303320d6a7f6f52047c2072574c977ec38a0e23\"",
   "head": {
-    "ref": "1.10.1_hae77c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arlpy-feedstock/pull/12",
   "id": 6064902376,
   "labels": [],
-  "last_fetched": "2026-12-26T14:26:24.935429",
+  "last_fetched": "2026-12-26T14:30:11.657756Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T14:28:33Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2026-12-26T14:26:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T14:28:38Z"
 }

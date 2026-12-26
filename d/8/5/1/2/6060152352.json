@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c23ef7c5b5a29a64d45dd7d4383f2569a8d05ca43b5c84416ac7ef65b15fb5d4\"",
+  "Last-Modified": "Sat, 26 Dec 2026 07:16:41 GMT",
   "base": {
     "repo": {
       "name": "r-parameters-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T07:16:37Z",
   "closed_by": null,
   "created_at": "2026-12-26T07:13:50Z",
   "draft": false,
   "e_tag": "\"79dbef908dffe4fcccaeaf9944c7add023b8ecf939d8e80227d7efd4e33ba26f\"",
   "head": {
-    "ref": "0.32.0_hfab6b2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-parameters-feedstock/pull/68",
   "id": 6060152352,
   "labels": [],
-  "last_fetched": "2026-12-26T07:13:51.411267",
+  "last_fetched": "2026-12-26T07:17:49.077465Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T07:16:37Z",
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-26T07:13:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T07:16:41Z"
 }

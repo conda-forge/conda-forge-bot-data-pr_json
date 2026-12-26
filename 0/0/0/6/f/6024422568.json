@@ -1,6 +1,6 @@
 {
-  "ETag": "\"44a6e1f8fbe4993fe0bbbc47677347f1b7c09e95bb79c26c127f3a72ef903970\"",
-  "Last-Modified": "Thu, 24 Dec 2026 09:50:23 GMT",
+  "ETag": "\"ec8ecd198f040178a31b85ba80bd118a95aef6abc4d88f655f25fd0fc7cd54f5\"",
+  "Last-Modified": "Sat, 26 Dec 2026 20:52:58 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-microsoft-azure-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-microsoft-azure-feedstock/pull/78",
   "id": 6024422568,
-  "labels": [],
-  "last_fetched": "2026-12-24T15:18:02.605870Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2772961579,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzcyOTYxNTc5",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-microsoft-azure-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T20:53:58.268531Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 78,
   "state": "open",
-  "updated_at": "2026-12-24T09:50:23Z"
+  "updated_at": "2026-12-26T20:52:58Z"
 }

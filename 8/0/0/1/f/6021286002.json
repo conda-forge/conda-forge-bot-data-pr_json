@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1321e7144ac28b7f3b9cb7d6ca0223d27f09cf73c18524960b104fba8fff7faa\"",
-  "Last-Modified": "Thu, 24 Dec 2026 06:37:54 GMT",
+  "ETag": "\"ebdf3ab79b210e29ff2225e1317cf8d84a4a36984f12d6967967966146e61aea\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:48:36 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-celery-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-celery-feedstock/pull/73",
   "id": 6021286002,
-  "labels": [],
-  "last_fetched": "2026-12-24T08:33:54.102908Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2746836051,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzQ2ODM2MDUx",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-celery-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:50:06.629143Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 73,
   "state": "open",
-  "updated_at": "2026-12-24T06:37:54Z"
+  "updated_at": "2026-12-26T17:48:36Z"
 }

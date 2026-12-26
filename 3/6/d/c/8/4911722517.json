@@ -1,13 +1,13 @@
 {
-  "ETag": "\"254ea8e2685d4bd2af12bee1fd96652daf18a109b336a13fea35b85140f9a17f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"fbff91083ed4c902fb553c3efd6988661c7199111ec3fdd8b25ae34d1b183dc6\"",
+  "Last-Modified": "Sat, 26 Dec 2026 18:21:40 GMT",
   "base": {
     "repo": {
       "name": "mlx-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T18:21:40Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-18T18:36:25Z",
   "draft": false,
   "e_tag": "\"3560cd4c522f09e28aae9fce63e23b8b77a63822c2d3ed235e42a3baf1f61d8a\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/mlx-feedstock/pull/114",
   "id": 4911722517,
-  "labels": [],
-  "last_fetched": "2026-12-21T17:43:55.533079Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 6338598060,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOK7IVyc8AAAABec9UrA",
+      "url": "https://api.github.com/repos/conda-forge/mlx-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T18:21:42.623069Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 114,
-  "state": "open",
-  "updated_at": "2026-10-18T18:38:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T18:21:40Z"
 }

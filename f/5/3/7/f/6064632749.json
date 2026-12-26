@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bc27b03b3bc3a1eb5402d4a05398ac746df5c8084009616407fd6d63fa31ccdf\"",
-  "Last-Modified": "Sat, 26 Dec 2026 14:06:32 GMT",
+  "ETag": "\"e1db6a4eb008e4f4f27f9a4fe92585a899114928f042e6f5cb5d04736c202a91\"",
+  "Last-Modified": "Sat, 26 Dec 2026 15:01:45 GMT",
   "base": {
     "repo": {
       "name": "types-toml-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/types-toml-feedstock/pull/27",
   "id": 6064632749,
-  "labels": [],
-  "last_fetched": "2026-12-26T14:28:05.839681Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3097790266,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMDk3NzkwMjY2",
+      "url": "https://api.github.com/repos/conda-forge/types-toml-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T15:03:18.839371Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 27,
   "state": "open",
-  "updated_at": "2026-12-26T14:06:32Z"
+  "updated_at": "2026-12-26T15:01:45Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"b5d71d65beada43c6f7c3614953f33546967cc893df6acba3f7ce07ff78e9078\"",
-  "Last-Modified": "Fri, 27 Nov 2026 17:49:54 GMT",
+  "ETag": "\"af447fa65f8ef4eb094543165c90ac5c3d5e21d79cbb905b80bc9ffa9aa622ff\"",
+  "Last-Modified": "Sat, 26 Dec 2026 04:18:17 GMT",
   "base": {
     "repo": {
       "name": "r-blockmodeling-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T04:18:17Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-27T17:18:19Z",
   "draft": false,
   "e_tag": "\"9573850deac5a21ccc50d3eac8665d199073bebc65dddf869dfd0b094f295707\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-blockmodeling-feedstock/pull/26",
   "id": 5530543072,
-  "labels": [],
-  "last_fetched": "2026-12-19T03:28:07.809510Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T04:18:19.949050Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-11-27T17:49:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T04:18:17Z"
 }

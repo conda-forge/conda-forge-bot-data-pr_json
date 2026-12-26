@@ -1,29 +1,41 @@
 {
-  "ETag": "\"143c0a9681b3939ce76e490edc74aa55f2e0f60f8cd56fef1c88197319f0e37f\"",
-  "Last-Modified": "Sat, 26 Dec 2026 00:00:34 GMT",
+  "ETag": "\"6e2c0a4f03da4e459bfff3c5a41071cc8465b93351f324e5744e643c12980c24\"",
+  "Last-Modified": "Sat, 26 Dec 2026 03:58:26 GMT",
   "base": {
     "repo": {
       "name": "r-forecasthybrid-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T03:58:22Z",
   "closed_by": null,
   "created_at": "2026-12-25T23:58:03Z",
   "draft": false,
   "e_tag": "\"0e9662c68e5105a7dddd2c90632188028e931779025a222f4d320718c7fff28f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h322545"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-forecasthybrid-feedstock/pull/7",
   "id": 6055690496,
-  "labels": [],
-  "last_fetched": "2026-12-26T02:32:22.358449Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4731889330,
+      "name": "automerge",
+      "node_id": "LA_kwDOIUrl9s8AAAABGgrmsg",
+      "url": "https://api.github.com/repos/conda-forge/r-forecasthybrid-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T03:59:03.726926Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T03:58:22Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-26T00:00:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T03:58:26Z"
 }

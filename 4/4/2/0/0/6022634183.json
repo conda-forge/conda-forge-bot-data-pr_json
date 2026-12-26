@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e596012cf54ab95908731178cf8a814d38ed2ae764eb97b9802035aeb27cc1d5\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:04:32 GMT",
+  "ETag": "\"78be5c330fa8b51fff12703c331990cfe999f555813d2af01e17c8fb032348be\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:53:32 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-standard-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-standard-feedstock/pull/35",
   "id": 6022634183,
-  "labels": [],
-  "last_fetched": "2026-12-24T10:16:15.168660Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8530553556,
+      "name": "automerge",
+      "node_id": "LA_kwDOOhUtac8AAAAB_HXq1A",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-standard-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:54:44.102419Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 35,
   "state": "open",
-  "updated_at": "2026-12-24T08:04:32Z"
+  "updated_at": "2026-12-26T17:53:32Z"
 }

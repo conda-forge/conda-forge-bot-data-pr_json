@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f8d692d9aa34e8a58eae6c2ee5e198b4549c35939a8d8be6204af6257afc7d8\"",
+  "Last-Modified": "Sat, 26 Dec 2026 05:04:25 GMT",
   "base": {
     "repo": {
       "name": "r-abtest-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T05:04:21Z",
   "closed_by": null,
   "created_at": "2026-12-26T04:55:37Z",
   "draft": false,
   "e_tag": "\"827a2a9bfff39ef378d986d6fc016c210d904f256c5f607c809db255f6f45f07\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd7ae0f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-abtest-feedstock/pull/6",
   "id": 6058785593,
   "labels": [],
-  "last_fetched": "2026-12-26T04:55:38.021753",
+  "last_fetched": "2026-12-26T05:05:59.890386Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T05:04:21Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-26T04:55:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T05:04:25Z"
 }

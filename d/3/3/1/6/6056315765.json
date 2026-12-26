@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f06a3cad322091b28e720c50bdd915344979c7af8555862ba11ac29564e459cf\"",
+  "Last-Modified": "Sat, 26 Dec 2026 00:55:31 GMT",
   "base": {
     "repo": {
       "name": "chess-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T00:55:26Z",
   "closed_by": null,
   "created_at": "2026-12-26T00:52:59Z",
   "draft": false,
   "e_tag": "\"78c558a818164266bb7d3bc55a2da3b49bebb8ee17496e6ba3d8ee31bcf4f595\"",
   "head": {
-    "ref": "2.1.0_h2f044b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/chess-feedstock/pull/7",
   "id": 6056315765,
   "labels": [],
-  "last_fetched": "2026-12-26T00:53:00.333063",
+  "last_fetched": "2026-12-26T00:56:47.593220Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T00:55:26Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-26T00:52:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T00:55:31Z"
 }

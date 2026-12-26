@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ac92dfda077a21402c96279335f51e00762b46bff6e746de2dff4b0126619ee9\"",
+  "Last-Modified": "Sat, 26 Dec 2026 06:22:42 GMT",
   "base": {
     "repo": {
       "name": "r-changepoints-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T06:22:37Z",
   "closed_by": null,
   "created_at": "2026-12-26T06:12:00Z",
   "draft": false,
   "e_tag": "\"a8566bc3ad876c3b2be7379e1b605237eff1f2e6be8d77d509c2090cc581d283\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha61ba8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-changepoints-feedstock/pull/5",
   "id": 6059534287,
   "labels": [],
-  "last_fetched": "2026-12-26T06:12:01.594166",
+  "last_fetched": "2026-12-26T06:24:20.346927Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T06:22:37Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-26T06:12:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T06:22:42Z"
 }

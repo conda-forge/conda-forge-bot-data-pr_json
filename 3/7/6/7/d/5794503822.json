@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ccd668df583487892b5eef89cd6170a6ca5505c82f2d8464af60cf46d46834a7\"",
-  "Last-Modified": "Sat, 26 Dec 2026 21:28:30 GMT",
+  "ETag": "\"25aaa766932b1b75488ef66dde24a132186ac01aeda0ffaf8baeb2ad209a8930\"",
+  "Last-Modified": "Sat, 26 Dec 2026 21:28:27 GMT",
   "base": {
     "repo": {
       "name": "odrpack-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/odrpack-feedstock/pull/24",
   "id": 5794503822,
-  "labels": [],
-  "last_fetched": "2026-12-26T21:29:40.827728Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T21:28:31.050786Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-26T21:28:30Z"
+  "updated_at": "2026-12-26T21:28:27Z"
 }

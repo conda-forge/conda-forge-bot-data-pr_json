@@ -1,27 +1,29 @@
 {
+  "ETag": "\"79d11aac7f085962da8ecb9f998581fbbaab7be3ca777355e6c4f1e41c8a12f5\"",
+  "Last-Modified": "Sat, 26 Dec 2026 13:09:13 GMT",
   "base": {
     "repo": {
       "name": "r-themis-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T13:09:09Z",
   "closed_by": null,
   "created_at": "2026-12-26T13:06:49Z",
   "draft": false,
   "e_tag": "\"603d47999e39c4b6b833b3b252673595615067b39a681bbdc20ef325f361200d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hfa1a55"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-themis-feedstock/pull/18",
   "id": 6063944009,
   "labels": [],
-  "last_fetched": "2026-12-26T13:06:49.765399",
+  "last_fetched": "2026-12-26T13:10:50.738691Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T13:09:09Z",
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-12-26T13:06:49Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T13:09:13Z"
 }

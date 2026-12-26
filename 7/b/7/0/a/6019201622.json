@@ -1,18 +1,18 @@
 {
-  "ETag": "\"4b22bd0a0b8ce42a6cccf3d77efc8a89384d51cf7948a02f867451fb880ad297\"",
-  "Last-Modified": "Sat, 26 Dec 2026 17:46:09 GMT",
+  "ETag": "\"455794d4e9c85d4cc9d873856172bab2782b59e68cb4d4e110905fc4ea9395a5\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:48:40 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-datadog-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T17:48:37Z",
   "closed_by": null,
   "created_at": "2026-12-24T04:13:46Z",
   "draft": false,
   "e_tag": "\"9a83c002d8db95f1d41bb18f225701283d192bd6054a7cfa03e8b26530e50f52\"",
   "head": {
-    "ref": "3.11.2_h81ddeb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-datadog-feedstock/pull/34",
   "id": 6019201622,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-datadog-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-26T17:47:19.885250Z",
+  "last_fetched": "2026-12-26T17:50:01.985939Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T17:48:37Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-26T17:46:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T17:48:40Z"
 }

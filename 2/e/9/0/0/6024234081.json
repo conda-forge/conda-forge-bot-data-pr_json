@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f985e778bfc31371818f20071f489195a27831438234971745f5e109bf5fc8fb\"",
-  "Last-Modified": "Thu, 24 Dec 2026 09:39:37 GMT",
+  "ETag": "\"09b1347dcd4f8aa5762ae154e66f656e54bd283f1ece6100f5495dceba246b11\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:49:50 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-edge3-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-edge3-feedstock/pull/35",
   "id": 6024234081,
-  "labels": [],
-  "last_fetched": "2026-12-24T20:00:25.947718Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8645132353,
+      "name": "automerge",
+      "node_id": "LA_kwDOOtT0QM8AAAACA0pAQQ",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-edge3-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:51:33.741719Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 35,
   "state": "open",
-  "updated_at": "2026-12-24T09:39:37Z"
+  "updated_at": "2026-12-26T17:49:50Z"
 }

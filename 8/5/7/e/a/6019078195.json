@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6072b8ca94b481976c830a6dd6715544ab962e9a9ce1be31bb0d7ab0886f4e9b\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:06:49 GMT",
+  "ETag": "\"90e9d523bc6cf1544da5b3dd3efe6f53d373bb1a5fc18281d4f304f9bab67e57\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:43:13 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-imap-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-imap-feedstock/pull/43",
   "id": 6019078195,
-  "labels": [],
-  "last_fetched": "2026-12-24T04:19:30.086103Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2739091972,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzM5MDkxOTcy",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-imap-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:44:59.064946Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 43,
   "state": "open",
-  "updated_at": "2026-12-24T04:06:49Z"
+  "updated_at": "2026-12-26T17:43:13Z"
 }

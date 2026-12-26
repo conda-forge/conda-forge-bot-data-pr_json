@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8437988407297bf6c810c635548e5c4297a3aacba24d900c9d28399bbb2a9a63\"",
+  "Last-Modified": "Sat, 26 Dec 2026 21:28:37 GMT",
   "base": {
     "repo": {
       "name": "r-reldist-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T21:28:33Z",
   "closed_by": null,
   "created_at": "2026-12-26T21:26:08Z",
   "draft": false,
   "e_tag": "\"b986c0f14b02652a1a147cefff13b0fc460c52585d3d05a35f65f8a1f39ef24b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha7bd18"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-reldist-feedstock/pull/11",
   "id": 6070074617,
   "labels": [],
-  "last_fetched": "2026-12-26T21:26:08.992746",
+  "last_fetched": "2026-12-26T21:30:09.795560Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T21:28:33Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-26T21:26:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T21:28:37Z"
 }

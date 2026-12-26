@@ -1,29 +1,41 @@
 {
-  "ETag": "\"d01e99bab17839d246e914fd33d56a1d6b59a5685accbe30db9a77779fd81536\"",
-  "Last-Modified": "Sat, 26 Dec 2026 10:50:17 GMT",
+  "ETag": "\"382511cb73490db47a3dc1e60cc2bccf6a777af8fcebd454f13bd691fec43035\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:51:34 GMT",
   "base": {
     "repo": {
       "name": "r-drought4r-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T17:51:30Z",
   "closed_by": null,
   "created_at": "2026-12-26T10:48:23Z",
   "draft": false,
   "e_tag": "\"b8f68e1900a87ff50f12fb25e1dbc365163f5cdd2432b73dbf1972f4fedfb12f\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h30b123"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-drought4r-feedstock/pull/10",
   "id": 6062369027,
-  "labels": [],
-  "last_fetched": "2026-12-26T10:58:32.055667Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 4144490618,
+      "name": "automerge",
+      "node_id": "LA_kwDOHW3K9c73B-h6",
+      "url": "https://api.github.com/repos/conda-forge/r-drought4r-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:52:11.103053Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T17:51:30Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-26T10:50:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T17:51:34Z"
 }

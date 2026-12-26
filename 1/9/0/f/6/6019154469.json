@@ -1,6 +1,6 @@
 {
-  "ETag": "\"978fea99897e7397d38b5527ba054542773e38dafa3b58a6c77fdc04d070719a\"",
-  "Last-Modified": "Thu, 24 Dec 2026 04:12:35 GMT",
+  "ETag": "\"6cf5cd712a63bed50e6f3462e3d8459f5f934554d47467cfd891f4869db6d046\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:44:25 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-openai-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-openai-feedstock/pull/18",
   "id": 6019154469,
-  "labels": [],
-  "last_fetched": "2026-12-24T04:59:10.383774Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8645134853,
+      "name": "automerge",
+      "node_id": "LA_kwDOOtT1Vs8AAAACA0pKBQ",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-openai-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:46:13.112773Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-24T04:12:35Z"
+  "updated_at": "2026-12-26T17:44:25Z"
 }

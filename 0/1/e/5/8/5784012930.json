@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e5da6aa89e5ce1ea6ebb006e4bbb277ffb5d86d2860e289314f6ba7fa4b2cc72\"",
-  "Last-Modified": "Sat, 26 Dec 2026 05:58:37 GMT",
+  "ETag": "\"f2c5aee45767ea6819e98c6a43e0eec3ee5dacda071ffecc6b97574cbd8a86df\"",
+  "Last-Modified": "Sat, 26 Dec 2026 05:57:54 GMT",
   "base": {
     "repo": {
       "name": "r-graphlayouts-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-graphlayouts-feedstock/pull/31",
   "id": 5784012930,
-  "labels": [],
-  "last_fetched": "2026-12-26T05:59:20.833340Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T05:57:57.749400Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 31,
   "state": "closed",
-  "updated_at": "2026-12-26T05:58:37Z"
+  "updated_at": "2026-12-26T05:57:54Z"
 }

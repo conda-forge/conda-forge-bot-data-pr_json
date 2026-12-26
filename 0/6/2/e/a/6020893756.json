@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8e1256c211be5512d63265ce72771a97f53b01898ce5ab820a215b0427f321b3\"",
-  "Last-Modified": "Sat, 26 Dec 2026 17:54:16 GMT",
+  "ETag": "\"2e097152cd52b19ca64d9973c245ca4d6333bf5da497eaba72ac6d94673bad8a\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:56:31 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-ydb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T17:56:27Z",
   "closed_by": null,
   "created_at": "2026-12-24T06:09:24Z",
   "draft": false,
   "e_tag": "\"6bb589d1786ced944798359725e47d3edb9d85c5e281943705062ef301784524\"",
   "head": {
-    "ref": "2.6.2_h2bb2c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-ydb-feedstock/pull/14",
   "id": 6020893756,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-ydb-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-26T17:55:47.571164Z",
+  "last_fetched": "2026-12-26T17:58:09.003383Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T17:56:27Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-26T17:54:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T17:56:31Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"aa536b830e38bcd9831bf6ce54009ff81bd6500d2ebcedb5514a66a1a95bc553\"",
-  "Last-Modified": "Sat, 26 Dec 2026 19:58:27 GMT",
+  "ETag": "\"f4007a422b453586b08330de0c92a0871d9ddb23e19f6543f56b635b06fab3bb\"",
+  "Last-Modified": "Sat, 26 Dec 2026 19:58:25 GMT",
   "base": {
     "repo": {
       "name": "sevenn-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/sevenn-feedstock/pull/31",
   "id": 5792041167,
-  "labels": [],
-  "last_fetched": "2026-12-26T19:59:50.890420Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T19:58:28.091523Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 31,
   "state": "closed",
-  "updated_at": "2026-12-26T19:58:27Z"
+  "updated_at": "2026-12-26T19:58:25Z"
 }

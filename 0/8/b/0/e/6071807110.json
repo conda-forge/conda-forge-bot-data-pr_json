@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d45926a345f95c5fa7332be293ca238c9f0d5d3e4da2199f4b26c1c1e71e616a\"",
+  "Last-Modified": "Sat, 26 Dec 2026 23:56:23 GMT",
   "base": {
     "repo": {
       "name": "r-tpea-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T23:56:19Z",
   "closed_by": null,
   "created_at": "2026-12-26T23:53:47Z",
   "draft": false,
   "e_tag": "\"ed04e6208664ab17364c0f0f06394772c55a1c600b40882a23cfa2f38616e471\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h27c31e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tpea-feedstock/pull/8",
   "id": 6071807110,
   "labels": [],
-  "last_fetched": "2026-12-26T23:53:47.896467",
+  "last_fetched": "2026-12-26T23:58:32.154778Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T23:56:19Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-26T23:53:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T23:56:23Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dd16b623edf9b5492790d908ac4aa03e4fd70f82992f08398fa795001721e92e\"",
+  "Last-Modified": "Sat, 26 Dec 2026 02:40:04 GMT",
   "base": {
     "repo": {
       "name": "r-spatstat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T02:40:00Z",
   "closed_by": null,
   "created_at": "2026-12-26T02:37:28Z",
   "draft": false,
   "e_tag": "\"0c3e5655ba1debdb31dfb0d4e985a6985e1dd47a6966fc8d50374b0cc41ef954\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h259332"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-spatstat-feedstock/pull/49",
   "id": 6057431288,
   "labels": [],
-  "last_fetched": "2026-12-26T02:37:29.483394",
+  "last_fetched": "2026-12-26T02:41:55.609856Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T02:40:00Z",
   "number": 49,
-  "state": "open",
-  "updated_at": "2026-12-26T02:37:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T02:40:04Z"
 }

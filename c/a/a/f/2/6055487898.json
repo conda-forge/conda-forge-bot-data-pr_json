@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3356ff1b1e693ecd64581ece3993f6e602902063f90e1cd5e5ebf85c3215a21b\"",
+  "Last-Modified": "Sat, 26 Dec 2026 00:02:24 GMT",
   "base": {
     "repo": {
       "name": "r-rioja-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T00:02:21Z",
   "closed_by": null,
   "created_at": "2026-12-25T23:38:53Z",
   "draft": false,
   "e_tag": "\"5c7b9e1f2ff9429d23ee39c0776289a4679438cfcefffb6ef4c9c74a41223eed\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h6ee1af"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rioja-feedstock/pull/15",
   "id": 6055487898,
   "labels": [],
-  "last_fetched": "2026-12-25T23:38:54.622137",
+  "last_fetched": "2026-12-26T00:03:57.600437Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T00:02:21Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2026-12-25T23:38:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T00:02:24Z"
 }

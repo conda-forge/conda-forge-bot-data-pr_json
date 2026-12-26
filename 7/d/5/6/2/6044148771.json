@@ -1,18 +1,18 @@
 {
-  "ETag": "\"13d2fd26ce36b5c4b1d9d7c7c3295e13240164db4341353cb3f4c288de7e1851\"",
-  "Last-Modified": "Sat, 26 Dec 2026 04:25:04 GMT",
+  "ETag": "\"24b4bdac407937b3317cb19d31b2dd3cc183d7bcbfbef61988173e734c8ad041\"",
+  "Last-Modified": "Sat, 26 Dec 2026 04:29:41 GMT",
   "base": {
     "repo": {
       "name": "r-remacor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T04:29:39Z",
   "closed_by": null,
   "created_at": "2026-12-25T08:00:57Z",
   "draft": false,
   "e_tag": "\"f93327384e5c55f82ab101e0c2b675fc2ca549238acb8f4036e463ca6d5df5d2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5258c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-remacor-feedstock/pull/10",
   "id": 6044148771,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-remacor-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-26T04:26:45.455516Z",
+  "last_fetched": "2026-12-26T04:30:48.413173Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T04:29:39Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2026-12-26T04:25:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T04:29:41Z"
 }

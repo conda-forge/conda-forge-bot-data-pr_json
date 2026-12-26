@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6e308ced4311ec967a5fe02c12855227c7f7d5c7a68f5259560f99bd97c7dc5b\"",
-  "Last-Modified": "Sat, 26 Dec 2026 10:43:41 GMT",
+  "ETag": "\"ae7a9bc1a3cbac7e4f0ce96bfc68e46eba7de52ffca28c1cd070c59374bb30ae\"",
+  "Last-Modified": "Sat, 26 Dec 2026 10:43:01 GMT",
   "base": {
     "repo": {
       "name": "r-stanheaders-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-stanheaders-feedstock/pull/43",
   "id": 5784229199,
-  "labels": [],
-  "last_fetched": "2026-12-26T10:44:36.256901Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T10:43:03.767324Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 43,
   "state": "closed",
-  "updated_at": "2026-12-26T10:43:41Z"
+  "updated_at": "2026-12-26T10:43:01Z"
 }

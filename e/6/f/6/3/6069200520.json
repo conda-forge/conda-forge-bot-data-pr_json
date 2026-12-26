@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7794e397d0cb470f927b7cdef2c116b3bf18a6cef7dc2c3be7261f199818c411\"",
+  "Last-Modified": "Sat, 26 Dec 2026 21:45:55 GMT",
   "base": {
     "repo": {
       "name": "r-mess-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T21:45:53Z",
   "closed_by": null,
   "created_at": "2026-12-26T20:11:45Z",
   "draft": false,
   "e_tag": "\"47529ea5d371bc0331736ad3f65a342b20bfabfc5c70319a48e7619dd52a8a4b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7fbc3a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mess-feedstock/pull/17",
   "id": 6069200520,
   "labels": [],
-  "last_fetched": "2026-12-26T20:11:46.508907",
+  "last_fetched": "2026-12-26T21:47:23.937600Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T21:45:53Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-26T20:11:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T21:45:55Z"
 }

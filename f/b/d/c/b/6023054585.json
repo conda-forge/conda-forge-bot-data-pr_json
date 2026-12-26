@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9ce8f0b0b66256a6f1fe4231ce09b8d5805ea050d0e7279831296bed68b6de98\"",
-  "Last-Modified": "Thu, 24 Dec 2026 08:29:47 GMT",
+  "ETag": "\"a52b8a421b99ef942197ffa04ca753b5c684c0d34fa899dad702caf1dd36d6f9\"",
+  "Last-Modified": "Sat, 26 Dec 2026 18:02:11 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-slack-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T18:02:10Z",
   "closed_by": null,
   "created_at": "2026-12-24T08:28:09Z",
   "draft": false,
   "e_tag": "\"1510eb5f4151d1e41a4b64c48bae32f021e7096c85bad2efb6e611825bad1d0a\"",
   "head": {
-    "ref": "9.11.2_h99a846"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-slack-feedstock/pull/62",
   "id": 6023054585,
   "labels": [],
-  "last_fetched": "2026-12-24T11:15:47.312264Z",
+  "last_fetched": "2026-12-26T18:03:27.544518Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T18:02:10Z",
   "number": 62,
-  "state": "open",
-  "updated_at": "2026-12-24T08:29:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T18:02:11Z"
 }

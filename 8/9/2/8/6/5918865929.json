@@ -1,13 +1,13 @@
 {
-  "ETag": "\"f8544c312c6b230db832267b1b0aef995716131d2ab037fcacf9a19a47761254\"",
-  "Last-Modified": "Sat, 19 Dec 2026 03:26:34 GMT",
+  "ETag": "\"6f6d2206b1713ad0bd714ebe11988ebe595c9f27bf898da5bae249e3168263b6\"",
+  "Last-Modified": "Sat, 26 Dec 2026 05:16:26 GMT",
   "base": {
     "repo": {
       "name": "xstar-tools-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T05:16:26Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-19T03:24:47Z",
   "draft": false,
   "e_tag": "\"638351b1e1a604d1533a120ebef24ebdd321831c66240631d14a220622c79ed3\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/xstar-tools-feedstock/pull/9",
   "id": 5918865929,
-  "labels": [],
-  "last_fetched": "2026-12-19T05:15:15.999821Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T05:16:29.251411Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-19T03:26:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T05:16:26Z"
 }

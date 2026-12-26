@@ -1,27 +1,29 @@
 {
+  "ETag": "\"271eed8fd350b5783de66b96308540eccbc62c6af041ac8336e3b1a50e13749a\"",
+  "Last-Modified": "Sat, 26 Dec 2026 00:40:44 GMT",
   "base": {
     "repo": {
       "name": "ssh-audit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T00:40:40Z",
   "closed_by": null,
   "created_at": "2026-12-26T00:38:45Z",
   "draft": false,
   "e_tag": "\"e7adeee55497b2215483a9ac597b4a08fdddd58666265c91b8a7f89445407c14\"",
   "head": {
-    "ref": "4.0.0_h0b130a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ssh-audit-feedstock/pull/5",
   "id": 6056150095,
   "labels": [],
-  "last_fetched": "2026-12-26T00:38:45.813607",
+  "last_fetched": "2026-12-26T00:41:51.542231Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T00:40:40Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-26T00:38:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T00:40:44Z"
 }

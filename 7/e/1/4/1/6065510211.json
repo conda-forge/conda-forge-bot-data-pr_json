@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9f7c174e3400644be9e62ff9b32c2cd789691d9c94150969238d2240f1caa679\"",
-  "Last-Modified": "Sat, 26 Dec 2026 15:22:36 GMT",
+  "ETag": "\"3b0502c6b354a7df59ee8a4d0d5bb3c488da42bb5c2864cc6502a9233974ae1a\"",
+  "Last-Modified": "Sat, 26 Dec 2026 18:48:49 GMT",
   "base": {
     "repo": {
       "name": "r-factominer-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-factominer-feedstock/pull/39",
   "id": 6065510211,
-  "labels": [],
-  "last_fetched": "2026-12-26T15:42:23.007214Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891189020,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTg5MDIw",
+      "url": "https://api.github.com/repos/conda-forge/r-factominer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T18:50:34.068396Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 39,
   "state": "open",
-  "updated_at": "2026-12-26T15:22:36Z"
+  "updated_at": "2026-12-26T18:48:49Z"
 }

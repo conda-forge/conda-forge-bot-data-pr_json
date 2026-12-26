@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5405e70099105e1418ff9efb7990b0cdf709525ec3c9a49295b8d0f727f6e08c\"",
+  "Last-Modified": "Sat, 26 Dec 2026 00:34:57 GMT",
   "base": {
     "repo": {
       "name": "sqlite-minutils-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T00:34:57Z",
   "closed_by": null,
   "created_at": "2026-12-26T00:32:01Z",
   "draft": false,
   "e_tag": "\"fc2b9ae407642c6c1de6e33868c9d05d6ae3f0203f8b162126cb905c78ab3706\"",
   "head": {
-    "ref": "4.0.9_hb81b45"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sqlite-minutils-feedstock/pull/14",
   "id": 6056069897,
   "labels": [],
-  "last_fetched": "2026-12-26T00:32:02.511213",
+  "last_fetched": "2026-12-26T00:36:46.005131Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T00:34:57Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2026-12-26T00:32:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T00:34:57Z"
 }

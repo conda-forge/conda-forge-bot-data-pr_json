@@ -1,29 +1,29 @@
 {
-  "ETag": "\"6622202dc2e311592cb854ab915de682daa6183ba4efc538993e13a0d9095228\"",
-  "Last-Modified": "Thu, 24 Dec 2026 06:27:55 GMT",
+  "ETag": "\"b6d4c186cc63480620335bee711f18ca80f4bd43bb031c0ecf653ac8774ed048\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:59:30 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-apache-kafka-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T17:59:30Z",
   "closed_by": null,
   "created_at": "2026-12-24T06:26:19Z",
   "draft": false,
   "e_tag": "\"9d9a2bd9cdb137f01bd01acd30a01acd804e55ca3f7f11a97f30c59a05a4f44e\"",
   "head": {
-    "ref": "3.2.0_hb910c1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-apache-kafka-feedstock/pull/37",
   "id": 6021142406,
   "labels": [],
-  "last_fetched": "2026-12-24T12:21:38.147325Z",
+  "last_fetched": "2026-12-26T18:00:50.858585Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-26T17:59:30Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2026-12-24T06:27:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T17:59:30Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b09ab5a29ffe87e623ee9ec821e575ed018a82d60fdb757a80accecbfd0e6d19\"",
-  "Last-Modified": "Thu, 24 Dec 2026 15:47:00 GMT",
+  "ETag": "\"3d5e97cf39d941536580893e3ead9c7488e84bf07575a9998bce50d74f3ce444\"",
+  "Last-Modified": "Sat, 26 Dec 2026 17:50:06 GMT",
   "base": {
     "repo": {
       "name": "apache-airflow-providers-elasticsearch-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apache-airflow-providers-elasticsearch-feedstock/pull/70",
   "id": 6030525875,
-  "labels": [],
-  "last_fetched": "2026-12-24T18:30:52.614627Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2772961158,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyNzcyOTYxMTU4",
+      "url": "https://api.github.com/repos/conda-forge/apache-airflow-providers-elasticsearch-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-26T17:51:47.472753Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 70,
   "state": "open",
-  "updated_at": "2026-12-24T15:47:00Z"
+  "updated_at": "2026-12-26T17:50:06Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"402fd3a0c549799e04294405f37c4ab09e2ffc08b85ca7ec79bd88c0e55ee2c2\"",
-  "Last-Modified": "Sat, 05 Dec 2026 00:26:27 GMT",
+  "ETag": "\"e7afe3b08c4650da70a3a83656e89e902bf34ade52e687bff0acc398c82457e2\"",
+  "Last-Modified": "Sat, 26 Dec 2026 08:44:10 GMT",
   "base": {
     "repo": {
       "name": "r-hmisc-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-26T08:44:10Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-05T00:02:32Z",
   "draft": false,
   "e_tag": "\"40fe10e47d3b8eab1b82184690a31a922e2b951fdb48ba6705f5e79de25276c1\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-hmisc-feedstock/pull/52",
   "id": 5656428743,
-  "labels": [],
-  "last_fetched": "2026-12-19T05:59:00.250423Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-26T08:44:13.630093Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-05T00:26:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T08:44:10Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bb5bffad7f7f6f8a28d5a1ebbe0ea060e102b411d45856883b8dab913e448089\"",
+  "Last-Modified": "Sat, 26 Dec 2026 21:30:07 GMT",
   "base": {
     "repo": {
       "name": "r-latentcor-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-26T21:30:03Z",
   "closed_by": null,
   "created_at": "2026-12-26T21:18:00Z",
   "draft": false,
   "e_tag": "\"4def053f5d81aa798793d860915429d2a4fc4ad60ab7416172c6eb61dde0a6fd\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf68983"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-latentcor-feedstock/pull/6",
   "id": 6069979810,
   "labels": [],
-  "last_fetched": "2026-12-26T21:18:01.589918",
+  "last_fetched": "2026-12-26T21:31:32.522345Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-26T21:30:03Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-26T21:18:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-26T21:30:07Z"
 }

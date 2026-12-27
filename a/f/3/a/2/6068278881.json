@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b0b6d2bc46ab50d442d6993c4a473864ae595933772bdc2ce9ec194d4228bfe1\"",
-  "Last-Modified": "Sat, 26 Dec 2026 19:01:31 GMT",
+  "ETag": "\"a420c73a33615ca124e40d17b158e8f3f25dcccb674254989b075bcfd2ba00a2\"",
+  "Last-Modified": "Sun, 27 Dec 2026 20:12:23 GMT",
   "base": {
     "repo": {
       "name": "r-stpphawkes-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-stpphawkes-feedstock/pull/5",
   "id": 6068278881,
-  "labels": [],
-  "last_fetched": "2026-12-26T19:58:07.490289Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6417855722,
+      "name": "automerge",
+      "node_id": "LA_kwDOLDfBtM8AAAABfoi06g",
+      "url": "https://api.github.com/repos/conda-forge/r-stpphawkes-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T20:13:59.829166Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-26T19:01:31Z"
+  "updated_at": "2026-12-27T20:12:23Z"
 }

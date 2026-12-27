@@ -1,18 +1,18 @@
 {
-  "ETag": "\"de579bf06fadad5f91b88600bcb0fb8fa5411ccbd889a7c5dbe2a193e8a8836e\"",
-  "Last-Modified": "Sun, 27 Dec 2026 22:17:46 GMT",
+  "ETag": "\"32ca6b3802d72574cc97124c0b2103809e0cefe16f3fca6a1668732e1c30286b\"",
+  "Last-Modified": "Sun, 27 Dec 2026 23:56:36 GMT",
   "base": {
     "repo": {
       "name": "r-logistf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T23:56:33Z",
   "closed_by": null,
   "created_at": "2026-12-27T11:13:50Z",
   "draft": false,
   "e_tag": "\"82b8f2b5561b336593031835a3324679a4b7bec2b9de4496042e6766c0685f90\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hd7ccb7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-logistf-feedstock/pull/20",
   "id": 6078532579,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-logistf-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T22:18:58.363980Z",
+  "last_fetched": "2026-12-27T23:58:16.784587Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T23:56:33Z",
   "number": 20,
-  "state": "open",
-  "updated_at": "2026-12-27T22:17:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T23:56:36Z"
 }

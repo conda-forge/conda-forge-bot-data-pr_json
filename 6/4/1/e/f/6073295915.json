@@ -1,27 +1,29 @@
 {
+  "ETag": "\"015bc90d8d45ee795579d408a6b9afb104653db367b74cf1c73b19f07156ab12\"",
+  "Last-Modified": "Sun, 27 Dec 2026 02:17:24 GMT",
   "base": {
     "repo": {
       "name": "quax-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T02:17:20Z",
   "closed_by": null,
   "created_at": "2026-12-27T02:15:01Z",
   "draft": false,
   "e_tag": "\"ef66f7d6dec0d484d8df514eae455818f12b1fe1d47cf0544e99f4338dc492bd\"",
   "head": {
-    "ref": "0.5.1_h4abad1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/quax-feedstock/pull/8",
   "id": 6073295915,
   "labels": [],
-  "last_fetched": "2026-12-27T02:15:02.534498",
+  "last_fetched": "2026-12-27T02:19:08.336325Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-27T02:17:20Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-27T02:15:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T02:17:24Z"
 }

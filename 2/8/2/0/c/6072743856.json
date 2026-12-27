@@ -1,6 +1,6 @@
 {
-  "ETag": "\"46d49bd340f00c24ac0dba0a162c4007e2bf64257383fa66077199e151f16843\"",
-  "Last-Modified": "Sun, 27 Dec 2026 01:29:19 GMT",
+  "ETag": "\"6d3fa72522f4b7251456e0d83e5f0d7fb5646c470534dae6ed9a3c042a06b2c3\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:44:45 GMT",
   "base": {
     "repo": {
       "name": "r-ggraph-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggraph-feedstock/pull/28",
   "id": 6072743856,
-  "labels": [],
-  "last_fetched": "2026-12-27T02:32:50.318637Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891192784,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkyNzg0",
+      "url": "https://api.github.com/repos/conda-forge/r-ggraph-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T19:46:24.959743Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 28,
   "state": "open",
-  "updated_at": "2026-12-27T01:29:19Z"
+  "updated_at": "2026-12-27T19:44:45Z"
 }

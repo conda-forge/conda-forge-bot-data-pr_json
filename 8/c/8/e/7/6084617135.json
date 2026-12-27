@@ -1,29 +1,41 @@
 {
-  "ETag": "\"1076c440f800fa6521f11f10aed4258407fa61e0cead3d11564e0574aef8b642\"",
-  "Last-Modified": "Sun, 27 Dec 2026 19:45:20 GMT",
+  "ETag": "\"d7576e930a78c956e31dd5cb1eb693558d1d367246a0ea83bd1b2e9ec565b048\"",
+  "Last-Modified": "Sun, 27 Dec 2026 20:18:32 GMT",
   "base": {
     "repo": {
       "name": "r-vetiver-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T20:18:29Z",
   "closed_by": null,
   "created_at": "2026-12-27T19:43:35Z",
   "draft": false,
   "e_tag": "\"658bd9ea2d54b186acc838903c24a1b37d370db5e94da9cbd0f1f6cb88b3a595\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h3cf41b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-vetiver-feedstock/pull/30",
   "id": 6084617135,
-  "labels": [],
-  "last_fetched": "2026-12-27T19:59:49.243487Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3785457127,
+      "name": "automerge",
+      "node_id": "LA_kwDOGxHYYs7hoX3n",
+      "url": "https://api.github.com/repos/conda-forge/r-vetiver-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T20:19:35.254930Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T20:18:28Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-27T19:45:20Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T20:18:32Z"
 }

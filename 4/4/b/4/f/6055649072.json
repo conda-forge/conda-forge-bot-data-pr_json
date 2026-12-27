@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ecd96bf36982311cdaa3513838360186eda7938f3dd46a6dafe495954e624a91\"",
-  "Last-Modified": "Sat, 26 Dec 2026 00:29:32 GMT",
+  "ETag": "\"8b7d7ca2f5ad6f6f33ad54e305ce91d1f765255d661dd3af8d6488584f7f46f6\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:40:18 GMT",
   "base": {
     "repo": {
       "name": "r-qgg-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-qgg-feedstock/pull/6",
   "id": 6055649072,
-  "labels": [],
-  "last_fetched": "2026-12-26T03:42:54.990464Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7920286233,
+      "name": "automerge",
+      "node_id": "LA_kwDONhbHwc8AAAAB2BX6GQ",
+      "url": "https://api.github.com/repos/conda-forge/r-qgg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T19:41:45.032945Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 6,
   "state": "open",
-  "updated_at": "2026-12-26T00:29:32Z"
+  "updated_at": "2026-12-27T19:40:18Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"21d95228769f38d301aefe4c8cec63032540927411074264532ce4fd3a2de668\"",
-  "Last-Modified": "Sun, 27 Dec 2026 14:28:28 GMT",
+  "ETag": "\"7e8e1905c9c3c1bf5cd550fd7d006c1cdbbb2ef30a6fa7155bf60f67260828ac\"",
+  "Last-Modified": "Sun, 27 Dec 2026 14:28:26 GMT",
   "base": {
     "repo": {
       "name": "chgnet-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/chgnet-feedstock/pull/19",
   "id": 5548766680,
-  "labels": [],
-  "last_fetched": "2026-12-27T14:29:40.791128Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-27T14:28:29.664631Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-27T14:28:28Z"
+  "updated_at": "2026-12-27T14:28:26Z"
 }

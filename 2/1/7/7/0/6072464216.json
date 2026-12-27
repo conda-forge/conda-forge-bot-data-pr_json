@@ -1,18 +1,18 @@
 {
-  "ETag": "\"856a541f8fcc467cfee2fd733f083a2da040ac2381ca4a8af0046f05bf6bd3ec\"",
-  "Last-Modified": "Sun, 27 Dec 2026 19:06:55 GMT",
+  "ETag": "\"cf5708b2fa8273bcb85ca57accd59fe1b0532c436622155d8883ce81ae87a419\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:12:43 GMT",
   "base": {
     "repo": {
       "name": "pymssql-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T19:12:41Z",
   "closed_by": null,
   "created_at": "2026-12-27T00:55:38Z",
   "draft": false,
   "e_tag": "\"77c40cf355dc5acb412b17226357a2cdeaa6539ac326a70f67a2a87dbaa7d462\"",
   "head": {
-    "ref": "2.5.0_h9a21a2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pymssql-feedstock/pull/73",
   "id": 6072464216,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pymssql-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T19:07:36.435802Z",
+  "last_fetched": "2026-12-27T19:14:20.796156Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T19:12:41Z",
   "number": 73,
-  "state": "open",
-  "updated_at": "2026-12-27T19:06:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T19:12:43Z"
 }

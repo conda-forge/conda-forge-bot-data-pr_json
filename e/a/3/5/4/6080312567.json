@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d26302b1fd49fad60726c1824be18ce79b497de1206ad6f6f61efbfb5b843639\"",
+  "Last-Modified": "Sun, 27 Dec 2026 13:55:07 GMT",
   "base": {
     "repo": {
       "name": "ludic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T13:55:03Z",
   "closed_by": null,
   "created_at": "2026-12-27T13:52:53Z",
   "draft": false,
   "e_tag": "\"4eda96b43529ea69f9138bb86837494cf0f22687dd843bad0c769f6ff1b7f89a\"",
   "head": {
-    "ref": "1.5.0_h5d2c43"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ludic-feedstock/pull/11",
   "id": 6080312567,
   "labels": [],
-  "last_fetched": "2026-12-27T13:52:53.921410",
+  "last_fetched": "2026-12-27T13:57:09.673303Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-27T13:55:03Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-27T13:52:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T13:55:07Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"a420c73a33615ca124e40d17b158e8f3f25dcccb674254989b075bcfd2ba00a2\"",
-  "Last-Modified": "Sun, 27 Dec 2026 20:12:23 GMT",
+  "ETag": "\"186fa86d13808ec14587f9027d29f697c00ff6d156e716b58bf7b7ed67c1bfed\"",
+  "Last-Modified": "Sun, 27 Dec 2026 20:15:08 GMT",
   "base": {
     "repo": {
       "name": "r-stpphawkes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T20:15:06Z",
   "closed_by": null,
   "created_at": "2026-12-26T18:54:34Z",
   "draft": false,
   "e_tag": "\"febe849ab71cf321d8b3018a9b3e9ff670d953e21517e3b6cc090ea12be2333d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h3ce67d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-stpphawkes-feedstock/pull/5",
   "id": 6068278881,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-stpphawkes-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T20:13:59.829166Z",
+  "last_fetched": "2026-12-27T20:16:31.394208Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T20:15:06Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-27T20:12:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T20:15:08Z"
 }

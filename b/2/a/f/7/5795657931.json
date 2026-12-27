@@ -1,6 +1,6 @@
 {
-  "ETag": "\"97dbc46ede608a10920fa373e0bb32da2dd2383ab2f2b4370969f7a7a65bdb25\"",
-  "Last-Modified": "Sun, 27 Dec 2026 04:43:57 GMT",
+  "ETag": "\"ffb4b244057b58066ecd4eaa5c547c910b5f7c8cbd117b56e6c209c35ad9d09a\"",
+  "Last-Modified": "Sun, 27 Dec 2026 04:43:02 GMT",
   "base": {
     "repo": {
       "name": "r-mboost-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mboost-feedstock/pull/27",
   "id": 5795657931,
-  "labels": [],
-  "last_fetched": "2026-12-27T04:44:15.827908Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-27T04:43:05.315712Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-27T04:43:57Z"
+  "updated_at": "2026-12-27T04:43:02Z"
 }

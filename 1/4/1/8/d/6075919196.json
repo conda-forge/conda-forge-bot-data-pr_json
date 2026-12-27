@@ -1,29 +1,29 @@
 {
-  "ETag": "\"7b2521183bd8bcdb2fba6144c12b400da8ce4828f404816f97fcb4e126764e83\"",
-  "Last-Modified": "Sun, 27 Dec 2026 06:55:29 GMT",
+  "ETag": "\"c69d18ea63ff155ee85df531a5822212d2a990a05380f81d921563bf76375a63\"",
+  "Last-Modified": "Sun, 27 Dec 2026 17:10:12 GMT",
   "base": {
     "repo": {
       "name": "mlx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T17:10:04Z",
   "closed_by": null,
   "created_at": "2026-12-27T06:53:46Z",
   "draft": false,
   "e_tag": "\"3060345df742682b18d544eb93f3a7509f58d5d0aa4762931abf95d6732f8024\"",
   "head": {
-    "ref": "rebuild-python314t-0-1_h431fe8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mlx-feedstock/pull/123",
   "id": 6075919196,
   "labels": [],
-  "last_fetched": "2026-12-27T09:29:10.284001Z",
+  "last_fetched": "2026-12-27T17:11:46.967808Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T17:10:04Z",
   "number": 123,
-  "state": "open",
-  "updated_at": "2026-12-27T06:55:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T17:10:12Z"
 }

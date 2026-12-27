@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8b7d7ca2f5ad6f6f33ad54e305ce91d1f765255d661dd3af8d6488584f7f46f6\"",
-  "Last-Modified": "Sun, 27 Dec 2026 19:40:18 GMT",
+  "ETag": "\"de54309cf035b91aa60be16d2add8aa63cddeeb9c0577b7eaa8e78ed87bd5f65\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:42:14 GMT",
   "base": {
     "repo": {
       "name": "r-qgg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T19:42:12Z",
   "closed_by": null,
   "created_at": "2026-12-25T23:54:05Z",
   "draft": false,
   "e_tag": "\"6846f00be653ed75f591067615a94fed0e5ef1aad491fcf25927fbcb030fdf8c\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb0d997"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-qgg-feedstock/pull/6",
   "id": 6055649072,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-qgg-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T19:41:45.032945Z",
+  "last_fetched": "2026-12-27T19:43:38.161405Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T19:42:12Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-27T19:40:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T19:42:14Z"
 }

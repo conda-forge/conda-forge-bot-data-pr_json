@@ -1,6 +1,6 @@
 {
-  "ETag": "\"928d07e14555aaaede2ee2f8c97bb19e922246c3d8379924b051c30d06fa3c15\"",
-  "Last-Modified": "Sun, 27 Dec 2026 07:55:58 GMT",
+  "ETag": "\"9cf01933b73ad41fb2fd048e7d282b535a298c51d63b97631c20bb679c169c0a\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:40:36 GMT",
   "base": {
     "repo": {
       "name": "r-rstanarm-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rstanarm-feedstock/pull/31",
   "id": 6076263658,
-  "labels": [],
-  "last_fetched": "2026-12-27T07:58:48.318031Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891262495,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYyNDk1",
+      "url": "https://api.github.com/repos/conda-forge/r-rstanarm-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T19:42:11.689065Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 31,
   "state": "open",
-  "updated_at": "2026-12-27T07:55:58Z"
+  "updated_at": "2026-12-27T19:40:36Z"
 }

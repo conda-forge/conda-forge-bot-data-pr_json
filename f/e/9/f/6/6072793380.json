@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b7abb3a5d58a804709edcd5f9cce2ff519def0c64d599017d60fc7964e51e6fc\"",
+  "Last-Modified": "Sun, 27 Dec 2026 01:30:01 GMT",
   "base": {
     "repo": {
       "name": "r-wrs2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T01:29:56Z",
   "closed_by": null,
   "created_at": "2026-12-27T01:26:13Z",
   "draft": false,
   "e_tag": "\"381d70d2104556b79192408d4d8c3024ef414a7d7e4e5faee8ad820a548eb66d\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h34426b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-wrs2-feedstock/pull/21",
   "id": 6072793380,
   "labels": [],
-  "last_fetched": "2026-12-27T01:26:14.020535",
+  "last_fetched": "2026-12-27T01:31:33.088733Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-27T01:29:56Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-27T01:26:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T01:30:01Z"
 }

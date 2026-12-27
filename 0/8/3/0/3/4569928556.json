@@ -1,12 +1,13 @@
 {
-  "ETag": "\"8cd8ec57f7f1b39e434b59f434d90bd27df4700a6c1f99c81dd047550a5d4633\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"75f30ee724317b66afb2ef05e25cc3a84581d9fcc2db14d03c7cc34f05870d10\"",
+  "Last-Modified": "Sun, 27 Dec 2026 14:19:55 GMT",
   "base": {
     "repo": {
       "name": "h3ronpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T14:19:55Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-18T14:51:33Z",
   "draft": false,
   "e_tag": "\"23a4cec0ef87f3879550ced32c83fc579ff701a93ef4b9a94c3cc1f445dfa3b6\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/h3ronpy-feedstock/pull/5",
   "id": 4569928556,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:21:30.932465Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 7849708887,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDONaB0Xc8AAAAB0-ENVw",
+      "url": "https://api.github.com/repos/conda-forge/h3ronpy-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-27T14:19:58.186675Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-09-18T14:53:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T14:19:55Z"
 }

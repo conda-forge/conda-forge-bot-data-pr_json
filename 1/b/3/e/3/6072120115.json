@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6fe89f4c203c5cd032198c574985e99fcec8059806b709cc6bacd0ffb5492781\"",
+  "Last-Modified": "Sun, 27 Dec 2026 00:25:39 GMT",
   "base": {
     "repo": {
       "name": "r-dunn.test-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T00:25:35Z",
   "closed_by": null,
   "created_at": "2026-12-27T00:22:27Z",
   "draft": false,
   "e_tag": "\"39bd3f7ee178764100f3ead950ed805613cc63c6177ea33dc77cb58926a1d6bf\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h3a86b4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-dunn.test-feedstock/pull/17",
   "id": 6072120115,
   "labels": [],
-  "last_fetched": "2026-12-27T00:22:28.197266",
+  "last_fetched": "2026-12-27T00:27:12.348952Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-27T00:25:35Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-27T00:22:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T00:25:39Z"
 }

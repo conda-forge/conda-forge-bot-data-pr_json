@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bb3230d564455592b0240999170c1ee3c2efe40f3151bfc58d2b1986fceb4333\"",
-  "Last-Modified": "Sat, 26 Dec 2026 18:09:58 GMT",
+  "ETag": "\"5ad057b10d487a0bb3eda7e81f56ca9513b412a8fc11b8c7d662fedceb244927\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:09:38 GMT",
   "base": {
     "repo": {
       "name": "flask-babel-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/flask-babel-feedstock/pull/23",
   "id": 6067701910,
-  "labels": [],
-  "last_fetched": "2026-12-26T18:58:59.651742Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890877832,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc3ODMy",
+      "url": "https://api.github.com/repos/conda-forge/flask-babel-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T19:11:06.523176Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 23,
   "state": "open",
-  "updated_at": "2026-12-26T18:09:58Z"
+  "updated_at": "2026-12-27T19:09:38Z"
 }

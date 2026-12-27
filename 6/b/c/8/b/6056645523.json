@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8ab2b1f67a9925bc4b7b36bb0739a3371469103361894b1ab1da8519bcca75f7\"",
-  "Last-Modified": "Sun, 27 Dec 2026 19:40:31 GMT",
+  "ETag": "\"b49d1ae4ccd7ba31052a7f2fe101d1d01129c04dff956cb17e07c49d622a968e\"",
+  "Last-Modified": "Sun, 27 Dec 2026 19:46:54 GMT",
   "base": {
     "repo": {
       "name": "r-sads-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T19:46:51Z",
   "closed_by": null,
   "created_at": "2026-12-26T01:22:34Z",
   "draft": false,
   "e_tag": "\"2ce1ce0dcc7c65d4432816e8f627d3919192a01fb6fc798ded8a0c7124f6de5a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha6d202"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sads-feedstock/pull/11",
   "id": 6056645523,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-sads-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T19:42:03.787987Z",
+  "last_fetched": "2026-12-27T19:48:36.184681Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T19:46:51Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-12-27T19:40:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T19:46:54Z"
 }

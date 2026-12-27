@@ -1,27 +1,29 @@
 {
+  "ETag": "\"045e603bc8587c339d03f7b81816688834fc334e04d0800c254b903163ee3e33\"",
+  "Last-Modified": "Sun, 27 Dec 2026 21:42:31 GMT",
   "base": {
     "repo": {
       "name": "r-specr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T21:42:27Z",
   "closed_by": null,
   "created_at": "2026-12-27T21:39:46Z",
   "draft": false,
   "e_tag": "\"799c9f01be28b406fcc1422d902a591c60344292bcdc23f9630080d70779e0eb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4853f7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-specr-feedstock/pull/4",
   "id": 6086004238,
   "labels": [],
-  "last_fetched": "2026-12-27T21:39:47.077888",
+  "last_fetched": "2026-12-27T21:44:31.296516Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-27T21:42:27Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-27T21:39:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T21:42:31Z"
 }

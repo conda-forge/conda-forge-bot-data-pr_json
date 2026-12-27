@@ -1,29 +1,41 @@
 {
-  "ETag": "\"a6372670b2a86d88af836fd65159308f708e028ac147f9df5a7164720d8295fb\"",
-  "Last-Modified": "Sun, 27 Dec 2026 05:32:43 GMT",
+  "ETag": "\"9c58eb03920ba7daffc4e84962c82432ce044d6c9db9664bf258037a9b2ae6ef\"",
+  "Last-Modified": "Sun, 27 Dec 2026 06:45:37 GMT",
   "base": {
     "repo": {
       "name": "uda-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T06:45:33Z",
   "closed_by": null,
   "created_at": "2026-12-23T13:08:49Z",
   "draft": false,
   "e_tag": "\"bf393a1cfc2987c3a234927e786e189d945439a8cf3fd1d49852ccc35bf9791e\"",
   "head": {
-    "ref": "2.10.0_hd0f938"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/uda-feedstock/pull/19",
   "id": 6002779801,
-  "labels": [],
-  "last_fetched": "2026-12-27T06:24:43.187526Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9696515929,
+      "name": "automerge",
+      "node_id": "LA_kwDOQa5Pqs8AAAACQfUXWQ",
+      "url": "https://api.github.com/repos/conda-forge/uda-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T06:46:25.665056Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T06:45:33Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-27T05:32:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T06:45:37Z"
 }

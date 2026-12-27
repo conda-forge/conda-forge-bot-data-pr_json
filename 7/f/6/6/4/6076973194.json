@@ -1,18 +1,18 @@
 {
-  "ETag": "\"615c21b62b28700586ef7f811f106ac27931433abf8d5aef738c05fd73e195fa\"",
-  "Last-Modified": "Sun, 27 Dec 2026 11:32:04 GMT",
+  "ETag": "\"8f5be0c50cce08ad2daf3f2fb0d57281aafecfd0f5d77030b4e95d332e842a4f\"",
+  "Last-Modified": "Sun, 27 Dec 2026 11:40:19 GMT",
   "base": {
     "repo": {
       "name": "r-mirtcat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-27T11:40:16Z",
   "closed_by": null,
   "created_at": "2026-12-27T08:44:02Z",
   "draft": false,
   "e_tag": "\"a4b255f990571cf0fb1a96cfd8d13213236f047566193c4042543ac9dcdd139b\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_ha85668"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-mirtcat-feedstock/pull/4",
   "id": 6076973194,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-mirtcat-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T11:33:01.872673Z",
+  "last_fetched": "2026-12-27T11:41:59.952990Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-27T11:40:16Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-27T11:32:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-27T11:40:19Z"
 }

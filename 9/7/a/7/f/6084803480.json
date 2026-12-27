@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e1ce6b292f5f5bf96f36c63c4755e6f7f71b52e7684f446825c1d96d617def2b\"",
-  "Last-Modified": "Sun, 27 Dec 2026 20:01:09 GMT",
+  "ETag": "\"d64685345d655dc6241eb1aa8bea73614a31593e5aaeaaa084ea4dcd5b6dac6e\"",
+  "Last-Modified": "Sun, 27 Dec 2026 22:05:34 GMT",
   "base": {
     "repo": {
       "name": "solvor-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/solvor-feedstock/pull/8",
   "id": 6084803480,
-  "labels": [],
-  "last_fetched": "2026-12-27T20:16:21.961329Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11184084626,
+      "name": "automerge",
+      "node_id": "LA_kwDOS1Zenc8AAAACmp-Wkg",
+      "url": "https://api.github.com/repos/conda-forge/solvor-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-27T22:07:07.855689Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 8,
   "state": "open",
-  "updated_at": "2026-12-27T20:01:09Z"
+  "updated_at": "2026-12-27T22:05:34Z"
 }

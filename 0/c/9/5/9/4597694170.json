@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c7897274e040ce1c4ef352a05747e628cf31e8fea36099431bc3c7516d31dd01\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:43:56 GMT",
+  "ETag": "\"089de3f84ba8e0f47089a6fc6879c3187171ba5f1d5fd0d667e44d291a37e5b3\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:43:53 GMT",
   "base": {
     "repo": {
       "name": "rb-rack-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rb-rack-feedstock/pull/24",
   "id": 4597694170,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:45:25.492526Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:43:56.319824Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-28T19:43:56Z"
+  "updated_at": "2026-12-28T19:43:53Z"
 }

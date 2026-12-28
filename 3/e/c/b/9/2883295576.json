@@ -1,6 +1,6 @@
 {
-  "ETag": "\"06a252db1932d4c60bdd10a34ea59e8b96e25c2ef712803d8db6fcaffc7f85bd\"",
-  "Last-Modified": "Mon, 28 Dec 2026 07:33:05 GMT",
+  "ETag": "\"c0f47c77797a0895c9c41910a2f0dbe3d089793feac79c2855a710bad007ba23\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:33:02 GMT",
   "base": {
     "repo": {
       "name": "r-xslt-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-xslt-feedstock/pull/14",
   "id": 2883295576,
-  "labels": [],
-  "last_fetched": "2026-12-28T07:34:40.943650Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T07:33:06.088366Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-28T07:33:05Z"
+  "updated_at": "2026-12-28T07:33:02Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1ac41db63ab4a5e6ca41f8d485d8de72b513ceabda00d6795b999a69b28a41f9\"",
-  "Last-Modified": "Mon, 28 Dec 2026 12:59:54 GMT",
+  "ETag": "\"e6137aca559e3b161138a98fee5e337ef62721a3ed229c80c7fe6a5470f4ce5d\"",
+  "Last-Modified": "Mon, 28 Dec 2026 12:59:51 GMT",
   "base": {
     "repo": {
       "name": "r-webgestaltr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-webgestaltr-feedstock/pull/11",
   "id": 4213740035,
-  "labels": [],
-  "last_fetched": "2026-12-28T13:01:20.475790Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T12:59:54.813517Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-28T12:59:54Z"
+  "updated_at": "2026-12-28T12:59:51Z"
 }

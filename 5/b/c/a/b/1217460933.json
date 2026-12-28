@@ -1,6 +1,6 @@
 {
-  "ETag": "\"571bf3fe4c320f6476488a12ad88d2f4b69f7e7c0e99cf598f3658fbb48237ce\"",
-  "Last-Modified": "Mon, 28 Dec 2026 07:32:40 GMT",
+  "ETag": "\"c72a714c79870edaf4333418e10345406ff3943ad1d867570bb4fe5df53a6794\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:32:37 GMT",
   "base": {
     "repo": {
       "name": "rb-multipart-post-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-multipart-post-feedstock/pull/4",
   "id": 1217460933,
-  "labels": [],
-  "last_fetched": "2026-12-28T07:34:03.776378Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T07:32:40.765712Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T07:32:40Z"
+  "updated_at": "2026-12-28T07:32:37Z"
 }

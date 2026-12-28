@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1e4b389647fbdc8c61a56a90ec99bba33989e6b59309ae37152d1365e31921d2\"",
-  "Last-Modified": "Mon, 28 Dec 2026 10:28:43 GMT",
+  "ETag": "\"5ba1b80041cb416decc2ffe8d0a45e6b3f7513faf778ba27ab710ec04e594e6f\"",
+  "Last-Modified": "Mon, 28 Dec 2026 10:28:41 GMT",
   "base": {
     "repo": {
       "name": "r-webchem-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-webchem-feedstock/pull/14",
   "id": 4850003233,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:30:24.250450Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T10:28:44.154070Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-28T10:28:43Z"
+  "updated_at": "2026-12-28T10:28:41Z"
 }

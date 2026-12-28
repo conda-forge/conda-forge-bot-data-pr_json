@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bac0355ee8941bff7930cbd7d2e639b81a96ee4d00e2089c4ded2fcd239bd53f\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:29:36 GMT",
+  "ETag": "\"de5c7ee322dd566351250389ef862a046e2afcb9834ddf64f7feacb41e7c6f29\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:28:57 GMT",
   "base": {
     "repo": {
       "name": "r-spdep-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-spdep-feedstock/pull/51",
   "id": 5441621201,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:30:31.925582Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:29:00.126112Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-12-28T19:29:36Z"
+  "updated_at": "2026-12-28T19:28:57Z"
 }

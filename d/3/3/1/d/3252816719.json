@@ -1,12 +1,13 @@
 {
-  "ETag": "\"8e9217a558d6762699b12f4e2cd17db090fcd9f04b210ba2bf0a07dd8f456c2a\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"d439dc69aaeecb4aa0d4f24e4a768fdf944191dd824144573b37d4536f2a476d\"",
+  "Last-Modified": "Mon, 28 Dec 2026 04:45:20 GMT",
   "base": {
     "repo": {
       "name": "flask-simpleldap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T04:45:20Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-02-06T02:47:31Z",
   "draft": false,
   "e_tag": "\"066a95c67ba17b463cefd486b645bf06e46ea67846085f615857e222a7f14bb8\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/flask-simpleldap-feedstock/pull/11",
   "id": 3252816719,
-  "labels": [],
-  "last_fetched": "2026-12-21T03:34:00.825152Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T04:45:23.276711Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-02-06T02:49:01Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T04:45:20Z"
 }

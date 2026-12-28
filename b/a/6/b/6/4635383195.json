@@ -1,12 +1,13 @@
 {
-  "ETag": "\"913b64442777d1605980d49f82214937915f1e1c4e6078a36549e98a35334364\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"f3cd95d4ee335be08e06f16ecdcdb0aecce72bec0711dcaa12f7733bd6167646\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:00:28 GMT",
   "base": {
     "repo": {
       "name": "r-spatstat.linnet-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T13:00:28Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-25T07:30:12Z",
   "draft": false,
   "e_tag": "\"680c9d49e88c867a559cdc839f9bf637b8b63ad3b9fdc66c9b94cebeef67884b\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-spatstat.linnet-feedstock/pull/34",
   "id": 4635383195,
-  "labels": [],
-  "last_fetched": "2026-12-21T12:37:12.431550Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:00:31.524949Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-09-25T07:54:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T13:00:28Z"
 }

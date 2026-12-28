@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d117f73c25feca16fd4704c20bb91b980dd5608cc876a8d5d5be0c5b8c4eed63\"",
-  "Last-Modified": "Mon, 28 Dec 2026 18:45:58 GMT",
+  "ETag": "\"7af9c5641ef5f206f546dfdf2d643b759e5dd83b5c774967cad14010e81b7b76\"",
+  "Last-Modified": "Mon, 28 Dec 2026 18:45:55 GMT",
   "base": {
     "repo": {
       "name": "r-ridge-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ridge-feedstock/pull/4",
   "id": 4253798604,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:47:24.704145Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T18:45:58.530767Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T18:45:58Z"
+  "updated_at": "2026-12-28T18:45:55Z"
 }

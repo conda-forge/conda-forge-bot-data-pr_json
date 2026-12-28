@@ -1,27 +1,29 @@
 {
+  "ETag": "\"3bb0ee08db8176455e2492c29164baf3562c44fd08bfc22d860f63e197810905\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:06:45 GMT",
   "base": {
     "repo": {
       "name": "r-hillr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T07:06:41Z",
   "closed_by": null,
   "created_at": "2026-12-28T07:00:38Z",
   "draft": false,
   "e_tag": "\"bc36522f1b72316613ba54a592eb870f3b6fab47084c7d05fe4612e13cf47ab9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h1b11bb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-hillr-feedstock/pull/8",
   "id": 6092727266,
   "labels": [],
-  "last_fetched": "2026-12-28T07:00:39.505194",
+  "last_fetched": "2026-12-28T07:08:14.120562Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T07:06:41Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-28T07:00:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T07:06:45Z"
 }

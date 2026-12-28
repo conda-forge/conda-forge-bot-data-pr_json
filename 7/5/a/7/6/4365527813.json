@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2de1bba7bc048df7cda796225284d1b19aaf79772dbe230e81a6d8e76f0e5f9b\"",
-  "Last-Modified": "Mon, 28 Dec 2026 12:59:24 GMT",
+  "ETag": "\"27619682dfd06ed69cbdf5fd1ed76d9094acad5f0b57f50e49ddb4d5733ca53e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 12:59:21 GMT",
   "base": {
     "repo": {
       "name": "r-rlumshiny-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rlumshiny-feedstock/pull/11",
   "id": 4365527813,
-  "labels": [],
-  "last_fetched": "2026-12-28T13:00:55.314845Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T12:59:24.403143Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-28T12:59:24Z"
+  "updated_at": "2026-12-28T12:59:21Z"
 }

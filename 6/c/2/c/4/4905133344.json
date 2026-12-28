@@ -1,13 +1,13 @@
 {
-  "ETag": "\"3a91aae13f85c872739a73bea787aa0cf970884fe10886fc67fbb56f8aea9bd7\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"1bfa099ab91513f12ac99b8867e42c0699081a5caea0ed54c541c012bf8b0224\"",
+  "Last-Modified": "Mon, 28 Dec 2026 21:28:30 GMT",
   "base": {
     "repo": {
       "name": "r-ggstatsplot-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T21:28:30Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-18T00:25:39Z",
   "draft": false,
   "e_tag": "\"162e743b6f21068f811e06057574bf9070afeba464a508d7609890b8ef290b2e\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggstatsplot-feedstock/pull/54",
   "id": 4905133344,
-  "labels": [],
-  "last_fetched": "2026-12-21T21:17:14.857604Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T21:28:33.677526Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 54,
-  "state": "open",
-  "updated_at": "2026-10-18T00:27:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T21:28:30Z"
 }

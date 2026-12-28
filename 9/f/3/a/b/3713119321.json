@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bb8eb71d7691849bd2d15db997d411b1f10b650be8fb6eab544a45a632a5c22e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 06:56:22 GMT",
+  "ETag": "\"a69534c120da8f369e9f1f1b85aa989e6e0bda4831eb13bc2927beebe70088c8\"",
+  "Last-Modified": "Mon, 28 Dec 2026 06:56:20 GMT",
   "base": {
     "repo": {
       "name": "r-leidenbase-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-leidenbase-feedstock/pull/10",
   "id": 3713119321,
-  "labels": [],
-  "last_fetched": "2026-12-28T06:57:52.761855Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T06:56:22.810549Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 10,
   "state": "closed",
-  "updated_at": "2026-12-28T06:56:22Z"
+  "updated_at": "2026-12-28T06:56:20Z"
 }

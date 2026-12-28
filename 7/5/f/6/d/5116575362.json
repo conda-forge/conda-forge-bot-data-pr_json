@@ -1,6 +1,6 @@
 {
-  "ETag": "\"11f5cc8d996bfd6cc434330b32f41a7f040a3e40174067d9034468dbc366ac25\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:30:21 GMT",
+  "ETag": "\"7a1185c528846570d3b8a38b6acc36c3e69672b67aea185b34e96f4ca1c253ff\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:29:45 GMT",
   "base": {
     "repo": {
       "name": "r-rms-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rms-feedstock/pull/39",
   "id": 5116575362,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:31:25.174393Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:29:47.863084Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-28T16:30:21Z"
+  "updated_at": "2026-12-28T16:29:45Z"
 }

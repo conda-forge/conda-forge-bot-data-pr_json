@@ -1,12 +1,13 @@
 {
-  "ETag": "\"715be0065f82758467872093d52c5b3d5870d8bbef6b99973f5a5da6e037556c\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"7a63745ca35ee675972a62232ec6f752927aa259a29bea329d1e597cb527897f\"",
+  "Last-Modified": "Mon, 28 Dec 2026 08:23:55 GMT",
   "base": {
     "repo": {
       "name": "r-rayvertex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T08:23:55Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-06-15T15:02:01Z",
   "draft": false,
   "e_tag": "\"2778b48df77d831e6a6dddf58aef25a5f5306ab8ec323c6002357459c3bb3e17\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-rayvertex-feedstock/pull/4",
   "id": 3868770807,
-  "labels": [],
-  "last_fetched": "2026-12-21T07:32:01.563411Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T08:23:59.449935Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-06-24T09:37:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T08:23:55Z"
 }

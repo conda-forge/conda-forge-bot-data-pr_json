@@ -1,6 +1,6 @@
 {
-  "ETag": "\"85b20aa11b1a4a2eb03ccb10e4fa3994d9958b6f941b83c6ae69963c90a356e0\"",
-  "Last-Modified": "Mon, 28 Dec 2026 03:22:36 GMT",
+  "ETag": "\"0b7570296d4841fe08c655516de3d30166c84e2cd6d2d6a62001db766934a367\"",
+  "Last-Modified": "Mon, 28 Dec 2026 03:21:47 GMT",
   "base": {
     "repo": {
       "name": "r-rstan-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rstan-feedstock/pull/45",
   "id": 5808615086,
-  "labels": [],
-  "last_fetched": "2026-12-28T03:23:28.529778Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T03:21:50.502385Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 45,
   "state": "closed",
-  "updated_at": "2026-12-28T03:22:36Z"
+  "updated_at": "2026-12-28T03:21:47Z"
 }

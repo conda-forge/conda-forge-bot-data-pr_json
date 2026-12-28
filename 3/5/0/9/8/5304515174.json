@@ -1,13 +1,13 @@
 {
-  "ETag": "\"223bc7c47a59246da40a830828a2b5e64799fdb5cbf4998dd0488595d936759f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0fecdaf399b96967f8605f29bc7c7866bdf674ea4449a5915819aa6e405424c0\"",
+  "Last-Modified": "Mon, 28 Dec 2026 06:03:50 GMT",
   "base": {
     "repo": {
       "name": "r-np-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T06:03:50Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-13T23:31:27Z",
   "draft": false,
   "e_tag": "\"7cade1e948aec4cf6fb07a91f3e90ffa471ede8e47b7fb83da389698ef57a39f\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-np-feedstock/pull/23",
   "id": 5304515174,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:59:17.830342Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T06:03:53.463642Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-11-13T23:42:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T06:03:50Z"
 }

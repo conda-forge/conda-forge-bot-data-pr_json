@@ -1,6 +1,6 @@
 {
-  "ETag": "\"328466d5e0104f9546c6fe3ac8a7380c8b89f85ee745a21e145635dbd3db14a2\"",
-  "Last-Modified": "Mon, 28 Dec 2026 03:58:59 GMT",
+  "ETag": "\"b56d3893ceb40f49d5f144145389edec07a895e61f45a1fad68df4f225ebab22\"",
+  "Last-Modified": "Mon, 28 Dec 2026 03:58:56 GMT",
   "base": {
     "repo": {
       "name": "r-truncexpfam-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-truncexpfam-feedstock/pull/5",
   "id": 4936613956,
-  "labels": [],
-  "last_fetched": "2026-12-28T04:00:31.612491Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T03:58:59.853385Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-28T03:58:59Z"
+  "updated_at": "2026-12-28T03:58:56Z"
 }

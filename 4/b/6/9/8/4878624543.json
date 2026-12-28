@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5ea749c50e830ed28746119622fe58a36ddfb124762904b7e6e283dcd03bafa9\"",
-  "Last-Modified": "Mon, 28 Dec 2026 18:33:04 GMT",
+  "ETag": "\"e27bb57f7cd94671315ce6ad32fbb5cf85513065e933b46dcc3eb7865f863acc\"",
+  "Last-Modified": "Mon, 28 Dec 2026 18:32:21 GMT",
   "base": {
     "repo": {
       "name": "r-jmbayes2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-jmbayes2-feedstock/pull/7",
   "id": 4878624543,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:33:37.827005Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T18:32:24.443366Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-28T18:33:04Z"
+  "updated_at": "2026-12-28T18:32:21Z"
 }

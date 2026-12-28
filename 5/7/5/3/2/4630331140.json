@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a3affc3e3b5a0302ebde216b40c1610519839fb692da63714ab31ec7d92d0e49\"",
-  "Last-Modified": "Mon, 28 Dec 2026 20:42:48 GMT",
+  "ETag": "\"0e9f63b64793cb82ef0086289bc3f44544733f7f22e9099e39afbb537f4159cd\"",
+  "Last-Modified": "Mon, 28 Dec 2026 20:42:45 GMT",
   "base": {
     "repo": {
       "name": "r-polychrome-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-polychrome-feedstock/pull/15",
   "id": 4630331140,
-  "labels": [],
-  "last_fetched": "2026-12-28T20:44:23.952485Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T20:42:48.515586Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-28T20:42:48Z"
+  "updated_at": "2026-12-28T20:42:45Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"28e6d847458d1556d1b12d546838889d5dff363a8335803e374cf7a7e52babd5\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"1a4a6a5dbb39e8de49736360c40596829205d4e6c23e6c41e1ab21099701cda2\"",
+  "Last-Modified": "Mon, 28 Dec 2026 10:18:10 GMT",
   "base": {
     "repo": {
       "name": "r-ast2ast-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T10:18:10Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-19T11:39:13Z",
   "draft": false,
   "e_tag": "\"6beb69565e321f9531d29804bdbfde30ac0c24189441c5c45aebfa7a836810a3\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-ast2ast-feedstock/pull/2",
   "id": 4577435812,
-  "labels": [],
-  "last_fetched": "2026-12-21T08:24:13.042417Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T10:18:12.977932Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-09-19T11:40:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T10:18:10Z"
 }

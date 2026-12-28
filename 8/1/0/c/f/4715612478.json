@@ -1,6 +1,6 @@
 {
-  "ETag": "\"dda1adae96f0e216eff88943ae52fa966bf5b87002a2b0b57d17be40b828d352\"",
-  "Last-Modified": "Mon, 28 Dec 2026 15:00:03 GMT",
+  "ETag": "\"61a895ea03863827656f978c67324f96e97f910f8c6cc456279ccf845802cb56\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:00:00 GMT",
   "base": {
     "repo": {
       "name": "prody-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/prody-feedstock/pull/61",
   "id": 4715612478,
-  "labels": [],
-  "last_fetched": "2026-12-28T15:01:39.940980Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:00:03.637287Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 61,
   "state": "closed",
-  "updated_at": "2026-12-28T15:00:03Z"
+  "updated_at": "2026-12-28T15:00:00Z"
 }

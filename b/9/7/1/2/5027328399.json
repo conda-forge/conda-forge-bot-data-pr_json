@@ -1,6 +1,6 @@
 {
-  "ETag": "\"84660f00b125d9331079f1dd7e6f8d4d1a86a7882b1294b331ef78274210b02d\"",
-  "Last-Modified": "Mon, 28 Dec 2026 12:48:29 GMT",
+  "ETag": "\"9eb53732a3d93f1ddbff845247718f88e01c676e3788d2a0a412c358c4761405\"",
+  "Last-Modified": "Mon, 28 Dec 2026 12:47:49 GMT",
   "base": {
     "repo": {
       "name": "r-np-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-np-feedstock/pull/22",
   "id": 5027328399,
-  "labels": [],
-  "last_fetched": "2026-12-28T12:49:20.022625Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T12:47:52.762898Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 22,
   "state": "closed",
-  "updated_at": "2026-12-28T12:48:29Z"
+  "updated_at": "2026-12-28T12:47:49Z"
 }

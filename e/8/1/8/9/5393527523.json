@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f98a416386f516ac7ed0f00b9443bf3d3a4fb9c5659e7ad570df6ed845116516\"",
-  "Last-Modified": "Mon, 28 Dec 2026 08:23:41 GMT",
+  "ETag": "\"a92e38a72ef0f5efe22fc9cb6d79a4173e0d2fcf04f54cbe00cc8cf1d406f5e7\"",
+  "Last-Modified": "Mon, 28 Dec 2026 08:23:38 GMT",
   "base": {
     "repo": {
       "name": "pyosmium-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pyosmium-feedstock/pull/12",
   "id": 5393527523,
-  "labels": [],
-  "last_fetched": "2026-12-28T08:24:59.572307Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T08:23:42.164138Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-28T08:23:41Z"
+  "updated_at": "2026-12-28T08:23:38Z"
 }

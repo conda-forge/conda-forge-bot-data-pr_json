@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7d9147ae9530fd5389f8e79abe7d27e4afc9384a40eda1880c6d510657d23022\"",
-  "Last-Modified": "Mon, 28 Dec 2026 12:38:22 GMT",
+  "ETag": "\"a9cdb1ef7e72065caa6f090d53133ed9180910d49ea319fd9df226f8e37026f0\"",
+  "Last-Modified": "Mon, 28 Dec 2026 12:37:40 GMT",
   "base": {
     "repo": {
       "name": "r-brglm2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-brglm2-feedstock/pull/20",
   "id": 4774446110,
-  "labels": [],
-  "last_fetched": "2026-12-28T12:39:21.019668Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T12:37:43.039205Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 20,
   "state": "closed",
-  "updated_at": "2026-12-28T12:38:22Z"
+  "updated_at": "2026-12-28T12:37:40Z"
 }

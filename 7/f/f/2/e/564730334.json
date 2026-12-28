@@ -1,6 +1,6 @@
 {
-  "ETag": "\"417ef930bb2f196031835632a8ed36ffd06f786d4c6e02b6fc70b10aa5473003\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:43:28 GMT",
+  "ETag": "\"9a55d17388015fdc309d94e32f7a35e8621c1a4ac514bb7deaf9707ee4d49ef1\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:43:25 GMT",
   "base": {
     "repo": {
       "name": "rb-ruby-enum-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-ruby-enum-feedstock/pull/2",
   "id": 564730334,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:45:00.230713Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:43:28.418897Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-28T11:43:28Z"
+  "updated_at": "2026-12-28T11:43:25Z"
 }

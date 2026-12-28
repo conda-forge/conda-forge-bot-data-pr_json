@@ -1,12 +1,13 @@
 {
-  "ETag": "\"920b0f969d6cc22fe9b6a90efa3ad733b124493d82d42fe8a5de8dca723d3ca4\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"834aef566e7ca0ef65df02947e80868250d5b9d1de06446888534dd54ae35198\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:18:08 GMT",
   "base": {
     "repo": {
       "name": "rb-rb-fsevent-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T16:18:08Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2022-08-29T17:39:58Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-rb-fsevent-feedstock/pull/5",
   "id": 1040008583,
-  "labels": [],
-  "last_fetched": "2026-12-21T09:46:42.376863Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:18:12.234079Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
-  "state": "open",
-  "updated_at": "2022-08-29T17:40:04Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T16:18:08Z"
 }

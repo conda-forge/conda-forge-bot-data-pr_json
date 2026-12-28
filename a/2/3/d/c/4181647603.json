@@ -1,6 +1,6 @@
 {
-  "ETag": "\"239a17ebb9437b918d392dda63a76eae86e04e7af74f47ef5ae19c674d97f41e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 07:59:07 GMT",
+  "ETag": "\"d1d535697d27662a56ade13437415d823f104aad24584137cec0b9eee7803d70\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:59:04 GMT",
   "base": {
     "repo": {
       "name": "r-rxode2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rxode2-feedstock/pull/32",
   "id": 4181647603,
-  "labels": [],
-  "last_fetched": "2026-12-28T08:00:25.575201Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T07:59:07.456985Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 32,
   "state": "closed",
-  "updated_at": "2026-12-28T07:59:07Z"
+  "updated_at": "2026-12-28T07:59:04Z"
 }

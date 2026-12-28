@@ -1,12 +1,13 @@
 {
-  "ETag": "\"9c7bdc0d7e1f9ebb50e309bbe97e7c2d73015a83aca02f6ef32f1f2178337f05\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"d0681bb74a521ed6dee3de68e7ca9587bcfed66db95d07e15d025ee99e482a7a\"",
+  "Last-Modified": "Mon, 28 Dec 2026 05:55:21 GMT",
   "base": {
     "repo": {
       "name": "rb-multipart-post-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T05:55:21Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2022-06-09T17:35:17Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-multipart-post-feedstock/pull/2",
   "id": 963162781,
-  "labels": [],
-  "last_fetched": "2026-12-21T04:58:48.216143Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T05:55:24.199918Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2022-06-09T17:35:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T05:55:21Z"
 }

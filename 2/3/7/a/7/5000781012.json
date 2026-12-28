@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5f036ca2609ed66d17364503e9a3cdae38dcf1f175097cea2b0067f08931ab0e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:31:02 GMT",
+  "ETag": "\"86c9e0bf720743c94820020d5ec5eb9ec5bde4a024eef96802bd5c195db7f226\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:30:17 GMT",
   "base": {
     "repo": {
       "name": "r-contrast-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-contrast-feedstock/pull/13",
   "id": 5000781012,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:32:07.143024Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:30:20.818432Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-28T14:31:02Z"
+  "updated_at": "2026-12-28T14:30:17Z"
 }

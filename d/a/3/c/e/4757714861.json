@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f9e3da3bb3569b4f42df35b3160f7495b02b77ee01552cc1591408ca7d98fac3\"",
-  "Last-Modified": "Mon, 28 Dec 2026 13:58:57 GMT",
+  "ETag": "\"6427b6d88a1af690c2414c195bcc3e1a84fd6ead5b50b94c08f979cc292e5c46\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:58:55 GMT",
   "base": {
     "repo": {
       "name": "r-supercell-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-supercell-feedstock/pull/1",
   "id": 4757714861,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:00:35.879159Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:58:58.639229Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 1,
   "state": "closed",
-  "updated_at": "2026-12-28T13:58:57Z"
+  "updated_at": "2026-12-28T13:58:55Z"
 }

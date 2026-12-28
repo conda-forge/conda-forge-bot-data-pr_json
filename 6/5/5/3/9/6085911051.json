@@ -1,29 +1,29 @@
 {
-  "ETag": "\"f2a3a7486012a981449c8ed3a479f14c90751202a55438fd0d1838125f51cdd2\"",
-  "Last-Modified": "Sun, 27 Dec 2026 21:33:37 GMT",
+  "ETag": "\"e02158cbf59bbbb55cc9da92321f733192d34ef9117b59e12583c2399450a708\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:30:00 GMT",
   "base": {
     "repo": {
       "name": "root-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T07:30:00Z",
   "closed_by": null,
   "created_at": "2026-12-27T21:31:50Z",
   "draft": false,
   "e_tag": "\"e912177d7419473e6f569b82f565650bd265f4d7bf3f7b60d5049abe1bfb882d\"",
   "head": {
-    "ref": "rebuild-graphviz16-0-1_h5518d3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/root-feedstock/pull/426",
   "id": 6085911051,
   "labels": [],
-  "last_fetched": "2026-12-28T05:53:23.154496Z",
+  "last_fetched": "2026-12-28T07:31:23.934034Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T07:30:00Z",
   "number": 426,
-  "state": "open",
-  "updated_at": "2026-12-27T21:33:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T07:30:00Z"
 }

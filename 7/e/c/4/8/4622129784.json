@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0448c8b9f07b2af058d2e41be49b44644e0edfa29e03ab00941c835f96219e59\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:28:55 GMT",
+  "ETag": "\"91192985c56d301e8fe39c718f6e17181def8e93eedf14558c9c278cab4f5734\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:28:53 GMT",
   "base": {
     "repo": {
       "name": "r-partitions-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-partitions-feedstock/pull/18",
   "id": 4622129784,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:30:27.794542Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:28:55.954413Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-28T11:28:55Z"
+  "updated_at": "2026-12-28T11:28:53Z"
 }

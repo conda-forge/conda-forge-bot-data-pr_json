@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4b1c89b3b3383e303de644f51cbbb253394c059c5425321c0366e57bc0e99fdf\"",
-  "Last-Modified": "Mon, 28 Dec 2026 13:43:08 GMT",
+  "ETag": "\"97d6bdf24dcd3e9cf04281b9964d5be37b2c9258c161c682f429994c837e9092\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:43:05 GMT",
   "base": {
     "repo": {
       "name": "r-spatstat.geom-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-spatstat.geom-feedstock/pull/43",
   "id": 4574460365,
-  "labels": [],
-  "last_fetched": "2026-12-28T13:44:24.140870Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:43:08.756589Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 43,
   "state": "closed",
-  "updated_at": "2026-12-28T13:43:08Z"
+  "updated_at": "2026-12-28T13:43:05Z"
 }

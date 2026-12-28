@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3c0b0a15a01409ffa158e409a491359508d166bb04d2784473dec6aa92982d5a\"",
-  "Last-Modified": "Mon, 28 Dec 2026 07:58:59 GMT",
+  "ETag": "\"63b270db7d2d9852d324d6028e9425eaac81fe571f4d458011ba6a88a0be5a48\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:58:57 GMT",
   "base": {
     "repo": {
       "name": "python-box-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/python-box-feedstock/pull/66",
   "id": 5327045761,
-  "labels": [],
-  "last_fetched": "2026-12-28T08:00:42.741952Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T07:59:00.181017Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 66,
   "state": "closed",
-  "updated_at": "2026-12-28T07:58:59Z"
+  "updated_at": "2026-12-28T07:58:57Z"
 }

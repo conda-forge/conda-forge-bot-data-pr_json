@@ -1,5 +1,5 @@
 {
-  "ETag": "\"fbe8285906b3d66097b250c3b0cc9a45be5931276e0d67eb49882e17d9638cdd\"",
+  "ETag": "\"30d76ec39d06a9a147733913e9018b4af67fb899abaf113682ec43ca7f25c610\"",
   "Last-Modified": "Mon, 28 Dec 2026 05:35:25 GMT",
   "base": {
     "repo": {
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-mikropml-feedstock/pull/21",
   "id": 4388134037,
-  "labels": [],
-  "last_fetched": "2026-12-28T05:36:54.466686Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T05:35:26.092126Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e91f68237a07e5b4865ee279a30bc7a510a15cb254c679b5930a4603c17e86cd\"",
+  "Last-Modified": "Mon, 28 Dec 2026 21:10:18 GMT",
   "base": {
     "repo": {
       "name": "loro-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T21:10:14Z",
   "closed_by": null,
   "created_at": "2026-12-28T21:00:40Z",
   "draft": false,
   "e_tag": "\"45543a2c4832c035a3f4ae9a6adda05cf4489c9c5b59f0886c5b771d66cdfddf\"",
   "head": {
-    "ref": "1.21.3_hd83498"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/loro-feedstock/pull/31",
   "id": 6106811999,
   "labels": [],
-  "last_fetched": "2026-12-28T21:00:40.987378",
+  "last_fetched": "2026-12-28T21:11:34.366891Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T21:10:14Z",
   "number": 31,
-  "state": "open",
-  "updated_at": "2026-12-28T21:00:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T21:10:18Z"
 }

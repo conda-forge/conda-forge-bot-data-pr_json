@@ -1,6 +1,6 @@
 {
-  "ETag": "\"acbb5efe10cb221abd4f7a138a0a702179f565a6c79072e8846823a3f8cdf8f7\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:59:16 GMT",
+  "ETag": "\"bdd1279b66a578d719a94eaa2412c0eef1edc5be520857e12d15e7df2f05888d\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:58:28 GMT",
   "base": {
     "repo": {
       "name": "r-textrecipes-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-textrecipes-feedstock/pull/33",
   "id": 5144978400,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:59:56.833713Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:58:31.976698Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 33,
   "state": "closed",
-  "updated_at": "2026-12-28T14:59:16Z"
+  "updated_at": "2026-12-28T14:58:28Z"
 }

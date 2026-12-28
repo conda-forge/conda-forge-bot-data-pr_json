@@ -1,13 +1,13 @@
 {
-  "ETag": "\"ce893cc96dab60fe7468ba4f079291c36312836aebe4d1f26f82aeb235901b5c\"",
-  "Last-Modified": "Sun, 27 Dec 2026 11:28:24 GMT",
+  "ETag": "\"a10c421c373eb202a07fd418fd37d6e0fa87696f2dfb0f58b425d7bb07d38224\"",
+  "Last-Modified": "Mon, 28 Dec 2026 08:01:42 GMT",
   "base": {
     "repo": {
       "name": "commitizen-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T08:01:42Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-27T11:26:44Z",
   "draft": false,
   "e_tag": "\"5b531de50db64a20261cfb8b21b79177dab7fc28d3734868b4a24e7c2189e7ed\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/commitizen-feedstock/pull/107",
   "id": 6078670429,
-  "labels": [],
-  "last_fetched": "2026-12-27T12:20:51.715449Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3663448951,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOGkRTds7aW8t3",
+      "url": "https://api.github.com/repos/conda-forge/commitizen-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T08:01:45.638123Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 107,
-  "state": "open",
-  "updated_at": "2026-12-27T11:28:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T08:01:42Z"
 }

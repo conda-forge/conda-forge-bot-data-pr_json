@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c0b09fd4e896fa0c2140f1eb8d9f6b64ef7c6c2c42851fb41fc05c2c65e25d88\"",
-  "Last-Modified": "Mon, 28 Dec 2026 22:59:26 GMT",
+  "ETag": "\"7cab8d0a3131fa6429c5977a72eee2a2cc796dc22e9e26aa6ec0b318d5eb621e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 22:58:12 GMT",
   "base": {
     "repo": {
       "name": "r-ks-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ks-feedstock/pull/38",
   "id": 5956468471,
-  "labels": [],
-  "last_fetched": "2026-12-28T22:59:50.795268Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T22:58:14.866573Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 38,
   "state": "closed",
-  "updated_at": "2026-12-28T22:59:26Z"
+  "updated_at": "2026-12-28T22:58:12Z"
 }

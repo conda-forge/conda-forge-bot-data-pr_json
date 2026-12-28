@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7080ca55953d9908c55d4cdb94badf370c507390231d42c559b271a19ff7b877\"",
-  "Last-Modified": "Mon, 28 Dec 2026 09:35:27 GMT",
+  "ETag": "\"0f28bf9fe909f2a2b3318379cd7796a3df80a77a297f287456dfd5ea60e46503\"",
+  "Last-Modified": "Mon, 28 Dec 2026 09:35:24 GMT",
   "base": {
     "repo": {
       "name": "r-autoslider.core-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-autoslider.core-feedstock/pull/8",
   "id": 4678490188,
-  "labels": [],
-  "last_fetched": "2026-12-28T09:37:07.523000Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T09:35:27.867523Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-28T09:35:27Z"
+  "updated_at": "2026-12-28T09:35:24Z"
 }

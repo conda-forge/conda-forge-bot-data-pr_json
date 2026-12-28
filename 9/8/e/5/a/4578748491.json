@@ -1,28 +1,28 @@
 {
-  "ETag": "\"b3ed6e4ba080595092db8d71b76463bcaf425006e4119caf2b5a8289781d00b0\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:38:34 GMT",
+  "ETag": "\"8ba873b6e924b6df7ea646337831d6cc94a59ea1f127caeda5b7e9c1e24caf16\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:59:03 GMT",
   "base": {
     "repo": {
       "name": "parabem-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T11:59:03Z",
   "created_at": "2026-09-19T15:47:36Z",
   "draft": false,
   "e_tag": "\"b7aa63829a6d7323a6d045a029046ccbff7b45e213ace72de2d687843ae10847\"",
   "head": {
-    "ref": "rebuild-python315-0-1_h6e1acb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/parabem-feedstock/pull/23",
   "id": 4578748491,
   "labels": [],
-  "last_fetched": "2026-12-28T11:43:16.051443Z",
+  "last_fetched": "2026-12-28T12:00:30.209640Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T11:59:03Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-28T11:38:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T11:59:03Z"
 }

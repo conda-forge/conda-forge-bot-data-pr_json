@@ -1,13 +1,13 @@
 {
-  "ETag": "\"3ee17ff92b7d66af828d45978c13f73f112bb612c164ee060286ae8f0554d09d\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"c9e291781b6c48e71ca922ecdb0d3201f4b05bf092073b6e96335df49bd12d99\"",
+  "Last-Modified": "Mon, 28 Dec 2026 21:44:07 GMT",
   "base": {
     "repo": {
       "name": "r-stratifyr-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T21:44:07Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-13T18:52:58Z",
   "draft": false,
   "e_tag": "\"1989f9bcaebc0db455990e9f752d18aea8a97a0b331aa7a76d1113c10fbcede3\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-stratifyr-feedstock/pull/11",
   "id": 5301120733,
-  "labels": [],
-  "last_fetched": "2026-12-21T14:44:21.012647Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T21:44:09.926669Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-11-13T18:57:51Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T21:44:07Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"d1abb441b90dc7049602418cd2e713813753b662bad6f01e370ad7c2f4f9142b\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"ff9667a951dac4b45b95a47fa6fe049d05920afdaf388b99da809dfa4a7ce787\"",
+  "Last-Modified": "Mon, 28 Dec 2026 06:34:23 GMT",
   "base": {
     "repo": {
       "name": "rb-net-ssh-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T06:34:23Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2022-06-26T07:45:43Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-net-ssh-feedstock/pull/8",
   "id": 979239913,
-  "labels": [],
-  "last_fetched": "2026-12-21T05:19:41.323514Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T06:34:26.369542Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 8,
-  "state": "open",
-  "updated_at": "2022-06-26T07:45:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T06:34:23Z"
 }

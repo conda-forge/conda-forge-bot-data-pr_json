@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2b6eefec1007249d0981c4598f2da3885aa89a5a1e68c8ff25a54152ac49c4cc\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:00:29 GMT",
+  "ETag": "\"3c9dff93c8f931965dbdf1605e785cd042a05eca329b57ddaf5d62f381b731ad\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:00:26 GMT",
   "base": {
     "repo": {
       "name": "pycryptodomex-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/pycryptodomex-feedstock/pull/66",
   "id": 4566730379,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:01:43.356412Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:00:30.181438Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 66,
   "state": "closed",
-  "updated_at": "2026-12-28T16:00:29Z"
+  "updated_at": "2026-12-28T16:00:26Z"
 }

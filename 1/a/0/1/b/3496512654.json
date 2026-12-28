@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8490ab362e6c3754221416f5ff66e9a7c2256ead77c71a40fb448e704b3e0383\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:28:17 GMT",
+  "ETag": "\"b32409be5b1b972a8cb07bff07b55d59ee81a0c2bdf5be589def617d0557ac37\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:28:15 GMT",
   "base": {
     "repo": {
       "name": "yambo-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/yambo-feedstock/pull/53",
   "id": 3496512654,
-  "labels": [],
-  "last_fetched": "2026-12-28T17:30:00.926860Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T17:28:18.280758Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 53,
   "state": "closed",
-  "updated_at": "2026-12-28T17:28:17Z"
+  "updated_at": "2026-12-28T17:28:15Z"
 }

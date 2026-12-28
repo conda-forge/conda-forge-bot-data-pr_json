@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b9f0a5f8f93e59aa685c010c587ce30d78636bbc6687e1fdea7a6caf47acfebb\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:43:55 GMT",
+  "ETag": "\"41898a30f46e3cf0e1fc21b7250d9204e3c5b9023f194e58a5fbcf29ba30660b\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:43:52 GMT",
   "base": {
     "repo": {
       "name": "wrapt-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/wrapt-feedstock/pull/73",
   "id": 5331254051,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:45:22.390646Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:43:55.299342Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 73,
   "state": "closed",
-  "updated_at": "2026-12-28T19:43:55Z"
+  "updated_at": "2026-12-28T19:43:52Z"
 }

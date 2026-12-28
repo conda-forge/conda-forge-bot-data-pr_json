@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c5593fe9fb95a7022aad63363b14904d650bc062ae0dadc593981e5fc879563d\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:27:59 GMT",
+  "ETag": "\"a24575fc6b9c8e1026f75bc790366b01b3da0b17101f415d7b637ea77ab91cd8\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:27:57 GMT",
   "base": {
     "repo": {
       "name": "r-bain-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-bain-feedstock/pull/11",
   "id": 4354134045,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:29:12.978248Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:28:00.026122Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 11,
   "state": "closed",
-  "updated_at": "2026-12-28T19:27:59Z"
+  "updated_at": "2026-12-28T19:27:57Z"
 }

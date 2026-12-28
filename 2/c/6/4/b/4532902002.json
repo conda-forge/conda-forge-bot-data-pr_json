@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6ef4239b01a2685edacf089943e546961deb63543d6726d7fcee4c1da241d40c\"",
-  "Last-Modified": "Mon, 28 Dec 2026 22:15:51 GMT",
+  "ETag": "\"7424cdab81ca4ef1797698a97588d25b392163eddf5f97cea5cfcb6a9f9da68d\"",
+  "Last-Modified": "Mon, 28 Dec 2026 22:15:48 GMT",
   "base": {
     "repo": {
       "name": "r-eulerr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-eulerr-feedstock/pull/25",
   "id": 4532902002,
-  "labels": [],
-  "last_fetched": "2026-12-28T22:17:10.628233Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T22:15:51.788642Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 25,
   "state": "closed",
-  "updated_at": "2026-12-28T22:15:51Z"
+  "updated_at": "2026-12-28T22:15:48Z"
 }

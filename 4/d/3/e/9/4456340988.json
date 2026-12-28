@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f1c13fdc22dfbe4af8e642e884aa1ac2953aec9f7a105e32f16f8dfa75386414\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:58:03 GMT",
+  "ETag": "\"dbf6226c5db4a5e14bab3e4d92dab714f710928335eccb738c4f1611be0ab2b6\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:58:01 GMT",
   "base": {
     "repo": {
       "name": "r-rmpfr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rmpfr-feedstock/pull/45",
   "id": 4456340988,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:59:56.041720Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:58:04.349381Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 45,
   "state": "closed",
-  "updated_at": "2026-12-28T16:58:03Z"
+  "updated_at": "2026-12-28T16:58:01Z"
 }

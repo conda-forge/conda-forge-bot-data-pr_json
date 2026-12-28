@@ -1,6 +1,6 @@
 {
-  "ETag": "\"67b1e523877052ce5324788b29118b3aa9e11df8bd8343e8353ccd7fb07bd840\"",
-  "Last-Modified": "Mon, 28 Dec 2026 18:19:53 GMT",
+  "ETag": "\"28fc2949e32022c3a1800774fbb52205b324ab381010ba69408ebd4e0d12cb61\"",
+  "Last-Modified": "Mon, 28 Dec 2026 18:19:50 GMT",
   "base": {
     "repo": {
       "name": "r-flexmix-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-flexmix-feedstock/pull/15",
   "id": 4363094959,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:21:22.123012Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T18:19:53.455498Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-28T18:19:53Z"
+  "updated_at": "2026-12-28T18:19:50Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"84e9c73d0fa8a637095a4ccfde5f1500488cc4ac2c7d6e857846b2c56f0c761b\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:45:49 GMT",
   "base": {
     "repo": {
       "name": "maturin-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T19:45:45Z",
   "closed_by": null,
   "created_at": "2026-12-28T19:28:59Z",
   "draft": false,
   "e_tag": "\"cd94a76dc286555101b1556542496f35c6c295700fd7005f895e150edb19ff03\"",
   "head": {
-    "ref": "1.17.2_hbcccfa"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/maturin-feedstock/pull/194",
   "id": 6105283636,
   "labels": [],
-  "last_fetched": "2026-12-28T19:29:00.835845",
+  "last_fetched": "2026-12-28T19:47:01.010381Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T19:45:45Z",
   "number": 194,
-  "state": "open",
-  "updated_at": "2026-12-28T19:28:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T19:45:49Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"0d9f41751ccf4b3d47773e12a22acc8c7c7ffee20cab182df4d50e4a373c3236\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"4a6cc2077e6a99c620a3fb4d834efa97a3d284065918b91664541ace7abbb334\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:28:29 GMT",
   "base": {
     "repo": {
       "name": "r-factominer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T11:28:29Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-10-14T13:41:08Z",
   "draft": false,
   "e_tag": "\"d9c8f2ebc382f85692eb088d45ad79f28d45c6c4985b86a62d517ab719d5013e\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-factominer-feedstock/pull/38",
   "id": 4858799065,
-  "labels": [],
-  "last_fetched": "2026-12-21T11:00:12.848936Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:28:32.295463Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-10-14T13:56:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T11:28:29Z"
 }

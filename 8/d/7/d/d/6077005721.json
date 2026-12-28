@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9d56b8b42a47b31b5886f7640c12d945dcb709faad3ab3d1ad924d76b8fc39b3\"",
-  "Last-Modified": "Sun, 27 Dec 2026 19:43:32 GMT",
+  "ETag": "\"1a30efe010a60c0f0b753ec1699c066cae80b7939c924da12fd1f2be7f8af639\"",
+  "Last-Modified": "Mon, 28 Dec 2026 05:49:35 GMT",
   "base": {
     "repo": {
       "name": "r-geiger-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-geiger-feedstock/pull/18",
   "id": 6077005721,
-  "labels": [],
-  "last_fetched": "2026-12-27T22:44:03.995597Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891191436,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTkxNDM2",
+      "url": "https://api.github.com/repos/conda-forge/r-geiger-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-28T05:50:51.375904Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-27T19:43:32Z"
+  "updated_at": "2026-12-28T05:49:35Z"
 }

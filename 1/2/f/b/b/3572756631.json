@@ -1,6 +1,6 @@
 {
-  "ETag": "\"93af2255ed164e185d42f88e047f358bc692041aece2ddb387799da35de28e10\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:16:51 GMT",
+  "ETag": "\"8d18d9263fde47c3dc597a3488a4e60067ca10d0496f1f805dca940b99ac8b7a\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:16:48 GMT",
   "base": {
     "repo": {
       "name": "r-tidymodels-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-tidymodels-feedstock/pull/25",
   "id": 3572756631,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:18:39.931697Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:16:51.641158Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 25,
   "state": "closed",
-  "updated_at": "2026-12-28T11:16:51Z"
+  "updated_at": "2026-12-28T11:16:48Z"
 }

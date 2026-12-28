@@ -1,29 +1,29 @@
 {
-  "ETag": "\"198d9b181561791b748d1c302f997ff16749bbffe425bc53cef93be34e3d6cbd\"",
-  "Last-Modified": "Sun, 27 Dec 2026 05:52:56 GMT",
+  "ETag": "\"d4643cd711f6c4f8ad529cd5894df5cada39bf72e2861f690edf9cd4ee514a77\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:00:00 GMT",
   "base": {
     "repo": {
       "name": "coverage-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T16:59:57Z",
   "closed_by": null,
   "created_at": "2026-12-27T05:43:15Z",
   "draft": false,
   "e_tag": "\"65d48b433fcee684ebe0688efd3b3b1f3d011975e87c23486588018db1681a3c\"",
   "head": {
-    "ref": "7.18.1_h2b7545"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/coverage-feedstock/pull/190",
   "id": 6075259715,
   "labels": [],
-  "last_fetched": "2026-12-27T06:39:18.006464Z",
+  "last_fetched": "2026-12-28T17:01:41.608405Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T16:59:57Z",
   "number": 190,
-  "state": "open",
-  "updated_at": "2026-12-27T05:52:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T17:00:00Z"
 }

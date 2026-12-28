@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e5195ee3fbcb21f4e98cb6cf4c6c2773fcb44394bb56f2376239c9bb781dea94\"",
-  "Last-Modified": "Mon, 28 Dec 2026 15:58:50 GMT",
+  "ETag": "\"45e7e93026b104af150021ef5822718b2fbc16188ff86934a130deb03d4d3d4b\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:58:16 GMT",
   "base": {
     "repo": {
       "name": "r-salso-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-salso-feedstock/pull/15",
   "id": 4975940943,
-  "labels": [],
-  "last_fetched": "2026-12-28T15:59:45.771907Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:58:17.076730Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-28T15:58:50Z"
+  "updated_at": "2026-12-28T15:58:16Z"
 }

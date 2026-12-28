@@ -1,18 +1,18 @@
 {
-  "ETag": "\"cb316522684f1c260baa71c1950849a8023935d68cc9310470722c9455c4aa7f\"",
-  "Last-Modified": "Sun, 27 Dec 2026 23:14:34 GMT",
+  "ETag": "\"f5a0b81b315656cde9883fe450b3b34750c052d44a6c3ae3d8ab20e8c19ed4fc\"",
+  "Last-Modified": "Mon, 28 Dec 2026 00:30:49 GMT",
   "base": {
     "repo": {
       "name": "r-biglasso-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T00:30:47Z",
   "closed_by": null,
   "created_at": "2026-12-26T13:18:54Z",
   "draft": false,
   "e_tag": "\"ed56158d060987ebd3c1743dea32ad37368c9f6d94a4c8c08b85d8793e6a2a1a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hbaf338"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-biglasso-feedstock/pull/16",
   "id": 6064087268,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-biglasso-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-27T23:27:56.062658Z",
+  "last_fetched": "2026-12-28T00:32:25.968038Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T00:30:47Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-27T23:14:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T00:30:49Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"a826923d5e5bb03bd45a8101a08221b2fb23aa077a8307806a94bcca10c89f35\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:28:22 GMT",
+  "ETag": "\"4d58430afb6bc1d76d2ea54cdf444e59cf0fdbc30675343a39f9a99302a89894\"",
+  "Last-Modified": "Mon, 28 Dec 2026 23:46:38 GMT",
   "base": {
     "repo": {
       "name": "k3d-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T23:46:38Z",
   "closed_by": null,
   "created_at": "2026-12-28T14:26:25Z",
   "draft": false,
   "e_tag": "\"f90897b447da66a8cf6ee122b3349e5402245798c0bd031f795461b5069bf0d0\"",
   "head": {
-    "ref": "3.4.1_haaeaba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/k3d-feedstock/pull/66",
   "id": 6099907014,
   "labels": [],
-  "last_fetched": "2026-12-28T16:43:44.489399Z",
+  "last_fetched": "2026-12-28T23:48:02.392316Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T23:46:38Z",
   "number": 66,
-  "state": "open",
-  "updated_at": "2026-12-28T14:28:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T23:46:38Z"
 }

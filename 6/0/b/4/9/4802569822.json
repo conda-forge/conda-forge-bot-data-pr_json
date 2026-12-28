@@ -1,6 +1,6 @@
 {
-  "ETag": "\"80af896f6c35976c9cbcaa981fe31ad8f86a3e64eeba4425425a8fc9e43e26c3\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:28:09 GMT",
+  "ETag": "\"3924c9a8f1d52e0cb9c4c3c46b7371748718d8cecb0dfff6dd1d53d10967e046\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:28:06 GMT",
   "base": {
     "repo": {
       "name": "r-ggstatsplot-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggstatsplot-feedstock/pull/53",
   "id": 4802569822,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:29:32.861508Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:28:09.783592Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 53,
   "state": "closed",
-  "updated_at": "2026-12-28T19:28:09Z"
+  "updated_at": "2026-12-28T19:28:06Z"
 }

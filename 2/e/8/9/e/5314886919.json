@@ -1,6 +1,6 @@
 {
-  "ETag": "\"d9d9567f04550807d8ed965f26d6c8d973ec47587f12220af11c9415313341af\"",
-  "Last-Modified": "Mon, 28 Dec 2026 13:32:11 GMT",
+  "ETag": "\"4da62f70be237616c4b887096ed64950b6b1de780990e7d5e37c4072e8ff8516\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:31:30 GMT",
   "base": {
     "repo": {
       "name": "r-rfoc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rfoc-feedstock/pull/14",
   "id": 5314886919,
-  "labels": [],
-  "last_fetched": "2026-12-28T13:33:05.832431Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:31:32.820186Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-28T13:32:11Z"
+  "updated_at": "2026-12-28T13:31:30Z"
 }

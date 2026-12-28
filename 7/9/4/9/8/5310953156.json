@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e39dfce9d15e6ab5f919b40f203354b20db3538c3c410addf526a7f56e4224ef\"",
-  "Last-Modified": "Mon, 28 Dec 2026 13:00:46 GMT",
+  "ETag": "\"2664db27753122c50fa078b166531cb44ae0c525eaed99fe34f5c6b54582a69d\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:00:43 GMT",
   "base": {
     "repo": {
       "name": "arcticdb-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/arcticdb-feedstock/pull/639",
   "id": 5310953156,
-  "labels": [],
-  "last_fetched": "2026-12-28T13:02:00.852604Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:00:46.734908Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 639,
   "state": "closed",
-  "updated_at": "2026-12-28T13:00:46Z"
+  "updated_at": "2026-12-28T13:00:43Z"
 }

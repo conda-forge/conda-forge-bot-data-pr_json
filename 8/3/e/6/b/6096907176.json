@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c56989580b4f60931f05db722f4045c56b48802d177af08a8018781b188984be\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:21:16 GMT",
   "base": {
     "repo": {
       "name": "spider_cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T13:21:12Z",
   "closed_by": null,
   "created_at": "2026-12-28T11:29:22Z",
   "draft": false,
   "e_tag": "\"9d9ff810118377f72c1c4e7741db83eb99c22be80a01d966a4aabacd77256e97\"",
   "head": {
-    "ref": "2.55.0_hbd8b78"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spider_cli-feedstock/pull/23",
   "id": 6096907176,
   "labels": [],
-  "last_fetched": "2026-12-28T11:29:23.571531",
+  "last_fetched": "2026-12-28T13:23:13.841309Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T13:21:12Z",
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-28T11:29:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T13:21:16Z"
 }

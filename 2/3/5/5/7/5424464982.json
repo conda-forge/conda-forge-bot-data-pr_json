@@ -1,13 +1,13 @@
 {
-  "ETag": "\"37bf1fffc085c45bd46e147ec89ddae2d79806337721a6c0a3ae0fbae50fd71f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"f398b0f21d4f80d85e452626e9244c90abcf8922755c983a9e8d0e1751e7e2a4\"",
+  "Last-Modified": "Mon, 28 Dec 2026 13:19:39 GMT",
   "base": {
     "repo": {
       "name": "r-hdanova-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T13:19:39Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-21T05:04:43Z",
   "draft": false,
   "e_tag": "\"f366773f33580af5fa88b07de2233caa29d7b625e5d7422f17b02d2db7f4dc0f\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-hdanova-feedstock/pull/7",
   "id": 5424464982,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:18:01.492143Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T13:19:42.818651Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-11-21T05:06:21Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T13:19:39Z"
 }

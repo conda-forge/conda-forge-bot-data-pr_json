@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a2a6c86f0b2377cf9660db0c22305bcd891db13dd846b2e57ad0fe85958f8862\"",
-  "Last-Modified": "Mon, 28 Dec 2026 08:37:05 GMT",
+  "ETag": "\"aeca8c1f91397a4b2733662b9f4f54fa1eebd5399e9e75548604d8e38064221e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 08:36:15 GMT",
   "base": {
     "repo": {
       "name": "r-hmisc-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-hmisc-feedstock/pull/51",
   "id": 5326824217,
-  "labels": [],
-  "last_fetched": "2026-12-28T08:38:03.600438Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T08:36:18.183198Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 51,
   "state": "closed",
-  "updated_at": "2026-12-28T08:37:05Z"
+  "updated_at": "2026-12-28T08:36:15Z"
 }

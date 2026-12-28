@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e95fcd1afd58e771e3de662904eb66b7cdceb2ac10889caa495ea26bb4de1582\"",
-  "Last-Modified": "Mon, 28 Dec 2026 06:58:02 GMT",
+  "ETag": "\"155170e08df5e2543bfb1fb7ed50743fd5b255ca9920afca56110c447ace55e0\"",
+  "Last-Modified": "Mon, 28 Dec 2026 06:57:59 GMT",
   "base": {
     "repo": {
       "name": "r-leafgl-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-leafgl-feedstock/pull/3",
   "id": 3533591587,
-  "labels": [],
-  "last_fetched": "2026-12-28T06:59:23.352333Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T06:58:03.175864Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 3,
   "state": "closed",
-  "updated_at": "2026-12-28T06:58:02Z"
+  "updated_at": "2026-12-28T06:57:59Z"
 }

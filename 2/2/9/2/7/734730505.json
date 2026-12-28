@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cdee08eccddc0254994188b3b7d5dd23413cb02c5479aa0e64f027f9a813a064\"",
-  "Last-Modified": "Mon, 28 Dec 2026 08:58:52 GMT",
+  "ETag": "\"f59c43d83b481d72183c90f9ba87a0c63f68bfec8087cb737654c8fc9e39593e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 08:58:49 GMT",
   "base": {
     "repo": {
       "name": "rb-unicode-display_width-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-unicode-display_width-feedstock/pull/4",
   "id": 734730505,
-  "labels": [],
-  "last_fetched": "2026-12-28T09:00:37.612791Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T08:58:53.076959Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T08:58:52Z"
+  "updated_at": "2026-12-28T08:58:49Z"
 }

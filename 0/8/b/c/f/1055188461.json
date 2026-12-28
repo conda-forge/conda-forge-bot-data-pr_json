@@ -1,6 +1,6 @@
 {
-  "ETag": "\"53d690e921013b8862235fcf814edd546070580892ce4608be34f920e455bb6e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:18:48 GMT",
+  "ETag": "\"64e3b0fb740e843990420b3c002330e39bea9c2ea4108a7cd581c8bf2721e600\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:18:45 GMT",
   "base": {
     "repo": {
       "name": "rb-bio-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-bio-feedstock/pull/4",
   "id": 1055188461,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:20:33.634746Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:18:49.108006Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T14:18:48Z"
+  "updated_at": "2026-12-28T14:18:45Z"
 }

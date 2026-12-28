@@ -1,29 +1,29 @@
 {
-  "ETag": "\"3c1aac57618ffbcc3798cfde7828754ca009da8941f19a182703688caf08d57a\"",
-  "Last-Modified": "Thu, 24 Dec 2026 22:09:28 GMT",
+  "ETag": "\"caad6f857408af4344318c1ec58d29c6eedde04ef568f8026b82238a56c128f4\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:47:00 GMT",
   "base": {
     "repo": {
       "name": "sdv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T15:47:00Z",
   "closed_by": null,
   "created_at": "2026-12-24T22:07:28Z",
   "draft": false,
   "e_tag": "\"313e371154149b2c48e50adc5b25bbc555fe2e90e4c265a23a8f08a5490a0e09\"",
   "head": {
-    "ref": "2.2.1_h2a6c55"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sdv-feedstock/pull/91",
   "id": 6036355910,
   "labels": [],
-  "last_fetched": "2026-12-25T01:17:04.025689Z",
+  "last_fetched": "2026-12-28T15:48:40.312434Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T15:47:00Z",
   "number": 91,
-  "state": "open",
-  "updated_at": "2026-12-24T22:09:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T15:47:00Z"
 }

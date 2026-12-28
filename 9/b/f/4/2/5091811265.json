@@ -1,6 +1,6 @@
 {
-  "ETag": "\"29808c3fd8be0b9daf5264a4aa16da0fac376998cf395b668eefed233ffa020e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 22:15:58 GMT",
+  "ETag": "\"6a8505b16ca16a3101993179fc94b19721b3aae845a9b311bba0f8ed75407979\"",
+  "Last-Modified": "Mon, 28 Dec 2026 22:15:55 GMT",
   "base": {
     "repo": {
       "name": "r-ast2ast-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ast2ast-feedstock/pull/5",
   "id": 5091811265,
-  "labels": [],
-  "last_fetched": "2026-12-28T22:17:28.352987Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T22:15:58.580870Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-28T22:15:58Z"
+  "updated_at": "2026-12-28T22:15:55Z"
 }

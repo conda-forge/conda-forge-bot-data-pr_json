@@ -1,6 +1,6 @@
 {
-  "ETag": "\"28183be65a1051eedb227356d9c7db810f83efcd59b2eacacb6b7410265352c9\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:15:43 GMT",
+  "ETag": "\"399bb843ba6b2f3a4807a31d4d69c57fe1805d4a7f1dcfb52afa8c5489cca746\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:15:40 GMT",
   "base": {
     "repo": {
       "name": "rb-pkg-config-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-pkg-config-feedstock/pull/5",
   "id": 486938607,
-  "labels": [],
-  "last_fetched": "2026-12-28T17:17:15.144832Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T17:15:43.226793Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-28T17:15:43Z"
+  "updated_at": "2026-12-28T17:15:40Z"
 }

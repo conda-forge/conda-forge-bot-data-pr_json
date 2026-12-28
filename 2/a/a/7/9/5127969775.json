@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b407ad5e4f9721f996a47d80ebf4695aadb8baea39621ccf9803c911655acb0f\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:00:03 GMT",
+  "ETag": "\"b41970486fed43a35b7fb3a674cc0b3012548d5fb585a23fda31b7c4d77b53ff\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:00:00 GMT",
   "base": {
     "repo": {
       "name": "r-nacho-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-nacho-feedstock/pull/19",
   "id": 5127969775,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:01:56.913865Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:00:03.690624Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 19,
   "state": "closed",
-  "updated_at": "2026-12-28T16:00:03Z"
+  "updated_at": "2026-12-28T16:00:00Z"
 }

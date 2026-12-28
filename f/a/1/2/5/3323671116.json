@@ -1,6 +1,6 @@
 {
-  "ETag": "\"edc3f33096264fce2d3cf0528e2cef4db14305debb2063bf0851731f7d2adbc0\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:43:13 GMT",
+  "ETag": "\"94c40890eb115fbffffdb0b64915492e4cee8ac4420bafc80f456a2d040a8b7f\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:43:11 GMT",
   "base": {
     "repo": {
       "name": "r-genieclust-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-genieclust-feedstock/pull/15",
   "id": 3323671116,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:44:58.450121Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:43:13.897104Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 15,
   "state": "closed",
-  "updated_at": "2026-12-28T19:43:13Z"
+  "updated_at": "2026-12-28T19:43:11Z"
 }

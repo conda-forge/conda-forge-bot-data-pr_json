@@ -1,6 +1,6 @@
 {
-  "ETag": "\"84025f6a278a635f360a09f70004f2f37c564b7e440078c13afe15f11f76887b\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:44:23 GMT",
+  "ETag": "\"b4ae36543caff2432e61ac2bd856600f7448b2ee542a08e60b4165b80d1e14b1\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:44:20 GMT",
   "base": {
     "repo": {
       "name": "r-ggm-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-ggm-feedstock/pull/17",
   "id": 2867943374,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:45:48.273548Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:44:23.729809Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 17,
   "state": "closed",
-  "updated_at": "2026-12-28T11:44:23Z"
+  "updated_at": "2026-12-28T11:44:20Z"
 }

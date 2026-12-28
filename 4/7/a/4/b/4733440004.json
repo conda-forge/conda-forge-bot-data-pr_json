@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e5e8b248373687f44e6f9e8600d85cc96cb91ea37ff1e902fa460341613adb68\"",
-  "Last-Modified": "Mon, 28 Dec 2026 15:30:26 GMT",
+  "ETag": "\"d4f235923d42b6f96a67b8f600786d6c49143099bb024dfd41c244d0eeed6ef2\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:30:23 GMT",
   "base": {
     "repo": {
       "name": "r-metaplus-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-metaplus-feedstock/pull/13",
   "id": 4733440004,
-  "labels": [],
-  "last_fetched": "2026-12-28T15:31:53.367517Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:30:26.828876Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-28T15:30:26Z"
+  "updated_at": "2026-12-28T15:30:23Z"
 }

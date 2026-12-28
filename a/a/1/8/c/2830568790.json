@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1b9a57d7730e560a073064a60eaf17296d89ebfe3a61e55daebbe1906558deed\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:15:49 GMT",
+  "ETag": "\"cd9bcb715405592b346fe84cc812775f8a7e65d05dbfa4ad72f03a4a2aed4a1c\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:15:46 GMT",
   "base": {
     "repo": {
       "name": "rb-nokogiri-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rb-nokogiri-feedstock/pull/16",
   "id": 2830568790,
-  "labels": [],
-  "last_fetched": "2026-12-28T17:17:16.342840Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T17:15:49.654997Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 16,
   "state": "closed",
-  "updated_at": "2026-12-28T17:15:49Z"
+  "updated_at": "2026-12-28T17:15:46Z"
 }

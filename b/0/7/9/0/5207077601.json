@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c1ded5247ccd2fdb61809e024d6e31a9dc9067cfb39746be2b6c17c909654b38\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:17:28 GMT",
+  "ETag": "\"120f8fea7e8b94046c0eb49fc641cf06ce323c889335c71e6aa256ed9defdf69\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:16:50 GMT",
   "base": {
     "repo": {
       "name": "r-icsnp-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-icsnp-feedstock/pull/14",
   "id": 5207077601,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:18:33.425974Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:16:52.867066Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-28T11:17:28Z"
+  "updated_at": "2026-12-28T11:16:50Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"2a1f3663f4b7cac74b099d5bcec475cd9f10522925758107581353460c1b559e\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"0855b1ee328d5628effd488311f68718c35350baa53b10e79632dc364ea9ab05\"",
+  "Last-Modified": "Mon, 28 Dec 2026 20:29:23 GMT",
   "base": {
     "repo": {
       "name": "rb-dotenv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T20:29:23Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-02-12T17:42:55Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-dotenv-feedstock/pull/6",
   "id": 1722392559,
-  "labels": [],
-  "last_fetched": "2026-12-21T18:33:10.788334Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T20:29:27.370307Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 6,
-  "state": "open",
-  "updated_at": "2024-02-12T17:43:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T20:29:23Z"
 }

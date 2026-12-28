@@ -1,6 +1,6 @@
 {
-  "ETag": "\"36f4561b736b9d64894c8c4a56cd5ea39fe5064890663a30dd822988fd2f3fda\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:43:29 GMT",
+  "ETag": "\"08f0d46a8e02c736d7c6657bbc6240a6f0091ccdc2b736b6d25a4f0a9b2d3f18\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:43:27 GMT",
   "base": {
     "repo": {
       "name": "rb-dotenv-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-dotenv-feedstock/pull/4",
   "id": 1009036228,
-  "labels": [],
-  "last_fetched": "2026-12-28T17:44:56.785040Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T17:43:30.286620Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T17:43:29Z"
+  "updated_at": "2026-12-28T17:43:27Z"
 }

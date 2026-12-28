@@ -1,6 +1,6 @@
 {
-  "ETag": "\"142d5d77f2543b9a75e723f7ad99545393595a727baf6d1858e403c9b571217a\"",
-  "Last-Modified": "Mon, 28 Dec 2026 07:33:08 GMT",
+  "ETag": "\"fe4e663206f9d82d044626d709cde04fcb39a1b879df6fe467975af03172bf86\"",
+  "Last-Modified": "Mon, 28 Dec 2026 07:33:06 GMT",
   "base": {
     "repo": {
       "name": "rb-ffi-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/rb-ffi-feedstock/pull/13",
   "id": 2940911631,
-  "labels": [],
-  "last_fetched": "2026-12-28T07:34:16.561650Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T07:33:09.291073Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-28T07:33:08Z"
+  "updated_at": "2026-12-28T07:33:06Z"
 }

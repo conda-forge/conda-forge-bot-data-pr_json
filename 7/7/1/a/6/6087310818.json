@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8bdfb71259518151aaefb6485f69df2e34b9dce593841ccc41eeddf47ccc245c\"",
-  "Last-Modified": "Sun, 27 Dec 2026 23:35:36 GMT",
+  "ETag": "\"be16ea89c7ad19d3a79bcf084ead13ddc9e6cbbb7254189e19f0f71535149870\"",
+  "Last-Modified": "Mon, 28 Dec 2026 00:05:56 GMT",
   "base": {
     "repo": {
       "name": "apswutils-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/apswutils-feedstock/pull/10",
   "id": 6087310818,
-  "labels": [],
-  "last_fetched": "2026-12-27T23:42:47.748891Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7952386133,
+      "name": "automerge",
+      "node_id": "LA_kwDONkzhC88AAAAB2f_IVQ",
+      "url": "https://api.github.com/repos/conda-forge/apswutils-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-28T00:07:17.386885Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 10,
   "state": "open",
-  "updated_at": "2026-12-27T23:35:36Z"
+  "updated_at": "2026-12-28T00:05:56Z"
 }

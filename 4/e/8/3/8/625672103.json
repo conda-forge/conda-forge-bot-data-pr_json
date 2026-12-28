@@ -1,12 +1,13 @@
 {
-  "ETag": "\"046d05381c77da43aa96ed38bc8bd1692da9e4a910dc7a60ffa2f8c7382a1387\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"4a86ee9526ab9d47bfde3fe3295602326b18147ef3e90ee60f771f7b8bd96c12\"",
+  "Last-Modified": "Mon, 28 Dec 2026 02:58:46 GMT",
   "base": {
     "repo": {
       "name": "rb-mini_portile2-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T02:58:46Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2021-04-28T23:18:12Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-mini_portile2-feedstock/pull/2",
   "id": 625672103,
-  "labels": [],
-  "last_fetched": "2026-12-20T23:29:00.228643Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T02:58:49.216656Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
-  "state": "open",
-  "updated_at": "2022-03-14T10:18:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T02:58:46Z"
 }

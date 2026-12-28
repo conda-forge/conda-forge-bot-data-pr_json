@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8763908f0ff1ea2bedf97248ae170e5986c80445470fd9402a843d183abc5f9e\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:42:13 GMT",
+  "ETag": "\"b93d2dea07b17c2b53b5e1641bc394cbb80d7fb62a1654a046176a9733798fff\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:42:10 GMT",
   "base": {
     "repo": {
       "name": "soapysdr-module-uhd-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/soapysdr-module-uhd-feedstock/pull/39",
   "id": 5253261376,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:43:57.912265Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:42:13.670795Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 39,
   "state": "closed",
-  "updated_at": "2026-12-28T14:42:13Z"
+  "updated_at": "2026-12-28T14:42:10Z"
 }

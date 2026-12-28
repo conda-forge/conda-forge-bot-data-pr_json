@@ -1,29 +1,29 @@
 {
-  "ETag": "\"c0fa3de2488c133857eed8f30c12faee275944e2cddd26db7c2e51cfb2c4f9f4\"",
-  "Last-Modified": "Wed, 23 Dec 2026 18:47:15 GMT",
+  "ETag": "\"ab22c8138bce9c64dd977c3944d935f8079929def963391692c830561c8aa4b5\"",
+  "Last-Modified": "Mon, 28 Dec 2026 23:43:26 GMT",
   "base": {
     "repo": {
       "name": "mamba-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T23:43:26Z",
   "closed_by": null,
   "created_at": "2026-11-30T19:46:52Z",
   "draft": false,
   "e_tag": "\"2ed5df86bd5064ce51bd19b0513abc33706ac8fe990ef7963f767e2e2cb4747c\"",
   "head": {
-    "ref": "rebuild-pybind11_abi12-0-1_h8e8b4b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mamba-feedstock/pull/423",
   "id": 5572553408,
   "labels": [],
-  "last_fetched": "2026-12-23T23:30:08.720044Z",
+  "last_fetched": "2026-12-28T23:44:49.538438Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-28T23:43:25Z",
   "number": 423,
-  "state": "open",
-  "updated_at": "2026-12-23T18:47:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T23:43:26Z"
 }

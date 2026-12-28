@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0f25f08693cdd454a9984910f0ab65ef6fdcb3863b5d70a92e00d18270936a1b\"",
-  "Last-Modified": "Mon, 28 Dec 2026 10:29:08 GMT",
+  "ETag": "\"17933a73904473ca8b5c7b09b39672deb78fe8854c69141dae0470f5cf502b97\"",
+  "Last-Modified": "Mon, 28 Dec 2026 10:29:06 GMT",
   "base": {
     "repo": {
       "name": "r-biglasso-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-biglasso-feedstock/pull/14",
   "id": 4335729267,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:30:38.516529Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T10:29:08.985179Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 14,
   "state": "closed",
-  "updated_at": "2026-12-28T10:29:08Z"
+  "updated_at": "2026-12-28T10:29:06Z"
 }

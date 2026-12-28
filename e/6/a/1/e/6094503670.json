@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d44cecdb4f348e08caa1fc31aa5e21d53c801e8d302b0e668de0d7836ec50e80\"",
+  "Last-Modified": "Mon, 28 Dec 2026 09:09:33 GMT",
   "base": {
     "repo": {
       "name": "gitlab-ci-ls-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T09:09:29Z",
   "closed_by": null,
   "created_at": "2026-12-28T09:01:10Z",
   "draft": false,
   "e_tag": "\"4475855039eafd7c43b4d98c06f3045be8fec8a4ce96b3d8f1e2889f5cedea34\"",
   "head": {
-    "ref": "1.5.0_ha5f1f2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gitlab-ci-ls-feedstock/pull/34",
   "id": 6094503670,
   "labels": [],
-  "last_fetched": "2026-12-28T09:01:11.147069",
+  "last_fetched": "2026-12-28T09:10:38.709309Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T09:09:29Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2026-12-28T09:01:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T09:09:33Z"
 }

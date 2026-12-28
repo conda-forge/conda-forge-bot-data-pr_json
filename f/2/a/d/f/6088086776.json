@@ -1,27 +1,41 @@
 {
+  "ETag": "\"fb96bca2554248697f0fd98f8965aee5052585feed188cb8cee9ab4f460eb82c\"",
+  "Last-Modified": "Mon, 28 Dec 2026 01:18:11 GMT",
   "base": {
     "repo": {
       "name": "skfolio-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T01:18:07Z",
   "closed_by": null,
   "created_at": "2026-12-28T00:38:54Z",
   "draft": false,
   "e_tag": "\"26058c088ff1c4fd51bf6a5d3a9aef26fae13116784747597615c7a9186c7e4c\"",
   "head": {
-    "ref": "1.18.8_h93227b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/skfolio-feedstock/pull/155",
   "id": 6088086776,
-  "labels": [],
-  "last_fetched": "2026-12-28T00:38:55.166814",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6406429385,
+      "name": "automerge",
+      "node_id": "LA_kwDOLCR7kc8AAAABfdpayQ",
+      "url": "https://api.github.com/repos/conda-forge/skfolio-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-28T01:18:56.531698Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T01:18:07Z",
   "number": 155,
-  "state": "open",
-  "updated_at": "2026-12-28T00:38:54Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T01:18:11Z"
 }

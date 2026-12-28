@@ -1,6 +1,6 @@
 {
-  "ETag": "\"952f91fc24b76e2b5143322dbecc28d9fed713f13f18c30f21506ad03f0c30d3\"",
-  "Last-Modified": "Mon, 28 Dec 2026 18:46:26 GMT",
+  "ETag": "\"1a24d29b8da5311ee61e073478ebb1848a5d0aebc807638e02246eecc878c27e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 18:45:43 GMT",
   "base": {
     "repo": {
       "name": "r-coin-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-coin-feedstock/pull/23",
   "id": 4697179589,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:47:22.547591Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T18:45:46.155193Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 23,
   "state": "closed",
-  "updated_at": "2026-12-28T18:46:26Z"
+  "updated_at": "2026-12-28T18:45:43Z"
 }

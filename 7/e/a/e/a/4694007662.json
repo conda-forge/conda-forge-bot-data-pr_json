@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8e59ba1901cce6bb7000082c06889c1e07dc3a113fd9cf3fb9ede7cde9f1ebc6\"",
-  "Last-Modified": "Mon, 28 Dec 2026 10:17:33 GMT",
+  "ETag": "\"8aa70145de9e71b515f2920c7fffb088710ae5b77bdd46ea8fd611a08efea7b3\"",
+  "Last-Modified": "Mon, 28 Dec 2026 10:17:31 GMT",
   "base": {
     "repo": {
       "name": "r-chevron-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-chevron-feedstock/pull/4",
   "id": 4694007662,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:19:05.205512Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T10:17:34.293166Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 4,
   "state": "closed",
-  "updated_at": "2026-12-28T10:17:33Z"
+  "updated_at": "2026-12-28T10:17:31Z"
 }

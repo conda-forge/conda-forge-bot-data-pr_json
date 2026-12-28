@@ -1,12 +1,13 @@
 {
-  "ETag": "\"e68710cac9f1222a91ce2fb08009c8b99010328da29b9b896437b051f7bb62e1\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"42d5309c0b45c5b135d2fd923510a79241216bc2609e4e023fbce3072d32188c\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:44:04 GMT",
   "base": {
     "repo": {
       "name": "rb-ruby-enum-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T15:44:04Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2020-04-07T07:30:20Z",
   "draft": false,
   "head": {
@@ -14,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-ruby-enum-feedstock/pull/1",
   "id": 400090495,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:33:24.172062Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:44:07.798030Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 1,
-  "state": "open",
-  "updated_at": "2022-03-14T10:22:05Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T15:44:04Z"
 }

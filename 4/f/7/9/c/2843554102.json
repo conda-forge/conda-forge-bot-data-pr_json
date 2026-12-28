@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0b8e7e3de98d801fd12c0efeefe54a4dfa624e58a31068b6ec8b8d2695f4c0a0\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:29:09 GMT",
+  "ETag": "\"c07aa8c4859fb869fe9ee2446243835483dff7f83ab20c479fd527f0645630ed\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:29:07 GMT",
   "base": {
     "repo": {
       "name": "glibmm-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/glibmm-feedstock/pull/40",
   "id": 2843554102,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:30:26.098124Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:29:10.389782Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 40,
   "state": "closed",
-  "updated_at": "2026-12-28T11:29:09Z"
+  "updated_at": "2026-12-28T11:29:07Z"
 }

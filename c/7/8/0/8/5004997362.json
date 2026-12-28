@@ -1,6 +1,6 @@
 {
-  "ETag": "\"244095398ab784094a39aa77876799f952511e9c67c2bb5ecd888fd22d29bc58\"",
-  "Last-Modified": "Mon, 28 Dec 2026 20:29:32 GMT",
+  "ETag": "\"ccadd74428eaeb4e5f82310fd1a29af893f18407b9f5674706327f03c18d47e9\"",
+  "Last-Modified": "Mon, 28 Dec 2026 20:29:29 GMT",
   "base": {
     "repo": {
       "name": "r-stratifyr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-stratifyr-feedstock/pull/10",
   "id": 5004997362,
-  "labels": [],
-  "last_fetched": "2026-12-28T20:31:32.369831Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T20:29:32.346576Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 10,
   "state": "closed",
-  "updated_at": "2026-12-28T20:29:32Z"
+  "updated_at": "2026-12-28T20:29:29Z"
 }

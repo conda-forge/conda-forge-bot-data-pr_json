@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9f491cc4e9ecb5d545e0c3ab276bc866daf9a6b62c1c62ed956754f20738b546\"",
-  "Last-Modified": "Mon, 28 Dec 2026 23:30:04 GMT",
+  "ETag": "\"8bd5454bacf657fb23965c1fffeeb8e624c9e94bcc5c145bc294c8f1b4d0712b\"",
+  "Last-Modified": "Mon, 28 Dec 2026 23:30:00 GMT",
   "base": {
     "repo": {
       "name": "google-cloud-sdk-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/google-cloud-sdk-feedstock/pull/448",
   "id": 5254787930,
-  "labels": [],
-  "last_fetched": "2026-12-28T23:31:22.055031Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T23:30:04.586050Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 448,
   "state": "closed",
-  "updated_at": "2026-12-28T23:30:04Z"
+  "updated_at": "2026-12-28T23:30:00Z"
 }

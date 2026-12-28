@@ -1,6 +1,6 @@
 {
-  "ETag": "\"17e0c2b19055c9b9c57b38b736e0f14091a4f8ca8088203f67f91186a66b78c1\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:44:24 GMT",
+  "ETag": "\"cd5120f686b56aa04d3dba65b80c774e3905e7a35aea1b7dac800a42dfb401ea\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:44:21 GMT",
   "base": {
     "repo": {
       "name": "r-rselenium-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rselenium-feedstock/pull/8",
   "id": 3305089587,
-  "labels": [],
-  "last_fetched": "2026-12-28T17:46:09.392315Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T17:44:24.672079Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-28T17:44:24Z"
+  "updated_at": "2026-12-28T17:44:21Z"
 }

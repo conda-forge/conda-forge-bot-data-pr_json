@@ -1,6 +1,6 @@
 {
-  "ETag": "\"961f04d86d654096431273f3a8b44cc924f8e796245a65dcecca8933b0a04cbb\"",
-  "Last-Modified": "Mon, 28 Dec 2026 21:17:21 GMT",
+  "ETag": "\"766842b74c6c6b125381799dbc71d89161b7e493976ba972edf3b72e3f7dec60\"",
+  "Last-Modified": "Mon, 28 Dec 2026 21:17:18 GMT",
   "base": {
     "repo": {
       "name": "caiman-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/caiman-feedstock/pull/86",
   "id": 4234129316,
-  "labels": [],
-  "last_fetched": "2026-12-28T21:18:44.411438Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T21:17:21.786507Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 86,
   "state": "closed",
-  "updated_at": "2026-12-28T21:17:21Z"
+  "updated_at": "2026-12-28T21:17:18Z"
 }

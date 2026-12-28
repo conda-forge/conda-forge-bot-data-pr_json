@@ -1,6 +1,6 @@
 {
-  "ETag": "\"976fa2270487401466cd0036bd6a8c26d8e0531169f3dfe80a4fafb671d79847\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:59:56 GMT",
+  "ETag": "\"c60cc1e1522a6253800f2d9c1c48a20222d8642d24d5511e86dbd85f9c05f0c4\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:59:53 GMT",
   "base": {
     "repo": {
       "name": "hiredis-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/hiredis-feedstock/pull/55",
   "id": 5341985896,
-  "labels": [],
-  "last_fetched": "2026-12-28T12:01:32.878615Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:59:56.770702Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 55,
   "state": "closed",
-  "updated_at": "2026-12-28T11:59:56Z"
+  "updated_at": "2026-12-28T11:59:53Z"
 }

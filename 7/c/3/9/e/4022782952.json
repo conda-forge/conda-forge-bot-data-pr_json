@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8ff8a09239c29a34ae1c8e9bb12d957225f3951d274f38365c8d806ffbeb2f65\"",
-  "Last-Modified": "Mon, 28 Dec 2026 12:47:05 GMT",
+  "ETag": "\"402b8fb913f139a6b5c9375ac7287f32ed2d2d3bc10e0b15086954ae2f1d5dc8\"",
+  "Last-Modified": "Mon, 28 Dec 2026 12:47:02 GMT",
   "base": {
     "repo": {
       "name": "r-valr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-valr-feedstock/pull/24",
   "id": 4022782952,
-  "labels": [],
-  "last_fetched": "2026-12-28T12:48:22.863023Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T12:47:05.274149Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 24,
   "state": "closed",
-  "updated_at": "2026-12-28T12:47:05Z"
+  "updated_at": "2026-12-28T12:47:02Z"
 }

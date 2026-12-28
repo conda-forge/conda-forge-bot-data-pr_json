@@ -1,12 +1,13 @@
 {
-  "ETag": "\"4ef985855beb994e3434e7da37ea94abfd92925551146be2108a8b8bbb27cba2\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"8efb832c71eeb784e401e45566d13bfcf1708c9409ad21462e68e6dd724c39ac\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:17:43 GMT",
   "base": {
     "repo": {
       "name": "rb-latex-decode-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T14:17:42Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-01-07T23:42:55Z",
   "draft": false,
   "e_tag": "\"85db3c434f4e1d6d69c316133d1e3e5c6d142f003236386f363282fa8dd02522\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/rb-latex-decode-feedstock/pull/3",
   "id": 3154282006,
-  "labels": [],
-  "last_fetched": "2026-12-21T13:03:04.157149Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:17:46.273387Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2026-01-07T23:44:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T14:17:43Z"
 }

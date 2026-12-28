@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a7df3db38bfadae181f670917ef7b77d078a6ae5ae0c6f86df73ac9cb0f12fea\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:43:12 GMT",
+  "ETag": "\"852b3b44c1a305ea3a43314a427c258649803b2b738bbd828fcb98b53edc4cc1\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:43:10 GMT",
   "base": {
     "repo": {
       "name": "rb-rb-fsevent-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-rb-fsevent-feedstock/pull/2",
   "id": 411596971,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:44:53.974940Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:43:13.530201Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-28T19:43:12Z"
+  "updated_at": "2026-12-28T19:43:10Z"
 }

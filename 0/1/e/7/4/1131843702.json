@@ -1,6 +1,6 @@
 {
-  "ETag": "\"824b36ad35943a38388f8232177afcfe61629f8a2058451395553c31710450fb\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:28:17 GMT",
+  "ETag": "\"9dbd76f0e3518042cbbed58912f54d3524060c3a381ee71fa3fc0e79f63eb8ee\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:28:14 GMT",
   "base": {
     "repo": {
       "name": "rb-gemoji-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-gemoji-feedstock/pull/2",
   "id": 1131843702,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:29:51.800938Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:28:17.736035Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-28T11:28:17Z"
+  "updated_at": "2026-12-28T11:28:14Z"
 }

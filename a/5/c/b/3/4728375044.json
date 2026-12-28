@@ -1,6 +1,6 @@
 {
-  "ETag": "\"70537078947440620c8a7541b3b032d47604be90e60ba2bc1a86a40b968e5eb8\"",
-  "Last-Modified": "Mon, 28 Dec 2026 18:43:27 GMT",
+  "ETag": "\"6a184386cdb41dcba6231f1207cd8a18808ce6afeef37047621bb47fb88a3270\"",
+  "Last-Modified": "Mon, 28 Dec 2026 18:43:24 GMT",
   "base": {
     "repo": {
       "name": "r-homomorpher-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-homomorpher-feedstock/pull/7",
   "id": 4728375044,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:45:03.202581Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T18:43:27.567941Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 7,
   "state": "closed",
-  "updated_at": "2026-12-28T18:43:27Z"
+  "updated_at": "2026-12-28T18:43:24Z"
 }

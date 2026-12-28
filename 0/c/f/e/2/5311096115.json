@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e9c019b85e17557116c445be4a5693e2b7099b52563d6ba9d6222fbe642f5563\"",
-  "Last-Modified": "Mon, 28 Dec 2026 15:17:50 GMT",
+  "ETag": "\"36bef19a3fdb0bea7bc0c70e96c7a953daba2aebfa30ca77280e0ec42cba35a0\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:17:47 GMT",
   "base": {
     "repo": {
       "name": "r-statsexpressions-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-statsexpressions-feedstock/pull/55",
   "id": 5311096115,
-  "labels": [],
-  "last_fetched": "2026-12-28T15:19:29.529733Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:17:50.647253Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 55,
   "state": "closed",
-  "updated_at": "2026-12-28T15:17:50Z"
+  "updated_at": "2026-12-28T15:17:47Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"e4f25a692caf53bd9e2e35df9523e753dd2b4ff154e2d1ccae5a940c4e45404d\"",
-  "Last-Modified": "Mon, 28 Dec 2026 09:59:07 GMT",
+  "ETag": "\"6aaef98d9f8ad7188aba2f0e4adec548957cf91d9978a2115e07dbe63334b525\"",
+  "Last-Modified": "Mon, 28 Dec 2026 09:59:03 GMT",
   "base": {
     "repo": {
       "name": "signxml-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/signxml-feedstock/pull/55",
   "id": 5943644809,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:00:46.783735Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T09:59:08.136817Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 55,
   "state": "closed",
-  "updated_at": "2026-12-28T09:59:07Z"
+  "updated_at": "2026-12-28T09:59:03Z"
 }

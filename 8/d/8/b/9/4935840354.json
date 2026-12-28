@@ -1,6 +1,6 @@
 {
-  "ETag": "\"855e3c7696c0d87251b08cc716bff79f3b7f33608126552f9354de411547f652\"",
-  "Last-Modified": "Mon, 28 Dec 2026 09:21:45 GMT",
+  "ETag": "\"0da10794732e232a52e758b735ea06f7c3e6ccaa4dd9b732ce2d20fb187cd8b3\"",
+  "Last-Modified": "Mon, 28 Dec 2026 09:21:43 GMT",
   "base": {
     "repo": {
       "name": "r-tidycensus-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-tidycensus-feedstock/pull/31",
   "id": 4935840354,
-  "labels": [],
-  "last_fetched": "2026-12-28T09:23:24.736531Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T09:21:46.014568Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 31,
   "state": "closed",
-  "updated_at": "2026-12-28T09:21:45Z"
+  "updated_at": "2026-12-28T09:21:43Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"814132fe53a29236f5560d1d3b5713fe9574e73928d09d6b005a4f04512c8a3c\"",
-  "Last-Modified": "Thu, 24 Dec 2026 20:40:03 GMT",
+  "ETag": "\"e6c30047685dd2f89ae87bb381e4d10cde185c397d39401c88d347e7d0ae0510\"",
+  "Last-Modified": "Mon, 28 Dec 2026 21:45:04 GMT",
   "base": {
     "repo": {
       "name": "mold-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/mold-feedstock/pull/67",
   "id": 6035110535,
-  "labels": [],
-  "last_fetched": "2026-12-24T22:16:28.137809Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5458613960,
+      "name": "automerge",
+      "node_id": "LA_kwDOJeG0288AAAABRVvWyA",
+      "url": "https://api.github.com/repos/conda-forge/mold-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-28T21:46:45.518816Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 67,
   "state": "open",
-  "updated_at": "2026-12-24T20:40:03Z"
+  "updated_at": "2026-12-28T21:45:04Z"
 }

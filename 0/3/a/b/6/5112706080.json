@@ -1,13 +1,13 @@
 {
-  "ETag": "\"e584f8dfc1793e8397b4638142dfededd7530bc89b4ca20b1d5ab5c96ab39bcf\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"5336eb40212d3ba5dcd8b37d41caab428f20289926957cc1f52366afa7e97770\"",
+  "Last-Modified": "Mon, 28 Dec 2026 03:46:12 GMT",
   "base": {
     "repo": {
       "name": "r-nacho-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-28T03:46:12Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-01T23:36:28Z",
   "draft": false,
   "e_tag": "\"10403fabef1e54428d7366992aa734fdd228f75b8fdc66556f23db74d28597c5\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-nacho-feedstock/pull/18",
   "id": 5112706080,
-  "labels": [],
-  "last_fetched": "2026-12-21T01:24:11.221271Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T03:46:15.717484Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 18,
-  "state": "open",
-  "updated_at": "2026-11-02T09:43:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T03:46:12Z"
 }

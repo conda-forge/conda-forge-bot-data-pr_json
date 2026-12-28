@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cb122a529fd32d4c64700f9dc481b889ff5b563ea59c01ea9dfd17fc39040823\"",
-  "Last-Modified": "Mon, 28 Dec 2026 20:43:27 GMT",
+  "ETag": "\"f13e8ec79b0036746f968e1bf1c3d10d6fff9859ff6a29abbcec52772a4b41fc\"",
+  "Last-Modified": "Mon, 28 Dec 2026 20:43:25 GMT",
   "base": {
     "repo": {
       "name": "rb-latex-decode-feedstock"
@@ -15,13 +15,17 @@
   },
   "html_url": "https://github.com/conda-forge/rb-latex-decode-feedstock/pull/2",
   "id": 1007397490,
-  "labels": [],
-  "last_fetched": "2026-12-28T20:44:58.242264Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T20:43:28.188723Z",
   "mergeable": false,
   "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 2,
   "state": "closed",
-  "updated_at": "2026-12-28T20:43:27Z"
+  "updated_at": "2026-12-28T20:43:25Z"
 }

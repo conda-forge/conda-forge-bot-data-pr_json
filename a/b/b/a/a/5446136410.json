@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6bd48873211df4417ff44df5db7314ad6be037e4a218a6f3b24e0bf90e1594eb\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:18:44 GMT",
+  "ETag": "\"22db8ddd639e0ef140d0f2f254aa42108a24fd8d457a701c18840a0341f57b49\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:18:42 GMT",
   "base": {
     "repo": {
       "name": "r-lifecontingencies-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-lifecontingencies-feedstock/pull/18",
   "id": 5446136410,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:20:03.894797Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:18:45.148167Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-28T16:18:44Z"
+  "updated_at": "2026-12-28T16:18:42Z"
 }

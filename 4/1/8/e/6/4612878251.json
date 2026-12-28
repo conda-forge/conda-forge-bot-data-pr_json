@@ -1,6 +1,6 @@
 {
-  "ETag": "\"80150ec62226051aac7e01e11b3139d155bc64b607c4df7819910c14f3beab25\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:14:40 GMT",
+  "ETag": "\"b4c4f622db4fe64ed89d53099137a36b249b1c771f878880e223b7eadd2259b7\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:14:38 GMT",
   "base": {
     "repo": {
       "name": "r-spatstat.explore-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-spatstat.explore-feedstock/pull/27",
   "id": 4612878251,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:16:22.361587Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:14:41.231731Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-28T19:14:40Z"
+  "updated_at": "2026-12-28T19:14:38Z"
 }

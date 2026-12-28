@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f868138d2cd3eacea89b28d5d3161dbd8a50d4498ed94845c2064d965b343c6a\"",
-  "Last-Modified": "Mon, 28 Dec 2026 15:58:56 GMT",
+  "ETag": "\"5fda54dc70b8c61517886bd82242ce2fd48bb0ec1d2f2214f4ed4eaef13380a5\"",
+  "Last-Modified": "Mon, 28 Dec 2026 15:58:53 GMT",
   "base": {
     "repo": {
       "name": "r-missmda-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-missmda-feedstock/pull/18",
   "id": 4623356027,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:00:30.743095Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T15:58:56.674646Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 18,
   "state": "closed",
-  "updated_at": "2026-12-28T15:58:56Z"
+  "updated_at": "2026-12-28T15:58:53Z"
 }

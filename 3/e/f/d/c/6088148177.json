@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b80898626261e570a57ad557e11aa8c3c2d2e93c03011a3ed7deb2732875594f\"",
-  "Last-Modified": "Mon, 28 Dec 2026 00:45:49 GMT",
+  "ETag": "\"33d4a71c362614f3328ec69d3f7d55d5cf01495ee2a7510b347665b0547353fc\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:00:49 GMT",
   "base": {
     "repo": {
       "name": "flask-admin-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/flask-admin-feedstock/pull/26",
   "id": 6088148177,
-  "labels": [],
-  "last_fetched": "2026-12-28T01:57:33.874373Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890877717,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc3NzE3",
+      "url": "https://api.github.com/repos/conda-forge/flask-admin-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:02:37.321740Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 26,
   "state": "open",
-  "updated_at": "2026-12-28T00:45:49Z"
+  "updated_at": "2026-12-28T14:00:49Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5c2ddaa94b622a97da59f33a3cc90dc7d5d28d880335624e9637071dd87b0be6\"",
+  "Last-Modified": "Mon, 28 Dec 2026 05:30:53 GMT",
   "base": {
     "repo": {
       "name": "cargo-expand-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-28T05:30:49Z",
   "closed_by": null,
   "created_at": "2026-12-28T05:23:27Z",
   "draft": false,
   "e_tag": "\"52ce28f4686e24de96fdfc0f30d43eef2c22d1c185793162cb526184375347ba\"",
   "head": {
-    "ref": "1.0.132_h10f8c2"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cargo-expand-feedstock/pull/16",
   "id": 6091453542,
   "labels": [],
-  "last_fetched": "2026-12-28T05:23:27.856677",
+  "last_fetched": "2026-12-28T05:32:13.213865Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-28T05:30:49Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-28T05:23:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-28T05:30:53Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"45502060e147e22e5da9d6b441ea58f8b21f64cbd07ffe7bcc6b706fb66819c1\"",
-  "Last-Modified": "Mon, 28 Dec 2026 19:17:16 GMT",
+  "ETag": "\"3f753aee7eba2dded0fee8867bc289992f66fc606a2b3ab0be26518fa1bfcb39\"",
+  "Last-Modified": "Mon, 28 Dec 2026 19:17:13 GMT",
   "base": {
     "repo": {
       "name": "hilltop-py-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/hilltop-py-feedstock/pull/8",
   "id": 2287188776,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:18:43.494638Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T19:17:16.711068Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 8,
   "state": "closed",
-  "updated_at": "2026-12-28T19:17:16Z"
+  "updated_at": "2026-12-28T19:17:13Z"
 }

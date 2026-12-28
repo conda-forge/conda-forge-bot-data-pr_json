@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ed46516e1ed13e08349278b06748216c44d7efb545a3beac0f096d2b752ab879\"",
-  "Last-Modified": "Mon, 28 Dec 2026 16:17:51 GMT",
+  "ETag": "\"84004f18b1bb7acc6092fd6e07e5cc86008463191a93259b6fbd2c11af9fe452\"",
+  "Last-Modified": "Mon, 28 Dec 2026 16:17:48 GMT",
   "base": {
     "repo": {
       "name": "r-rsvg-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-rsvg-feedstock/pull/36",
   "id": 3133287376,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:19:08.781035Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T16:17:51.691873Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 36,
   "state": "closed",
-  "updated_at": "2026-12-28T16:17:51Z"
+  "updated_at": "2026-12-28T16:17:48Z"
 }

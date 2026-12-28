@@ -1,6 +1,6 @@
 {
-  "ETag": "\"852c84f21c0af7ab69c0dc3ae6d9e1edbfd2c091285dbebbd2262ad40dba23c2\"",
-  "Last-Modified": "Mon, 28 Dec 2026 20:29:42 GMT",
+  "ETag": "\"c23549fc8f73164e092aea2e82571fffe08f28e42dcca3784a28d7f2360e137e\"",
+  "Last-Modified": "Mon, 28 Dec 2026 20:29:39 GMT",
   "base": {
     "repo": {
       "name": "r-nmf-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-nmf-feedstock/pull/25",
   "id": 3098814369,
-  "labels": [],
-  "last_fetched": "2026-12-28T20:31:17.127427Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T20:29:42.587845Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 25,
   "state": "closed",
-  "updated_at": "2026-12-28T20:29:42Z"
+  "updated_at": "2026-12-28T20:29:39Z"
 }

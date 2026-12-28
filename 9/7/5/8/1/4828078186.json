@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bb37b5c0dcf4187afe938b5d8d5200171f240c348c826db848a12d6e403f544d\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:58:02 GMT",
+  "ETag": "\"75228731abdfc76f5f986601cc63db7b014eab7b6d7191dd045827c38c1fd028\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:58:00 GMT",
   "base": {
     "repo": {
       "name": "r-qualpalr-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-qualpalr-feedstock/pull/6",
   "id": 4828078186,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:59:41.342499Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:58:03.359378Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-28T11:58:02Z"
+  "updated_at": "2026-12-28T11:58:00Z"
 }

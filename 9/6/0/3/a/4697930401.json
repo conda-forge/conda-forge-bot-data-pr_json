@@ -1,6 +1,6 @@
 {
-  "ETag": "\"bd7c23aad3af7e50f6ddab627e61f56335ac2bd4719716ab798362a20ced774f\"",
-  "Last-Modified": "Mon, 28 Dec 2026 11:29:38 GMT",
+  "ETag": "\"dd8c537548a8ef90b26bcf91a11c266611827347e577cf78f710a93a2a936888\"",
+  "Last-Modified": "Mon, 28 Dec 2026 11:28:57 GMT",
   "base": {
     "repo": {
       "name": "r-tm-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-tm-feedstock/pull/27",
   "id": 4697930401,
-  "labels": [],
-  "last_fetched": "2026-12-28T11:30:39.117771Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T11:28:59.772375Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 27,
   "state": "closed",
-  "updated_at": "2026-12-28T11:29:38Z"
+  "updated_at": "2026-12-28T11:28:57Z"
 }

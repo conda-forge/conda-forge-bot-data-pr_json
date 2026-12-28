@@ -1,29 +1,29 @@
 {
-  "ETag": "\"c3293940a92aae63ba056126cb0f603a5c63f52f7c3745ce39262bcadeef66d0\"",
-  "Last-Modified": "Mon, 28 Dec 2026 17:16:27 GMT",
+  "ETag": "\"3accb64a81798fd8113b8e1fcf7e0d4ac0da3b975031b3cde3dc967abb5a1a62\"",
+  "Last-Modified": "Mon, 28 Dec 2026 17:13:15 GMT",
   "base": {
     "repo": {
       "name": "ntfy-feedstock"
     }
   },
-  "closed_at": "2026-12-28T17:16:24Z",
+  "closed_at": null,
   "closed_by": null,
   "created_at": "2026-12-28T17:11:26Z",
   "draft": false,
   "e_tag": "\"d7b57046ffbef2b457ce3134a27c4368967ebae748e218f911189d3a794e4af2\"",
   "head": {
-    "ref": "this_is_not_a_branch"
+    "ref": "2.40.0_h866669"
   },
   "html_url": "https://github.com/conda-forge/ntfy-feedstock/pull/41",
   "id": 6102887184,
   "labels": [],
-  "last_fetched": "2026-12-28T17:18:04.838425Z",
+  "last_fetched": "2026-12-28T17:15:26.481629Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
-  "merged": true,
-  "merged_at": "2026-12-28T17:16:24Z",
+  "mergeable": true,
+  "mergeable_state": "unstable",
+  "merged": false,
+  "merged_at": null,
   "number": 41,
-  "state": "closed",
-  "updated_at": "2026-12-28T17:16:27Z"
+  "state": "open",
+  "updated_at": "2026-12-28T17:13:15Z"
 }

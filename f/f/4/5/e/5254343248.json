@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cfe9f8c739bf095e748632330926feace3e630dddb6ce8c4ebdfff1971f822d7\"",
-  "Last-Modified": "Mon, 28 Dec 2026 14:45:03 GMT",
+  "ETag": "\"6db09a9fd80391431ac675d7da0ad1011fafc2aa46ca97a5a2d607dca0019c86\"",
+  "Last-Modified": "Mon, 28 Dec 2026 14:44:59 GMT",
   "base": {
     "repo": {
       "name": "soapysdr-module-remote-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/soapysdr-module-remote-feedstock/pull/6",
   "id": 5254343248,
-  "labels": [],
-  "last_fetched": "2026-12-28T14:46:38.980449Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-28T14:45:03.673089Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 6,
   "state": "closed",
-  "updated_at": "2026-12-28T14:45:03Z"
+  "updated_at": "2026-12-28T14:44:59Z"
 }

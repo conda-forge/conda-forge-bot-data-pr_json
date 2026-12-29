@@ -1,12 +1,13 @@
 {
-  "ETag": "\"046c1d36a82ea53702ece206d320893caedb65a7802a9e818f3ccdfb7b6b5a5b\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"eaa637e4f85950f51a906b0fae83aebb3e715e64596cf2de138c4b11ea70baf0\"",
+  "Last-Modified": "Tue, 29 Dec 2026 02:03:32 GMT",
   "base": {
     "repo": {
       "name": "r-combinat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T02:03:32Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-20T03:33:19Z",
   "draft": false,
   "e_tag": "\"472a81b9d6706cda36dba803645c4846948a2f7e74058e85638199c0d2e08d12\"",
@@ -15,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-combinat-feedstock/pull/11",
   "id": 4582143952,
-  "labels": [],
-  "last_fetched": "2026-12-21T21:44:12.567075Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T02:03:35.482399Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 11,
-  "state": "open",
-  "updated_at": "2026-09-20T03:37:17Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T02:03:32Z"
 }

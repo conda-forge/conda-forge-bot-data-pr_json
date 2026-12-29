@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4c4c9197aa3cc1a37561af5498de83a3d9f6174d22656912d35a3d3e5c01ec9a\"",
-  "Last-Modified": "Wed, 23 Dec 2026 20:33:29 GMT",
+  "ETag": "\"d05abfbede6187158ec7129e1dc5fb0a02ca73ee9b8a01fbaf473988a4b33313\"",
+  "Last-Modified": "Tue, 29 Dec 2026 22:07:16 GMT",
   "base": {
     "repo": {
       "name": "r-clv-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-clv-feedstock/pull/12",
   "id": 5792138490,
-  "labels": [],
-  "last_fetched": "2026-12-23T22:59:41.878961Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "ffffff",
+      "default": true,
+      "description": "This will not be worked on",
+      "id": 1484149369,
+      "name": "wontfix",
+      "node_id": "MDU6TGFiZWwxNDg0MTQ5MzY5",
+      "url": "https://api.github.com/repos/conda-forge/r-clv-feedstock/labels/wontfix"
+    }
+  ],
+  "last_fetched": "2026-12-29T22:08:59.796352Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 12,
   "state": "open",
-  "updated_at": "2026-12-23T20:33:29Z"
+  "updated_at": "2026-12-29T22:07:16Z"
 }

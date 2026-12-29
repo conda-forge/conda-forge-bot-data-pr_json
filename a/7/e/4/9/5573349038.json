@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8caf2d658791d586809ccf298800deafac7571935e62c133f6d471f72532cf41\"",
-  "Last-Modified": "Tue, 29 Dec 2026 03:54:36 GMT",
+  "ETag": "\"b1ba3b69db7286502210a6536ab0dcab951244be6501c2160be2ea1c88f1e1a4\"",
+  "Last-Modified": "Tue, 29 Dec 2026 03:54:34 GMT",
   "base": {
     "repo": {
       "name": "r-bayestools-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-bayestools-feedstock/pull/25",
   "id": 5573349038,
-  "labels": [],
-  "last_fetched": "2026-12-29T03:55:51.260126Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T03:54:37.521930Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 25,
   "state": "closed",
-  "updated_at": "2026-12-29T03:54:36Z"
+  "updated_at": "2026-12-29T03:54:34Z"
 }

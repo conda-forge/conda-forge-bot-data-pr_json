@@ -1,13 +1,13 @@
 {
-  "ETag": "\"c5475a7a345f440485b3ea3a9645938b5be299b30ec548f2ee5347386bb7ecce\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"7f4e0288b0927a3bcb8a8e0947adf92ba53b3a70e45e2f82ceef02ca385a604a\"",
+  "Last-Modified": "Tue, 29 Dec 2026 05:27:11 GMT",
   "base": {
     "repo": {
       "name": "pychromecast-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-29T05:27:11Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-03T14:29:30Z",
   "draft": false,
   "e_tag": "\"f50436878d66de382ae7a798ace71c2e185b5b305e87ca2a77a4c1ceb28da43a\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/pychromecast-feedstock/pull/21",
   "id": 5138972862,
-  "labels": [],
-  "last_fetched": "2026-12-21T14:30:06.973347Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T05:27:14.658303Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-11-03T14:30:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T05:27:11Z"
 }

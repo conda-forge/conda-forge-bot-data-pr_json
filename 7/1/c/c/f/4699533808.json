@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1866d748556ec61798a39b0d0edbece7f13bde1fb2ddb5bc03225b9bff224574\"",
-  "Last-Modified": "Tue, 29 Dec 2026 19:44:22 GMT",
+  "ETag": "\"8b4e99d17a77538491934211762dcf73d44ad7ec063ad32e37820916d15cd4f9\"",
+  "Last-Modified": "Tue, 29 Dec 2026 19:43:42 GMT",
   "base": {
     "repo": {
       "name": "r-modeltools-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-modeltools-feedstock/pull/13",
   "id": 4699533808,
-  "labels": [],
-  "last_fetched": "2026-12-29T19:45:05.889453Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T19:43:45.167779Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 13,
   "state": "closed",
-  "updated_at": "2026-12-29T19:44:22Z"
+  "updated_at": "2026-12-29T19:43:42Z"
 }

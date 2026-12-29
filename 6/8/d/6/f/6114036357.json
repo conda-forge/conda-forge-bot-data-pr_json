@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ba91a6ab1482618360188f0520038386ee170cc84fb58917a82608f6924199ec\"",
+  "Last-Modified": "Tue, 29 Dec 2026 06:50:15 GMT",
   "base": {
     "repo": {
       "name": "wfdb-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T06:50:11Z",
   "closed_by": null,
   "created_at": "2026-12-29T05:59:56Z",
   "draft": false,
   "e_tag": "\"2f5106e07ae12c218f863c06fd493aa6d0df153d70931916c9bab3e789de50d4\"",
   "head": {
-    "ref": "7.1.0_h83abf1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wfdb-feedstock/pull/52",
   "id": 6114036357,
   "labels": [],
-  "last_fetched": "2026-12-29T05:59:57.616228",
+  "last_fetched": "2026-12-29T06:52:20.958997Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-29T06:50:11Z",
   "number": 52,
-  "state": "open",
-  "updated_at": "2026-12-29T05:59:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T06:50:15Z"
 }

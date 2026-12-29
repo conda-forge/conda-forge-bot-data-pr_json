@@ -1,18 +1,18 @@
 {
-  "ETag": "\"d9ef80d3c50dc0149a0ba457da016d2adce2dd0db2c4546a325d517c9ab726b1\"",
-  "Last-Modified": "Tue, 29 Dec 2026 16:48:29 GMT",
+  "ETag": "\"45ac1c6c6e707ccff1eab2bded21a9211ee8d48b2e4fcee1c20bad4000005971\"",
+  "Last-Modified": "Tue, 29 Dec 2026 16:59:33 GMT",
   "base": {
     "repo": {
       "name": "ta-lib-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T16:59:31Z",
   "closed_by": null,
   "created_at": "2026-12-05T07:31:23Z",
   "draft": false,
   "e_tag": "\"08a3d38669a3d5ebd835ce014ddce9e89bb7f2c1de06530d54dfb02166630a8b\"",
   "head": {
-    "ref": "0.8.4_h2efe26"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ta-lib-feedstock/pull/68",
   "id": 5660232054,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/ta-lib-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-29T16:50:12.987994Z",
+  "last_fetched": "2026-12-29T17:01:21.098551Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-29T16:59:31Z",
   "number": 68,
-  "state": "open",
-  "updated_at": "2026-12-29T16:50:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T16:59:33Z"
 }

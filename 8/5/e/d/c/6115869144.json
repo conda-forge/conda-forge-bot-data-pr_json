@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8493b612f90f5ff9ac4f5438d52cfdcf07de8f5a4d4924a1ce5b793ca03a4597\"",
+  "Last-Modified": "Tue, 29 Dec 2026 08:11:32 GMT",
   "base": {
     "repo": {
       "name": "syrupy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T08:11:28Z",
   "closed_by": null,
   "created_at": "2026-12-29T08:09:15Z",
   "draft": false,
   "e_tag": "\"47da80261d9d7ddf51492531fe2aefa29a4519d2f727b8a36bb6f62f939bece2\"",
   "head": {
-    "ref": "8.0.2_h2afd76"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/syrupy-feedstock/pull/61",
   "id": 6115869144,
   "labels": [],
-  "last_fetched": "2026-12-29T08:09:16.699623",
+  "last_fetched": "2026-12-29T08:13:09.602787Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-29T08:11:28Z",
   "number": 61,
-  "state": "open",
-  "updated_at": "2026-12-29T08:09:15Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T08:11:32Z"
 }

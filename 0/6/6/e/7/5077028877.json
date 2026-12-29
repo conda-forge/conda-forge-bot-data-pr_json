@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6b75b0d836cd003aff77886cc0911337ee71e00ac1584336e3303b61f30eaf80\"",
-  "Last-Modified": "Fri, 18 Dec 2026 03:52:22 GMT",
+  "ETag": "\"ce78e1a8173d036cdbf2562dc348dfce0ca3be03977724e32725d3eee54138fc\"",
+  "Last-Modified": "Tue, 29 Dec 2026 15:56:23 GMT",
   "base": {
     "repo": {
       "name": "wxutils-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/wxutils-feedstock/pull/17",
   "id": 5077028877,
-  "labels": [],
-  "last_fetched": "2026-12-25T05:58:50.700973Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3191986452,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTkxOTg2NDUy",
+      "url": "https://api.github.com/repos/conda-forge/wxutils-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T15:56:39.307474Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 17,
   "state": "open",
-  "updated_at": "2026-12-18T03:52:22Z"
+  "updated_at": "2026-12-29T15:56:23Z"
 }

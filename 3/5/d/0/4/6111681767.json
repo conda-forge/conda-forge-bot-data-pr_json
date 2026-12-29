@@ -1,6 +1,6 @@
 {
-  "ETag": "\"3d02fe5a300cbbf231a5001f7f6a03a3c3d9cf84088ab1f4dbc307cb5de52c8a\"",
-  "Last-Modified": "Tue, 29 Dec 2026 06:28:18 GMT",
+  "ETag": "\"5bb49be75b9873da3634e5761b76359c65db23d1d30f996d20c4485a4c111691\"",
+  "Last-Modified": "Tue, 29 Dec 2026 06:32:50 GMT",
   "base": {
     "repo": {
       "name": "openssh-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/openssh-feedstock/pull/46",
   "id": 6111681767,
-  "labels": [],
-  "last_fetched": "2026-12-29T06:29:36.971611Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891029261,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDI5MjYx",
+      "url": "https://api.github.com/repos/conda-forge/openssh-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T06:34:28.069100Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 46,
   "state": "open",
-  "updated_at": "2026-12-29T06:28:18Z"
+  "updated_at": "2026-12-29T06:32:50Z"
 }

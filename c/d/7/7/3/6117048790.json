@@ -1,27 +1,29 @@
 {
+  "ETag": "\"32a67c23e55e5138ae4234f84970a5c93852311e0ed80d8491667a39dd75011f\"",
+  "Last-Modified": "Tue, 29 Dec 2026 09:28:43 GMT",
   "base": {
     "repo": {
       "name": "dep-logic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T09:28:39Z",
   "closed_by": null,
   "created_at": "2026-12-29T09:26:11Z",
   "draft": false,
   "e_tag": "\"2ccfb509cb544c8d7a8ef83476e6200378c4b7842a7469e589c565569644c087\"",
   "head": {
-    "ref": "0.9.0_hf243d0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dep-logic-feedstock/pull/33",
   "id": 6117048790,
   "labels": [],
-  "last_fetched": "2026-12-29T09:26:12.243336",
+  "last_fetched": "2026-12-29T09:30:12.360704Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-29T09:28:39Z",
   "number": 33,
-  "state": "open",
-  "updated_at": "2026-12-29T09:26:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T09:28:43Z"
 }

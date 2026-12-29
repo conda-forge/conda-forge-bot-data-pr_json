@@ -1,4 +1,6 @@
 {
+  "ETag": "\"09ebbe07f360476d77d0df2952c4674cba8146c16c6e62a8513663a3ca200b99\"",
+  "Last-Modified": "Tue, 29 Dec 2026 02:04:23 GMT",
   "base": {
     "repo": {
       "name": "py-maidr-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/py-maidr-feedstock/pull/30",
   "id": 6107220792,
-  "labels": [],
-  "last_fetched": "2026-12-28T21:25:21.091191",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 9792441674,
+      "name": "automerge",
+      "node_id": "LA_kwDOQk4_Mc8AAAACR6zNSg",
+      "url": "https://api.github.com/repos/conda-forge/py-maidr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T02:05:59.375990Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 30,
   "state": "open",
-  "updated_at": "2026-12-28T21:25:20Z"
+  "updated_at": "2026-12-29T02:04:23Z"
 }

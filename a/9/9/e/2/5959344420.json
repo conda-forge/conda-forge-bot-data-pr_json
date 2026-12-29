@@ -1,13 +1,13 @@
 {
-  "ETag": "\"0a7d3d4724e288809f22b2f2194c56aca5dabf65351511a726bbb3dbd0d2ca61\"",
-  "Last-Modified": "Mon, 21 Dec 2026 19:34:38 GMT",
+  "ETag": "\"e0710a6b67f0fdaa1dd337827c65ea2b1eefe368203d2df86c5ceea8816240f7\"",
+  "Last-Modified": "Tue, 29 Dec 2026 07:31:16 GMT",
   "base": {
     "repo": {
       "name": "r-homomorpher-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-29T07:31:16Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-21T19:32:51Z",
   "draft": false,
   "e_tag": "\"0d19dcfaf017422bd8f38c04a27eba0f06db83f0a1d2d11bdaeb3e0bcf53da96\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/r-homomorpher-feedstock/pull/8",
   "id": 5959344420,
-  "labels": [],
-  "last_fetched": "2026-12-22T00:34:02.705294Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T07:31:19.656062Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-21T19:34:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T07:31:16Z"
 }

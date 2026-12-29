@@ -1,6 +1,6 @@
 {
-  "ETag": "\"df7c047061e76dfa8b6115785bd60eb404754a16f123327f145c2a4875a364b5\"",
-  "Last-Modified": "Sat, 05 Dec 2026 07:37:29 GMT",
+  "ETag": "\"d9ef80d3c50dc0149a0ba457da016d2adce2dd0db2c4546a325d517c9ab726b1\"",
+  "Last-Modified": "Tue, 29 Dec 2026 16:48:29 GMT",
   "base": {
     "repo": {
       "name": "ta-lib-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/ta-lib-feedstock/pull/68",
   "id": 5660232054,
-  "labels": [],
-  "last_fetched": "2026-12-27T04:19:47.230122Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2386086452,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMzg2MDg2NDUy",
+      "url": "https://api.github.com/repos/conda-forge/ta-lib-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T16:50:12.987994Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 68,
   "state": "open",
-  "updated_at": "2026-12-05T07:37:29Z"
+  "updated_at": "2026-12-29T16:50:09Z"
 }

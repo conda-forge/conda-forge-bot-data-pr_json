@@ -1,13 +1,13 @@
 {
-  "ETag": "\"192b759ce54870d5c1f11ccbb47a669d6ecf1fd6a7c3b9294dc4e36849d865b6\"",
-  "Last-Modified": "Tue, 22 Dec 2026 04:06:12 GMT",
+  "ETag": "\"c389ad042b467f9ff99f832c8e90126bd9b6cb6e2c696952b645765c34c8ce4f\"",
+  "Last-Modified": "Tue, 29 Dec 2026 13:58:49 GMT",
   "base": {
     "repo": {
       "name": "simsimd-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-29T13:58:49Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-22T04:04:30Z",
   "draft": false,
   "e_tag": "\"d69d28afcf3758664bd21cd6b6599f7f4d1aa5ef6ea1388a353b9149e88668c9\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/simsimd-feedstock/pull/62",
   "id": 5967058563,
-  "labels": [],
-  "last_fetched": "2026-12-22T12:21:01.209490Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T13:58:52.426007Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 62,
-  "state": "open",
-  "updated_at": "2026-12-22T04:06:12Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T13:58:49Z"
 }

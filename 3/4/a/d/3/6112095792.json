@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b25871611d5a7daa660e9da5b561dccb7c50207d79dd88ad8b82bba65b6cb640\"",
-  "Last-Modified": "Tue, 29 Dec 2026 03:30:31 GMT",
+  "ETag": "\"c2bda4b21f1c3db53ba3bb23e49554c439bb6d8a702550a0c175db8f16ce7d94\"",
+  "Last-Modified": "Tue, 29 Dec 2026 09:28:42 GMT",
   "base": {
     "repo": {
       "name": "spider_cli-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/spider_cli-feedstock/pull/24",
   "id": 6112095792,
-  "labels": [],
-  "last_fetched": "2026-12-29T05:59:23.442532Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 10599184554,
+      "name": "automerge",
+      "node_id": "LA_kwDOR43ilM8AAAACd8K4qg",
+      "url": "https://api.github.com/repos/conda-forge/spider_cli-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T09:30:14.111716Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 24,
   "state": "open",
-  "updated_at": "2026-12-29T03:30:31Z"
+  "updated_at": "2026-12-29T09:28:42Z"
 }

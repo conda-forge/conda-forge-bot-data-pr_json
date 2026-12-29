@@ -1,4 +1,6 @@
 {
+  "ETag": "\"ff677a94ac9a98b2e883063018c65b4c5824deab1ba2925c1f3157296b76c5cb\"",
+  "Last-Modified": "Tue, 29 Dec 2026 13:10:08 GMT",
   "base": {
     "repo": {
       "name": "alibabacloud-tea-openapi-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/alibabacloud-tea-openapi-feedstock/pull/24",
   "id": 6120315214,
-  "labels": [],
-  "last_fetched": "2026-12-29T12:50:27.108945",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5763740754,
+      "name": "automerge",
+      "node_id": "LA_kwDOJ-hk3c8AAAABV4u0Ug",
+      "url": "https://api.github.com/repos/conda-forge/alibabacloud-tea-openapi-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-29T13:11:32.889739Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 24,
   "state": "open",
-  "updated_at": "2026-12-29T12:50:26Z"
+  "updated_at": "2026-12-29T13:10:08Z"
 }

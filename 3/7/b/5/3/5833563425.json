@@ -1,13 +1,13 @@
 {
-  "ETag": "\"01b3c03acfed814f808855756ff404c9be601a6292b88b1cd065371695fd4acc\"",
-  "Last-Modified": "Tue, 15 Dec 2026 00:39:34 GMT",
+  "ETag": "\"1be00b301527ee8ef294c6c61f771ddd018a44976d7b69453e70770ca8cbe8dd\"",
+  "Last-Modified": "Tue, 29 Dec 2026 10:58:18 GMT",
   "base": {
     "repo": {
       "name": "arcticdb-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-29T10:58:18Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-15T00:37:58Z",
   "draft": false,
   "e_tag": "\"b095ca676f0a4e5aec730161cf2138c25e50d63a14da2d1f20d295139fe45a60\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/arcticdb-feedstock/pull/657",
   "id": 5833563425,
-  "labels": [],
-  "last_fetched": "2026-12-22T09:19:25.262536Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T10:58:21.016362Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 657,
-  "state": "open",
-  "updated_at": "2026-12-15T00:39:34Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T10:58:18Z"
 }

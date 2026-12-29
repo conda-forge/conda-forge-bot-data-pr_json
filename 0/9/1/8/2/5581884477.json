@@ -1,6 +1,6 @@
 {
-  "ETag": "\"381262ad78ced3db1d2e8a8a0fcbe2c138e281d6980691a0dec43cc39a357cf9\"",
-  "Last-Modified": "Tue, 29 Dec 2026 20:43:20 GMT",
+  "ETag": "\"2f0aa94dc20c748b8446176eccb9ae2a2c163b5c446c11a0596af7e54bf1d190\"",
+  "Last-Modified": "Tue, 29 Dec 2026 20:42:43 GMT",
   "base": {
     "repo": {
       "name": "r-miceadds-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-miceadds-feedstock/pull/16",
   "id": 5581884477,
-  "labels": [],
-  "last_fetched": "2026-12-29T20:44:08.174770Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T20:42:46.795381Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 16,
   "state": "closed",
-  "updated_at": "2026-12-29T20:43:20Z"
+  "updated_at": "2026-12-29T20:42:43Z"
 }

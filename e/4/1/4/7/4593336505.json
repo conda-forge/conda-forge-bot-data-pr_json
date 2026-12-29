@@ -1,6 +1,6 @@
 {
-  "ETag": "\"f4c666624bd3a400e21edf05c79d682e771fd4bc88d2bfed33a9c617359c9092\"",
-  "Last-Modified": "Tue, 29 Dec 2026 04:54:49 GMT",
+  "ETag": "\"3afb2d5e5da2513c0a04e64da28219980da317289270f135876d2801ae2d688d\"",
+  "Last-Modified": "Tue, 29 Dec 2026 04:54:46 GMT",
   "base": {
     "repo": {
       "name": "r-calibrator-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-calibrator-feedstock/pull/5",
   "id": 4593336505,
-  "labels": [],
-  "last_fetched": "2026-12-29T04:56:03.099125Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T04:54:49.778637Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 5,
   "state": "closed",
-  "updated_at": "2026-12-29T04:54:49Z"
+  "updated_at": "2026-12-29T04:54:46Z"
 }

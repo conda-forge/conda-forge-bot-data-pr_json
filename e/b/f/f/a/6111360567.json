@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1d79becc74e2697f7c1d2bf044fa335690f56d63850b61537383a16fae3519aa\"",
+  "Last-Modified": "Tue, 29 Dec 2026 02:56:05 GMT",
   "base": {
     "repo": {
       "name": "chematic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T02:56:05Z",
   "closed_by": null,
   "created_at": "2026-12-29T02:23:42Z",
   "draft": false,
   "e_tag": "\"0d4e79a38b6a48980064705be66277d51aa47787c0a8fbc6369f8a9aebd06dcf\"",
   "head": {
-    "ref": "1.3.17_hb11e73"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/chematic-feedstock/pull/4",
   "id": 6111360567,
   "labels": [],
-  "last_fetched": "2026-12-29T02:23:42.920931",
+  "last_fetched": "2026-12-29T02:57:43.812116Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-29T02:56:04Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-29T02:23:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T02:56:05Z"
 }

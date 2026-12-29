@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0e276c3b077aa29c487fccc0772d9a285473f8ea9c74511db55c1b18c7add733\"",
+  "Last-Modified": "Tue, 29 Dec 2026 17:32:13 GMT",
   "base": {
     "repo": {
       "name": "spacr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T17:32:08Z",
   "closed_by": null,
   "created_at": "2026-12-29T17:28:28Z",
   "draft": false,
   "e_tag": "\"a37f181a81e5fa8ee6077240d2b913db53ce564fe51f0e88bbdd7af06d53ef79\"",
   "head": {
-    "ref": "1.6.0.5_hc84ff0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/spacr-feedstock/pull/22",
   "id": 6125409195,
   "labels": [],
-  "last_fetched": "2026-12-29T17:28:29.153323",
+  "last_fetched": "2026-12-29T17:33:50.693419Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-29T17:32:08Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-29T17:28:28Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T17:32:13Z"
 }

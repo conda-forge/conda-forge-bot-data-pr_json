@@ -1,29 +1,29 @@
 {
-  "ETag": "\"a24743c11b15a123461bed3cd1dbebb5fa77ef98395090e7d6fa1a7ec72d6f89\"",
-  "Last-Modified": "Tue, 29 Dec 2026 17:53:16 GMT",
+  "ETag": "\"8c774fac8a79c4b6bbf3b2413b05cf723612ee86855eb135a400ca17c681e042\"",
+  "Last-Modified": "Tue, 29 Dec 2026 18:06:10 GMT",
   "base": {
     "repo": {
       "name": "helmfile-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T18:06:06Z",
   "closed_by": null,
   "created_at": "2026-12-29T17:51:29Z",
   "draft": false,
   "e_tag": "\"9648933ae1fb4a5d321c3102872b7b30d11f0653de834b34d75bf43647241f35\"",
   "head": {
-    "ref": "1.10.0_h751be5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/helmfile-feedstock/pull/26",
   "id": 6125834906,
   "labels": [],
-  "last_fetched": "2026-12-29T17:57:36.252545Z",
+  "last_fetched": "2026-12-29T18:07:18.973582Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-29T18:06:06Z",
   "number": 26,
-  "state": "open",
-  "updated_at": "2026-12-29T17:53:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T18:06:10Z"
 }

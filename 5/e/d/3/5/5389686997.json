@@ -1,6 +1,6 @@
 {
-  "ETag": "\"a0eb445a315cca446bde94616373e8b533ed26f702c560214b70a2d66d509676\"",
-  "Last-Modified": "Tue, 29 Dec 2026 02:55:15 GMT",
+  "ETag": "\"b958750a42f4133048a8504c62f805b532f8358ba80f226b2ea3646e852ebeb9\"",
+  "Last-Modified": "Tue, 29 Dec 2026 02:55:13 GMT",
   "base": {
     "repo": {
       "name": "r-runjags-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-runjags-feedstock/pull/12",
   "id": 5389686997,
-  "labels": [],
-  "last_fetched": "2026-12-29T02:57:04.652355Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-29T02:55:15.910677Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 12,
   "state": "closed",
-  "updated_at": "2026-12-29T02:55:15Z"
+  "updated_at": "2026-12-29T02:55:13Z"
 }

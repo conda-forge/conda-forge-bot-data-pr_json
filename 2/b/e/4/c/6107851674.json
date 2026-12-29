@@ -1,18 +1,18 @@
 {
-  "ETag": "\"fb613e112213253b95ba074916aa2dc0708e146cfb39bfaefd1cd7cf4902078c\"",
-  "Last-Modified": "Tue, 29 Dec 2026 09:00:09 GMT",
+  "ETag": "\"6b04b41c25fa78b5ec05a0923930dad544aa43e65a93ea680d95f2a2ac79cbbc\"",
+  "Last-Modified": "Tue, 29 Dec 2026 09:02:41 GMT",
   "base": {
     "repo": {
       "name": "wetterdienst-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-29T09:02:36Z",
   "closed_by": null,
   "created_at": "2026-12-28T22:05:05Z",
   "draft": false,
   "e_tag": "\"d89b4edacbb7a04a508b91ba8d56e05f1adac099b1e9611ad9536e3f57e672f9\"",
   "head": {
-    "ref": "0.211.0_h7bc296"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wetterdienst-feedstock/pull/267",
   "id": 6107851674,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/wetterdienst-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-29T09:01:28.687165Z",
+  "last_fetched": "2026-12-29T09:04:20.578766Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-29T09:02:36Z",
   "number": 267,
-  "state": "open",
-  "updated_at": "2026-12-29T09:00:09Z"
+  "state": "closed",
+  "updated_at": "2026-12-29T09:02:41Z"
 }

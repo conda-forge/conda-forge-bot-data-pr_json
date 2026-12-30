@@ -1,6 +1,6 @@
 {
-  "ETag": "\"93b709fdcb2bd63150c87b1e59afda2d4896721f0a47e920462a205ba375068e\"",
-  "Last-Modified": "Wed, 30 Dec 2026 12:37:27 GMT",
+  "ETag": "\"eaeebbe2aad081a35b274b426324fe6e9fe8329780ac7071c59c367f09d484a5\"",
+  "Last-Modified": "Wed, 30 Dec 2026 12:36:45 GMT",
   "base": {
     "repo": {
       "name": "r-gstat-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-gstat-feedstock/pull/29",
   "id": 5725210716,
-  "labels": [],
-  "last_fetched": "2026-12-30T12:38:01.636537Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T12:36:48.599724Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 29,
   "state": "closed",
-  "updated_at": "2026-12-30T12:37:27Z"
+  "updated_at": "2026-12-30T12:36:45Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"df736e7cba589ecf4f9f0e90421000c59f45b9f7498fb6dd0419894bc8057417\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"ed63bb7b730a233d484199973a7eb255e21c855dd5ca3b3348b8126b032ec0ed\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:43:55 GMT",
   "base": {
     "repo": {
       "name": "xmidas-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:43:55Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-11-30T19:21:41Z",
   "draft": false,
   "e_tag": "\"f15a8a0456cab448ca7a516a7540aed5e66df1eec93329a0c443683ac20453c7\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/xmidas-feedstock/pull/3",
   "id": 2208499635,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:59:01.438522Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3705356352,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOGosNRc7c20BA",
+      "url": "https://api.github.com/repos/conda-forge/xmidas-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:43:58.415383Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2024-11-30T19:23:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:43:55Z"
 }

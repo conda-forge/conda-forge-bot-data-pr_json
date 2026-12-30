@@ -1,6 +1,6 @@
 {
-  "ETag": "\"7a5edb478ca6deefbfe686e2db543613542cf5b5c067d8ab90695cc01b0de983\"",
-  "Last-Modified": "Wed, 30 Dec 2026 09:32:49 GMT",
+  "ETag": "\"8953ce5ae7c7516001268ad68666714246324fe88ad0a4ee26492d26c100f655\"",
+  "Last-Modified": "Wed, 30 Dec 2026 14:25:47 GMT",
   "base": {
     "repo": {
       "name": "pyjsg-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pyjsg-feedstock/pull/7",
   "id": 6139457996,
-  "labels": [],
-  "last_fetched": "2026-12-30T11:43:10.054613Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7121893146,
+      "name": "automerge",
+      "node_id": "LA_kwDOMNndJc8AAAABqH93Gg",
+      "url": "https://api.github.com/repos/conda-forge/pyjsg-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-30T14:27:28.695301Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-30T09:32:49Z"
+  "updated_at": "2026-12-30T14:25:47Z"
 }

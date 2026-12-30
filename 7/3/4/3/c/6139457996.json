@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8953ce5ae7c7516001268ad68666714246324fe88ad0a4ee26492d26c100f655\"",
-  "Last-Modified": "Wed, 30 Dec 2026 14:25:47 GMT",
+  "ETag": "\"948ed26224f0c324f410fa6e104f490d82b8e4b7d8bc8980e0745e7af0ef002d\"",
+  "Last-Modified": "Wed, 30 Dec 2026 14:27:51 GMT",
   "base": {
     "repo": {
       "name": "pyjsg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T14:27:47Z",
   "closed_by": null,
   "created_at": "2026-12-30T09:31:16Z",
   "draft": false,
   "e_tag": "\"39c371c15f686b4b003c085a40f0a01673321764f38d2806c434759a91f87d81\"",
   "head": {
-    "ref": "0.13.0_h46248d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyjsg-feedstock/pull/7",
   "id": 6139457996,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/pyjsg-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-30T14:27:28.695301Z",
+  "last_fetched": "2026-12-30T14:29:12.949987Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T14:27:47Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-30T14:25:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T14:27:51Z"
 }

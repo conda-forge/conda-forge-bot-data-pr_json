@@ -1,12 +1,13 @@
 {
-  "ETag": "\"cae63b2995931610f80b628aac9e741529bc4df9ea148a57e9ddedad049db00c\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"b2f72d557800d9ac47bf4300d8811cf413c6e243d3a59f673f73c41812f1d7cb\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:07 GMT",
   "base": {
     "repo": {
       "name": "isstools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:07Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-07T10:23:28Z",
   "draft": false,
   "e_tag": "\"f64a0e406e4692a51a4cd5737d1a3fa0f21461c66a6d6c84285277bdf0855bbb\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/isstools-feedstock/pull/4",
   "id": 2263552972,
-  "labels": [],
-  "last_fetched": "2026-12-28T16:45:05.221884Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3172497528,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTcyNDk3NTI4",
+      "url": "https://api.github.com/repos/conda-forge/isstools-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:10.579368Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 4,
-  "state": "open",
-  "updated_at": "2025-01-07T10:24:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:07Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"c849204c5b34b5dd3dc994d70d99579d0edb472cfe77c10e171a22ffaebf9eda\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"8bba46fb8e1c4e08318be6da10d7817d41ef9c670186c1cce998ff7e69186a60\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:06 GMT",
   "base": {
     "repo": {
       "name": "weakrefmethod-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:06Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-12-28T00:01:21Z",
   "draft": false,
   "e_tag": "\"75176d89a272dd08c78065fe00ae5e0c95c0a88bf1113bb428af93bb0653c00e\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/weakrefmethod-feedstock/pull/3",
   "id": 2253824166,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:18:30.409275Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3192024319,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTkyMDI0MzE5",
+      "url": "https://api.github.com/repos/conda-forge/weakrefmethod-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:10.097220Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2024-12-28T00:02:39Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:06Z"
 }

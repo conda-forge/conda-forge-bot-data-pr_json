@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8ce85948dc0a1bef24cd2899abd6cc17b85beea4c118959db4ec64ae0519cc57\"",
+  "Last-Modified": "Wed, 30 Dec 2026 01:28:54 GMT",
   "base": {
     "repo": {
       "name": "ycleptic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T01:28:51Z",
   "closed_by": null,
   "created_at": "2026-12-30T01:25:50Z",
   "draft": false,
   "e_tag": "\"78fdfb85bfbade648aa8ac0a297b0763a2be55dc05ef397b4363bc7a439fa5a3\"",
   "head": {
-    "ref": "2.6.0_hff5c21"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ycleptic-feedstock/pull/4",
   "id": 6132977487,
   "labels": [],
-  "last_fetched": "2026-12-30T01:25:51.505225",
+  "last_fetched": "2026-12-30T01:30:06.866290Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T01:28:50Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-30T01:25:50Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T01:28:54Z"
 }

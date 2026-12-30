@@ -1,12 +1,13 @@
 {
-  "ETag": "\"2955395b15a2add14a99b4c33f8b152233299b1b86d013f48b7629215a93ffa8\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"97db8d79950193c7883b84a993aa4f4cc6231f6357694d3e0be912f52912350b\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:43:49 GMT",
   "base": {
     "repo": {
       "name": "rixs-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:43:49Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-01T01:03:44Z",
   "draft": false,
   "e_tag": "\"9fefb263b99ec54c959bc0c703500883cc7e19c5a02b32c576725b20e2575451\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/rixs-feedstock/pull/3",
   "id": 2256784500,
-  "labels": [],
-  "last_fetched": "2026-12-29T01:40:33.869953Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3194913550,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTk0OTEzNTUw",
+      "url": "https://api.github.com/repos/conda-forge/rixs-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:43:52.195605Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2025-01-01T01:05:08Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:43:49Z"
 }

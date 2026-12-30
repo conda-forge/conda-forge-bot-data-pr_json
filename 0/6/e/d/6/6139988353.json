@@ -1,27 +1,29 @@
 {
+  "ETag": "\"62cf15891b399722667ca728d6895da195de30b071fced44d8d8ecee2933af3d\"",
+  "Last-Modified": "Wed, 30 Dec 2026 10:14:01 GMT",
   "base": {
     "repo": {
       "name": "terraform-provider-databricks-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T10:13:57Z",
   "closed_by": null,
   "created_at": "2026-12-30T10:04:55Z",
   "draft": false,
   "e_tag": "\"1212dcad726c5904a55b6e7053f7b93888192744a223ded26c32548ae4f793cb\"",
   "head": {
-    "ref": "1.150.0_h3ce403"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/terraform-provider-databricks-feedstock/pull/94",
   "id": 6139988353,
   "labels": [],
-  "last_fetched": "2026-12-30T10:04:56.336252",
+  "last_fetched": "2026-12-30T10:15:35.112695Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T10:13:57Z",
   "number": 94,
-  "state": "open",
-  "updated_at": "2026-12-30T10:04:55Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T10:14:01Z"
 }

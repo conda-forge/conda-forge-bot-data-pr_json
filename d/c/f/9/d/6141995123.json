@@ -1,27 +1,29 @@
 {
+  "ETag": "\"764beb5b8d076eee1e951df605e637deaf4701c5b0b5b5134e0cff2dd700d0f1\"",
+  "Last-Modified": "Wed, 30 Dec 2026 12:17:38 GMT",
   "base": {
     "repo": {
       "name": "chezmoi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T12:17:34Z",
   "closed_by": null,
   "created_at": "2026-12-30T12:11:35Z",
   "draft": false,
   "e_tag": "\"71e7d496c9be9caf3c15a009cbbb14cb666569b3328f274cd6f72e5716f96719\"",
   "head": {
-    "ref": "2.75.1_h6f476e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/chezmoi-feedstock/pull/71",
   "id": 6141995123,
   "labels": [],
-  "last_fetched": "2026-12-30T12:11:36.285966",
+  "last_fetched": "2026-12-30T12:19:03.325930Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T12:17:34Z",
   "number": 71,
-  "state": "open",
-  "updated_at": "2026-12-30T12:11:35Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T12:17:38Z"
 }

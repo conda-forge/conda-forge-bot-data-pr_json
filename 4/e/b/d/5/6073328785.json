@@ -1,29 +1,29 @@
 {
-  "ETag": "\"c6e0435d8788aace2957d651fc5ff31964ba1c2cfa013469b00bdd661811c725\"",
-  "Last-Modified": "Sun, 27 Dec 2026 02:19:57 GMT",
+  "ETag": "\"b071eb86bf76bf8b9dab76fdf621f78dd47aff0fb04d78f98989a548b2f45ffa\"",
+  "Last-Modified": "Wed, 30 Dec 2026 17:02:19 GMT",
   "base": {
     "repo": {
       "name": "supervision-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T17:02:19Z",
   "closed_by": null,
   "created_at": "2026-12-27T02:18:25Z",
   "draft": false,
   "e_tag": "\"fc5678f434dc1f57fc0909cd93985c6913d19367db0941c005c983bd88261b99\"",
   "head": {
-    "ref": "0.34.3_hb5ad95"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/supervision-feedstock/pull/60",
   "id": 6073328785,
   "labels": [],
-  "last_fetched": "2026-12-27T04:43:10.032437Z",
+  "last_fetched": "2026-12-30T17:03:59.984846Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T17:02:19Z",
   "number": 60,
-  "state": "open",
-  "updated_at": "2026-12-27T02:19:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T17:02:19Z"
 }

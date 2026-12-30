@@ -1,27 +1,29 @@
 {
+  "ETag": "\"b153eec554a117f2e15fae44d1c00ad7667dc628c0c1bdb8c52e9f2e6efcd807\"",
+  "Last-Modified": "Wed, 30 Dec 2026 18:30:33 GMT",
   "base": {
     "repo": {
       "name": "cargo-make-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T18:30:29Z",
   "closed_by": null,
   "created_at": "2026-12-30T18:10:57Z",
   "draft": false,
   "e_tag": "\"d5f810049fe9bdab41d72c0fff416c1065411d2b584dfa0d65ce6abe67c5773b\"",
   "head": {
-    "ref": "0.38.1_he6985c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cargo-make-feedstock/pull/21",
   "id": 6148200696,
   "labels": [],
-  "last_fetched": "2026-12-30T18:10:58.017201",
+  "last_fetched": "2026-12-30T18:32:07.457524Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T18:30:29Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-30T18:10:57Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T18:30:33Z"
 }

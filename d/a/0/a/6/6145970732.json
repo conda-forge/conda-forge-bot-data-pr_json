@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5704753db0e3526c240c4a17bcbc90ad3402548e839db91fc55d1518c4c58ec5\"",
+  "Last-Modified": "Wed, 30 Dec 2026 16:08:19 GMT",
   "base": {
     "repo": {
       "name": "json-schema-to-pydantic-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T16:08:19Z",
   "closed_by": null,
   "created_at": "2026-12-30T15:59:56Z",
   "draft": false,
   "e_tag": "\"64f65505e0f33e929397bfb51c212a7273e675efb769fa6a9744be890deea48d\"",
   "head": {
-    "ref": "0.5.1_hfa067f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/json-schema-to-pydantic-feedstock/pull/6",
   "id": 6145970732,
   "labels": [],
-  "last_fetched": "2026-12-30T15:59:57.027920",
+  "last_fetched": "2026-12-30T16:10:27.192704Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T16:08:19Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-30T15:59:56Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T16:08:19Z"
 }

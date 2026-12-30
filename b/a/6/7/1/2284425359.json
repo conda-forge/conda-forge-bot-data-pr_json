@@ -1,12 +1,13 @@
 {
-  "ETag": "\"8a0711541e96a4f6471e2517f5b29d5977c25e015b7df7f6808a860847a740ca\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"8abba76d8b9409b9b8cddb851cdd081c75b59d8596dce98a4951c4ebda9fb76f\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:43:58 GMT",
   "base": {
     "repo": {
       "name": "nsls2-detector-handlers-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:43:58Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-17T14:19:15Z",
   "draft": false,
   "e_tag": "\"c0fbcd5b96b0afaf52a827f60a084d2a7179c14a74aefaa2e3ad6b8852acdc82\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/nsls2-detector-handlers-feedstock/pull/6",
   "id": 2284425359,
-  "labels": [],
-  "last_fetched": "2026-12-28T21:16:31.729056Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3183372261,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTgzMzcyMjYx",
+      "url": "https://api.github.com/repos/conda-forge/nsls2-detector-handlers-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:00.822637Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 6,
-  "state": "open",
-  "updated_at": "2025-01-17T14:20:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:43:58Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"5d46df28b7270452f3b9e14509cc1403cd6a0c3076b95d6ddcb5f4ba27bbd29b\"",
-  "Last-Modified": "Wed, 30 Dec 2026 04:12:58 GMT",
+  "ETag": "\"220f660ce7714df3b76e5d42a51b32316501631c06c703149f177aa6ab0c4ff8\"",
+  "Last-Modified": "Wed, 30 Dec 2026 14:40:10 GMT",
   "base": {
     "repo": {
       "name": "fastapi-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/fastapi-feedstock/pull/284",
   "id": 6135130657,
-  "labels": [],
-  "last_fetched": "2026-12-30T04:43:45.853256Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890875509,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODc1NTA5",
+      "url": "https://api.github.com/repos/conda-forge/fastapi-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-30T14:41:49.648055Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 284,
   "state": "open",
-  "updated_at": "2026-12-30T04:12:58Z"
+  "updated_at": "2026-12-30T14:40:10Z"
 }

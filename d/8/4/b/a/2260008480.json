@@ -1,12 +1,13 @@
 {
-  "ETag": "\"5fa214632cfcfb1afc8993831ac3bbbf2069992f739a33bf7e5fe34c19453f69\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"bc0f3856d7b6bbc2d09366766940e0c33d3d9698302feb8d5fe58d21531554d4\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:11 GMT",
   "base": {
     "repo": {
       "name": "sixtools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:11Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-04T04:56:24Z",
   "draft": false,
   "e_tag": "\"84647d37dfcedc72e9bc93d69a48be13355bd5df47d265224db8c2f34883570a\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/sixtools-feedstock/pull/3",
   "id": 2260008480,
-  "labels": [],
-  "last_fetched": "2026-12-28T18:45:00.096293Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3194913806,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMTk0OTEzODA2",
+      "url": "https://api.github.com/repos/conda-forge/sixtools-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:14.835667Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2025-01-04T04:57:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:11Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"ff923859b9482f3dd452823f38da6e7c9e6439e863b8db0037bbd1c7a4df6c2f\"",
+  "Last-Modified": "Wed, 30 Dec 2026 00:53:04 GMT",
   "base": {
     "repo": {
       "name": "conllu-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T00:53:00Z",
   "closed_by": null,
   "created_at": "2026-12-30T00:50:41Z",
   "draft": false,
   "e_tag": "\"b9677db77751adbc85647cb10a6854c057439482d92c8724bae23d7db91dd840\"",
   "head": {
-    "ref": "6.2.5_h544841"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/conllu-feedstock/pull/54",
   "id": 6132502076,
   "labels": [],
-  "last_fetched": "2026-12-30T00:50:42.542023",
+  "last_fetched": "2026-12-30T00:53:17.012569Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T00:53:00Z",
   "number": 54,
-  "state": "open",
-  "updated_at": "2026-12-30T00:50:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T00:53:04Z"
 }

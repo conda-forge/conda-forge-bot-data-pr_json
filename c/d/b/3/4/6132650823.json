@@ -1,27 +1,29 @@
 {
+  "ETag": "\"03493219e845de702fb022624c4e9d0964f915b0fa2876515dc6400f98928451\"",
+  "Last-Modified": "Wed, 30 Dec 2026 01:04:19 GMT",
   "base": {
     "repo": {
       "name": "phonometry-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T01:04:19Z",
   "closed_by": null,
   "created_at": "2026-12-30T01:01:45Z",
   "draft": false,
   "e_tag": "\"2b75f9a29ede772799656613bb52382fc0e74bc993055d1be4cb2f987101fbab\"",
   "head": {
-    "ref": "4.2.0_hca8b61"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/phonometry-feedstock/pull/2",
   "id": 6132650823,
   "labels": [],
-  "last_fetched": "2026-12-30T01:01:45.953746",
+  "last_fetched": "2026-12-30T01:06:08.589168Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T01:04:19Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-30T01:01:45Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T01:04:19Z"
 }

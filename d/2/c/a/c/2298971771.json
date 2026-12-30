@@ -1,12 +1,13 @@
 {
-  "ETag": "\"84e51bae4ba919da22de7f8a7f180ac18f1296cf398795de0c1e0d17dfbd77ce\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"6f951a0227e1d00add2a491e9e2ba904867d855be5268bc98e6d32e9d8ff6e6d\"",
+  "Last-Modified": "Wed, 30 Dec 2026 03:23:05 GMT",
   "base": {
     "repo": {
       "name": "opentrons-suite-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T03:23:05Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2025-01-27T02:47:53Z",
   "draft": false,
   "e_tag": "\"6735124d2ea172ccfc000c142cdd74c1709559bb9f2185a1e1222f5333a9a8d7\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/opentrons-suite-feedstock/pull/13",
   "id": 2298971771,
-  "labels": [],
-  "last_fetched": "2026-12-28T23:16:35.326123Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3223666182,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwzMjIzNjY2MTgy",
+      "url": "https://api.github.com/repos/conda-forge/opentrons-suite-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T03:23:08.741765Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 13,
-  "state": "open",
-  "updated_at": "2025-01-27T02:49:14Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T03:23:05Z"
 }

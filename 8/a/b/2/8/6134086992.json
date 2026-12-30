@@ -1,29 +1,41 @@
 {
-  "ETag": "\"c64eb8adb5bb789c720e95389f792e5c34b6d1999ef6b1cc663a8b59badeb236\"",
-  "Last-Modified": "Wed, 30 Dec 2026 04:30:43 GMT",
+  "ETag": "\"29990abc5c9843f3deeebbf3377d0bfa61db4741d756060cdd80c42350630f26\"",
+  "Last-Modified": "Wed, 30 Dec 2026 21:55:34 GMT",
   "base": {
     "repo": {
       "name": "tomlplusplus-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T21:55:29Z",
   "closed_by": null,
   "created_at": "2026-12-30T02:51:26Z",
   "draft": false,
   "e_tag": "\"0faad1bf9ba0da151dd29daca79858379d36fb918cc7040dd3a41d07c8b0b3c8\"",
   "head": {
-    "ref": "3.5.3_he46a63"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tomlplusplus-feedstock/pull/17",
   "id": 6134086992,
-  "labels": [],
-  "last_fetched": "2026-12-30T05:44:41.735317Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3205064827,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMjA1MDY0ODI3",
+      "url": "https://api.github.com/repos/conda-forge/tomlplusplus-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-30T21:56:27.097148Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T21:55:29Z",
   "number": 17,
-  "state": "open",
-  "updated_at": "2026-12-30T04:30:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T21:55:34Z"
 }

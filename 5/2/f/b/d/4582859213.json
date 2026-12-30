@@ -1,12 +1,13 @@
 {
-  "ETag": "\"9373efb644c9d7510a6ee82906a39227c118b946890bbd62b395d4c285f84efb\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"95755f4ad7fdf450736ec1a2ae5d75bfcd0cffe35476464e809de601345cad18\"",
+  "Last-Modified": "Wed, 30 Dec 2026 08:05:19 GMT",
   "base": {
     "repo": {
       "name": "mumps4py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T08:05:19Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-09-20T07:16:36Z",
   "draft": false,
   "e_tag": "\"fb7138cc2dfdac35b4e2b80ec03dd3dcd9969b5a9ca122373cf804ccdad98894\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/mumps4py-feedstock/pull/5",
   "id": 4582859213,
-  "labels": [],
-  "last_fetched": "2026-12-29T01:04:00.577041Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 9965291106,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOQ24i2s8AAAACUfpGYg",
+      "url": "https://api.github.com/repos/conda-forge/mumps4py-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T08:05:22.644171Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-09-20T07:18:13Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T08:05:19Z"
 }

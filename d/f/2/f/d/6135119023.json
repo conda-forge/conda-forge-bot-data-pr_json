@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4b0dda08d01b0fa046bab156cf7ed74bf7bb234575a1275bcafc80305a0848ea\"",
+  "Last-Modified": "Wed, 30 Dec 2026 04:12:51 GMT",
   "base": {
     "repo": {
       "name": "large-image-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T04:12:47Z",
   "closed_by": null,
   "created_at": "2026-12-30T04:10:11Z",
   "draft": false,
   "e_tag": "\"b1cdcc5077c32fd01a226ca66bd32d41408db654db8821e3917612b631080f84\"",
   "head": {
-    "ref": "1.37.1_ha6b3dc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/large-image-feedstock/pull/125",
   "id": 6135119023,
   "labels": [],
-  "last_fetched": "2026-12-30T04:10:12.638033",
+  "last_fetched": "2026-12-30T04:13:57.353296Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-30T04:12:47Z",
   "number": 125,
-  "state": "open",
-  "updated_at": "2026-12-30T04:10:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T04:12:51Z"
 }

@@ -1,12 +1,13 @@
 {
-  "ETag": "\"124be25f4d4d1c2d7fc9d49024fc95170fcafdf5dab25d171546b475bc9d5e1f\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"d601e2281f52fa3fe0d92f783ef9112c4eecc8cb86bd77a9fd8e0088ebf8307e\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:18 GMT",
   "base": {
     "repo": {
       "name": "suitcase-msgpack-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:18Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-12-26T10:34:31Z",
   "draft": false,
   "e_tag": "\"af9a53ace35f1ac075a81d5e9f16a1408e53c5e8128ada2a2289c65cad9541f4\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/pull/3",
   "id": 2252282632,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:43:45.254137Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 2269626013,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwyMjY5NjI2MDEz",
+      "url": "https://api.github.com/repos/conda-forge/suitcase-msgpack-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:21.818958Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2024-12-26T10:35:52Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:18Z"
 }

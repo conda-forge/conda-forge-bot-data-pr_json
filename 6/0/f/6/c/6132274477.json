@@ -1,29 +1,29 @@
 {
-  "ETag": "\"434d2788f23a85b171190774fd66e062b9988323eb2bdc56536ec7f861276195\"",
-  "Last-Modified": "Wed, 30 Dec 2026 00:35:40 GMT",
+  "ETag": "\"732d8b3304753eeffecf983c1cfa02f061968251f8a5c712e780bd6767cb13c9\"",
+  "Last-Modified": "Wed, 30 Dec 2026 11:39:54 GMT",
   "base": {
     "repo": {
       "name": "litellm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T11:39:54Z",
   "closed_by": null,
   "created_at": "2026-12-30T00:33:51Z",
   "draft": false,
   "e_tag": "\"8a5cf87c89689e860fbd987a6fa1dea59b54b7439563f6792e537190f4845d61\"",
   "head": {
-    "ref": "1.116.0_h76fbc3"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/litellm-feedstock/pull/520",
   "id": 6132274477,
   "labels": [],
-  "last_fetched": "2026-12-30T01:44:55.372161Z",
+  "last_fetched": "2026-12-30T11:41:29.315306Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T11:39:54Z",
   "number": 520,
-  "state": "open",
-  "updated_at": "2026-12-30T00:35:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T11:39:54Z"
 }

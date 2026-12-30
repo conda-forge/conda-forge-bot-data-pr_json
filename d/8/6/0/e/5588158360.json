@@ -1,6 +1,6 @@
 {
-  "ETag": "\"8103624582c790839dea90e0197fc7548697090067d81736bdae07520df35694\"",
-  "Last-Modified": "Wed, 30 Dec 2026 00:53:34 GMT",
+  "ETag": "\"44a754e4e0c4914342df8ba310293c3e6863d9b9e1cdd43f925ec973df84dc45\"",
+  "Last-Modified": "Wed, 30 Dec 2026 00:52:53 GMT",
   "base": {
     "repo": {
       "name": "r-roxygen2-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-roxygen2-feedstock/pull/38",
   "id": 5588158360,
-  "labels": [],
-  "last_fetched": "2026-12-30T00:54:30.129445Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T00:52:57.174422Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 38,
   "state": "closed",
-  "updated_at": "2026-12-30T00:53:34Z"
+  "updated_at": "2026-12-30T00:52:53Z"
 }

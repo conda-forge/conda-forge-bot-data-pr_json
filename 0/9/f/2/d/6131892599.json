@@ -1,29 +1,29 @@
 {
-  "ETag": "\"4432376fa8737860da8837cb6e10c6fee95d2c59024d70fd391eeb010b8fb997\"",
-  "Last-Modified": "Wed, 30 Dec 2026 00:09:22 GMT",
+  "ETag": "\"a8eb04625c328ef5c8b8c3cc1655e554a757211d407f0036763b001328d0b2f0\"",
+  "Last-Modified": "Wed, 30 Dec 2026 08:53:26 GMT",
   "base": {
     "repo": {
       "name": "felupe-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T08:53:26Z",
   "closed_by": null,
   "created_at": "2026-12-30T00:07:38Z",
   "draft": false,
   "e_tag": "\"03083e08f3d05946a5086415428a4b1040467f395d271d593cebf98d14a42886\"",
   "head": {
-    "ref": "12.8.0_h583e20"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/felupe-feedstock/pull/27",
   "id": 6131892599,
   "labels": [],
-  "last_fetched": "2026-12-30T01:01:34.406469Z",
+  "last_fetched": "2026-12-30T08:54:56.862347Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T08:53:26Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-30T00:09:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T08:53:26Z"
 }

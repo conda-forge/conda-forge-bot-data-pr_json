@@ -1,12 +1,13 @@
 {
-  "ETag": "\"0571e58f02f097731a7de64df390bae0183a83a42c7f4e5213ddf10334e1dfeb\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"a5b28de52174106846dbedabd1f9f2db3f612967b93207bb322a5bbb5c9ba32e\"",
+  "Last-Modified": "Wed, 30 Dec 2026 14:36:25 GMT",
   "base": {
     "repo": {
       "name": "buf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T14:36:24Z",
+  "closed_by": "dbast",
   "created_at": "2026-04-14T19:00:53Z",
   "draft": false,
   "e_tag": "\"1e3f0a53d422ec72af13ca343dba2004acfe7a7a768fb1003c232fd83f191ff7\"",
@@ -16,13 +17,13 @@
   "html_url": "https://github.com/conda-forge/buf-feedstock/pull/51",
   "id": 3530086402,
   "labels": [],
-  "last_fetched": "2026-12-28T19:15:18.844894Z",
+  "last_fetched": "2026-12-30T14:38:03.004624Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 51,
-  "state": "open",
-  "updated_at": "2026-04-14T19:19:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T14:36:25Z"
 }

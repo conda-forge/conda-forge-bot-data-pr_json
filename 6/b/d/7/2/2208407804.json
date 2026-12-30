@@ -1,12 +1,13 @@
 {
-  "ETag": "\"59b1f1b7aa8dac5b84dfbe78d03b30a50ffb46d0e97c8b171bbd95dc88746b39\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"7f755635a27d36d966e7e3e59c308b30fda02da4f9e5358d33c94270b2b83559\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:10 GMT",
   "base": {
     "repo": {
       "name": "xpdconf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:10Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-11-30T15:26:05Z",
   "draft": false,
   "e_tag": "\"66bd9535f70cec69d6138e4ef9237276849dcf926d7628f7cebcce45bb2517a0\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/xpdconf-feedstock/pull/20",
   "id": 2208407804,
-  "labels": [],
-  "last_fetched": "2026-12-28T21:59:27.017941Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891499969,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxNDk5OTY5",
+      "url": "https://api.github.com/repos/conda-forge/xpdconf-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:13.873952Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 20,
-  "state": "open",
-  "updated_at": "2024-11-30T15:27:31Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:10Z"
 }

@@ -1,13 +1,13 @@
 {
-  "ETag": "\"db527769f2dbc8e666dfaaf439abb48a8307172bf4f6403456554c19e22b8b9e\"",
-  "Last-Modified": "Fri, 25 Dec 2026 10:12:33 GMT",
+  "ETag": "\"7e27c5cc6b056ec0e374e08da159409abcf219b5f7abf42ffea1ccd45874a819\"",
+  "Last-Modified": "Wed, 30 Dec 2026 10:05:45 GMT",
   "base": {
     "repo": {
       "name": "pyqt-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2026-12-30T10:05:45Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-21T17:22:32Z",
   "draft": false,
   "e_tag": "\"bef31cbe602308e1f6edd4fec222e278f382bb6c5e32e33da8000b9f2da93e61\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/pyqt-feedstock/pull/216",
   "id": 5957184052,
-  "labels": [],
-  "last_fetched": "2026-12-25T12:20:40.439636Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1891109355,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkxMTA5MzU1",
+      "url": "https://api.github.com/repos/conda-forge/pyqt-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T10:05:48.291554Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 216,
-  "state": "open",
-  "updated_at": "2026-12-25T10:12:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T10:05:45Z"
 }

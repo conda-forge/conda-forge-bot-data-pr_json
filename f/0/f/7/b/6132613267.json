@@ -1,18 +1,18 @@
 {
-  "ETag": "\"91d8491f74cd88651aa4f25f5be6c9b0d311acf2431b8b299bd9e38b7a14af5f\"",
-  "Last-Modified": "Wed, 30 Dec 2026 01:33:46 GMT",
+  "ETag": "\"2fdf256a13c87951298bb391de719f6c50ecb04cb9484aaf6c0378998188f1c5\"",
+  "Last-Modified": "Wed, 30 Dec 2026 02:38:55 GMT",
   "base": {
     "repo": {
       "name": "xorq-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T02:38:53Z",
   "closed_by": null,
   "created_at": "2026-12-30T00:58:49Z",
   "draft": false,
   "e_tag": "\"aa8e4918fa8b8ea9fc619056f040e5ba9885f332cb1270c5a6fe2f2b5bbc1694\"",
   "head": {
-    "ref": "0.6.0_h0371e4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/xorq-feedstock/pull/22",
   "id": 6132613267,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/xorq-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-30T01:35:06.129423Z",
+  "last_fetched": "2026-12-30T02:40:10.521717Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-30T02:38:53Z",
   "number": 22,
-  "state": "open",
-  "updated_at": "2026-12-30T01:33:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T02:38:55Z"
 }

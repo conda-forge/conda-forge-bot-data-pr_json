@@ -1,12 +1,13 @@
 {
-  "ETag": "\"4d7a9fec58a8eab43b643904c11d613427a21a8bc464bd727fdfb031ffd36d3e\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"976fcfdf367a1cfafb80d79bcc41ba705edcfbd2df5faed7f7e43f8b395ab687\"",
+  "Last-Modified": "Wed, 30 Dec 2026 06:44:03 GMT",
   "base": {
     "repo": {
       "name": "shed-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-30T06:44:03Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2024-12-26T20:14:34Z",
   "draft": false,
   "e_tag": "\"b5df397d05c0191def87ca094ce1f2a35bd5261628214e894e956ccdec0dc2ff\"",
@@ -15,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/shed-feedstock/pull/29",
   "id": 2252734044,
-  "labels": [],
-  "last_fetched": "2026-12-28T19:57:24.736405Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1843828749,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODQzODI4NzQ5",
+      "url": "https://api.github.com/repos/conda-forge/shed-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T06:44:07.010851Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 29,
-  "state": "open",
-  "updated_at": "2024-12-26T20:15:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-30T06:44:03Z"
 }

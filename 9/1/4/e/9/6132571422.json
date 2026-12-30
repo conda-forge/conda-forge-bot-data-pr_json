@@ -1,6 +1,6 @@
 {
-  "ETag": "\"cdde7c4f13996ccf5cebddb3eead836cd43c7684f3164f09559866486913d2a0\"",
-  "Last-Modified": "Wed, 30 Dec 2026 00:57:16 GMT",
+  "ETag": "\"6cebddb46c2f4da0d3ad72c63d29b6c58ba40bda6e3e9100d4b0eca29a63ebb9\"",
+  "Last-Modified": "Wed, 30 Dec 2026 10:18:34 GMT",
   "base": {
     "repo": {
       "name": "nco-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/nco-feedstock/pull/227",
   "id": 6132571422,
-  "labels": [],
-  "last_fetched": "2026-12-30T01:45:09.978941Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891023356,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDIzMzU2",
+      "url": "https://api.github.com/repos/conda-forge/nco-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-30T10:19:47.911107Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 227,
   "state": "open",
-  "updated_at": "2026-12-30T00:57:16Z"
+  "updated_at": "2026-12-30T10:18:34Z"
 }

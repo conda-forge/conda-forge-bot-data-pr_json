@@ -1,6 +1,6 @@
 {
-  "ETag": "\"532e52961a1cdc18b0dc78b244c43d6edfa954e7cd408a7e23c8cc310476900b\"",
-  "Last-Modified": "Wed, 30 Dec 2026 20:18:08 GMT",
+  "ETag": "\"baa78260e024a35a659a0dee25dd863c0b298110da243809f16835299cbe80d8\"",
+  "Last-Modified": "Wed, 30 Dec 2026 20:17:24 GMT",
   "base": {
     "repo": {
       "name": "r-chron-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-chron-feedstock/pull/26",
   "id": 6005342399,
-  "labels": [],
-  "last_fetched": "2026-12-30T20:18:38.521228Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-30T20:17:27.459046Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 26,
   "state": "closed",
-  "updated_at": "2026-12-30T20:18:08Z"
+  "updated_at": "2026-12-30T20:17:24Z"
 }

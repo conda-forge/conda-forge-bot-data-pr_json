@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9ce87cbc29c8a0b89a6f25ac2b04b99957ea3da008ca664fa8dab2f7d7180dcb\"",
-  "Last-Modified": "Thu, 31 Dec 2026 01:01:54 GMT",
+  "ETag": "\"d438391a97f33ac9735f1609ae680c31a1568197ec8a23eb5542defdc7446eaf\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:56:01 GMT",
   "base": {
     "repo": {
       "name": "django-revproxy-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/django-revproxy-feedstock/pull/7",
   "id": 6154292728,
-  "labels": [],
-  "last_fetched": "2026-12-31T01:58:53.095735Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6057922681,
+      "name": "automerge",
+      "node_id": "LA_kwDOKdj50M8AAAABaRSQeQ",
+      "url": "https://api.github.com/repos/conda-forge/django-revproxy-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:56:12.218540Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-31T01:01:54Z"
+  "updated_at": "2026-12-31T03:56:01Z"
 }

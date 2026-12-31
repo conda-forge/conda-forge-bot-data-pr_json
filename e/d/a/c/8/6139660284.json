@@ -1,6 +1,6 @@
 {
-  "ETag": "\"6fa102119997f183f9988f5bd83982125728bf58a07b38133cd6e69ce485a5cb\"",
-  "Last-Modified": "Wed, 30 Dec 2026 09:45:44 GMT",
+  "ETag": "\"c3f4aa5d8c8ca8d50e812442dc65298f530c4214f0e529fef5cd78398f3dc511\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:20:28 GMT",
   "base": {
     "repo": {
       "name": "suitcase-csv-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/suitcase-csv-feedstock/pull/5",
   "id": 6139660284,
-  "labels": [],
-  "last_fetched": "2026-12-30T10:59:31.088690Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3185776262,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTg1Nzc2MjYy",
+      "url": "https://api.github.com/repos/conda-forge/suitcase-csv-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:21:45.463979Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-30T09:45:44Z"
+  "updated_at": "2026-12-31T03:20:28Z"
 }

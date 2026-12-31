@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9a35d9278dc73234b0252ae1053487de31fa1dfa6a43749e33071e9554c88c78\"",
+  "Last-Modified": "Thu, 31 Dec 2026 08:01:20 GMT",
   "base": {
     "repo": {
       "name": "ironcalc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T08:01:16Z",
   "closed_by": null,
   "created_at": "2026-12-31T07:52:10Z",
   "draft": false,
   "e_tag": "\"051946577a32cb43a27c399170cb65342d1515760d54c4cac0b87c19d3a75509\"",
   "head": {
-    "ref": "0.10.0_h9f7a7e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ironcalc-feedstock/pull/8",
   "id": 6159264627,
   "labels": [],
-  "last_fetched": "2026-12-31T07:52:11.320741",
+  "last_fetched": "2026-12-31T08:03:10.003140Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T08:01:16Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2026-12-31T07:52:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T08:01:20Z"
 }

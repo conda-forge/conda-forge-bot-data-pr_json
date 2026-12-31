@@ -1,27 +1,29 @@
 {
+  "ETag": "\"e1cf703c25b4730008374bdbd4e9b42e36613a6b842c7a8812ec3cb61042e705\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:02:00 GMT",
   "base": {
     "repo": {
       "name": "cssbeautifier-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:01:57Z",
   "closed_by": null,
   "created_at": "2026-12-31T02:59:40Z",
   "draft": false,
   "e_tag": "\"ec0a67053dfb99652c6801fdda70280086473620673fe5592dacd992eb607b76\"",
   "head": {
-    "ref": "2.1.0_h27c59d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cssbeautifier-feedstock/pull/13",
   "id": 6155820579,
   "labels": [],
-  "last_fetched": "2026-12-31T02:59:40.928257",
+  "last_fetched": "2026-12-31T03:03:36.385953Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T03:01:57Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-31T02:59:40Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:02:00Z"
 }

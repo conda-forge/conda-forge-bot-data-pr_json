@@ -1,29 +1,29 @@
 {
-  "ETag": "\"18cf407be380499f8902bd53750e973ae2dedd6733c59354829951843434d0b3\"",
-  "Last-Modified": "Sun, 27 Dec 2026 02:51:19 GMT",
+  "ETag": "\"0120918bc798529426e6ca93631c7225a69a98bb81517c316ac2dc94cabddc14\"",
+  "Last-Modified": "Thu, 31 Dec 2026 17:05:36 GMT",
   "base": {
     "repo": {
       "name": "r-tmap-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T17:05:33Z",
   "closed_by": null,
   "created_at": "2026-12-27T02:47:47Z",
   "draft": false,
   "e_tag": "\"168c1113418a0c483597c34481b56d33dd7afb9500eac5474816831e03d3b0c9\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h7a9a16"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-tmap-feedstock/pull/30",
   "id": 6073611716,
   "labels": [],
-  "last_fetched": "2026-12-27T02:58:56.078195Z",
+  "last_fetched": "2026-12-31T17:06:57.169983Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T17:05:33Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-27T02:51:19Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T17:05:36Z"
 }

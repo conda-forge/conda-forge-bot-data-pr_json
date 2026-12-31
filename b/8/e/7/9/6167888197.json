@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fa5ea387443b048106e9f05a2354fd0935d102f26b15f91fcaf7d01a0ab791f4\"",
+  "Last-Modified": "Thu, 31 Dec 2026 18:28:36 GMT",
   "base": {
     "repo": {
       "name": "broot-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T18:28:33Z",
   "closed_by": null,
   "created_at": "2026-12-31T18:11:02Z",
   "draft": false,
   "e_tag": "\"9f51fb52940ce4ba7d4f3481f033355d082210ed7534f45424c30f8528e01119\"",
   "head": {
-    "ref": "1.64.0_h664deb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/broot-feedstock/pull/171",
   "id": 6167888197,
   "labels": [],
-  "last_fetched": "2026-12-31T18:11:03.222571",
+  "last_fetched": "2026-12-31T18:30:07.681707Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T18:28:33Z",
   "number": 171,
-  "state": "open",
-  "updated_at": "2026-12-31T18:11:02Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T18:28:36Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"5596609bf6140bb4585ac9d9c1e717bb8e69bfdf16c0a9e7b01071863deccc0d\"",
-  "Last-Modified": "Thu, 31 Dec 2026 02:31:44 GMT",
+  "ETag": "\"2e41e94df68875752c39e8725979b970200d155466fb2002c71f9314be5a7379\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:33:42 GMT",
   "base": {
     "repo": {
       "name": "bluesky-darkframes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T02:33:38Z",
   "closed_by": null,
   "created_at": "2026-12-30T08:36:22Z",
   "draft": false,
   "e_tag": "\"34c3ffce58238548ef9936bb993fb65f59991fff92e54f9bb507c8b7987c31ab\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h70eeb0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/bluesky-darkframes-feedstock/pull/6",
   "id": 6138609037,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/bluesky-darkframes-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T02:32:40.357182Z",
+  "last_fetched": "2026-12-31T02:35:17.958306Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T02:33:38Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-31T02:31:44Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T02:33:42Z"
 }

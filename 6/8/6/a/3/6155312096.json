@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4829ef4584882192e8c0de3737e9040d188f43c398ef527def74cf12057bb69a\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:26:20 GMT",
   "base": {
     "repo": {
       "name": "vega-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T02:26:15Z",
   "closed_by": null,
   "created_at": "2026-12-31T02:18:42Z",
   "draft": false,
   "e_tag": "\"6a3d1335a196f80422d92995b178e1f2e39fc8944b34c6be5e1e29de190bdb99\"",
   "head": {
-    "ref": "6.5.0_h2aa027"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/vega-cli-feedstock/pull/56",
   "id": 6155312096,
   "labels": [],
-  "last_fetched": "2026-12-31T02:18:43.184679",
+  "last_fetched": "2026-12-31T02:27:45.215122Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T02:26:15Z",
   "number": 56,
-  "state": "open",
-  "updated_at": "2026-12-31T02:18:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T02:26:20Z"
 }

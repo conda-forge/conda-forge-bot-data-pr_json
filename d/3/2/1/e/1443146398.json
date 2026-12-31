@@ -1,12 +1,13 @@
 {
-  "ETag": "\"6fe9273216b3433758b0338969bfe9d0e7f10a1e7cc502ec6e21f57b87295a20\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"bbb7da82990665711f13647ecddfdcec270c45616c1265a86e6a8aab117d7aa3\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:03:16 GMT",
   "base": {
     "repo": {
       "name": "nyxtools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:03:16Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2023-07-20T15:37:38Z",
   "draft": false,
   "head": {
@@ -14,13 +15,25 @@
   },
   "html_url": "https://github.com/conda-forge/nyxtools-feedstock/pull/17",
   "id": 1443146398,
-  "labels": [],
-  "last_fetched": "2026-12-28T10:28:17.355918Z",
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 3660340265,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOGj8WKc7aLFwp",
+      "url": "https://api.github.com/repos/conda-forge/nyxtools-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:03:19.490169Z",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 17,
-  "state": "open",
-  "updated_at": "2023-07-20T15:46:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:03:16Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"195f12876f7e7b439e83b6507bdf61e91c751ed86d736a705859ac89657ec72a\"",
-  "Last-Modified": "Thu, 31 Dec 2026 04:33:47 GMT",
+  "ETag": "\"edf580aa985536b92667dcdf4633f48b6c03881a30abee7c42e7c6415d408e43\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:39:11 GMT",
   "base": {
     "repo": {
       "name": "flashinfer-python-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:39:07Z",
   "closed_by": null,
   "created_at": "2026-12-30T05:36:45Z",
   "draft": false,
   "e_tag": "\"a49df655b27b67f38710f0cacbe67972c79756e7e9392c720821d77f75fd2d94\"",
   "head": {
-    "ref": "0.7.8.post1_hd57286"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/flashinfer-python-feedstock/pull/2",
   "id": 6136181692,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/flashinfer-python-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T04:34:06.297553Z",
+  "last_fetched": "2026-12-31T04:40:38.011154Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:39:07Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-31T04:33:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:39:11Z"
 }

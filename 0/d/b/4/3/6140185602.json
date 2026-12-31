@@ -1,6 +1,6 @@
 {
-  "ETag": "\"9bc22eba6616a1a90e0888dee63af9fa876399a30b9cb521d2100280135136cb\"",
-  "Last-Modified": "Wed, 30 Dec 2026 10:18:46 GMT",
+  "ETag": "\"f24130d7a528f77494c447117fab9196877fbebaa4ef4b0016340ad1a24623ba\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:36:17 GMT",
   "base": {
     "repo": {
       "name": "dpcmaps-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/dpcmaps-feedstock/pull/7",
   "id": 6140185602,
-  "labels": [],
-  "last_fetched": "2026-12-30T10:30:23.800006Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3318123029,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMzE4MTIzMDI5",
+      "url": "https://api.github.com/repos/conda-forge/dpcmaps-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T02:37:29.945872Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-30T10:18:46Z"
+  "updated_at": "2026-12-31T02:36:17Z"
 }

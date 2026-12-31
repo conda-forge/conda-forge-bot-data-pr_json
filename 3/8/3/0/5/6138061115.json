@@ -1,18 +1,18 @@
 {
-  "ETag": "\"fb7715a32e47662421edf05cd0a21da71339cd994a70b60538ff867248c78ca7\"",
-  "Last-Modified": "Thu, 31 Dec 2026 04:25:23 GMT",
+  "ETag": "\"fcf71d8d2ce1ef857f7df91971f5418be8d8554dc730ccec0db317f52af094ff\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:25:45 GMT",
   "base": {
     "repo": {
       "name": "recordwhat-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:25:42Z",
   "closed_by": null,
   "created_at": "2026-12-30T07:58:11Z",
   "draft": false,
   "e_tag": "\"031be719056b0c4d156b181dc080b69cbe4b32e53543c48cce8bbf179e691e82\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h09e0cc"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/recordwhat-feedstock/pull/4",
   "id": 6138061115,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/recordwhat-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T04:25:35.670023Z",
+  "last_fetched": "2026-12-31T04:27:35.624872Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:25:42Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-31T04:25:23Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:25:45Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b0f73048515e47d2eb7ee1d9cfe7e06b1961bf614adfcd99f740312d5740b625\"",
-  "Last-Modified": "Thu, 31 Dec 2026 15:12:32 GMT",
+  "ETag": "\"ad321c27f7cef40740d0c57939c0b65e8550b73fd741b20be004d0057a0e750c\"",
+  "Last-Modified": "Thu, 31 Dec 2026 15:13:14 GMT",
   "base": {
     "repo": {
       "name": "vale-styles-alex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T15:13:10Z",
   "closed_by": null,
   "created_at": "2026-12-31T00:26:43Z",
   "draft": false,
   "e_tag": "\"0eeb18de6386274ffb34a49d2e051ebc9b13b31d5df73f45e7a75650df640533\"",
   "head": {
-    "ref": "0.3.2_h1c53c8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/vale-styles-alex-feedstock/pull/5",
   "id": 6153870908,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/vale-styles-alex-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T15:12:38.233902Z",
+  "last_fetched": "2026-12-31T15:14:29.865628Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T15:13:10Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-31T15:12:32Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T15:13:14Z"
 }

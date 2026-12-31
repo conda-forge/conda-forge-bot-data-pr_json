@@ -1,6 +1,6 @@
 {
-  "ETag": "\"0d036850ebf7a461be1794565bae97481395f782f63669f24b47cf9dacb51530\"",
-  "Last-Modified": "Thu, 31 Dec 2026 22:07:45 GMT",
+  "ETag": "\"077ac4f13d2d33711c53e933aa64e0edc50c34e2b189985c1fc7f176ee39823d\"",
+  "Last-Modified": "Thu, 31 Dec 2026 22:24:14 GMT",
   "base": {
     "repo": {
       "name": "r-rpostgresql-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rpostgresql-feedstock/pull/30",
   "id": 5795139096,
-  "labels": [],
-  "last_fetched": "2026-12-31T22:16:15.680868Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891262147,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYyMTQ3",
+      "url": "https://api.github.com/repos/conda-forge/r-rpostgresql-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T22:25:35.198504Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 30,
   "state": "open",
-  "updated_at": "2026-12-31T22:07:45Z"
+  "updated_at": "2026-12-31T22:24:14Z"
 }

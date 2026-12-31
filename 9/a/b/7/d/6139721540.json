@@ -1,29 +1,41 @@
 {
-  "ETag": "\"e8fd031eecd16cb163b486ce51b3ba11aceb6344a83a96fef3b8f092043fcda2\"",
-  "Last-Modified": "Wed, 30 Dec 2026 09:49:33 GMT",
+  "ETag": "\"ff3e94199e2bf61de53b760d4cd14f289187e0b0df4d9c969d02bacfc7b9738e\"",
+  "Last-Modified": "Thu, 31 Dec 2026 05:00:28 GMT",
   "base": {
     "repo": {
       "name": "legacy-suitcase-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T05:00:24Z",
   "closed_by": null,
   "created_at": "2026-12-30T09:47:53Z",
   "draft": false,
   "e_tag": "\"48243ba85d80464acba13da1b36eb61f1b40ae8085127000f5cb59f093554f88\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h22a426"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/legacy-suitcase-feedstock/pull/7",
   "id": 6139721540,
-  "labels": [],
-  "last_fetched": "2026-12-30T12:39:34.218569Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3175596907,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTc1NTk2OTA3",
+      "url": "https://api.github.com/repos/conda-forge/legacy-suitcase-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T05:01:23.681914Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T05:00:24Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-30T09:49:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T05:00:28Z"
 }

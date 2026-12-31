@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c55ef8fcf53648e8da42551db24f90dbe6c41b8df699f3c11d2c1d10fbabb9f7\"",
-  "Last-Modified": "Wed, 30 Dec 2026 11:36:35 GMT",
+  "ETag": "\"bdcc1bc32fce1f5d18b60d884e50fc99f5b744a0cde77dc95089c186747324e9\"",
+  "Last-Modified": "Thu, 31 Dec 2026 05:09:23 GMT",
   "base": {
     "repo": {
       "name": "xpdacq-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/xpdacq-feedstock/pull/37",
   "id": 6141400336,
-  "labels": [],
-  "last_fetched": "2026-12-30T12:21:17.710832Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891499924,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxNDk5OTI0",
+      "url": "https://api.github.com/repos/conda-forge/xpdacq-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T05:10:30.053008Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 37,
   "state": "open",
-  "updated_at": "2026-12-30T11:36:35Z"
+  "updated_at": "2026-12-31T05:09:23Z"
 }

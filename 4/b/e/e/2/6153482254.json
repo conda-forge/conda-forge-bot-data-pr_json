@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d9bd20b2ec8a0950bed1c81e8c7c09a39b443e81652d07f2acf2773b7f1a6f1e\"",
+  "Last-Modified": "Thu, 31 Dec 2026 00:12:48 GMT",
   "base": {
     "repo": {
       "name": "mpltern-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T00:12:48Z",
   "closed_by": null,
   "created_at": "2026-12-30T23:56:59Z",
   "draft": false,
   "e_tag": "\"409cc8e5941eabb6c10c2cc9ee568fcaf2f6d3a041c296e07a70517bba4108ae\"",
   "head": {
-    "ref": "1.1.0_h5da3ba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mpltern-feedstock/pull/16",
   "id": 6153482254,
   "labels": [],
-  "last_fetched": "2026-12-30T23:57:00.395921",
+  "last_fetched": "2026-12-31T00:14:46.845272Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T00:12:48Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-30T23:56:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T00:12:48Z"
 }

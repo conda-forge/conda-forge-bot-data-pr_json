@@ -1,29 +1,29 @@
 {
-  "ETag": "\"69c82c5260fb4d449876da34868e99deb76a1d8f3991743b1dbb142ca759caba\"",
-  "Last-Modified": "Thu, 31 Dec 2026 07:32:33 GMT",
+  "ETag": "\"6c267dfda4d375ded869e62fd7227d5b66292e14071b55b645690d9ddfa00c6e\"",
+  "Last-Modified": "Thu, 31 Dec 2026 11:29:00 GMT",
   "base": {
     "repo": {
       "name": "herbie-data-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T11:29:00Z",
   "closed_by": null,
   "created_at": "2026-12-31T07:31:08Z",
   "draft": false,
   "e_tag": "\"4143d60bfe7db9dc182296076647cb56c43fee3e6582ec40f3e57c3617f4e158\"",
   "head": {
-    "ref": "2026.12.0_h0502bf"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/herbie-data-feedstock/pull/38",
   "id": 6159013604,
   "labels": [],
-  "last_fetched": "2026-12-31T08:43:46.493809Z",
+  "last_fetched": "2026-12-31T11:30:38.460047Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T11:29:00Z",
   "number": 38,
-  "state": "open",
-  "updated_at": "2026-12-31T07:32:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T11:29:00Z"
 }

@@ -1,6 +1,6 @@
 {
-  "ETag": "\"fb26038263935852dfbee2f214cb9083e0b1f0f7067328f68731e1f5dff4f571\"",
-  "Last-Modified": "Thu, 31 Dec 2026 03:55:27 GMT",
+  "ETag": "\"7457ceae2e90f7478f01b0b629eeaad4f907343a134769a022925a33f1651a13\"",
+  "Last-Modified": "Thu, 31 Dec 2026 13:35:50 GMT",
   "base": {
     "repo": {
       "name": "python-lsp-ruff-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/python-lsp-ruff-feedstock/pull/30",
   "id": 6156454767,
-  "labels": [],
-  "last_fetched": "2026-12-31T03:57:49.310892Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 5270460266,
+      "name": "automerge",
+      "node_id": "LA_kwDOJKDYAc8AAAABOiTXag",
+      "url": "https://api.github.com/repos/conda-forge/python-lsp-ruff-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T13:37:02.677713Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 30,
   "state": "open",
-  "updated_at": "2026-12-31T03:55:27Z"
+  "updated_at": "2026-12-31T13:35:50Z"
 }

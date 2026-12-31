@@ -1,27 +1,29 @@
 {
+  "ETag": "\"aaf065ed15e2ab0ffba10387ffc9894ead1173309b488ddddfa5ae22e537c51c\"",
+  "Last-Modified": "Thu, 31 Dec 2026 17:15:23 GMT",
   "base": {
     "repo": {
       "name": "pyskills-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T17:15:23Z",
   "closed_by": null,
   "created_at": "2026-12-31T16:35:10Z",
   "draft": false,
   "e_tag": "\"a325c8770e7c06c117758b8e988dce695a8318924b9f846a4ec2ee70a975d988\"",
   "head": {
-    "ref": "0.0.61_hf6c8b6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyskills-feedstock/pull/13",
   "id": 6166507111,
   "labels": [],
-  "last_fetched": "2026-12-31T16:35:10.942776",
+  "last_fetched": "2026-12-31T17:16:39.709031Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T17:15:23Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2026-12-31T16:35:10Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T17:15:23Z"
 }

@@ -1,29 +1,41 @@
 {
-  "ETag": "\"e6b3f7ecf16075d497007d54c8df1a798423f8ecaeba0d385bae9ae6dc5e67b8\"",
-  "Last-Modified": "Wed, 30 Dec 2026 23:41:41 GMT",
+  "ETag": "\"571ec6dc496855bfcb746efb790cb7324b446c105315e1f34a638e2b1ca800b3\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:36:43 GMT",
   "base": {
     "repo": {
       "name": "r-doubleml-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:36:39Z",
   "closed_by": null,
   "created_at": "2026-12-30T23:40:05Z",
   "draft": false,
   "e_tag": "\"7ebd2fba45edb77cc355192718bee788a82c62078358652809ed153f6967c1b2\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h75c36e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-doubleml-feedstock/pull/1",
   "id": 6153251637,
-  "labels": [],
-  "last_fetched": "2026-12-30T23:59:29.383616Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13700270764,
+      "name": "automerge",
+      "node_id": "LA_kwDOWoWuv88AAAADMJmKrA",
+      "url": "https://api.github.com/repos/conda-forge/r-doubleml-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:37:34.236221Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T03:36:39Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-30T23:41:41Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:36:43Z"
 }

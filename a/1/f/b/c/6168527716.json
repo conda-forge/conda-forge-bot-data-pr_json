@@ -1,4 +1,6 @@
 {
+  "ETag": "\"f98cc5d324d755c2ac9f3c59552ab69ae7f374a99e9f6d0b2289da790e40cb14\"",
+  "Last-Modified": "Thu, 31 Dec 2026 19:14:02 GMT",
   "base": {
     "repo": {
       "name": "vale-styles-microsoft-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/vale-styles-microsoft-feedstock/pull/7",
   "id": 6168527716,
-  "labels": [],
-  "last_fetched": "2026-12-31T18:59:34.351610",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6798065719,
+      "name": "automerge",
+      "node_id": "LA_kwDOLriHC88AAAABlTJANw",
+      "url": "https://api.github.com/repos/conda-forge/vale-styles-microsoft-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T19:15:26.548048Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 7,
   "state": "open",
-  "updated_at": "2026-12-31T18:59:33Z"
+  "updated_at": "2026-12-31T19:14:02Z"
 }

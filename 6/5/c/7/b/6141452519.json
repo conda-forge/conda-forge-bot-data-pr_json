@@ -1,6 +1,6 @@
 {
-  "ETag": "\"30fe358aa28e345f0ea39d8f213948258deaf89dbf511d16434b6ca437668b5a\"",
-  "Last-Modified": "Wed, 30 Dec 2026 11:39:33 GMT",
+  "ETag": "\"904a45c4abfc29e745026c212c4c9d1d0432295ffb99b58a0c2630b6bf8151a7\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:45:15 GMT",
   "base": {
     "repo": {
       "name": "lixtools-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/lixtools-feedstock/pull/15",
   "id": 6141452519,
-  "labels": [],
-  "last_fetched": "2026-12-30T13:58:44.507942Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3183372031,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTgzMzcyMDMx",
+      "url": "https://api.github.com/repos/conda-forge/lixtools-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:47:11.081341Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 15,
   "state": "open",
-  "updated_at": "2026-12-30T11:39:33Z"
+  "updated_at": "2026-12-31T04:45:15Z"
 }

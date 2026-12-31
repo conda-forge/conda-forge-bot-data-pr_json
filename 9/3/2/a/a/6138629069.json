@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b704f0ff75b0f01c8be9e7d4871165d3890694d9762ea8bcb546ac84263904f1\"",
-  "Last-Modified": "Thu, 31 Dec 2026 04:26:37 GMT",
+  "ETag": "\"70cd32ecbe13425d8a610e7c5e97ebf245f288369d408466f34d2dfeaf8146c2\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:27:21 GMT",
   "base": {
     "repo": {
       "name": "modestimage-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:27:17Z",
   "closed_by": null,
   "created_at": "2026-12-30T08:37:45Z",
   "draft": false,
   "e_tag": "\"cd88830cba47325d9ef3c8e7e90da9540b4fb1a24bdfbf7522c374329c9512e9\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h6a3c41"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/modestimage-feedstock/pull/6",
   "id": 6138629069,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/modestimage-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T04:26:45.738660Z",
+  "last_fetched": "2026-12-31T04:29:04.332749Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:27:17Z",
   "number": 6,
-  "state": "open",
-  "updated_at": "2026-12-31T04:26:37Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:27:21Z"
 }

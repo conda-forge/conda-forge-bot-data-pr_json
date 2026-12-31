@@ -1,6 +1,6 @@
 {
-  "ETag": "\"1d7ada898b36283a13578a3bd88f8bf0ab8add71567795704f2c6e346a2fb68a\"",
-  "Last-Modified": "Wed, 30 Dec 2026 01:53:33 GMT",
+  "ETag": "\"cd69347707c7e135fc21160dedc732cf180cfdd06ce48ade96f7ba3cb963c7f4\"",
+  "Last-Modified": "Thu, 31 Dec 2026 05:16:45 GMT",
   "base": {
     "repo": {
       "name": "chxtools-feedstock"
@@ -15,8 +15,20 @@
   },
   "html_url": "https://github.com/conda-forge/chxtools-feedstock/pull/4",
   "id": 3584773489,
-  "labels": [],
-  "last_fetched": "2026-12-30T04:31:59.333407Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3168531427,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTY4NTMxNDI3",
+      "url": "https://api.github.com/repos/conda-forge/chxtools-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T05:17:26.851848Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -24,5 +36,5 @@
   "merged_at": null,
   "number": 4,
   "state": "open",
-  "updated_at": "2026-12-30T01:53:33Z"
+  "updated_at": "2026-12-31T05:16:45Z"
 }

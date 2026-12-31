@@ -1,29 +1,41 @@
 {
-  "ETag": "\"27e23e794c89675f66225cc6c4eb6ea243a577e61ef3e9b022f9c9023a667c59\"",
-  "Last-Modified": "Thu, 31 Dec 2026 05:40:53 GMT",
+  "ETag": "\"c513aa40709fac2645f8279ed500d5bfdd5d489b1fbf844a2b9a22cd6722d56f\"",
+  "Last-Modified": "Thu, 31 Dec 2026 06:26:20 GMT",
   "base": {
     "repo": {
       "name": "onnx-asr-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T06:26:16Z",
   "closed_by": null,
   "created_at": "2026-12-31T05:39:02Z",
   "draft": false,
   "e_tag": "\"ae669d68e03dd4c8604ec261df35f2a99fe6ea27b8ad6f565b5cd7ebf5d2c324\"",
   "head": {
-    "ref": "0.14.0_h249dff"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/onnx-asr-feedstock/pull/2",
   "id": 6157686200,
-  "labels": [],
-  "last_fetched": "2026-12-31T05:43:42.478235Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11641160043,
+      "name": "automerge",
+      "node_id": "LA_kwDOTksqDs8AAAACtd4Baw",
+      "url": "https://api.github.com/repos/conda-forge/onnx-asr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T06:26:52.806629Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T06:26:16Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-31T05:40:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T06:26:20Z"
 }

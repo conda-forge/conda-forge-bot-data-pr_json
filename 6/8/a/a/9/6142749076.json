@@ -1,18 +1,18 @@
 {
-  "ETag": "\"b6693cb9144d2601b18af053799e8176b1f197ba9723f3ba0f1014a6eb8591d4\"",
-  "Last-Modified": "Thu, 31 Dec 2026 03:18:42 GMT",
+  "ETag": "\"a26f73252d205a9426e9e02051a209827df9a93a19f463c1a1c601bd004698fb\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:21:50 GMT",
   "base": {
     "repo": {
       "name": "sixtools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:21:46Z",
   "closed_by": null,
   "created_at": "2026-12-30T12:58:08Z",
   "draft": false,
   "e_tag": "\"a1b1f87d5e287d476ad6d6d09ff26b7154fe893829879fea92293dee179cf137\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h119032"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sixtools-feedstock/pull/4",
   "id": 6142749076,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/sixtools-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T03:19:21.324110Z",
+  "last_fetched": "2026-12-31T03:23:12.319633Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T03:21:46Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-31T03:18:42Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:21:50Z"
 }

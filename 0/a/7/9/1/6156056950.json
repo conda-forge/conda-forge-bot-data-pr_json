@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dc25443d9ff058c2e1ea9c25a9aa7ef4282bda9531671b1a15e11d4aaf14a6bb\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:24:03 GMT",
   "base": {
     "repo": {
       "name": "tailmux-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:24:00Z",
   "closed_by": null,
   "created_at": "2026-12-31T03:18:29Z",
   "draft": false,
   "e_tag": "\"0fbedbf3daeef69db8fc592c5e1e98a45002dc58538c783868beedb43d5c38ee\"",
   "head": {
-    "ref": "2.3.1_h2467af"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tailmux-feedstock/pull/9",
   "id": 6156056950,
   "labels": [],
-  "last_fetched": "2026-12-31T03:18:30.402664",
+  "last_fetched": "2026-12-31T03:25:34.870128Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T03:24:00Z",
   "number": 9,
-  "state": "open",
-  "updated_at": "2026-12-31T03:18:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:24:03Z"
 }

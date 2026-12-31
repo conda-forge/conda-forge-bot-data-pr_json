@@ -1,27 +1,29 @@
 {
+  "ETag": "\"65f95c2df227df054a9d649f52ea71ee7b684a8f5d9634c6d475f0ca8538ad44\"",
+  "Last-Modified": "Thu, 31 Dec 2026 10:38:46 GMT",
   "base": {
     "repo": {
       "name": "jfrog-cli-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T10:38:41Z",
   "closed_by": null,
   "created_at": "2026-12-31T10:31:33Z",
   "draft": false,
   "e_tag": "\"74c23422f1654666971fadd56cda8c4a0d939bda03ee252a17d4292f3358c2df\"",
   "head": {
-    "ref": "2.140.0_hdc6540"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/jfrog-cli-feedstock/pull/105",
   "id": 6161383229,
   "labels": [],
-  "last_fetched": "2026-12-31T10:31:34.470510",
+  "last_fetched": "2026-12-31T10:40:25.497244Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T10:38:41Z",
   "number": 105,
-  "state": "open",
-  "updated_at": "2026-12-31T10:31:33Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T10:38:46Z"
 }

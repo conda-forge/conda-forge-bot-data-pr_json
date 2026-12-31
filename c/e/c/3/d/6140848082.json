@@ -1,6 +1,6 @@
 {
-  "ETag": "\"17f8ab6b4ec570061bb1ab6b3811920ce2fd541f35fee42d954f101afee90e18\"",
-  "Last-Modified": "Wed, 30 Dec 2026 11:01:34 GMT",
+  "ETag": "\"a00f4a140ce5eb7d8872c0797dfefa53ccd51eadf088d030e0178d3090aade9c\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:08:46 GMT",
   "base": {
     "repo": {
       "name": "suitcase-json-metadata-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/suitcase-json-metadata-feedstock/pull/5",
   "id": 6140848082,
-  "labels": [],
-  "last_fetched": "2026-12-30T11:16:09.111535Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3185775836,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTg1Nzc1ODM2",
+      "url": "https://api.github.com/repos/conda-forge/suitcase-json-metadata-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:10:26.537736Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-30T11:01:34Z"
+  "updated_at": "2026-12-31T04:10:24Z"
 }

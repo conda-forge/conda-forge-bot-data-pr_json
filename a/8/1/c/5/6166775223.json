@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f86703ef67c2f0efe328f5cdda2297a10c5ab87ea2a3a3bc9665576725a6faa1\"",
+  "Last-Modified": "Thu, 31 Dec 2026 16:56:03 GMT",
   "base": {
     "repo": {
       "name": "hll-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T16:55:59Z",
   "closed_by": null,
   "created_at": "2026-12-31T16:53:38Z",
   "draft": false,
   "e_tag": "\"386b0650e3920c22f62fa2907e9c109e32ed5d61b96989a92da613d8c1d3bfca\"",
   "head": {
-    "ref": "4.0.0_h0a5717"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hll-feedstock/pull/16",
   "id": 6166775223,
   "labels": [],
-  "last_fetched": "2026-12-31T16:53:39.042924",
+  "last_fetched": "2026-12-31T16:57:31.863888Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T16:55:59Z",
   "number": 16,
-  "state": "open",
-  "updated_at": "2026-12-31T16:53:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T16:56:03Z"
 }

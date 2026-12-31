@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b2f0b66cd83ed20c0ee0c3c1939b1e5641c29a618f2660e1ecc3161720a3e878\"",
-  "Last-Modified": "Thu, 24 Dec 2026 05:36:29 GMT",
+  "ETag": "\"cade60bb85365b030bedcf28c8cd0f6743a187f1ab6bbfb3272d7bda5e9b6159\"",
+  "Last-Modified": "Thu, 31 Dec 2026 23:00:51 GMT",
   "base": {
     "repo": {
       "name": "r-rserve-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-rserve-feedstock/pull/18",
   "id": 5937440800,
-  "labels": [],
-  "last_fetched": "2026-12-31T10:17:18.300354Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891262367,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjYyMzY3",
+      "url": "https://api.github.com/repos/conda-forge/r-rserve-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T23:02:15.441744Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 18,
   "state": "open",
-  "updated_at": "2026-12-24T05:36:29Z"
+  "updated_at": "2026-12-31T23:00:51Z"
 }

@@ -1,27 +1,41 @@
 {
+  "ETag": "\"55a56e53df1dbf8092ae13cf093d02ab771870235a7d5926262a8bb09ec8b60e\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:38:51 GMT",
   "base": {
     "repo": {
       "name": "r-enrichit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:38:47Z",
   "closed_by": null,
   "created_at": "2026-12-31T00:13:16Z",
   "draft": false,
   "e_tag": "\"ee45d6c82b6043a4c3c5da01bcbaf6d31553cdbb869949764800bcf1bbbdb54e\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hab60d8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-enrichit-feedstock/pull/1",
   "id": 6153698757,
-  "labels": [],
-  "last_fetched": "2026-12-31T00:13:17.397402",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13700412999,
+      "name": "automerge",
+      "node_id": "LA_kwDOWoXlFc8AAAADMJu2Rw",
+      "url": "https://api.github.com/repos/conda-forge/r-enrichit-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:39:38.053418Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T03:38:47Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-31T00:13:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:38:51Z"
 }

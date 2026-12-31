@@ -1,18 +1,18 @@
 {
-  "ETag": "\"c7984339eb0a93f96511d3db7c60481e171d64731662f375d10c7b9d582e69f0\"",
-  "Last-Modified": "Thu, 31 Dec 2026 16:59:24 GMT",
+  "ETag": "\"56a41372115a874d3f25b1936e437e9722c6ed20e72acebc5fa31399415acf18\"",
+  "Last-Modified": "Thu, 31 Dec 2026 17:02:09 GMT",
   "base": {
     "repo": {
       "name": "surelog-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T17:02:06Z",
   "closed_by": null,
   "created_at": "2026-12-31T13:29:15Z",
   "draft": false,
   "e_tag": "\"065a3920a6a47e58eaf6ed4723ddce0a339a987dd23496a607cd209e517900f3\"",
   "head": {
-    "ref": "2.4_h74f64e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/surelog-feedstock/pull/31",
   "id": 6163762234,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/surelog-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T17:01:00.770863Z",
+  "last_fetched": "2026-12-31T17:03:44.633495Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T17:02:06Z",
   "number": 31,
-  "state": "open",
-  "updated_at": "2026-12-31T16:59:24Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T17:02:09Z"
 }

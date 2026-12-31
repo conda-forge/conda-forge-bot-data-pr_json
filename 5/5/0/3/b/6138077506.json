@@ -1,18 +1,18 @@
 {
-  "ETag": "\"669428d915d7889eeccfda5779a236d6a6e3f18c2762f6dbe92c87cb12707079\"",
-  "Last-Modified": "Thu, 31 Dec 2026 04:33:30 GMT",
+  "ETag": "\"4e91a62f11934c330eed9b973e40f207d677bd5eff98e6c001151f20573d4899\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:36:15 GMT",
   "base": {
     "repo": {
       "name": "xpdconf-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:36:11Z",
   "closed_by": null,
   "created_at": "2026-12-30T07:59:23Z",
   "draft": false,
   "e_tag": "\"4c9559e489b159e306c84f0ac03234389d40ea308007ff3ee83b2384dcfc0807\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_hb4b56c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/xpdconf-feedstock/pull/21",
   "id": 6138077506,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/xpdconf-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T04:33:42.986381Z",
+  "last_fetched": "2026-12-31T04:37:39.072458Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:36:11Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-31T04:33:30Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:36:15Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"274f9f6d473c0ee96c35da15ae7b00f3655e8c4e23daaf20fe3bd34ce29d9f93\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:04:46 GMT",
   "base": {
     "repo": {
       "name": "cellpy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:04:42Z",
   "closed_by": null,
   "created_at": "2026-12-31T02:57:47Z",
   "draft": false,
   "e_tag": "\"8b85550a75d5c974084729b9784aebacc600ffcc2d851915ed2ba5ea9c64eefd\"",
   "head": {
-    "ref": "2.4.6_ha41560"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/cellpy-feedstock/pull/101",
   "id": 6155798677,
   "labels": [],
-  "last_fetched": "2026-12-31T02:57:48.639661",
+  "last_fetched": "2026-12-31T03:06:22.835107Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T03:04:42Z",
   "number": 101,
-  "state": "open",
-  "updated_at": "2026-12-31T02:57:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:04:46Z"
 }

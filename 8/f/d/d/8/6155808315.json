@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2fac9713dafa61ad7543df6fab62019c291c19a26de6864ec72dedd26bf27968\"",
-  "Last-Modified": "Thu, 31 Dec 2026 03:00:22 GMT",
+  "ETag": "\"fac97f58c52505eb70f82ca995b86060ebf11bdcb878009b6d39b75abf45f25d\"",
+  "Last-Modified": "Thu, 31 Dec 2026 08:45:57 GMT",
   "base": {
     "repo": {
       "name": "r-sess-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T08:45:57Z",
   "closed_by": null,
   "created_at": "2026-12-31T02:58:41Z",
   "draft": false,
   "e_tag": "\"04484a0461bf78ee36674066cdb3540520f0893fe5c0afee2373ad62fc5209c5\"",
   "head": {
-    "ref": "3.8.0_h186c68"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-sess-feedstock/pull/2",
   "id": 6155808315,
   "labels": [],
-  "last_fetched": "2026-12-31T08:43:52.727828Z",
+  "last_fetched": "2026-12-31T08:47:26.286488Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T08:45:57Z",
   "number": 2,
-  "state": "open",
-  "updated_at": "2026-12-31T03:00:22Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T08:45:57Z"
 }

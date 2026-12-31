@@ -1,29 +1,29 @@
 {
-  "ETag": "\"2d373d74d90fa69798b765d0275308761cb0fbbf0b2d384ff8ac87b3a00bead1\"",
-  "Last-Modified": "Sun, 27 Dec 2026 05:00:07 GMT",
+  "ETag": "\"671b6145f43c91638393d2af156ca2ea6911b48413780f9c53b15a63826c4197\"",
+  "Last-Modified": "Thu, 31 Dec 2026 18:45:07 GMT",
   "base": {
     "repo": {
       "name": "r-jfa-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T18:45:05Z",
   "closed_by": null,
   "created_at": "2026-12-27T04:37:42Z",
   "draft": false,
   "e_tag": "\"c759c94235d9bda1606b83f66c7b9898bad919e98d48e42ddd79ce51bbe7ae03\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h0b194a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-jfa-feedstock/pull/24",
   "id": 6074651595,
   "labels": [],
-  "last_fetched": "2026-12-27T05:28:28.649619Z",
+  "last_fetched": "2026-12-31T18:46:26.606570Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T18:45:05Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-27T05:00:07Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T18:45:07Z"
 }

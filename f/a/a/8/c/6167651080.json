@@ -1,27 +1,29 @@
 {
+  "ETag": "\"0973bf908d743b32b5a5188af42462600cabe1d7a59fc1610307f55dd7e98ca3\"",
+  "Last-Modified": "Thu, 31 Dec 2026 17:59:55 GMT",
   "base": {
     "repo": {
       "name": "sing-box-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T17:59:51Z",
   "closed_by": null,
   "created_at": "2026-12-31T17:53:53Z",
   "draft": false,
   "e_tag": "\"a12ae140fa6fb1554ed4b9046cac6450a0cb8263de5d92c8a9a3b1e24534da8c\"",
   "head": {
-    "ref": "1.14.13_h4bbaf9"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/sing-box-feedstock/pull/30",
   "id": 6167651080,
   "labels": [],
-  "last_fetched": "2026-12-31T17:53:53.805478",
+  "last_fetched": "2026-12-31T18:01:19.970631Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T17:59:51Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-31T17:53:53Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T17:59:55Z"
 }

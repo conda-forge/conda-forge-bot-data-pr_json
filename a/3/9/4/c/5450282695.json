@@ -1,29 +1,41 @@
 {
-  "ETag": "\"1c20f4fbe8bb61982ccfc14e116f6ccefc5e95383a3b37f7fcb70beb3db7c69c\"",
-  "Last-Modified": "Thu, 31 Dec 2026 19:26:27 GMT",
+  "ETag": "\"f294c6afbbb3559bcb732e4e9819fff9b8d835a0e87d9498c9190200dd70c9f5\"",
+  "Last-Modified": "Thu, 31 Dec 2026 22:20:04 GMT",
   "base": {
     "repo": {
       "name": "r-c50-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T22:20:01Z",
   "closed_by": null,
   "created_at": "2026-11-23T09:15:00Z",
   "draft": false,
   "e_tag": "\"c63d0ba33be38cdb5a5f5ae685264d150395ea4638d3a01fbfa424e3400465dc\"",
   "head": {
-    "ref": "1.0.1_ha1edba"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-c50-feedstock/pull/19",
   "id": 5450282695,
-  "labels": [],
-  "last_fetched": "2026-12-31T21:28:38.815350Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891182395,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMTgyMzk1",
+      "url": "https://api.github.com/repos/conda-forge/r-c50-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T22:21:00.773295Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T22:20:01Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-31T19:26:27Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T22:20:04Z"
 }

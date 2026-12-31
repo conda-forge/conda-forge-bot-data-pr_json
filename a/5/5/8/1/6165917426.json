@@ -1,29 +1,29 @@
 {
-  "ETag": "\"223e771177badfb5586404a705ae13c2a2640062bc02a61c5fc25708cfbf197c\"",
-  "Last-Modified": "Thu, 31 Dec 2026 15:56:16 GMT",
+  "ETag": "\"93e9acc060800ae320b4e03e67014bfa93b36ddd7eb08565cf6437e32e6a52c5\"",
+  "Last-Modified": "Thu, 31 Dec 2026 16:17:40 GMT",
   "base": {
     "repo": {
       "name": "river-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T16:17:40Z",
   "closed_by": null,
   "created_at": "2026-12-31T15:54:51Z",
   "draft": false,
   "e_tag": "\"20d0d76f7509fa791225588ec5b06261521a394d0b14185f82da933bc2e7450c\"",
   "head": {
-    "ref": "0.28.0_h59f60d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/river-feedstock/pull/45",
   "id": 6165917426,
   "labels": [],
-  "last_fetched": "2026-12-31T15:58:00.502916Z",
+  "last_fetched": "2026-12-31T16:19:34.629679Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T16:17:40Z",
   "number": 45,
-  "state": "open",
-  "updated_at": "2026-12-31T15:56:16Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T16:17:40Z"
 }

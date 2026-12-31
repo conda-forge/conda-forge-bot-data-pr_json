@@ -1,27 +1,41 @@
 {
+  "ETag": "\"c3d8d33c7543384fdc68275f7afc4fe925f6a81fee1a92a8a08fbbc898ba3c78\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:38:58 GMT",
   "base": {
     "repo": {
       "name": "r-jgd-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:38:55Z",
   "closed_by": null,
   "created_at": "2026-12-31T00:37:47Z",
   "draft": false,
   "e_tag": "\"a962638f32b6c4c06d7656eacfc9dc2cf3f880e6c00d948bfe3255b519b4477a\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h4781a7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-jgd-feedstock/pull/1",
   "id": 6154017418,
-  "labels": [],
-  "last_fetched": "2026-12-31T00:37:48.091304",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13700660922,
+      "name": "automerge",
+      "node_id": "LA_kwDOWoZDwM8AAAADMJ9-ug",
+      "url": "https://api.github.com/repos/conda-forge/r-jgd-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:39:29.807469Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T03:38:55Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-31T00:37:47Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:38:58Z"
 }

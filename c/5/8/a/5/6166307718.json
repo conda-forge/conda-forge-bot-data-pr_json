@@ -1,27 +1,29 @@
 {
+  "ETag": "\"815eba8c5498760aa1168489a4a4692a3dfe6e254ae54d92f7667244a2ddc18b\"",
+  "Last-Modified": "Thu, 31 Dec 2026 16:54:01 GMT",
   "base": {
     "repo": {
       "name": "communique-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T16:53:57Z",
   "closed_by": null,
   "created_at": "2026-12-31T16:20:58Z",
   "draft": false,
   "e_tag": "\"ceca799c80ef099f62945613ed61cfe5a0fbca7080eb446db9d349e8d8623c53\"",
   "head": {
-    "ref": "1.18.0_h9614b0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/communique-feedstock/pull/31",
   "id": 6166307718,
   "labels": [],
-  "last_fetched": "2026-12-31T16:20:59.583682",
+  "last_fetched": "2026-12-31T16:55:07.159156Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T16:53:57Z",
   "number": 31,
-  "state": "open",
-  "updated_at": "2026-12-31T16:20:58Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T16:54:01Z"
 }

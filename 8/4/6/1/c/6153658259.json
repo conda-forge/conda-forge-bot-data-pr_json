@@ -1,29 +1,41 @@
 {
-  "ETag": "\"84094e8735a97083d825c44ca5f3b04d32b579359bd57fd2f393c077f8fcd1f3\"",
-  "Last-Modified": "Thu, 31 Dec 2026 00:12:00 GMT",
+  "ETag": "\"13b7dec5e12cd24f06ef1eae9cd0f6384e6e81a1352fd4cd9fab3f82b4b6a569\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:37:01 GMT",
   "base": {
     "repo": {
       "name": "r-rpanelrev-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:36:57Z",
   "closed_by": null,
   "created_at": "2026-12-31T00:10:18Z",
   "draft": false,
   "e_tag": "\"d4a7064b573f86a70d464a2130c40ff9c2d6eac8032d6f2c4edf70c327632a09\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hb88f41"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rpanelrev-feedstock/pull/1",
   "id": 6153658259,
-  "labels": [],
-  "last_fetched": "2026-12-31T00:34:04.484797Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13700410610,
+      "name": "automerge",
+      "node_id": "LA_kwDOWoXkKM8AAAADMJus8g",
+      "url": "https://api.github.com/repos/conda-forge/r-rpanelrev-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:37:42.153542Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T03:36:57Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-31T00:12:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:37:01Z"
 }

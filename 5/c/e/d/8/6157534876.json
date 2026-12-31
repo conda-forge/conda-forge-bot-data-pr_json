@@ -1,27 +1,29 @@
 {
+  "ETag": "\"4fc8d72a150c4f2dc27784d77a2328188a38280da163666b2ce206a0ce54ff85\"",
+  "Last-Modified": "Thu, 31 Dec 2026 05:34:09 GMT",
   "base": {
     "repo": {
       "name": "clojure-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T05:34:05Z",
   "closed_by": null,
   "created_at": "2026-12-31T05:25:18Z",
   "draft": false,
   "e_tag": "\"b027e9689df97dd60002c4e2f254c810c948c8510edb41f17d420e49ec1bdb33\"",
   "head": {
-    "ref": "1.12.8.1698_hef6309"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/clojure-feedstock/pull/36",
   "id": 6157534876,
   "labels": [],
-  "last_fetched": "2026-12-31T05:25:20.022987",
+  "last_fetched": "2026-12-31T05:35:50.111874Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T05:34:05Z",
   "number": 36,
-  "state": "open",
-  "updated_at": "2026-12-31T05:25:18Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T05:34:09Z"
 }

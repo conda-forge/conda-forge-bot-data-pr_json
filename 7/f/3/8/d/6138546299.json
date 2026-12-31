@@ -1,6 +1,6 @@
 {
-  "ETag": "\"71026a900025c0930af5b0af2c049fb0f08ecfc18e9e2a506aa95b44eb515c6f\"",
-  "Last-Modified": "Wed, 30 Dec 2026 08:33:36 GMT",
+  "ETag": "\"05ff71f552cf18f37f48e8bfd0e142cddebe121ce9e69157a1894a19bf92e549\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:12:41 GMT",
   "base": {
     "repo": {
       "name": "suitcase-msgpack-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/suitcase-msgpack-feedstock/pull/4",
   "id": 6138546299,
-  "labels": [],
-  "last_fetched": "2026-12-30T09:44:02.538294Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2269626012,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMjY5NjI2MDEy",
+      "url": "https://api.github.com/repos/conda-forge/suitcase-msgpack-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:12:57.743429Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 4,
   "state": "open",
-  "updated_at": "2026-12-30T08:33:36Z"
+  "updated_at": "2026-12-31T04:12:41Z"
 }

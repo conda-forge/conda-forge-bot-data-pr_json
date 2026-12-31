@@ -1,27 +1,29 @@
 {
+  "ETag": "\"864bfb2406978772d82c26e478b85addb4d252ad5466b61ca72cad8608b4f08d\"",
+  "Last-Modified": "Thu, 31 Dec 2026 22:30:54 GMT",
   "base": {
     "repo": {
       "name": "visions-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T22:30:50Z",
   "closed_by": null,
   "created_at": "2026-12-31T22:28:43Z",
   "draft": false,
   "e_tag": "\"cbc693899fd6d6d736646e9b5b2dffee1f03e4ee1ac3633c39d7d0af73331732\"",
   "head": {
-    "ref": "0.8.3_hede99a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/visions-feedstock/pull/21",
   "id": 6171022472,
   "labels": [],
-  "last_fetched": "2026-12-31T22:28:43.898496",
+  "last_fetched": "2026-12-31T22:32:30.981639Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T22:30:50Z",
   "number": 21,
-  "state": "open",
-  "updated_at": "2026-12-31T22:28:43Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T22:30:54Z"
 }

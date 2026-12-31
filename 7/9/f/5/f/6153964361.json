@@ -1,4 +1,6 @@
 {
+  "ETag": "\"2cad5a32f5ae3c54287ed361fc9cd3381f58ebefef8da8d972b3505463006cb3\"",
+  "Last-Modified": "Thu, 31 Dec 2026 00:36:37 GMT",
   "base": {
     "repo": {
       "name": "espei-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/espei-feedstock/pull/58",
   "id": 6153964361,
-  "labels": [],
-  "last_fetched": "2026-12-31T00:33:47.935046",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890873814,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwODczODE0",
+      "url": "https://api.github.com/repos/conda-forge/espei-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T00:38:17.874424Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 58,
   "state": "open",
-  "updated_at": "2026-12-31T00:33:47Z"
+  "updated_at": "2026-12-31T00:36:37Z"
 }

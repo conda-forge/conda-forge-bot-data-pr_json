@@ -1,29 +1,41 @@
 {
-  "ETag": "\"d22b5c039d63b8f687f690cbae2af68f9dd132841cb53c58babe2929365ff449\"",
-  "Last-Modified": "Thu, 31 Dec 2026 00:10:59 GMT",
+  "ETag": "\"1bd54af12400220f10aa179a1ab766a5cacb0662ab3d649fef89c78af4415331\"",
+  "Last-Modified": "Thu, 31 Dec 2026 03:37:00 GMT",
   "base": {
     "repo": {
       "name": "r-rconvertu-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T03:36:56Z",
   "closed_by": null,
   "created_at": "2026-12-31T00:09:18Z",
   "draft": false,
   "e_tag": "\"9ac53732ec622bb735e575bea71eab7e5b19114611d515940101149245e6dfab\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h792458"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-rconvertu-feedstock/pull/1",
   "id": 6153644198,
-  "labels": [],
-  "last_fetched": "2026-12-31T00:51:22.980109Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13700416130,
+      "name": "automerge",
+      "node_id": "LA_kwDOWoXmSs8AAAADMJvCgg",
+      "url": "https://api.github.com/repos/conda-forge/r-rconvertu-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T03:37:37.671421Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T03:36:55Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-31T00:10:59Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T03:37:00Z"
 }

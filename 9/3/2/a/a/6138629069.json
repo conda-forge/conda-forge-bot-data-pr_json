@@ -1,6 +1,6 @@
 {
-  "ETag": "\"101e619e0ca3d90980e08594667bdbb6419c1aebedede01c954ef6b14e1a244c\"",
-  "Last-Modified": "Wed, 30 Dec 2026 08:39:20 GMT",
+  "ETag": "\"b704f0ff75b0f01c8be9e7d4871165d3890694d9762ea8bcb546ac84263904f1\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:26:37 GMT",
   "base": {
     "repo": {
       "name": "modestimage-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/modestimage-feedstock/pull/6",
   "id": 6138629069,
-  "labels": [],
-  "last_fetched": "2026-12-30T14:29:49.339603Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3183361717,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTgzMzYxNzE3",
+      "url": "https://api.github.com/repos/conda-forge/modestimage-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:26:45.738660Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 6,
   "state": "open",
-  "updated_at": "2026-12-30T08:39:20Z"
+  "updated_at": "2026-12-31T04:26:37Z"
 }

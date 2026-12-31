@@ -1,6 +1,6 @@
 {
-  "ETag": "\"baf05f76f3442b006c6c232ce0553953589e7e74c428e2e788f79fcf5b378293\"",
-  "Last-Modified": "Wed, 30 Dec 2026 09:50:54 GMT",
+  "ETag": "\"60e344010aba6fda7a7875afdd242e2dd56254178ed2fd475f6e3e28e52184d7\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:16:00 GMT",
   "base": {
     "repo": {
       "name": "suitcase-tiff-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/suitcase-tiff-feedstock/pull/5",
   "id": 6139739984,
-  "labels": [],
-  "last_fetched": "2026-12-30T10:42:32.732131Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3185774939,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTg1Nzc0OTM5",
+      "url": "https://api.github.com/repos/conda-forge/suitcase-tiff-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:16:41.031530Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 5,
   "state": "open",
-  "updated_at": "2026-12-30T09:50:54Z"
+  "updated_at": "2026-12-31T04:16:00Z"
 }

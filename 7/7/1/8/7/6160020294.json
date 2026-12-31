@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f06a7abccf6cdeb5b9212b7a4b0e8ed03dd1fde39b4aec480eaef29cde27faa4\"",
+  "Last-Modified": "Thu, 31 Dec 2026 08:53:17 GMT",
   "base": {
     "repo": {
       "name": "pyhanko-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T08:53:13Z",
   "closed_by": null,
   "created_at": "2026-12-31T08:50:29Z",
   "draft": false,
   "e_tag": "\"37c1ead5d268e1458b3dd0329b17a68f03376c8c32f1e64babe085bf124b601c\"",
   "head": {
-    "ref": "0.38.3_h6b3893"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyhanko-feedstock/pull/30",
   "id": 6160020294,
   "labels": [],
-  "last_fetched": "2026-12-31T08:50:30.218243",
+  "last_fetched": "2026-12-31T08:54:51.528679Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T08:53:13Z",
   "number": 30,
-  "state": "open",
-  "updated_at": "2026-12-31T08:50:29Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T08:53:17Z"
 }

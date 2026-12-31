@@ -1,18 +1,18 @@
 {
-  "ETag": "\"f43b141313a13c2300bfaa4966dde19b6d282193d5d76ffde9ecdd764b733ef8\"",
-  "Last-Modified": "Thu, 31 Dec 2026 02:51:46 GMT",
+  "ETag": "\"efc11893c1223b343994b84679a06877ed54001cbeed66d15f9e06518a31369f\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:52:38 GMT",
   "base": {
     "repo": {
       "name": "mxtools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T02:52:34Z",
   "closed_by": null,
   "created_at": "2026-12-30T09:10:04Z",
   "draft": false,
   "e_tag": "\"33176d1b81491efc7e8381d2b85c76517989a579cc92950caf2a5d368420fa93\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_hb5f3c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mxtools-feedstock/pull/19",
   "id": 6139115397,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/mxtools-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T02:52:09.201701Z",
+  "last_fetched": "2026-12-31T02:54:09.800193Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T02:52:34Z",
   "number": 19,
-  "state": "open",
-  "updated_at": "2026-12-31T02:51:46Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T02:52:38Z"
 }

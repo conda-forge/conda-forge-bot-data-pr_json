@@ -1,6 +1,6 @@
 {
-  "ETag": "\"2aeeec91d316c7076a2ae538d85308be59c46e1b038ef642487abc470b8c39b7\"",
-  "Last-Modified": "Wed, 30 Dec 2026 21:32:53 GMT",
+  "ETag": "\"6b26ad0811ce84960965ed87f34f5905e796a690ea74de385574b2d5f075bec7\"",
+  "Last-Modified": "Thu, 31 Dec 2026 14:02:45 GMT",
   "base": {
     "repo": {
       "name": "shortuuid-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/shortuuid-feedstock/pull/34",
   "id": 6151411053,
-  "labels": [],
-  "last_fetched": "2026-12-31T01:30:05.926834Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891339232,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMzM5MjMy",
+      "url": "https://api.github.com/repos/conda-forge/shortuuid-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T14:02:47.599999Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 34,
   "state": "open",
-  "updated_at": "2026-12-30T21:32:53Z"
+  "updated_at": "2026-12-31T14:02:45Z"
 }

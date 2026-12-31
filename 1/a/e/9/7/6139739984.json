@@ -1,18 +1,18 @@
 {
-  "ETag": "\"60e344010aba6fda7a7875afdd242e2dd56254178ed2fd475f6e3e28e52184d7\"",
-  "Last-Modified": "Thu, 31 Dec 2026 04:16:00 GMT",
+  "ETag": "\"f59a1ff35315582b0be363d80315cd4c561e35782691cbf1f541dd13d3c0290b\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:17:03 GMT",
   "base": {
     "repo": {
       "name": "suitcase-tiff-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:16:59Z",
   "closed_by": null,
   "created_at": "2026-12-30T09:49:01Z",
   "draft": false,
   "e_tag": "\"62818d28f8b10e3e9716e7f3579be63dd160c1c145b7ca6db29899632e8e19e1\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h45895a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/suitcase-tiff-feedstock/pull/5",
   "id": 6139739984,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/suitcase-tiff-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2026-12-31T04:16:41.031530Z",
+  "last_fetched": "2026-12-31T04:18:30.456387Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:16:59Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2026-12-31T04:16:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:17:03Z"
 }

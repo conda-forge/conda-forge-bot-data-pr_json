@@ -1,6 +1,6 @@
 {
-  "ETag": "\"62018f1eefbe99dad3d24d8ac946063610f62dae8eb96afc9d1d53cf9200e7b8\"",
-  "Last-Modified": "Wed, 30 Dec 2026 07:59:59 GMT",
+  "ETag": "\"fb7715a32e47662421edf05cd0a21da71339cd994a70b60538ff867248c78ca7\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:25:23 GMT",
   "base": {
     "repo": {
       "name": "recordwhat-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/recordwhat-feedstock/pull/4",
   "id": 6138061115,
-  "labels": [],
-  "last_fetched": "2026-12-30T08:58:20.403330Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3182701877,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTgyNzAxODc3",
+      "url": "https://api.github.com/repos/conda-forge/recordwhat-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:25:35.670023Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 4,
   "state": "open",
-  "updated_at": "2026-12-30T07:59:59Z"
+  "updated_at": "2026-12-31T04:25:23Z"
 }

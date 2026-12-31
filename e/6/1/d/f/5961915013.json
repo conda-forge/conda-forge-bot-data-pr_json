@@ -1,29 +1,41 @@
 {
-  "ETag": "\"fe1a92d45636087631ac778ed2df2b2a06fe15b5beec7a28daaba581d9984cc1\"",
-  "Last-Modified": "Mon, 21 Dec 2026 22:31:48 GMT",
+  "ETag": "\"f683698c919b377114d3b2a82366dbf530db06ee48decbc369b01f2069a6bb65\"",
+  "Last-Modified": "Thu, 31 Dec 2026 18:15:28 GMT",
   "base": {
     "repo": {
       "name": "r-traminer-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T18:15:25Z",
   "closed_by": null,
   "created_at": "2026-12-21T22:06:14Z",
   "draft": false,
   "e_tag": "\"15c204b5deaca01b6d8fe54a2c69c0a5984f386cd88a26ba9597d2bb54305749\"",
   "head": {
-    "ref": "2.2_14_h858c66"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-traminer-feedstock/pull/24",
   "id": 5961915013,
-  "labels": [],
-  "last_fetched": "2026-12-29T15:18:41.745278Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 2225211342,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwyMjI1MjExMzQy",
+      "url": "https://api.github.com/repos/conda-forge/r-traminer-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T18:16:10.725678Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T18:15:25Z",
   "number": 24,
-  "state": "open",
-  "updated_at": "2026-12-21T22:31:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T18:15:28Z"
 }

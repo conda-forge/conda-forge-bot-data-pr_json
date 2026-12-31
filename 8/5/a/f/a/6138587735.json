@@ -1,29 +1,41 @@
 {
-  "ETag": "\"72cb444598c178f85b25b6e0773f09e9bcc59521df875bcb8e41eb7620b9b642\"",
-  "Last-Modified": "Wed, 30 Dec 2026 08:36:38 GMT",
+  "ETag": "\"700814eb6571ede75d509a235549ca59080fda4716ed9f13b8bbaa6773c2d53f\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:18:29 GMT",
   "base": {
     "repo": {
       "name": "weakrefmethod-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:18:29Z",
   "closed_by": null,
   "created_at": "2026-12-30T08:34:52Z",
   "draft": false,
   "e_tag": "\"2c1a170a3c59533aab701dc7c3761ca895fd4bcfad5c82b01f85880c6df688f6\"",
   "head": {
-    "ref": "noarch_python_min-migration-1_h66a3da"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/weakrefmethod-feedstock/pull/4",
   "id": 6138587735,
-  "labels": [],
-  "last_fetched": "2026-12-30T09:32:34.003939Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3192024318,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTkyMDI0MzE4",
+      "url": "https://api.github.com/repos/conda-forge/weakrefmethod-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T04:18:30.208169Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T04:18:29Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2026-12-30T08:36:38Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:18:29Z"
 }

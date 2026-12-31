@@ -1,6 +1,6 @@
 {
-  "ETag": "\"c4ed0a90c09574f51257261cd34ed7c9ffec4a4b239ae20241168e9e4c0e3e9b\"",
-  "Last-Modified": "Wed, 30 Dec 2026 09:11:44 GMT",
+  "ETag": "\"f43b141313a13c2300bfaa4966dde19b6d282193d5d76ffde9ecdd764b733ef8\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:51:46 GMT",
   "base": {
     "repo": {
       "name": "mxtools-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/mxtools-feedstock/pull/19",
   "id": 6139115397,
-  "labels": [],
-  "last_fetched": "2026-12-30T10:58:12.839463Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3660340370,
+      "name": "automerge",
+      "node_id": "LA_kwDOGj8WNM7aLFyS",
+      "url": "https://api.github.com/repos/conda-forge/mxtools-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T02:52:09.201701Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 19,
   "state": "open",
-  "updated_at": "2026-12-30T09:11:44Z"
+  "updated_at": "2026-12-31T02:51:46Z"
 }

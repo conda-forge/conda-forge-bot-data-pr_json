@@ -1,27 +1,29 @@
 {
+  "ETag": "\"73b1026e4167d8063cf029eaf13a4548f4d8174a52912310f47ffec613a13959\"",
+  "Last-Modified": "Thu, 31 Dec 2026 08:07:24 GMT",
   "base": {
     "repo": {
       "name": "nab-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T08:07:24Z",
   "closed_by": null,
   "created_at": "2026-12-31T06:54:48Z",
   "draft": false,
   "e_tag": "\"514ab56086050be8c8316e8b993c27459ebba3af563d1b72fc2be2d5f4938d04\"",
   "head": {
-    "ref": "0.0.35_ha0cdb8"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/nab-feedstock/pull/1",
   "id": 6158585105,
   "labels": [],
-  "last_fetched": "2026-12-31T06:54:49.536298",
+  "last_fetched": "2026-12-31T08:09:01.769061Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T08:07:24Z",
   "number": 1,
-  "state": "open",
-  "updated_at": "2026-12-31T06:54:48Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T08:07:24Z"
 }

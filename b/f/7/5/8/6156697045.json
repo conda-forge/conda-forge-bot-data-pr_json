@@ -1,27 +1,29 @@
 {
+  "ETag": "\"fe1e63cdd0ad471069fb53152bd8fbea000665767360d4fe86a400a7de631c6a\"",
+  "Last-Modified": "Thu, 31 Dec 2026 04:20:47 GMT",
   "base": {
     "repo": {
       "name": "hyperframes-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T04:20:43Z",
   "closed_by": null,
   "created_at": "2026-12-31T04:14:00Z",
   "draft": false,
   "e_tag": "\"f21b9477f2e4b49962f84c9cf777a4db2172ff44eb3566c011b58ea544c16516\"",
   "head": {
-    "ref": "0.10.84_ha6ce03"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hyperframes-feedstock/pull/214",
   "id": 6156697045,
   "labels": [],
-  "last_fetched": "2026-12-31T04:14:01.640950",
+  "last_fetched": "2026-12-31T04:22:19.278337Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2026-12-31T04:20:43Z",
   "number": 214,
-  "state": "open",
-  "updated_at": "2026-12-31T04:14:00Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T04:20:47Z"
 }

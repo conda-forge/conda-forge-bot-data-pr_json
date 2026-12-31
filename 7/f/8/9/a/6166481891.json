@@ -1,6 +1,6 @@
 {
-  "ETag": "\"00b0e661e8fe3a3b89f2db705006aa2e09a91369faaa2e0ab88fdfe4f9e9997c\"",
-  "Last-Modified": "Thu, 31 Dec 2026 16:35:00 GMT",
+  "ETag": "\"3672d0496205c422ef6996ee46047e6d7903cf18da03a0b4ecee646849956745\"",
+  "Last-Modified": "Thu, 31 Dec 2026 18:56:10 GMT",
   "base": {
     "repo": {
       "name": "aioquic-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/aioquic-feedstock/pull/23",
   "id": 6166481891,
-  "labels": [],
-  "last_fetched": "2026-12-31T17:16:45.623872Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 7333903555,
+      "name": "automerge",
+      "node_id": "LA_kwDOMj69RM8AAAABtSJ8ww",
+      "url": "https://api.github.com/repos/conda-forge/aioquic-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T18:57:48.016820Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 23,
   "state": "open",
-  "updated_at": "2026-12-31T16:35:00Z"
+  "updated_at": "2026-12-31T18:56:10Z"
 }

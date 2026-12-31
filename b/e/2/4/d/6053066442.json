@@ -1,29 +1,41 @@
 {
-  "ETag": "\"0313a6edffd328329ab55dcebc84fafbc57c6504ed7afd71c76de6c2384e096e\"",
-  "Last-Modified": "Fri, 25 Dec 2026 20:02:11 GMT",
+  "ETag": "\"198accdb48a0bb8ca1e816ad46308bbca674caba5cce29cccf8d46a0be6ca62c\"",
+  "Last-Modified": "Thu, 31 Dec 2026 08:08:03 GMT",
   "base": {
     "repo": {
       "name": "r-lwgeom-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2026-12-31T08:08:00Z",
   "closed_by": null,
   "created_at": "2026-12-25T20:00:20Z",
   "draft": false,
   "e_tag": "\"cb1dd1b8387e8fa95320c8b32d1b6cd079e23b9fe185df9e9d8b4787f9f1c046\"",
   "head": {
-    "ref": "rebuild-geos3151-0-1_h7180f7"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-lwgeom-feedstock/pull/76",
   "id": 6053066442,
-  "labels": [],
-  "last_fetched": "2026-12-25T22:16:25.625220Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891249922,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMjQ5OTIy",
+      "url": "https://api.github.com/repos/conda-forge/r-lwgeom-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T08:08:39.268372Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2026-12-31T08:08:00Z",
   "number": 76,
-  "state": "open",
-  "updated_at": "2026-12-25T20:02:11Z"
+  "state": "closed",
+  "updated_at": "2026-12-31T08:08:03Z"
 }

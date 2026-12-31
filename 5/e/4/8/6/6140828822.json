@@ -1,6 +1,6 @@
 {
-  "ETag": "\"ed2cba99452c82978fa2897a41c195a6bfcbba54d1a13dd64a44a2fd3b788d77\"",
-  "Last-Modified": "Wed, 30 Dec 2026 11:00:22 GMT",
+  "ETag": "\"190fa28297ac54f172ed90ebbb8d55a4870b59051eb66eb9debdaea056094a4d\"",
+  "Last-Modified": "Thu, 31 Dec 2026 02:25:06 GMT",
   "base": {
     "repo": {
       "name": "amostra-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/amostra-feedstock/pull/8",
   "id": 6140828822,
-  "labels": [],
-  "last_fetched": "2026-12-30T15:29:37.032902Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3118428361,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTE4NDI4MzYx",
+      "url": "https://api.github.com/repos/conda-forge/amostra-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2026-12-31T02:25:19.672664Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 8,
   "state": "open",
-  "updated_at": "2026-12-30T11:00:22Z"
+  "updated_at": "2026-12-31T02:25:06Z"
 }

@@ -1,18 +1,18 @@
 {
-  "ETag": "\"8666608d79d79907d21178fd3b04e852b2e8f77e4f317546f7af79df18e5771e\"",
-  "Last-Modified": "Fri, 01 Jan 2027 02:46:16 GMT",
+  "ETag": "\"9e9c2db14a0ded0044a341561a92a9360356c1dde549ad757693f8fc2f5df3e7\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:54:05 GMT",
   "base": {
     "repo": {
       "name": "av-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T02:54:02Z",
   "closed_by": null,
   "created_at": "2027-01-01T02:22:44Z",
   "draft": false,
   "e_tag": "\"cf8616a5a9939c346dcce5d3a7a1fe2be73caf99b85cc1f8f63bbadf2e0faefe\"",
   "head": {
-    "ref": "19.2.0_h25727f"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/av-feedstock/pull/115",
   "id": 6173415298,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/av-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2027-01-01T02:47:54.230807Z",
+  "last_fetched": "2027-01-01T02:55:41.173597Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T02:54:02Z",
   "number": 115,
-  "state": "open",
-  "updated_at": "2027-01-01T02:46:16Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T02:54:05Z"
 }

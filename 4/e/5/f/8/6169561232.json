@@ -1,18 +1,18 @@
 {
-  "ETag": "\"3b34a8319f17fa3b590d414be7be57aabf0c7c1c07ff0998487258bec69af9f5\"",
-  "Last-Modified": "Fri, 01 Jan 2027 16:53:17 GMT",
+  "ETag": "\"ac5f02e84b060a59f0b26b952f71b674a5550bf793fe07158af156aa77a4ec22\"",
+  "Last-Modified": "Fri, 01 Jan 2027 17:13:16 GMT",
   "base": {
     "repo": {
       "name": "rsop-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T17:13:14Z",
   "closed_by": null,
   "created_at": "2026-12-31T20:21:02Z",
   "draft": false,
   "e_tag": "\"acc6c328d3f5e66fa3a42107acc622ddd6598489542115efad8de7de07edf73d\"",
   "head": {
-    "ref": "0.15.0_he4a5f6"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/rsop-feedstock/pull/10",
   "id": 6169561232,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/rsop-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2027-01-01T16:54:48.137293Z",
+  "last_fetched": "2027-01-01T17:14:37.967554Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T17:13:14Z",
   "number": 10,
-  "state": "open",
-  "updated_at": "2027-01-01T16:53:17Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T17:13:16Z"
 }

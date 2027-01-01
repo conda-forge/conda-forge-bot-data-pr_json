@@ -1,29 +1,41 @@
 {
-  "ETag": "\"051328e59642594afd70452bff7fb7a6e465222d7c67109791eaaf75237898f8\"",
-  "Last-Modified": "Fri, 01 Jan 2027 04:02:34 GMT",
+  "ETag": "\"da26433b0ebe7b08afb09fdd006ea1e54f5b9ad8a3e35d6fbf55b94068f678a3\"",
+  "Last-Modified": "Fri, 01 Jan 2027 05:23:00 GMT",
   "base": {
     "repo": {
       "name": "dkx-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T05:22:56Z",
   "closed_by": null,
   "created_at": "2026-12-26T16:28:59Z",
   "draft": false,
   "e_tag": "\"c2b901db597516c9e166a4ecb614e60616a0aea23db765e7b65db66c535a25ca\"",
   "head": {
-    "ref": "3.1.0_he0f05c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dkx-feedstock/pull/25",
   "id": 6066443332,
-  "labels": [],
-  "last_fetched": "2027-01-01T04:58:22.597059Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11779730643,
+      "name": "automerge",
+      "node_id": "LA_kwDOTzA-0s8AAAACviBs0w",
+      "url": "https://api.github.com/repos/conda-forge/dkx-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-01T05:23:48.116166Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T05:22:56Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2027-01-01T04:02:34Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T05:23:00Z"
 }

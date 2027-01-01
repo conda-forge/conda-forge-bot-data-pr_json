@@ -1,29 +1,29 @@
 {
-  "ETag": "\"696f8a2ed7490ba1b27113067842f157cc7ebdc9e5aaa0a6f33455c51ab255f4\"",
-  "Last-Modified": "Thu, 31 Dec 2026 23:12:58 GMT",
+  "ETag": "\"a533d376436c7789acb5c9ec625698ca0b14faf9091f8c8173f9d5872fe599d5\"",
+  "Last-Modified": "Fri, 01 Jan 2027 17:42:05 GMT",
   "base": {
     "repo": {
       "name": "fastapi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T17:42:05Z",
   "closed_by": null,
   "created_at": "2026-12-31T23:11:17Z",
   "draft": false,
   "e_tag": "\"183c5efec6e6c5afd22153e21e341346c4b391af65fd097712530dae39611799\"",
   "head": {
-    "ref": "0.170.9_h53f2a1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fastapi-feedstock/pull/287",
   "id": 6171459345,
   "labels": [],
-  "last_fetched": "2027-01-01T05:43:04.319761Z",
+  "last_fetched": "2027-01-01T17:43:18.518658Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T17:42:05Z",
   "number": 287,
-  "state": "open",
-  "updated_at": "2026-12-31T23:12:58Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T17:42:05Z"
 }

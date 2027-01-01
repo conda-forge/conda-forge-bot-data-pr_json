@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6261a690c6f5fdca29666598d9be93b2cef455cd3ff4e92d08e618841d05225d\"",
+  "Last-Modified": "Fri, 01 Jan 2027 15:28:15 GMT",
   "base": {
     "repo": {
       "name": "gekko-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T15:28:11Z",
   "closed_by": null,
   "created_at": "2027-01-01T15:26:01Z",
   "draft": false,
   "e_tag": "\"b786711502f363693cc5c97918eac4a6e81ea59eb3f9d3acbc7737bdbb72cab3\"",
   "head": {
-    "ref": "2.0.1_h5df744"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/gekko-feedstock/pull/13",
   "id": 6181242819,
   "labels": [],
-  "last_fetched": "2027-01-01T15:26:02.065532",
+  "last_fetched": "2027-01-01T15:29:23.347068Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T15:28:11Z",
   "number": 13,
-  "state": "open",
-  "updated_at": "2027-01-01T15:26:01Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T15:28:15Z"
 }

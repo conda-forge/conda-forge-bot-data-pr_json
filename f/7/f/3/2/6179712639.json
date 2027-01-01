@@ -1,27 +1,29 @@
 {
+  "ETag": "\"c407528e5ea880bc30c28e5f482dbefef8e76a61eaed913aea5c3b35fdd704d1\"",
+  "Last-Modified": "Fri, 01 Jan 2027 13:18:10 GMT",
   "base": {
     "repo": {
       "name": "peppy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T13:18:07Z",
   "closed_by": null,
   "created_at": "2027-01-01T13:15:57Z",
   "draft": false,
   "e_tag": "\"503850002b6520358a7d96317d0d77c552d0579190e244749ab2733050c00ee7\"",
   "head": {
-    "ref": "0.51.0_hdffec5"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/peppy-feedstock/pull/37",
   "id": 6179712639,
   "labels": [],
-  "last_fetched": "2027-01-01T13:15:58.570030",
+  "last_fetched": "2027-01-01T13:19:41.758866Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T13:18:07Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2027-01-01T13:15:57Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T13:18:10Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"8ee01c91da25f3cdc1cb300c0f70552c9c199484996bc2687490533b80578340\"",
+  "Last-Modified": "Fri, 01 Jan 2027 12:58:18 GMT",
   "base": {
     "repo": {
       "name": "quacc-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T12:58:14Z",
   "closed_by": null,
   "created_at": "2027-01-01T12:56:08Z",
   "draft": false,
   "e_tag": "\"a181a49b8e50e3e86ee428409c6b64f8173abc858db029d21fa114f7345e4e01\"",
   "head": {
-    "ref": "1.17.0_ha13379"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/quacc-feedstock/pull/96",
   "id": 6179487809,
   "labels": [],
-  "last_fetched": "2027-01-01T12:56:09.177689",
+  "last_fetched": "2027-01-01T12:59:54.202125Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T12:58:14Z",
   "number": 96,
-  "state": "open",
-  "updated_at": "2027-01-01T12:56:08Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T12:58:18Z"
 }

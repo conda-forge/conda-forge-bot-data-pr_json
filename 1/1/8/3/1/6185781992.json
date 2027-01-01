@@ -1,27 +1,29 @@
 {
+  "ETag": "\"666be05fc2e0542afece72658ab0c4d8f36f263176a12776df3163a530db6f4f\"",
+  "Last-Modified": "Fri, 01 Jan 2027 21:40:12 GMT",
   "base": {
     "repo": {
       "name": "elicito-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T21:40:08Z",
   "closed_by": null,
   "created_at": "2027-01-01T21:37:38Z",
   "draft": false,
   "e_tag": "\"b70618b5b1e9891547d1fa1d1eac7dd3112eaf1eb6c70bd14da1e35a93720b5c\"",
   "head": {
-    "ref": "0.11.0_h80cefd"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/elicito-feedstock/pull/15",
   "id": 6185781992,
   "labels": [],
-  "last_fetched": "2027-01-01T21:37:39.596627",
+  "last_fetched": "2027-01-01T21:41:16.759160Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T21:40:08Z",
   "number": 15,
-  "state": "open",
-  "updated_at": "2027-01-01T21:37:38Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T21:40:12Z"
 }

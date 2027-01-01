@@ -1,4 +1,6 @@
 {
+  "ETag": "\"18958693c701c54956d315bc67447e66343e4c9cae87f39467275df0da30bf13\"",
+  "Last-Modified": "Fri, 01 Jan 2027 21:08:15 GMT",
   "base": {
     "repo": {
       "name": "demoji-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/demoji-feedstock/pull/3",
   "id": 6185309578,
-  "labels": [],
-  "last_fetched": "2027-01-01T20:57:21.474963",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6839528288,
+      "name": "automerge",
+      "node_id": "LA_kwDOLv4hks8AAAABl6rrYA",
+      "url": "https://api.github.com/repos/conda-forge/demoji-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-01T21:09:17.172146Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 3,
   "state": "open",
-  "updated_at": "2027-01-01T20:57:20Z"
+  "updated_at": "2027-01-01T21:08:15Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"5337d5a09c8738d410b08067eedaca5a5a62012772b1d3366af8a678443f644b\"",
+  "Last-Modified": "Fri, 01 Jan 2027 17:40:09 GMT",
   "base": {
     "repo": {
       "name": "quill-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T17:40:04Z",
   "closed_by": null,
   "created_at": "2027-01-01T17:34:45Z",
   "draft": false,
   "e_tag": "\"7954b1beb0259fd4d159fc5edeb2156057c801f6fa10c76c1b512d75ec113cb0\"",
   "head": {
-    "ref": "15.0.0_h71866c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/quill-feedstock/pull/47",
   "id": 6182854993,
   "labels": [],
-  "last_fetched": "2027-01-01T17:34:46.151872",
+  "last_fetched": "2027-01-01T17:41:20.298553Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T17:40:04Z",
   "number": 47,
-  "state": "open",
-  "updated_at": "2027-01-01T17:34:45Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T17:40:09Z"
 }

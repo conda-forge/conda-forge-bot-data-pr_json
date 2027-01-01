@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9d81ea57bedb3584cc3ebdaf02565aced1caf8962edfc8c379f96e5c130ff80d\"",
+  "Last-Modified": "Fri, 01 Jan 2027 00:35:20 GMT",
   "base": {
     "repo": {
       "name": "r-bien-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T00:35:17Z",
   "closed_by": null,
   "created_at": "2027-01-01T00:32:38Z",
   "draft": false,
   "e_tag": "\"96e9e1b384c9b4b32854f8189f2404b9220f4d3613d4b61700cab44e84f52bf6\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_heaeedb"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bien-feedstock/pull/5",
   "id": 6172325076,
   "labels": [],
-  "last_fetched": "2027-01-01T00:32:39.497082",
+  "last_fetched": "2027-01-01T00:36:34.007398Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T00:35:17Z",
   "number": 5,
-  "state": "open",
-  "updated_at": "2027-01-01T00:32:38Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T00:35:20Z"
 }

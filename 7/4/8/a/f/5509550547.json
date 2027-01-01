@@ -1,6 +1,6 @@
 {
-  "ETag": "\"b3921ba1a70de201a7189b8a7cd2360ee8b826502502464782ddb11825c8de39\"",
-  "Last-Modified": "Fri, 01 Jan 2027 05:17:49 GMT",
+  "ETag": "\"8aca437c3652e1484bbedd226b52701b4889e2b01fee35ae25f7cf9f622f9fbd\"",
+  "Last-Modified": "Fri, 01 Jan 2027 05:17:47 GMT",
   "base": {
     "repo": {
       "name": "r-seurat-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/r-seurat-feedstock/pull/59",
   "id": 5509550547,
-  "labels": [],
-  "last_fetched": "2027-01-01T05:18:54.943650Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-01T05:17:50.165620Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 59,
   "state": "closed",
-  "updated_at": "2027-01-01T05:17:49Z"
+  "updated_at": "2027-01-01T05:17:47Z"
 }

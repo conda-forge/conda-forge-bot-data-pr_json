@@ -1,6 +1,6 @@
 {
-  "ETag": "\"aa8b5e1e281ab11ec16a5633290b53997b15537b4b8200d983b74e96f03a8cb7\"",
-  "Last-Modified": "Sun, 22 Nov 2026 19:16:59 GMT",
+  "ETag": "\"538776c753434a934d371c808762f62cc70619ee084859a0d6e788b2fb6608dd\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:41:51 GMT",
   "base": {
     "repo": {
       "name": "fill-voids-feedstock"
@@ -15,8 +15,20 @@
   },
   "html_url": "https://github.com/conda-forge/fill-voids-feedstock/pull/11",
   "id": 4535896351,
-  "labels": [],
-  "last_fetched": "2026-12-28T15:44:24.953581Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8791483257,
+      "name": "automerge",
+      "node_id": "LA_kwDOO8oiTc8AAAACDANjeQ",
+      "url": "https://api.github.com/repos/conda-forge/fill-voids-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-01T02:43:17.390681Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -24,5 +36,5 @@
   "merged_at": null,
   "number": 11,
   "state": "open",
-  "updated_at": "2026-09-15T13:42:16Z"
+  "updated_at": "2027-01-01T02:41:51Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"498e2ca74de61983ba28aaf0e2d348d96964be0f92f4229e5d6469b43ac2f3b3\"",
+  "Last-Modified": "Fri, 01 Jan 2027 14:38:08 GMT",
   "base": {
     "repo": {
       "name": "typos-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T14:38:05Z",
   "closed_by": null,
   "created_at": "2027-01-01T14:30:30Z",
   "draft": false,
   "e_tag": "\"ec250be5c1dfa4f6ebc1f7a80cfe0b492114fc4637bde8ca18fec0deccf8e2e2\"",
   "head": {
-    "ref": "1.54.0_h4fe42c"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/typos-feedstock/pull/165",
   "id": 6180589689,
   "labels": [],
-  "last_fetched": "2027-01-01T14:30:30.871654",
+  "last_fetched": "2027-01-01T14:39:41.410440Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T14:38:04Z",
   "number": 165,
-  "state": "open",
-  "updated_at": "2027-01-01T14:30:30Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T14:38:08Z"
 }

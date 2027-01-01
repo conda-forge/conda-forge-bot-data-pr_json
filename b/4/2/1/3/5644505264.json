@@ -1,6 +1,6 @@
 {
-  "ETag": "\"4708aa18390632e2b38f25bb71ef62e8f70f0f13cc7842865dff6c511d9f22f1\"",
-  "Last-Modified": "Fri, 01 Jan 2027 18:58:20 GMT",
+  "ETag": "\"bc948d8b3aeef76c5023ee1e5cf65b135a2328413cc3a2d5154ec47f2a05b778\"",
+  "Last-Modified": "Fri, 01 Jan 2027 18:58:17 GMT",
   "base": {
     "repo": {
       "name": "qgis-feedstock"
@@ -16,8 +16,12 @@
   },
   "html_url": "https://github.com/conda-forge/qgis-feedstock/pull/631",
   "id": 5644505264,
-  "labels": [],
-  "last_fetched": "2027-01-01T18:59:41.294626Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-01T18:58:20.368655Z",
   "last_modified": null,
   "mergeable": false,
   "mergeable_state": "dirty",
@@ -25,5 +29,5 @@
   "merged_at": null,
   "number": 631,
   "state": "closed",
-  "updated_at": "2027-01-01T18:58:20Z"
+  "updated_at": "2027-01-01T18:58:17Z"
 }

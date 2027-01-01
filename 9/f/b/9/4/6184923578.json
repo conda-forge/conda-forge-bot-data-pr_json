@@ -1,27 +1,29 @@
 {
+  "ETag": "\"9f1d3fb83d9b0c5df6fe695afd870031176398da536a7c807fe950e9a4b90326\"",
+  "Last-Modified": "Fri, 01 Jan 2027 20:48:55 GMT",
   "base": {
     "repo": {
       "name": "hijridate-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T20:48:55Z",
   "closed_by": null,
   "created_at": "2027-01-01T20:24:56Z",
   "draft": false,
   "e_tag": "\"372945ba53c38621f1fd09d7a35242f8517795139005cec1fa9f4c1ad770e868\"",
   "head": {
-    "ref": "2.8.0_hd65a5e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hijridate-feedstock/pull/7",
   "id": 6184923578,
   "labels": [],
-  "last_fetched": "2027-01-01T20:24:57.685986",
+  "last_fetched": "2027-01-01T20:50:31.552170Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T20:48:55Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2027-01-01T20:24:56Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T20:48:55Z"
 }

@@ -1,17 +1,17 @@
 {
-  "ETag": "\"538776c753434a934d371c808762f62cc70619ee084859a0d6e788b2fb6608dd\"",
-  "Last-Modified": "Fri, 01 Jan 2027 02:41:51 GMT",
+  "ETag": "\"14417b4f6e624259917bdb6df2c78a499097b82b032f09ff3afb06b762f32e19\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:47:39 GMT",
   "base": {
     "repo": {
       "name": "fill-voids-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T02:47:36Z",
   "created_at": "2026-09-15T10:23:41Z",
   "draft": false,
   "e_tag": "\"4a3d7425dc4a5cac1b9464bf863b312d5b05099022055b0efaa7cd682cbea623\"",
   "head": {
-    "ref": "rebuild-python315-0-1_h0eb782"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fill-voids-feedstock/pull/11",
   "id": 4535896351,
@@ -28,13 +28,13 @@
       "url": "https://api.github.com/repos/conda-forge/fill-voids-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2027-01-01T02:43:17.390681Z",
+  "last_fetched": "2027-01-01T02:49:32.497688Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T02:47:35Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2027-01-01T02:41:51Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T02:47:39Z"
 }

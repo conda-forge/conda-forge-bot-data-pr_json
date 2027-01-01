@@ -1,27 +1,29 @@
 {
+  "ETag": "\"32b045d921ac7badb87adcff17b0156604640b010a8d5ba9ec60559531603225\"",
+  "Last-Modified": "Fri, 01 Jan 2027 20:04:40 GMT",
   "base": {
     "repo": {
       "name": "dyff-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T20:04:35Z",
   "closed_by": null,
   "created_at": "2027-01-01T20:00:47Z",
   "draft": false,
   "e_tag": "\"9cc0ffb88747ba38802c80c5185517b457a411392c18ae2fcf71e059fe8d78a5\"",
   "head": {
-    "ref": "1.14.0_h11b559"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/dyff-feedstock/pull/39",
   "id": 6184635806,
   "labels": [],
-  "last_fetched": "2027-01-01T20:00:48.372535",
+  "last_fetched": "2027-01-01T20:06:16.852312Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T20:04:35Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2027-01-01T20:00:47Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T20:04:40Z"
 }

@@ -1,29 +1,29 @@
 {
-  "ETag": "\"1ae2eb3575fd813caba5e115cf0801870d17dc3fab8861bdab32ef9aa3804cfc\"",
-  "Last-Modified": "Fri, 01 Jan 2027 07:05:48 GMT",
+  "ETag": "\"f3a9b7506fd25ed6f3a28638b75575bb3f0ad580bc86c088d56577fd632b6e85\"",
+  "Last-Modified": "Fri, 01 Jan 2027 16:33:17 GMT",
   "base": {
     "repo": {
       "name": "patchy-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T16:33:17Z",
   "closed_by": null,
   "created_at": "2027-01-01T07:04:08Z",
   "draft": false,
   "e_tag": "\"1cfad23b1400b18e9a0e3163fbed82f77dd920a9d5bae1565d180c9fe71546f2\"",
   "head": {
-    "ref": "4.0.0_ha157c4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/patchy-feedstock/pull/11",
   "id": 6175927775,
   "labels": [],
-  "last_fetched": "2027-01-01T13:42:25.298836Z",
+  "last_fetched": "2027-01-01T16:34:55.623610Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T16:33:17Z",
   "number": 11,
-  "state": "open",
-  "updated_at": "2027-01-01T07:05:48Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T16:33:17Z"
 }

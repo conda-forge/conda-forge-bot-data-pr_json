@@ -1,27 +1,29 @@
 {
+  "ETag": "\"99b760f77f2585f91da0509129e6cf6a335e5fa4c1c47d57ed4f7f093574a479\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:28:41 GMT",
   "base": {
     "repo": {
       "name": "kitden-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T02:28:41Z",
   "closed_by": null,
   "created_at": "2026-12-31T22:07:43Z",
   "draft": false,
   "e_tag": "\"8767abd7e1b3f3e95eec7536504f9ca1d92e19b51ad07a4a5ec82220595c282e\"",
   "head": {
-    "ref": "2.3.0_he2f1b4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/kitden-feedstock/pull/7",
   "id": 6170800356,
   "labels": [],
-  "last_fetched": "2026-12-31T22:07:44.457000",
+  "last_fetched": "2027-01-01T02:30:11.898205Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T02:28:41Z",
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-12-31T22:07:43Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T02:28:41Z"
 }

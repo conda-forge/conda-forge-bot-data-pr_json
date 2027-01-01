@@ -1,6 +1,6 @@
 {
-  "ETag": "\"237b4bab40771cc975ff37ed03d0ec2cea23eb88457c22d801d0b2b18ebb1adb\"",
-  "Last-Modified": "Fri, 01 Jan 2027 00:26:59 GMT",
+  "ETag": "\"96fe3fabfc1a8b9cd0b4d6f99abea911602487288a607917c4670f4cce50452e\"",
+  "Last-Modified": "Fri, 01 Jan 2027 17:27:05 GMT",
   "base": {
     "repo": {
       "name": "rsop-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/rsop-feedstock/pull/11",
   "id": 6172231212,
-  "labels": [],
-  "last_fetched": "2027-01-01T03:22:26.057106Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 11534513818,
+      "name": "automerge",
+      "node_id": "LA_kwDOTZq4jM8AAAACr4K2mg",
+      "url": "https://api.github.com/repos/conda-forge/rsop-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-01T17:28:45.697924Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 11,
   "state": "open",
-  "updated_at": "2027-01-01T00:26:59Z"
+  "updated_at": "2027-01-01T17:27:05Z"
 }

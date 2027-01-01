@@ -1,27 +1,29 @@
 {
+  "ETag": "\"1b1a3a7776b70986fe21e72e54dca7b2f36b681b9abf4e42d36af438094e5eb6\"",
+  "Last-Modified": "Fri, 01 Jan 2027 18:25:53 GMT",
   "base": {
     "repo": {
       "name": "python-box-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T18:25:49Z",
   "closed_by": null,
   "created_at": "2027-01-01T18:18:22Z",
   "draft": false,
   "e_tag": "\"7157c9707ab134253df6664af800e8c6936a0f3183639342ad6d772cd899db29\"",
   "head": {
-    "ref": "8.3.1_h5be8a1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/python-box-feedstock/pull/70",
   "id": 6183389184,
   "labels": [],
-  "last_fetched": "2027-01-01T18:18:22.927424",
+  "last_fetched": "2027-01-01T18:27:36.649331Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T18:25:49Z",
   "number": 70,
-  "state": "open",
-  "updated_at": "2027-01-01T18:18:22Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T18:25:53Z"
 }

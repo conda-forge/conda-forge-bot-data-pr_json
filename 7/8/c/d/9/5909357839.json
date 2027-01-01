@@ -1,13 +1,13 @@
 {
-  "ETag": "\"7678ac08cd5ca72f1d956ed5acee42408805dc0ede9cd99e5a4541a035fe4c14\"",
-  "Last-Modified": "Fri, 18 Dec 2026 14:57:01 GMT",
+  "ETag": "\"e9afd1d38949945c35e729041c8d230e3279acdc82c9f68c331f2dbdf2709ac2\"",
+  "Last-Modified": "Fri, 01 Jan 2027 23:15:52 GMT",
   "base": {
     "repo": {
       "name": "pyreadline3-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2027-01-01T23:15:52Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-12-18T14:55:31Z",
   "draft": false,
   "e_tag": "\"dc7c10da9cd900cb821cca46fc57f3fa8e3e25eaca44612673cccc35a3103a81\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/pyreadline3-feedstock/pull/23",
   "id": 5909357839,
-  "labels": [],
-  "last_fetched": "2026-12-25T21:59:36.745808Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-01T23:15:55.587601Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 23,
-  "state": "open",
-  "updated_at": "2026-12-18T14:57:01Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T23:15:52Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d1ed8c62548931daabec79e899544e643484377338c78a74bb557c267af62bf4\"",
+  "Last-Modified": "Fri, 01 Jan 2027 04:00:22 GMT",
   "base": {
     "repo": {
       "name": "r-enmeval-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T04:00:18Z",
   "closed_by": null,
   "created_at": "2027-01-01T03:57:49Z",
   "draft": false,
   "e_tag": "\"f35e47b62c4e8e4bde7ccf009c1c2e4cc6fd798f78781151d4087992c293e718\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hc52c23"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-enmeval-feedstock/pull/14",
   "id": 6174265463,
   "labels": [],
-  "last_fetched": "2027-01-01T03:57:49.765364",
+  "last_fetched": "2027-01-01T04:02:04.237392Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T04:00:18Z",
   "number": 14,
-  "state": "open",
-  "updated_at": "2027-01-01T03:57:49Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T04:00:22Z"
 }

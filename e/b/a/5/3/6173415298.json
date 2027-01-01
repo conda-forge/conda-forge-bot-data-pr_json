@@ -1,6 +1,6 @@
 {
-  "ETag": "\"81e1fc0a04f18050402692b6d811f167ad5e2b9a01c9480017f29bd47078509a\"",
-  "Last-Modified": "Fri, 01 Jan 2027 02:39:23 GMT",
+  "ETag": "\"8666608d79d79907d21178fd3b04e852b2e8f77e4f317546f7af79df18e5771e\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:46:16 GMT",
   "base": {
     "repo": {
       "name": "av-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/av-feedstock/pull/115",
   "id": 6173415298,
-  "labels": [],
-  "last_fetched": "2027-01-01T02:43:03.601054Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1890796282,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkwNzk2Mjgy",
+      "url": "https://api.github.com/repos/conda-forge/av-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-01T02:47:54.230807Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 115,
   "state": "open",
-  "updated_at": "2027-01-01T02:39:23Z"
+  "updated_at": "2027-01-01T02:46:16Z"
 }

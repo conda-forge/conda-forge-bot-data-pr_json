@@ -1,29 +1,29 @@
 {
-  "ETag": "\"9e6a2a052f62799689cba1d73df8672239ed4386b2f0a3594b1c6ba6e57503bc\"",
-  "Last-Modified": "Thu, 31 Dec 2026 23:31:46 GMT",
+  "ETag": "\"4275f9092b229e3c421f54ba23a4499b3463353bd100a606c578b47a9075cb63\"",
+  "Last-Modified": "Fri, 01 Jan 2027 19:30:16 GMT",
   "base": {
     "repo": {
       "name": "hugo-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T19:30:16Z",
   "closed_by": null,
   "created_at": "2026-12-31T23:29:52Z",
   "draft": false,
   "e_tag": "\"90432e11ac39e7d1b4065727ccf735eafeeeceb6c7ab1495366bb73d40f094b1\"",
   "head": {
-    "ref": "0.174.0_h69fe2b"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/hugo-feedstock/pull/169",
   "id": 6171638315,
   "labels": [],
-  "last_fetched": "2027-01-01T04:32:02.413916Z",
+  "last_fetched": "2027-01-01T19:32:05.861079Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T19:30:16Z",
   "number": 169,
-  "state": "open",
-  "updated_at": "2026-12-31T23:31:46Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T19:30:16Z"
 }

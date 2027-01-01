@@ -1,27 +1,29 @@
 {
+  "ETag": "\"a259838a185660a303b056f03c2144402e757478caeb8cea85a907b0239d2bd5\"",
+  "Last-Modified": "Fri, 01 Jan 2027 16:46:34 GMT",
   "base": {
     "repo": {
       "name": "power-grid-model-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T16:46:30Z",
   "closed_by": null,
   "created_at": "2027-01-01T16:35:25Z",
   "draft": false,
   "e_tag": "\"da25ca8133352aaa6d64521d5603f4780f2208c0bb8548102614b8dff643c83d\"",
   "head": {
-    "ref": "1.13.267_h17f4c0"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/power-grid-model-feedstock/pull/732",
   "id": 6182109013,
   "labels": [],
-  "last_fetched": "2027-01-01T16:35:25.984076",
+  "last_fetched": "2027-01-01T16:48:08.260347Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T16:46:30Z",
   "number": 732,
-  "state": "open",
-  "updated_at": "2027-01-01T16:35:25Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T16:46:34Z"
 }

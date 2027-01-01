@@ -1,13 +1,13 @@
 {
-  "ETag": "\"6299b693ade497bb49d1fe3300448b23360fc7e5896f1e22d5bf2429808408db\"",
-  "Last-Modified": "Thu, 26 Nov 2026 12:18:43 GMT",
+  "ETag": "\"a7968f1bf6cb0b78956bcb9b5ecac75c3883beaca6cc948cb29cb6c64c8d49af\"",
+  "Last-Modified": "Fri, 01 Jan 2027 13:58:24 GMT",
   "base": {
     "repo": {
       "name": "cloudini-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2027-01-01T13:58:24Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2026-11-26T12:18:42Z",
   "draft": false,
   "e_tag": "\"6cf19a8ca9a5db903055d1f87d3ca6217f931770e41bcfea6b42592b6d7f60d4\"",
@@ -16,14 +16,18 @@
   },
   "html_url": "https://github.com/conda-forge/cloudini-feedstock/pull/7",
   "id": 5509888841,
-  "labels": [],
-  "last_fetched": "2026-12-25T09:58:52.455895Z",
+  "labels": [
+    {
+      "name": "bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-01T13:58:27.410651Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 7,
-  "state": "open",
-  "updated_at": "2026-11-26T12:20:10Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T13:58:24Z"
 }

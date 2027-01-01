@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7b245feb7f7b15689eb8d975932239823a2f436dd652a4b469052e968e15813e\"",
+  "Last-Modified": "Fri, 01 Jan 2027 08:52:56 GMT",
   "base": {
     "repo": {
       "name": "tombi-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T08:52:52Z",
   "closed_by": null,
   "created_at": "2027-01-01T08:35:04Z",
   "draft": false,
   "e_tag": "\"94438399ed9d7524e22b7d643a5ba6efd909a78e4ca75f471c8b5245b6f8bef3\"",
   "head": {
-    "ref": "1.12.12_h0e4b2d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/tombi-feedstock/pull/234",
   "id": 6176787339,
   "labels": [],
-  "last_fetched": "2027-01-01T08:35:05.420754",
+  "last_fetched": "2027-01-01T08:54:18.763369Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T08:52:52Z",
   "number": 234,
-  "state": "open",
-  "updated_at": "2027-01-01T08:35:04Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T08:52:56Z"
 }

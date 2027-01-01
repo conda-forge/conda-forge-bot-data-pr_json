@@ -1,29 +1,29 @@
 {
-  "ETag": "\"b3af59a4e16fa00130ddd22e3f363244aa10f5280e41273a73a216386fc970e7\"",
-  "Last-Modified": "Fri, 01 Jan 2027 08:39:54 GMT",
+  "ETag": "\"e29f0f5b2acdb43e712272874c30777b1011dab73a057d11d4cd0c82cb956510\"",
+  "Last-Modified": "Fri, 01 Jan 2027 16:32:52 GMT",
   "base": {
     "repo": {
       "name": "arxiv-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T16:32:51Z",
   "closed_by": null,
   "created_at": "2027-01-01T08:38:06Z",
   "draft": false,
   "e_tag": "\"a31f0ff64e8bee259cd4623423376938a33d19a46936ec90268cc48dea200d9d\"",
   "head": {
-    "ref": "4.1.2_he3cf02"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/arxiv-feedstock/pull/28",
   "id": 6176814957,
   "labels": [],
-  "last_fetched": "2027-01-01T09:31:08.376456Z",
+  "last_fetched": "2027-01-01T16:34:37.129467Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-01T16:32:51Z",
   "number": 28,
-  "state": "open",
-  "updated_at": "2027-01-01T08:39:54Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T16:32:52Z"
 }

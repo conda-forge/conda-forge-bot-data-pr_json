@@ -1,13 +1,13 @@
 {
-  "ETag": "\"586f487127df61480acab34401df8e4a694e60dea226df61e4cc3c3d708d9d91\"",
-  "Last-Modified": "Fri, 01 Jan 2027 01:04:24 GMT",
+  "ETag": "\"26e9d1a1d81f6d07065d011185fc0f86fa445e4bdc8000b2ddeefeaa79c56534\"",
+  "Last-Modified": "Fri, 01 Jan 2027 02:08:15 GMT",
   "base": {
     "repo": {
       "name": "fastnumbers-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2027-01-01T02:08:15Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2027-01-01T01:02:32Z",
   "draft": false,
   "e_tag": "\"536f7caa8960654c7e4f59e1fbc595e63f6ae87acf8a1fa043fbd0f01e4b1c1b\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/fastnumbers-feedstock/pull/45",
   "id": 6172637365,
-  "labels": [],
-  "last_fetched": "2027-01-01T01:30:05.792085Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 1890875673,
+      "name": "bot-rerun",
+      "node_id": "MDU6TGFiZWwxODkwODc1Njcz",
+      "url": "https://api.github.com/repos/conda-forge/fastnumbers-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-01T02:08:18.596419Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable": false,
+  "mergeable_state": "dirty",
   "merged": false,
   "merged_at": null,
   "number": 45,
-  "state": "open",
-  "updated_at": "2027-01-01T01:04:24Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T02:08:15Z"
 }

@@ -1,27 +1,29 @@
 {
+  "ETag": "\"84dc42e7ba49aab7698763173f111c9e287823a48dc78c8f8d184a537fe0f87d\"",
+  "Last-Modified": "Fri, 01 Jan 2027 01:23:01 GMT",
   "base": {
     "repo": {
       "name": "roifile-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-01T01:23:00Z",
   "closed_by": null,
   "created_at": "2027-01-01T01:19:00Z",
   "draft": false,
   "e_tag": "\"3d4bde3c1103d5415b017d0c721bf481c0826e242559a309e78c98df2b6b7bdb\"",
   "head": {
-    "ref": "2027.1.1_h7c402d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/roifile-feedstock/pull/34",
   "id": 6172801603,
   "labels": [],
-  "last_fetched": "2027-01-01T01:19:01.144038",
+  "last_fetched": "2027-01-01T01:24:08.890704Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-01T01:23:00Z",
   "number": 34,
-  "state": "open",
-  "updated_at": "2027-01-01T01:19:00Z"
+  "state": "closed",
+  "updated_at": "2027-01-01T01:23:01Z"
 }

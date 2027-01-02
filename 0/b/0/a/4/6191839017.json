@@ -1,27 +1,41 @@
 {
+  "ETag": "\"a38759f6cc6081a354c37ebb9f36ad9b75ee8064a08c8c462fa20b8f754fe078\"",
+  "Last-Modified": "Sat, 02 Jan 2027 07:43:54 GMT",
   "base": {
     "repo": {
       "name": "pyspellchecker-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T07:43:50Z",
   "closed_by": null,
   "created_at": "2027-01-02T07:41:51Z",
   "draft": false,
   "e_tag": "\"3ccaf995afd0c3d6b616ca7b1e4dff4ca147c98724f265e51abcc44ffba03422\"",
   "head": {
-    "ref": "0.9.3_ha3cc76"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pyspellchecker-feedstock/pull/25",
   "id": 6191839017,
-  "labels": [],
-  "last_fetched": "2027-01-02T07:41:51.869329",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1907031049,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxOTA3MDMxMDQ5",
+      "url": "https://api.github.com/repos/conda-forge/pyspellchecker-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T07:44:06.108271Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T07:43:50Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2027-01-02T07:41:51Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T07:43:54Z"
 }

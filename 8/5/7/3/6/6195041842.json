@@ -1,18 +1,18 @@
 {
-  "ETag": "\"5ca8f984a83f69f170c93d89b0592d7a3efe37289b79ac2e3d56610c77c3f456\"",
-  "Last-Modified": "Sat, 02 Jan 2027 16:01:14 GMT",
+  "ETag": "\"808288f0306c81eb4f72c197b7de7866d4424307eb8e4a5f5c968ab288072c30\"",
+  "Last-Modified": "Sat, 02 Jan 2027 16:11:23 GMT",
   "base": {
     "repo": {
       "name": "r-leidenalg-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T16:11:21Z",
   "closed_by": null,
   "created_at": "2027-01-02T13:00:17Z",
   "draft": false,
   "e_tag": "\"2e180f84f78a70f09706aff48d1d5c7ade35887d04e764f551393d977b1f3cdb\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_hf9c796"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-leidenalg-feedstock/pull/25",
   "id": 6195041842,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/r-leidenalg-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2027-01-02T16:03:28.571672Z",
+  "last_fetched": "2027-01-02T16:12:49.955408Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T16:11:21Z",
   "number": 25,
-  "state": "open",
-  "updated_at": "2027-01-02T16:01:14Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T16:11:23Z"
 }

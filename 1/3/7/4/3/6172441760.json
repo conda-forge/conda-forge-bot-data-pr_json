@@ -1,6 +1,6 @@
 {
-  "ETag": "\"79afa1798798591948a96d5c433c76c78e4b5d93fd6653633df449e058c6508e\"",
-  "Last-Modified": "Fri, 01 Jan 2027 00:45:51 GMT",
+  "ETag": "\"944a354227ab7857d4b77064c9172443dd6c00754930b7ef15768cfc741a99ed\"",
+  "Last-Modified": "Sat, 02 Jan 2027 11:07:58 GMT",
   "base": {
     "repo": {
       "name": "llvm-spirv-feedstock"
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/llvm-spirv-feedstock/pull/76",
   "id": 6172441760,
-  "labels": [],
-  "last_fetched": "2027-01-01T02:43:37.370970Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 1891014114,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwxODkxMDE0MTE0",
+      "url": "https://api.github.com/repos/conda-forge/llvm-spirv-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T11:09:14.486583Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "clean",
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 76,
   "state": "open",
-  "updated_at": "2027-01-01T00:45:51Z"
+  "updated_at": "2027-01-02T11:07:58Z"
 }

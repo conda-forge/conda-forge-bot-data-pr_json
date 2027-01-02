@@ -1,27 +1,29 @@
 {
+  "ETag": "\"6cdb880c09f47b5064b35c39d119b3f865d7aead51e26d8cd24e128c02edde44\"",
+  "Last-Modified": "Sat, 02 Jan 2027 00:48:33 GMT",
   "base": {
     "repo": {
       "name": "solidcraft-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T00:48:30Z",
   "closed_by": null,
   "created_at": "2027-01-01T21:36:35Z",
   "draft": false,
   "e_tag": "\"0cfa4dd4ca9e3c6654d13dde8c2e3ebcafbd25b5672e4215cd222c116ee6e89d\"",
   "head": {
-    "ref": "0.80.0_h006e19"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/solidcraft-feedstock/pull/37",
   "id": 6185769561,
   "labels": [],
-  "last_fetched": "2027-01-01T21:36:36.230819",
+  "last_fetched": "2027-01-02T00:49:48.698304Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T00:48:30Z",
   "number": 37,
-  "state": "open",
-  "updated_at": "2027-01-01T21:36:35Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T00:48:33Z"
 }

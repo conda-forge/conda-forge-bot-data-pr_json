@@ -1,27 +1,29 @@
 {
+  "ETag": "\"bd4c09cb1e5570b92e098e574c46254aa44dbada2e16240de2b2a4f56c60212e\"",
+  "Last-Modified": "Sat, 02 Jan 2027 21:04:35 GMT",
   "base": {
     "repo": {
       "name": "zapros-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T21:04:35Z",
   "closed_by": null,
   "created_at": "2027-01-02T21:00:35Z",
   "draft": false,
   "e_tag": "\"c17185001cc04d4602ffc4ed9b0320d7d51d09d0dfd3372d78c4cec07e4bb7d2\"",
   "head": {
-    "ref": "0.31.0_h20c53a"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/zapros-feedstock/pull/12",
   "id": 6200845523,
   "labels": [],
-  "last_fetched": "2027-01-02T21:00:36.501684",
+  "last_fetched": "2027-01-02T21:05:51.826740Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T21:04:35Z",
   "number": 12,
-  "state": "open",
-  "updated_at": "2027-01-02T21:00:35Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T21:04:35Z"
 }

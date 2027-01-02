@@ -1,29 +1,41 @@
 {
-  "ETag": "\"0066ec2071eb8a2d22ccffdd43ea811ed8a376f06b1aa72b86512e92d380753d\"",
-  "Last-Modified": "Sat, 02 Jan 2027 06:37:12 GMT",
+  "ETag": "\"0163805248dda8c4882ce3e89945758550c4981e2935d440d96d242a5f3cb969\"",
+  "Last-Modified": "Sat, 02 Jan 2027 06:40:45 GMT",
   "base": {
     "repo": {
       "name": "r-polite-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T06:40:43Z",
   "closed_by": null,
   "created_at": "2026-12-21T08:27:49Z",
   "draft": false,
   "e_tag": "\"0936a8ef472ad187ff4a6e4865c96278291ba9352dc713e4e88682a6600a3807\"",
   "head": {
-    "ref": "rebuild-r_base46-0-1_h5ca391"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-polite-feedstock/pull/4",
   "id": 5948081256,
-  "labels": [],
-  "last_fetched": "2027-01-02T06:38:46.342123Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 6461508533,
+      "name": "automerge",
+      "node_id": "LA_kwDOLIEu088AAAABgSLLtQ",
+      "url": "https://api.github.com/repos/conda-forge/r-polite-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T06:41:34.104887Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T06:40:43Z",
   "number": 4,
-  "state": "open",
-  "updated_at": "2027-01-02T06:37:12Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T06:40:45Z"
 }

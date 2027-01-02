@@ -1,6 +1,6 @@
 {
-  "ETag": "\"18bce8d74d182149ab63c3cd7205907081b016f4ba5eb428e3b4dc01f068d112\"",
-  "Last-Modified": "Thu, 24 Dec 2026 09:18:21 GMT",
+  "ETag": "\"4a3534661e23d61b4c99cbb503a39ac3e74dfad06989c28b42adbfb7d278087d\"",
+  "Last-Modified": "Sat, 02 Jan 2027 06:44:12 GMT",
   "base": {
     "repo": {
       "name": "r-lasr-feedstock"
@@ -16,8 +16,20 @@
   },
   "html_url": "https://github.com/conda-forge/r-lasr-feedstock/pull/40",
   "id": 6023784296,
-  "labels": [],
-  "last_fetched": "2026-12-31T13:18:33.258562Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 8516306014,
+      "name": "automerge",
+      "node_id": "LA_kwDOOf05Lc8AAAAB-5yEXg",
+      "url": "https://api.github.com/repos/conda-forge/r-lasr-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T06:45:12.795037Z",
   "last_modified": null,
   "mergeable": true,
   "mergeable_state": "unstable",
@@ -25,5 +37,5 @@
   "merged_at": null,
   "number": 40,
   "state": "open",
-  "updated_at": "2026-12-24T09:18:21Z"
+  "updated_at": "2027-01-02T06:44:12Z"
 }

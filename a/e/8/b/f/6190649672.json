@@ -1,18 +1,18 @@
 {
-  "ETag": "\"efb3aa66991bca1f167c88911e7ecda35d12ec12a071129272b8eab98e8809e4\"",
-  "Last-Modified": "Sat, 02 Jan 2027 06:10:51 GMT",
+  "ETag": "\"e23d37b79265d3bd126a7fdb94653f2ea0451f03c3b6415ca1d2b6ae3813d13e\"",
+  "Last-Modified": "Sat, 02 Jan 2027 06:21:23 GMT",
   "base": {
     "repo": {
       "name": "amrex-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T06:21:19Z",
   "closed_by": null,
   "created_at": "2027-01-02T05:30:36Z",
   "draft": false,
   "e_tag": "\"8ef60ba0e6b467b44b35d7e2545812ac38d6da69784608990fac19b9876d71b5\"",
   "head": {
-    "ref": "27.01_h0b2d8e"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/amrex-feedstock/pull/93",
   "id": 6190649672,
@@ -29,13 +29,13 @@
       "url": "https://api.github.com/repos/conda-forge/amrex-feedstock/labels/automerge"
     }
   ],
-  "last_fetched": "2027-01-02T06:12:08.213993Z",
+  "last_fetched": "2027-01-02T06:22:51.498536Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T06:21:19Z",
   "number": 93,
-  "state": "open",
-  "updated_at": "2027-01-02T06:10:51Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T06:21:23Z"
 }

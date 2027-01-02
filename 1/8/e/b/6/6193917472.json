@@ -1,27 +1,29 @@
 {
+  "ETag": "\"7514535c18510fc34c41174522db59c962944fd6187f2fdaea1d4bee7e558742\"",
+  "Last-Modified": "Sat, 02 Jan 2027 11:28:27 GMT",
   "base": {
     "repo": {
       "name": "pypolymlp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T11:28:24Z",
   "closed_by": null,
   "created_at": "2027-01-02T11:14:33Z",
   "draft": false,
   "e_tag": "\"a51a5590849f61fcde68574a4ec9c3fcedc80c6a4c749d969b1efd37b5b4010c\"",
   "head": {
-    "ref": "0.24.0_h295ec1"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pypolymlp-feedstock/pull/120",
   "id": 6193917472,
   "labels": [],
-  "last_fetched": "2027-01-02T11:14:34.327283",
+  "last_fetched": "2027-01-02T11:29:45.173764Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T11:28:24Z",
   "number": 120,
-  "state": "open",
-  "updated_at": "2027-01-02T11:14:33Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T11:28:27Z"
 }

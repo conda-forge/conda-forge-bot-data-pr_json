@@ -1,13 +1,13 @@
 {
-  "ETag": "\"9f4803049ea4e382ac1a99d09fe5f212b6c35dcae5b9498eba5ce2be43680d65\"",
-  "Last-Modified": "Fri, 01 Jan 2027 21:42:21 GMT",
+  "ETag": "\"6dcf171da64bde910af05623a43fa13e66c7a8cc1ab6ce67645f253ebbeecd34\"",
+  "Last-Modified": "Sat, 02 Jan 2027 00:36:42 GMT",
   "base": {
     "repo": {
       "name": "sbd-eigensolver-python-feedstock"
     }
   },
-  "closed_at": null,
-  "closed_by": null,
+  "closed_at": "2027-01-02T00:36:39Z",
+  "closed_by": "regro-cf-autotick-bot",
   "created_at": "2027-01-01T21:40:43Z",
   "draft": false,
   "e_tag": "\"eec2ae24cdf3954481426d6162a639a1eac113f4ac3f57873ce09a85226fc03a\"",
@@ -16,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/sbd-eigensolver-python-feedstock/pull/3",
   "id": 6185818213,
-  "labels": [],
-  "last_fetched": "2027-01-01T21:43:30.282287Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "191970",
+      "default": false,
+      "description": "Instruct the bot to retry the PR",
+      "id": 13723067426,
+      "name": "bot-rerun",
+      "node_id": "LA_kwDOWqfFmc8AAAADMfVkIg",
+      "url": "https://api.github.com/repos/conda-forge/sbd-eigensolver-python-feedstock/labels/bot-rerun"
+    }
+  ],
+  "last_fetched": "2027-01-02T00:36:42.972287Z",
   "last_modified": null,
   "mergeable": true,
-  "mergeable_state": "unstable",
+  "mergeable_state": "clean",
   "merged": false,
   "merged_at": null,
   "number": 3,
-  "state": "open",
-  "updated_at": "2027-01-01T21:42:21Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T00:36:42Z"
 }

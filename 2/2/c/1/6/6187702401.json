@@ -1,27 +1,29 @@
 {
+  "ETag": "\"d5427842db39eba8b29b79ea5c0b331aa3b19809fdaeb888d68917e12a7ebbc4\"",
+  "Last-Modified": "Sat, 02 Jan 2027 00:32:15 GMT",
   "base": {
     "repo": {
       "name": "mailpit-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T00:32:11Z",
   "closed_by": null,
   "created_at": "2027-01-02T00:26:47Z",
   "draft": false,
   "e_tag": "\"9748795fc1c3f5b9b31af7bd7547fd6b9e764305a9126e7d80b9ef5260abfcfc\"",
   "head": {
-    "ref": "1.35.2_h6d3407"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/mailpit-feedstock/pull/39",
   "id": 6187702401,
   "labels": [],
-  "last_fetched": "2027-01-02T00:26:47.987366",
+  "last_fetched": "2027-01-02T00:33:25.233802Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T00:32:11Z",
   "number": 39,
-  "state": "open",
-  "updated_at": "2027-01-02T00:26:47Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T00:32:15Z"
 }

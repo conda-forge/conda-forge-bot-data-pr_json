@@ -1,27 +1,29 @@
 {
+  "ETag": "\"dcd1f167b433443f9e90f55c7f4921d0b944370bd0d5ebaad8ed926d77fc3a5b\"",
+  "Last-Modified": "Sat, 02 Jan 2027 06:07:31 GMT",
   "base": {
     "repo": {
       "name": "wgpudawn-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T06:07:31Z",
   "closed_by": null,
   "created_at": "2027-01-02T02:36:30Z",
   "draft": false,
   "e_tag": "\"a0b96ab88bcb4c956cd6e9dcc42cc338012ea4ba513d417b2f97a3ed1958aa76\"",
   "head": {
-    "ref": "0.33.0.3_h67b40d"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/wgpudawn-feedstock/pull/8",
   "id": 6189015110,
   "labels": [],
-  "last_fetched": "2027-01-02T02:36:31.309679",
+  "last_fetched": "2027-01-02T06:09:10.031669Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T06:07:31Z",
   "number": 8,
-  "state": "open",
-  "updated_at": "2027-01-02T02:36:30Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T06:07:31Z"
 }

@@ -1,4 +1,6 @@
 {
+  "ETag": "\"744f07b6662be82c8c66020adf4f75a213db6ce7174447a4bb698984ecb483fe\"",
+  "Last-Modified": "Sat, 02 Jan 2027 07:38:15 GMT",
   "base": {
     "repo": {
       "name": "langgraph-checkpoint-redis-feedstock"
@@ -14,14 +16,26 @@
   },
   "html_url": "https://github.com/conda-forge/langgraph-checkpoint-redis-feedstock/pull/1",
   "id": 6187679785,
-  "labels": [],
-  "last_fetched": "2027-01-02T00:24:36.132824",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 13720253387,
+      "name": "automerge",
+      "node_id": "LA_kwDOWqOP1c8AAAADMcpzyw",
+      "url": "https://api.github.com/repos/conda-forge/langgraph-checkpoint-redis-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T07:39:53.935445Z",
   "last_modified": null,
-  "mergeable": null,
-  "mergeable_state": "unknown",
+  "mergeable": true,
+  "mergeable_state": "unstable",
   "merged": false,
   "merged_at": null,
   "number": 1,
   "state": "open",
-  "updated_at": "2027-01-02T00:24:35Z"
+  "updated_at": "2027-01-02T07:38:15Z"
 }

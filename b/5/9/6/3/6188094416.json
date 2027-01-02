@@ -1,29 +1,29 @@
 {
-  "ETag": "\"6676568dd19e85bcf6257e2d2146d947c1398552912807dd8e64a6184acb10bb\"",
-  "Last-Modified": "Sat, 02 Jan 2027 01:06:01 GMT",
+  "ETag": "\"7ae41a44f6c1ed7c51d59a0be6049831d408bcf4efeae7106a06855ba9c962af\"",
+  "Last-Modified": "Sat, 02 Jan 2027 15:00:22 GMT",
   "base": {
     "repo": {
       "name": "ada-cpp-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T15:00:22Z",
   "closed_by": null,
   "created_at": "2027-01-02T01:03:56Z",
   "draft": false,
   "e_tag": "\"8b75b50aa44caca343c93518f51600ed4fe27c3b05ca69f8c9e848cfee0716a5\"",
   "head": {
-    "ref": "0.64.0_hf7a971"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ada-cpp-feedstock/pull/173",
   "id": 6188094416,
   "labels": [],
-  "last_fetched": "2027-01-02T02:20:05.161478Z",
+  "last_fetched": "2027-01-02T15:01:59.012212Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T15:00:22Z",
   "number": 173,
-  "state": "open",
-  "updated_at": "2027-01-02T01:06:01Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T15:00:22Z"
 }

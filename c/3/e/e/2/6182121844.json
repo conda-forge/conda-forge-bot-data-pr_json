@@ -1,29 +1,29 @@
 {
-  "ETag": "\"77de2738bbc8e57ad3c3236a029ae6e2aa1b2b82d63429b4cb94af280afe4dd4\"",
-  "Last-Modified": "Fri, 01 Jan 2027 16:38:11 GMT",
+  "ETag": "\"1d89cfb73c3fbca874148e02393590d43f29534e6694808d667775a4e6535d9f\"",
+  "Last-Modified": "Sat, 02 Jan 2027 12:12:59 GMT",
   "base": {
     "repo": {
       "name": "ada-py-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T12:12:59Z",
   "closed_by": null,
   "created_at": "2027-01-01T16:36:29Z",
   "draft": false,
   "e_tag": "\"31158174278caacf44038cf30b54699a02fa0ad35360802f4427f0f0e29d1560\"",
   "head": {
-    "ref": "0.218.0_h0becab"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/ada-py-feedstock/pull/497",
   "id": 6182121844,
   "labels": [],
-  "last_fetched": "2027-01-01T17:44:32.624705Z",
+  "last_fetched": "2027-01-02T12:14:37.064257Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "clean",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T12:12:59Z",
   "number": 497,
-  "state": "open",
-  "updated_at": "2027-01-01T16:38:11Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T12:12:59Z"
 }

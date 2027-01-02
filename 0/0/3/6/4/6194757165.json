@@ -1,29 +1,29 @@
 {
-  "ETag": "\"34071d94f9fd5b2ee2f7c020f637b32b1b926eb161e5e4e2d9aab452bd74abe0\"",
-  "Last-Modified": "Sat, 02 Jan 2027 13:58:05 GMT",
+  "ETag": "\"bec58e93a266f8f27fd8bb6c0d887486f895720b73c9fc95e6180728c0a9df65\"",
+  "Last-Modified": "Sat, 02 Jan 2027 14:25:13 GMT",
   "base": {
     "repo": {
       "name": "staircase-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T14:25:13Z",
   "closed_by": null,
   "created_at": "2027-01-02T12:34:25Z",
   "draft": false,
   "e_tag": "\"87690e099db7c1be9490e32cc76d9eef46bd8f584d40bf3911b1377f4cf550c8\"",
   "head": {
-    "ref": "3.0.0_hb9b322"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/staircase-feedstock/pull/29",
   "id": 6194757165,
   "labels": [],
-  "last_fetched": "2027-01-02T14:17:06.281231Z",
+  "last_fetched": "2027-01-02T14:26:47.621771Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T14:25:13Z",
   "number": 29,
-  "state": "open",
-  "updated_at": "2027-01-02T13:58:05Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T14:25:13Z"
 }

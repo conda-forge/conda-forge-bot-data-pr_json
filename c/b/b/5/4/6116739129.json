@@ -1,29 +1,29 @@
 {
-  "ETag": "\"6cc368eb70aab8821f5cafb72886f6d80bbc6f1bd56566cd13b8810ad8e2c0aa\"",
-  "Last-Modified": "Tue, 29 Dec 2026 09:08:19 GMT",
+  "ETag": "\"52279d677e4c15befea1a7ce87d2301393ffed9af5de9f227ce4e2961014971a\"",
+  "Last-Modified": "Sat, 02 Jan 2027 06:33:54 GMT",
   "base": {
     "repo": {
       "name": "pdm-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T06:33:54Z",
   "closed_by": null,
   "created_at": "2026-12-29T09:06:07Z",
   "draft": false,
   "e_tag": "\"6772e56d067d1876933eae06834272404205b46f5477ffe62841a1b3622358e2\"",
   "head": {
-    "ref": "2.30.1_ha5b4b4"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/pdm-feedstock/pull/180",
   "id": 6116739129,
   "labels": [],
-  "last_fetched": "2026-12-29T11:58:38.369667Z",
+  "last_fetched": "2027-01-02T06:35:09.087364Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T06:33:54Z",
   "number": 180,
-  "state": "open",
-  "updated_at": "2026-12-29T09:08:19Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T06:33:54Z"
 }

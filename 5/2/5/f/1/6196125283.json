@@ -1,27 +1,29 @@
 {
+  "ETag": "\"f2690fcf197e6272702fd858c8f2748ecdf4c05e1148b98626d9c4766eb342fb\"",
+  "Last-Modified": "Sat, 02 Jan 2027 14:36:47 GMT",
   "base": {
     "repo": {
       "name": "textlint-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T14:36:44Z",
   "closed_by": null,
   "created_at": "2027-01-02T14:34:47Z",
   "draft": false,
   "e_tag": "\"e858f99697eabbd451833b9da1afa25fa4919349535969ab077cb9b18356f989\"",
   "head": {
-    "ref": "16.2.7_hc2c983"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/textlint-feedstock/pull/45",
   "id": 6196125283,
   "labels": [],
-  "last_fetched": "2027-01-02T14:34:47.879691",
+  "last_fetched": "2027-01-02T14:38:06.404311Z",
   "last_modified": null,
   "mergeable": null,
   "mergeable_state": "unknown",
-  "merged": false,
-  "merged_at": null,
+  "merged": true,
+  "merged_at": "2027-01-02T14:36:44Z",
   "number": 45,
-  "state": "open",
-  "updated_at": "2027-01-02T14:34:47Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T14:36:47Z"
 }

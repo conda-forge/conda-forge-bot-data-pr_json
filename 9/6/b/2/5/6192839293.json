@@ -1,29 +1,29 @@
 {
-  "ETag": "\"e0d3aba124d480c798badc834a5a92779395eff89f43e61ebfed952aeb836b7a\"",
-  "Last-Modified": "Sat, 02 Jan 2027 09:29:15 GMT",
+  "ETag": "\"1fdf5439446d8d2fd2d09054641b117b99ee541cbf3c81146b75abd568f2511b\"",
+  "Last-Modified": "Sat, 02 Jan 2027 10:04:19 GMT",
   "base": {
     "repo": {
       "name": "fnox-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T10:04:15Z",
   "closed_by": null,
   "created_at": "2027-01-02T09:27:38Z",
   "draft": false,
   "e_tag": "\"cbead64c48a5f8d131b46c22936ed1fd3595458b26b99d4ac02b8de444537540\"",
   "head": {
-    "ref": "1.60.0_h5b09ec"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/fnox-feedstock/pull/47",
   "id": 6192839293,
   "labels": [],
-  "last_fetched": "2027-01-02T09:43:02.867095Z",
+  "last_fetched": "2027-01-02T10:05:42.811704Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T10:04:15Z",
   "number": 47,
-  "state": "open",
-  "updated_at": "2027-01-02T09:29:15Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T10:04:19Z"
 }

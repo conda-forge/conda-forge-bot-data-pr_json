@@ -1,29 +1,41 @@
 {
-  "ETag": "\"4011dc0f15e89fd77b0dc25238506fb1b384da6258e6d79e5e447abe0c74050a\"",
-  "Last-Modified": "Tue, 29 Dec 2026 04:09:28 GMT",
+  "ETag": "\"e5b5ce906ad3fe6c0d343a486dd3c3661ea422fddaf687dc6ba2d60a86478d60\"",
+  "Last-Modified": "Sat, 02 Jan 2027 16:15:46 GMT",
   "base": {
     "repo": {
       "name": "r-bayestools-feedstock"
     }
   },
-  "closed_at": null,
+  "closed_at": "2027-01-02T16:15:43Z",
   "closed_by": null,
   "created_at": "2026-12-29T04:06:51Z",
   "draft": false,
   "e_tag": "\"84c04c31500d970b4e5f09511acee9ffcaec28af3b7922ecfae61591e07e7140\"",
   "head": {
-    "ref": "0.5.0_hc25e45"
+    "ref": "this_is_not_a_branch"
   },
   "html_url": "https://github.com/conda-forge/r-bayestools-feedstock/pull/27",
   "id": 6112633199,
-  "labels": [],
-  "last_fetched": "2026-12-29T07:30:48.721918Z",
+  "labels": [
+    {
+      "archived_at": null,
+      "archived_by": null,
+      "color": "0e8a16",
+      "default": false,
+      "description": "Merge the PR when CI passes",
+      "id": 3192120526,
+      "name": "automerge",
+      "node_id": "MDU6TGFiZWwzMTkyMTIwNTI2",
+      "url": "https://api.github.com/repos/conda-forge/r-bayestools-feedstock/labels/automerge"
+    }
+  ],
+  "last_fetched": "2027-01-02T16:16:34.460137Z",
   "last_modified": null,
-  "mergeable": true,
-  "mergeable_state": "unstable",
-  "merged": false,
-  "merged_at": null,
+  "mergeable": null,
+  "mergeable_state": "unknown",
+  "merged": true,
+  "merged_at": "2027-01-02T16:15:43Z",
   "number": 27,
-  "state": "open",
-  "updated_at": "2026-12-29T04:09:28Z"
+  "state": "closed",
+  "updated_at": "2027-01-02T16:15:46Z"
 }
